@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Speakeasy helps Haitian learners build real English confidence, from Kreyòl to fluent communication.">
+  <title>Speakeasy — Learn English. Speak with Confidence.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink:#11110f; --ink-soft:#1b1b18; --yellow:#ffd52a; --yellow-dark:#e7b900;
+      --paper:#f8f7f2; --white:#fff; --muted:#77766f; --line:#e8e5dc;
+      --radius:22px; --shadow:0 18px 50px rgba(17,17,15,.09);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} button{font:inherit;cursor:pointer}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .announcement{background:var(--yellow);color:var(--ink);text-align:center;padding:10px 16px;font-size:12px;font-weight:800;letter-spacing:.04em}
+    header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.09)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:9px;padding:5px 9px;line-height:0;flex-shrink:0}.brand img{display:block;width:112px;height:42px;object-fit:contain}
+    .brand-mark{width:35px;height:35px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;border-radius:11px;font-size:19px;font-weight:900;transform:rotate(-5deg)}
+    .nav-links{display:flex;align-items:center;gap:31px;color:#d5d4ce;font-size:13px;font-weight:600}
+    .nav-links a:hover{color:var(--yellow)}
+    .nav-actions{display:flex;align-items:center;gap:18px}
+    .login{font-size:13px;font-weight:700;color:#fff}
+    .btn{border:0;border-radius:999px;padding:14px 21px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:.2s ease}
+    .btn-yellow{background:var(--yellow);color:var(--ink);box-shadow:0 6px 0 var(--yellow-dark)}
+    .btn-yellow:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--yellow-dark)}
+    .btn-dark{background:var(--ink);color:#fff}
+    .btn-dark:hover{background:#30302b;transform:translateY(-2px)}
+    .menu-btn{display:none;background:transparent;border:1px solid #44443e;color:white;border-radius:10px;padding:9px 12px}
+    .hero{background:var(--ink);color:#fff;overflow:hidden;position:relative;padding:82px 0 92px}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,213,42,.17),transparent 68%);right:-110px;top:-140px;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:56px;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--yellow);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}
+    .eyebrow:before{content:"";width:24px;height:2px;background:var(--yellow)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:Manrope,sans-serif;font-size:clamp(45px,6vw,75px);line-height:1.04;letter-spacing:-.065em;margin:22px 0 22px;max-width:650px}
+    h1 span{color:var(--yellow)}
+    .hero-copy{font-size:17px;line-height:1.75;color:#c3c2bb;max-width:510px;margin-bottom:30px}
+    .hero-buttons{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+    .text-link{font-size:13px;font-weight:700;color:#f1f0eb;display:inline-flex;align-items:center;gap:8px}
+    .text-link span{color:var(--yellow);font-size:18px}
+    .hero-note{margin-top:35px;color:#92918a;font-size:11px;display:flex;align-items:center;gap:10px}
+    .hero-note b{color:#fff}
+    .visual{position:relative;min-height:420px;display:grid;place-items:center}
+    .orbit{width:min(100%,430px);aspect-ratio:1;border:1px solid rgba(255,255,255,.13);border-radius:50%;display:grid;place-items:center;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.1);border-radius:50%}
+    .orbit:before{inset:34px}.orbit:after{inset:70px}
+    .center-card{width:250px;min-height:270px;background:var(--yellow);color:var(--ink);border-radius:26px;padding:25px;position:relative;z-index:2;box-shadow:0 25px 65px rgba(0,0,0,.3);transform:rotate(-4deg)}
+    .center-card .tiny{font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:900;opacity:.65}
+    .center-card h3{font:800 31px/1.08 Manrope,sans-serif;letter-spacing:-.06em;margin:28px 0 14px}
+    .sound-bars{display:flex;align-items:center;gap:5px;height:35px;margin:19px 0}
+    .sound-bars i{display:block;width:5px;border-radius:5px;background:var(--ink);height:var(--h)}
+    .card-bottom{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:800;margin-top:18px}
+    .float-chip{position:absolute;background:#24241f;border:1px solid #414139;color:#fff;border-radius:15px;padding:13px 16px;font-size:11px;box-shadow:var(--shadow);z-index:3}
+    .float-chip strong{display:block;color:var(--yellow);font-size:14px;margin-bottom:3px}
+    .chip-one{top:56px;right:-4px}.chip-two{bottom:49px;left:-3px}
+    .section{padding:88px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+    .kicker{color:#8a7a37;font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;margin-bottom:13px}
+    h2{font:800 clamp(32px,4vw,48px)/1.12 Manrope,sans-serif;letter-spacing:-.055em;margin-bottom:0}
+    .section-head p{max-width:390px;color:var(--muted);line-height:1.7;font-size:14px;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-height:218px;transition:.2s}
+    .step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .step-num{width:39px;height:39px;background:#fff4bd;border-radius:12px;display:grid;place-items:center;font-weight:900;margin-bottom:25px}
+    .step h3{font:800 19px Manrope,sans-serif;letter-spacing:-.03em;margin-bottom:9px}
+    .step p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+    .levels{background:#efeee8}
+    .level-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:37px}
+    .level{background:#fff;border:1px solid #e5e2d9;border-radius:17px;padding:20px 17px;min-height:160px;position:relative;overflow:hidden}
+    .level:after{content:"";position:absolute;width:70px;height:70px;border-radius:50%;background:#fff5c9;right:-28px;bottom:-30px}
+    .level small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8a7a37;font-weight:900}
+    .level h3{font:800 24px Manrope,sans-serif;letter-spacing:-.05em;margin:17px 0 6px}
+    .level p{font-size:11px;color:var(--muted);line-height:1.5;margin:0;max-width:130px}
+    .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .feature{border-radius:var(--radius);padding:30px;background:#fff;border:1px solid var(--line);min-height:210px}
+    .feature.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .feature-icon{width:43px;height:43px;border-radius:13px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-size:19px;font-weight:900;margin-bottom:24px}
+    .feature h3{font:800 21px Manrope,sans-serif;letter-spacing:-.04em;margin-bottom:9px}
+    .feature p{font-size:13px;line-height:1.7;color:var(--muted);max-width:430px;margin:0}
+    .feature.dark p{color:#b7b6ae}
+    .cta{background:var(--yellow);padding:64px 0}
+    .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .cta h2{max-width:620px}
+    .cta p{margin:13px 0 0;color:#5d501c;font-size:14px}
+    .cta .btn{flex-shrink:0}
+    footer{background:var(--ink);color:#fff;padding:40px 0}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .footer-copy{font-size:11px;color:#92918a}
+    .footer-links{display:flex;gap:22px;font-size:11px;color:#c3c2bb}
+    .footer-links a:hover{color:var(--yellow)}
+    .notice{display:none;margin-top:16px;padding:12px 15px;background:#fff4bd;border-radius:12px;color:#4a3d09;font-size:12px}
+    @media(max-width:850px){
+      .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--ink);padding:22px 24px 28px;flex-direction:column;align-items:flex-start;border-top:1px solid #333}
+      .nav-links.open{display:flex}.menu-btn{display:block}.login{display:none}
+      .hero{padding:62px 0 65px}.hero-grid{grid-template-columns:1fr;gap:24px}.visual{min-height:350px}
+      .section{padding:68px 0}.level-grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media(max-width:600px){
+      .wrap{width:min(100% - 34px,1160px)}.nav{height:68px}.nav-links{top:68px}.brand img{width:100px;height:38px}
+      .nav-actions>.btn{padding:11px 14px;font-size:11px}
+      .hero{padding:54px 0 42px}h1{font-size:47px}.hero-copy{font-size:15px}
+      .visual{min-height:310px}.orbit{width:310px}.center-card{width:205px;min-height:225px;padding:20px}.center-card h3{font-size:26px;margin:22px 0 10px}
+      .chip-one{right:-2px;top:22px}.chip-two{left:-2px;bottom:18px}.float-chip{padding:10px 12px}
+      .section-head{display:block}.section-head p{margin-top:17px}.steps{grid-template-columns:1fr}.step{min-height:0}
+      .level-grid{grid-template-columns:repeat(2,1fr)}.level{min-height:145px}
+      .feature-grid{grid-template-columns:1fr}.feature{min-height:0}
+      .cta-inner{display:block}.cta .btn{margin-top:25px}
+      .footer-inner{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">YOUR ENGLISH JOURNEY STARTS HERE — FROM KREYÒL TO CONFIDENCE</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Speakeasy home"><img src="assets/speakeasy-logo-yellow-black.png" alt="Speakeasy logo"></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#how">How it works</a><a href="#levels">Learning levels</a><a href="#features">Why Speakeasy</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login" href="#start">Log in</a>
+        <a class="btn btn-yellow" href="#start">Start learning <span>↗</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">English made accessible</div>
+          <h1>Your voice.<br>Your future.<br><span>Your English.</span></h1>
+          <p class="hero-copy">Build real English skills one step at a time. Learn with clear explanations in Haitian Creole, practice at your own pace, and grow confident speaking English anywhere in the world.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-yellow" href="#start">Start your journey <span>↗</span></a>
+            <a class="text-link" href="#how"><span>▶</span> See how it works</a>
+          </div>
+          <div class="hero-note"><b>BEGINNER TO ADVANCED</b><span>•</span> Learn at your own pace <span>•</span> Built for Haitian learners</div>
+        </div>
+        <div class="visual" aria-label="Speakeasy English lesson illustration">
+          <div class="orbit">
+            <div class="center-card">
+              <div class="tiny">Today's practice</div>
+              <h3>Speak it.<br>Own it.</h3>
+              <div class="sound-bars"><i style="--h:12px"></i><i style="--h:24px"></i><i style="--h:17px"></i><i style="--h:31px"></i><i style="--h:19px"></i><i style="--h:27px"></i><i style="--h:13px"></i><i style="--h:23px"></i><i style="--h:16px"></i><i style="--h:29px"></i><i style="--h:12px"></i></div>
+              <div class="card-bottom"><span>ENGLISH PRACTICE</span><span>01 / 05</span></div>
+            </div>
+            <div class="float-chip chip-one"><strong>Bonjou → Hello</strong>Start with what you know</div>
+            <div class="float-chip chip-two"><strong>Small steps. Big progress.</strong>Your pace, your path.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">A clearer way to learn</div><h2>English that makes<br>sense from day one.</h2></div>
+          <p>No need to feel lost or embarrassed. Start with the basics, understand each lesson in Kreyòl, and build the skills to use English in everyday life.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-num">01</div><h3>Start where you are</h3><p>Whether you know a few words or are starting from zero, follow a learning path that matches your current level.</p></article>
+          <article class="step"><div class="step-num">02</div><h3>Understand in Kreyòl</h3><p>Get simple Haitian Creole explanations that make English vocabulary, grammar, and everyday expressions easier to understand.</p></article>
+          <article class="step"><div class="step-num">03</div><h3>Practice with purpose</h3><p>Use exercises and real-life examples to strengthen your reading, writing, listening, and speaking skills.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section levels" id="levels">
+      <div class="wrap">
+        <div class="kicker">Your learning path</div>
+        <h2>One journey. Every level.</h2>
+        <div class="level-grid">
+          <article class="level"><small>Level 01</small><h3>Starter</h3><p>Build your first words and everyday phrases.</p></article>
+          <article class="level"><small>Level 02</small><h3>Beginner</h3><p>Create simple sentences and conversations.</p></article>
+          <article class="level"><small>Level 03</small><h3>Intermediate</h3><p>Communicate with more detail and confidence.</p></article>
+          <article class="level"><small>Level 04</small><h3>Upper</h3><p>Express ideas clearly in many situations.</p></article>
+          <article class="level"><small>Level 05</small><h3>Advanced</h3><p>Refine fluency, accuracy, and natural expression.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">Made for real progress</div><h2>More than memorizing<br>English words.</h2></div>
+          <p>Build the confidence to use English for work, study, travel, and everyday conversations.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature dark"><div class="feature-icon">文</div><h3>Clear Kreyòl support</h3><p>Learn English concepts with explanations in the language you already understand, so you can focus on making progress.</p></article>
+          <article class="feature"><div class="feature-icon">↗</div><h3>Practical, everyday English</h3><p>Learn useful expressions for introductions, daily life, work, school, travel, and conversations.</p></article>
+          <article class="feature"><div class="feature-icon">✓</div><h3>Practice as you learn</h3><p>Reinforce each lesson with activities that help you remember and apply what you have learned.</p></article>
+          <article class="feature"><div class="feature-icon">◎</div><h3>Progress at your pace</h3><p>Follow a structured path from your first English words to more advanced communication.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="start">
+      <div class="wrap cta-inner">
+        <div><h2>It’s time to feel confident in English.</h2><p>Start with one lesson. Keep going one day at a time.</p><div class="notice" id="notice">The learning platform is being prepared. Account creation will be available when the student system is connected.</div></div>
+        <button class="btn btn-dark" id="startBtn">Get started <span>↗</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home" aria-label="Speakeasy home"><img src="assets/speakeasy-logo-yellow-black.png" alt="Speakeasy logo"></a>
+      <div class="footer-copy">© <span id="year"></span> Speakeasy. Learn English. Speak with Confidence.</div>
+      <div class="footer-links"><a href="#how">How it works</a><a href="#levels">Levels</a><a href="#features">About</a></div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('startBtn').addEventListener('click', () => {
+      document.getElementById('notice').style.display = 'block';
+      document.getElementById('notice').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  </script>
+</body>
+</html>
