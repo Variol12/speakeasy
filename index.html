@@ -209,7 +209,58 @@ body.dark-theme .sidebottom{background:rgba(13,23,42,.95)!important}
 .category-feature.upcoming{opacity:.72;cursor:default;background:rgba(248,250,255,.72)}
 .category-feature.upcoming .feature-status{font-size:9px;font-weight:800;color:#8b6a31;background:#fff3dc;border-radius:20px;padding:5px 8px;white-space:nowrap}
 @media(max-width:650px){.category-grid{grid-template-columns:1fr;gap:11px}.category-card{min-height:96px;padding:15px 45px 15px 15px;border-radius:16px}.category-icon{width:49px;height:49px;flex-basis:49px;font-size:24px}.category-copy b{font-size:15px}.category-copy small{font-size:12px}.category-page-grid{grid-template-columns:1fr;gap:10px}.category-feature{min-height:82px;padding:13px}}
-</style></head>
+
+/* Large folder-style learning categories */
+.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:8px 0 28px}
+.category-card{min-height:190px;padding:25px;align-items:flex-start;justify-content:flex-start;flex-direction:column;gap:16px;border-radius:23px;border:1px solid transparent;box-shadow:0 12px 30px rgba(15,30,70,.10);overflow:hidden}
+.category-card:before{content:"";position:absolute;right:-34px;top:-48px;width:155px;height:155px;border-radius:42px;transform:rotate(28deg);background:rgba(255,255,255,.30);pointer-events:none}
+.category-card:hover{transform:translateY(-4px);box-shadow:0 17px 36px rgba(15,30,70,.16)}
+.category-card .category-icon{width:64px;height:64px;flex-basis:64px;border-radius:19px;font-size:32px;background:rgba(255,255,255,.68);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+.category-card .category-copy{position:relative;z-index:1;gap:8px}
+.category-card .category-copy b{font-size:19px;letter-spacing:-.2px}
+.category-card .category-copy small{font-size:13px;line-height:1.55;max-width:300px;color:rgba(25,37,65,.78)}
+.category-card .category-arrow{right:22px;top:auto;bottom:23px;transform:none;font-size:24px;color:rgba(25,37,65,.75)}
+.category-card:nth-child(1){background:linear-gradient(135deg,#dceaff,#b9d2ff);border-color:#b5cefa}
+.category-card:nth-child(2){background:linear-gradient(135deg,#d9f7ec,#b6ead8);border-color:#b2e7d5}
+.category-card:nth-child(3){background:linear-gradient(135deg,#eee5ff,#d8c7ff);border-color:#d6c4ff}
+.category-card:nth-child(4){background:linear-gradient(135deg,#fff0d9,#ffddb0);border-color:#f5d9ad}
+.category-card:nth-child(5){grid-column:1/-1;min-height:150px;flex-direction:row;align-items:center;background:linear-gradient(120deg,#e6eaf2,#d2dbe9);border-color:#d0d9e8}
+.category-card:nth-child(5) .category-copy{max-width:70%}
+.category-page{max-width:1120px;margin:0 auto}
+.category-page-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:20px}
+.category-feature{min-height:125px;padding:20px;border-radius:19px;border:1px solid rgba(215,224,242,.95);box-shadow:0 8px 22px rgba(15,30,70,.08);gap:17px;transition:transform .16s ease,box-shadow .16s ease}
+button.category-feature{cursor:pointer}
+button.category-feature:hover{transform:translateY(-3px);box-shadow:0 13px 27px rgba(15,30,70,.13)}
+.category-feature .feature-icon{width:58px;height:58px;flex-basis:58px;border-radius:17px;font-size:27px;background:rgba(255,255,255,.8)}
+.category-feature .feature-copy{gap:8px}
+.category-feature b{font-size:16px}
+.category-feature small{font-size:12px;line-height:1.55}
+.category-feature .feature-arrow{font-size:22px}
+.category-feature.upcoming{background:rgba(245,247,251,.9);border-style:dashed}
+.category-page-learn .category-feature{background:#edf4ff;border-color:#d2e2ff}
+.category-page-learn .category-feature .feature-icon{background:#d8e8ff}
+.category-page-practice .category-feature{background:#eaf8f2;border-color:#ccebdd}
+.category-page-practice .category-feature .feature-icon{background:#d2f0e2}
+.category-page-tests .category-feature{background:#f2edff;border-color:#ddd2ff}
+.category-page-tests .category-feature .feature-icon{background:#e4d9ff}
+.category-page-progress .category-feature{background:#fff5e8;border-color:#f3dfc1}
+.category-page-progress .category-feature .feature-icon{background:#ffe8c7}
+.category-page-community .category-feature{background:#eff2f7;border-color:#dce2eb}
+.category-page-community .category-feature .feature-icon{background:#dfe6f0}
+@media(max-width:650px){
+ .category-grid{grid-template-columns:1fr;gap:13px;margin:6px 0 22px}
+ .category-card{min-height:158px;padding:20px;border-radius:20px;gap:12px}
+ .category-card .category-icon{width:58px;height:58px;flex-basis:58px;font-size:29px}
+ .category-card .category-copy b{font-size:18px}
+ .category-card .category-copy small{font-size:12px;max-width:280px}
+ .category-card .category-arrow{right:19px;bottom:20px}
+ .category-card:nth-child(5){grid-column:auto;min-height:145px;flex-direction:column;align-items:flex-start}
+ .category-card:nth-child(5) .category-copy{max-width:100%}
+ .category-page-grid{grid-template-columns:1fr;gap:12px;margin-top:15px}
+ .category-feature{min-height:108px;padding:16px;border-radius:17px;gap:13px}
+ .category-feature .feature-icon{width:52px;height:52px;flex-basis:52px;font-size:24px}
+ .category-feature b{font-size:15px}
+}</style></head>
 <body>
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
@@ -431,7 +482,7 @@ const SPEAKEASY_CATEGORIES={
 };
 function openCategory(id){activeCategory=id;showPage('category')}
 function openCategoryFeature(target){if(target==='dailyPractice'){}else if(target==='speakingPractice')speakingIndex=0;else if(target==='vocabulary'){vocabularyIndex=0;vocabularyRevealed=false}else if(target==='listeningPractice'){listeningIndex=0;listeningAnswer=null;listeningTranscriptVisible=false}else if(target==='writingPractice'){writingIndex=0;writingSampleVisible=false}else if(target==='readingPractice'){readingIndex=0;readingSubmitted=false}else if(target==='grammarTraining'){grammarIndex=0;grammarQuestion=0;grammarAnswer=null}else if(target==='placement')placementIndex=-1;showPage(target)}
-function categoryPage(){const c=SPEAKEASY_CATEGORIES[activeCategory]||SPEAKEASY_CATEGORIES.learn;return '<div class="category-page"><button class="back" onclick="showPage(\'dashboard\')">← Retounen sou tablodbò a</button>'+pageHead('KATEGORI APRANTISAJ',c.title,c.description)+'<div class="category-page-grid">'+c.items.map(item=>item[3]?'<button class="category-feature" onclick="openCategoryFeature(\''+item[3]+'\')"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-arrow">→</span></button>':'<div class="category-feature upcoming"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-status">Ap vini</span></div>').join('')+'</div></div>'}
+function categoryPage(){const c=SPEAKEASY_CATEGORIES[activeCategory]||SPEAKEASY_CATEGORIES.learn;return '<div class="category-page category-page-'+activeCategory+'"><button class="back" onclick="showPage(\'dashboard\')">← Retounen sou tablodbò a</button>'+pageHead('KATEGORI APRANTISAJ',c.title,c.description)+'<div class="category-page-grid">'+c.items.map(item=>item[3]?'<button class="category-feature" onclick="openCategoryFeature(\''+item[3]+'\')"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-arrow">→</span></button>':'<div class="category-feature upcoming"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-status">Ap vini</span></div>').join('')+'</div></div>'}
 function courses(){return pageHead('CHEMEN APRANTISAJ OU','Chemen aprantisaj anglè ou','Yon pwogram ki mennen w depi premye mo anglè yo rive nan kominikasyon avanse.')+'<div class="grid coursegrid">'+CUR.map((l,i)=>{let arr=lessons.filter(x=>x.level===l.id),fini=arr.filter(x=>completed.includes(x.id)).length;return '<article class="coursecard"><span class="band">NIVO 0'+(i+1)+' · '+l.band+'</span><h3>'+l.name+'</h3><p>'+l.description+'</p><div class="progressmeta"><span>'+fini+' of '+arr.length+' lessons complete</span><b>'+Math.round(fini/arr.length*100)+'%</b></div><div class="progressline"><i style="width:'+(fini/arr.length*100)+'%"></i></div><button class="btn" onclick="activeLevel=\''+l.id+'\';showPage(\'lessons\')">Dekouvri nivo a →</button></article>'}).join('')+'</div>'}
 function lessonsPage(){let level=CUR.find(x=>x.id===activeLevel)||CUR[0];return pageHead('BIBLIYOTÈK LESON YO','Dekouvri leson ou yo','Chwazi yon nivo epi suiv leson yo nan lòd.')+'<div class="leveltabs">'+CUR.map(l=>'<button class="tab '+(activeLevel===l.id?'active':'')+'" onclick="activeLevel=\''+l.id+'\';render()">'+l.name+'</button>').join('')+'</div><div class="subtext">'+level.band+' · '+level.description+'</div>'+level.units.map(unit=>'<section class="unit"><div class="unithead"><div><b>'+unit.title+'</b><br><small>'+unit.lessons.length+' leson ak gid</small></div><span class="pill">'+unit.lessons.filter(x=>completed.includes(lessons.find(l=>l.title===x[0]&&l.level===level.id)?.id)).length+'/'+unit.lessons.length+' fini</span></div><div class="lessonlist">'+unit.lessons.map((l,i)=>{let obj=lessons.find(x=>x.title===l[0]&&x.level===level.id&&x.unit===unit.title);return '<button class="lessonrow" onclick="openLesson(\''+obj.id+'\')"><span class="lessonnum">'+(completed.includes(obj.id)?'✓':String(i+1).padStart(2,'0'))+'</span><span><b>'+obj.title+'</b><small>'+(KREYOL_EXPLANATIONS[obj.title]||'Aprann epi pratike sijè anglè sa a.')+'</small></span><span class="state">'+(completed.includes(obj.id)?'Fini':'Kòmanse →')+'</span></button>'}).join('')+'</div></section>').join('')+(custom.length?'<section class="unit"><div class="unithead"><div><b>Additional lessons</b><br><small>Added by your administrator</small></div><span class="pill">'+custom.length+' lessons</span></div><div class="lessonlist">'+custom.map(l=>'<button class="lessonrow" onclick="openLesson(\''+l.id+'\')"><span class="lessonnum">＋</span><span><b>'+l.title+'</b><small>'+l.levelName+' · '+l.unit+'</small></span><span class="state">Kòmanse →</span></button>').join('')+'</div></section>':'')}
 function openLesson(id){activeLesson=id;page='lesson';$('crumb').textContent='Lesson';render()}
