@@ -335,6 +335,22 @@ body.dark-theme .simple-lesson .lesson-section-label{color:#aabaff!important}
 body.dark-theme .simple-lesson .lesson-back{background:#111c32!important;color:#edf2ff!important;border-color:#344563!important}
 @media(max-width:650px){.simple-lesson .lesson-back{min-height:38px;padding:0 13px;font-size:12px}}
 
+
+/* Larger, always-visible lesson back control at the top */
+.simple-lesson .lesson-back{
+  position:sticky!important;top:82px;z-index:9;align-self:flex-start;
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:56px;padding:0 22px;margin:0 0 20px;
+  border:2px solid var(--blue);border-radius:14px;
+  background:var(--paper);color:var(--ink);font-size:16px;font-weight:800;
+  box-shadow:0 8px 22px rgba(25,45,100,.16);
+}
+.simple-lesson .lesson-back span{font-size:30px;line-height:1;font-weight:800}
+body.dark-theme .simple-lesson .lesson-back{background:#111c32!important;color:#edf2ff!important;border-color:#8094ff!important}
+@media(max-width:650px){
+  .simple-lesson .lesson-back{top:72px;min-height:54px;padding:0 20px;font-size:16px;border-radius:14px}
+  .simple-lesson .lesson-back span{font-size:29px}
+}
 </style></head>
 <body>
 <div class="app" id="app">
