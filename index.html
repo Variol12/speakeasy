@@ -90,7 +90,18 @@
 .quickarrow{position:absolute;right:15px;top:22px;color:var(--blue);font-size:16px}
 @media(max-width:650px){.homebtn{width:39px;height:39px;font-size:22px;margin-right:9px;flex-shrink:0}.crumb{font-size:12px}.dashboard-brand{margin:0 auto 15px}.dashboard-brand img{width:min(78vw,260px);max-height:150px}.quickgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}.quickcard{min-height:120px;padding:14px;border-radius:15px}.quickcard b{font-size:14px}.quickcard small{font-size:12px}}
 
-.profile-trigger{border:0;cursor:pointer;flex-shrink:0;width:44px;height:44px;font-size:15px;box-shadow:0 0 0 3px #eef0ff}.quickicon{width:48px;height:48px;border-radius:14px;font-size:25px}.quickcard{min-height:138px;gap:9px}.quickcard b{font-size:15px}.quickcard small{font-size:12px}@media(max-width:650px){.profile-trigger{width:43px;height:43px}.quickicon{width:54px;height:54px;font-size:28px}.quickcard{min-height:137px;padding:16px}.quickcard b{font-size:15px}}.quickicon{width:48px;height:48px;border-radius:14px;font-size:25px}.quickcard{min-height:138px;gap:9px}.quickcard b{font-size:15px}.quickcard small{font-size:12px}@media(max-width:650px){.quickicon{width:54px;height:54px;font-size:28px;border-radius:16px}.quickcard{min-height:137px;padding:16px}.quickcard b{font-size:15px}}.voicebtn{display:inline-flex;align-items:center;gap:7px;border:1px solid #d9e1ff;background:#f0f4ff;color:#3156c9;border-radius:12px;padding:11px 14px;font:600 14px inherit;cursor:pointer;margin:0 6px 12px 0;min-height:42px}.voicebtn:active{transform:scale(.98)}.stopvoice{background:#fff;color:#596174;border-color:#e2e5ec}</style></head>
+.profile-trigger{border:0;cursor:pointer;flex-shrink:0;width:44px;height:44px;font-size:15px;box-shadow:0 0 0 3px #eef0ff}.quickicon{width:48px;height:48px;border-radius:14px;font-size:25px}.quickcard{min-height:138px;gap:9px}.quickcard b{font-size:15px}.quickcard small{font-size:12px}@media(max-width:650px){.profile-trigger{width:43px;height:43px}.quickicon{width:54px;height:54px;font-size:28px}.quickcard{min-height:137px;padding:16px}.quickcard b{font-size:15px}}.quickicon{width:48px;height:48px;border-radius:14px;font-size:25px}.quickcard{min-height:138px;gap:9px}.quickcard b{font-size:15px}.quickcard small{font-size:12px}@media(max-width:650px){.quickicon{width:54px;height:54px;font-size:28px;border-radius:16px}.quickcard{min-height:137px;padding:16px}.quickcard b{font-size:15px}}.voicebtn{display:inline-flex;align-items:center;gap:7px;border:1px solid #d9e1ff;background:#f0f4ff;color:#3156c9;border-radius:12px;padding:11px 14px;font:600 14px inherit;cursor:pointer;margin:0 6px 12px 0;min-height:42px}.voicebtn:active{transform:scale(.98)}.stopvoice{background:#fff;color:#596174;border-color:#e2e5ec}
+/* SpeakEasy global photographic background */
+body{background:#06132f;position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:-8px;z-index:-1;background-image:url("assets/speakeasy-background-mobile.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(3px);opacity:.78;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(3,12,34,.20);pointer-events:none}
+.sidebar,.topbar,.panel,.stat,.coursecard,.lessonrow,.lessonblock,.unit,.authbox,.field input,.field select,.field textarea,.homebtn{background:rgba(255,255,255,.86)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.lessonrow{background:rgba(255,255,255,.82)!important}
+.lessonrow:hover{background:rgba(248,249,255,.92)!important}
+.topbar{border-bottom-color:rgba(220,230,255,.35)}
+@media(max-width:650px){body::before{background-position:center center;background-size:cover;filter:blur(2.5px);opacity:.82}}
+
+</style></head>
 <body>
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
