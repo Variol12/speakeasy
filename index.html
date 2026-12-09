@@ -101,6 +101,25 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(3,12,34
 .topbar{border-bottom-color:rgba(220,230,255,.35)}
 @media(max-width:650px){body::before{background-position:center center;background-size:cover;filter:blur(2.5px);opacity:.82}}
 
+
+/* SpeakEasy background correction: show the artwork clearly behind every screen */
+html,body{min-height:100%;background:transparent!important}
+body{position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("assets/speakeasy-background-desktop.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;filter:none!important;opacity:1;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:0;background:rgba(3,10,29,.16);pointer-events:none}
+#app,.app{position:relative;z-index:1;background:transparent!important}
+.main,.content{background:transparent!important}
+.sidebar,.topbar,.panel,.stat,.coursecard,.lessonrow,.unit,.lessonblock,.authbox,.sidebottom{background:rgba(248,250,255,.78)!important;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.lessonrow{background:rgba(248,250,255,.72)!important}
+.lessonrow:hover{background:rgba(255,255,255,.88)!important}
+.field input,.field select,.field textarea{background:rgba(255,255,255,.92)!important}
+.topbar{border-bottom-color:rgba(220,230,255,.35)}
+@media(max-width:650px){
+ body::before{background-image:url("assets/speakeasy-background-mobile.jpg");background-position:center;background-size:cover;filter:none!important;opacity:1}
+ body::after{background:rgba(3,10,29,.12)}
+ .sidebar,.topbar,.panel,.stat,.coursecard,.lessonrow,.unit,.lessonblock,.authbox,.sidebottom{background:rgba(248,250,255,.74)!important}
+}
+
 </style></head>
 <body>
 <div class="app" id="app">
