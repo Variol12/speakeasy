@@ -1,15 +1,18 @@
-# Speakeasy website — first frontend
+# SpeakEasy
 
-This is the first responsive landing-page build for Speakeasy.
+**Aprann Anglais Avan Konfyans.**
 
-## Preview locally
-Open `index.html` in a browser.
+SpeakEasy is a responsive English-learning platform frontend. This repository now uses the refreshed SpeakEasy visual direction and no longer uses the previous yellow-and-black landing-page design.
 
-## Deploy with Cloudflare Pages
-1. Create a GitHub repository named `speakeasy`.
-2. Add `index.html` to the repository root and push it to GitHub.
-3. In Cloudflare, create a Pages project and connect the GitHub repository.
-4. Use the repository root as the build output directory. No build command is needed for this static HTML version.
+## Preview
+Open `index.html` in a browser, or deploy the repository root as a static site with Cloudflare Pages.
+
+## Current frontend
+- Responsive desktop and mobile landing page
+- SpeakEasy branding and updated visual system
+- Learning-path overview from Starter to Advanced
+- Lesson and progress preview
+- Feature and onboarding sections
 
 ## Important
-This is the public-facing frontend only. Login, student accounts, lessons database, progress tracking, admin tools, and payments are not connected yet. Those need to be built and secured as the next phase.
+This is currently a frontend reconstruction. Student authentication, real lesson content, saved progress, admin tools, and backend services are not connected yet. The original Base44 application's private source and backend are not included in this repository, so those parts must be recreated and connected separately.
