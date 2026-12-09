@@ -2,17 +2,32 @@
 
 **Aprann Anglais Avan Konfyans.**
 
-SpeakEasy is a responsive English-learning platform frontend. This repository now uses the refreshed SpeakEasy visual direction and no longer uses the previous yellow-and-black landing-page design.
+A responsive English-learning platform template with a student portal, guided curriculum and administrator demo area.
 
-## Preview
-Open `index.html` in a browser, or deploy the repository root as a static site with Cloudflare Pages.
+## Included in this version
 
-## Current frontend
-- Responsive desktop and mobile landing page
-- SpeakEasy branding and updated visual system
-- Learning-path overview from Starter to Advanced
-- Lesson and progress preview
-- Feature and onboarding sections
+- Student sign-in and registration screens (browser-local demo accounts)
+- Student dashboard with next lesson, level overview and completion indicators
+- Five learning stages: Starter, Beginner, Intermediate, Upper-intermediate and Advanced
+- 15 topic units and 75 structured lessons
+- Lesson explanations, examples, practice prompts and multiple-choice knowledge checks
+- Student profile and progress views
+- Admin dashboard with a lesson-creation form and custom lesson management
+- Responsive layout for desktop and mobile
+- Original blue, lavender and white SpeakEasy visual direction
 
-## Important
-This is currently a frontend reconstruction. Student authentication, real lesson content, saved progress, admin tools, and backend services are not connected yet. The original Base44 application's private source and backend are not included in this repository, so those parts must be recreated and connected separately.
+## Run / deploy
+
+The project is a static site. Serve or deploy the repository root, keeping `index.html` and `curriculum.js` together. The current `wrangler.jsonc` is configured for Cloudflare static assets.
+
+## Demo access
+
+- Student: use **Create an account** on the sign-in screen. Demo accounts are stored in the current browser.
+- Admin email: `admin@speakeasy.app`
+- Admin password: `SpeakEasy2026!`
+
+## Important production limitations
+
+This is a functional frontend prototype, not a production-ready multi-user service. Authentication and demo learner records use browser local storage; they are not secure, cannot be shared across devices, and must not be used for real student data. Admin lesson additions are also stored locally in the current browser. A production release still needs a backend/database, secure authentication and role-based authorization, server-side lesson management, synchronized student progress, password recovery, and appropriate privacy/security controls.
+
+The curriculum is a substantial starter course, not a claim to contain every possible English lesson. Audio recordings, speech recognition, teacher/student messaging, certificates, payments and live analytics are not connected yet.
