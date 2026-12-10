@@ -443,33 +443,35 @@ body.dark-theme .level-choice-card:focus-visible{
 }
 
  .admin-student-table{width:100%;border-collapse:collapse;font-size:12px}.admin-student-table th,.admin-student-table td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}.admin-student-table th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.admin-student-table td small{display:block;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}.table-wrap{overflow-x:auto} body.dark-theme .admin-student-table td{color:var(--ink)} 
-/* Practice screens: keep both themes readable and consistent. */
-body:not(.dark-theme) .practiceHub-page,
-body:not(.dark-theme) .practiceActivity-page{color:var(--ink)}
-body:not(.dark-theme) .practiceHub-page .activity,
-body:not(.dark-theme) .practiceActivity-page .activity{background:rgba(255,255,255,.88)!important;color:var(--ink)!important;border-color:var(--line)!important}
-body.dark-theme .practiceHub-page,
-body.dark-theme .practiceActivity-page{color:var(--ink)!important}
-body.dark-theme .practiceHub-page .panel,
-body.dark-theme .practiceActivity-page .panel{background:rgba(13,23,42,.94)!important;color:var(--ink)!important;border-color:var(--line)!important}
-body.dark-theme .practiceHub-page .activity,
-body.dark-theme .practiceActivity-page .activity{background:#14213a!important;color:var(--ink)!important;border-color:#344563!important}
-body.dark-theme .practiceHub-page .activity b,
-body.dark-theme .practiceActivity-page .activity b,
-body.dark-theme .practiceActivity-page h2,
-body.dark-theme .practiceActivity-page span,
-body.dark-theme .practiceHub-page .progressmeta,
-body.dark-theme .practiceHub-page .progressmeta b{color:var(--ink)!important}
-body.dark-theme .practiceHub-page .activity small{color:var(--muted)!important}
-body.dark-theme .practiceHub-page .acticon{background:#202f52!important;color:#b9c3ff!important}
-body.dark-theme .practiceActivity-page input[type="radio"]{accent-color:#9ba9ff}
-body.dark-theme .practiceActivity-page .notice.good{background:#123b32!important;color:#a9f0d5!important}
-body.dark-theme .practiceActivity-page .notice.bad{background:#48251f!important;color:#ffd0c4!important}
-body.dark-theme .practiceActivity-page .btn.secondary{background:#202f52!important;color:var(--ink)!important;border-color:#344563!important}
-body.dark-theme .practiceHub-page .progressline{background:#26344e!important}
-body.dark-theme .practiceHub-page .progressline i{background:#55c6a0!important}
-body.dark-theme .practiceHub-page .eyebrow,
-body.dark-theme .practiceActivity-page .eyebrow{color:#aebaff!important}
+/* Practice screens: explicit light/dark colors on the actual rendered screens. */
+.practiceHub-screen,.practiceActivity-screen{color:var(--ink)}
+.practiceHub-screen .panel,.practiceActivity-screen .panel{background:var(--paper)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.practiceHub-screen .practice-activity-card,.practiceActivity-screen .practice-option{background:#fff!important;color:#17213b!important;border:1px solid #e2e7f0!important}
+.practiceHub-screen .practice-activity-card b,.practiceActivity-screen .practice-option span{color:#17213b!important}
+.practiceHub-screen .practice-activity-card small{color:#68738b!important}
+.practiceHub-screen .practice-activity-card.is-complete{background:#e7f8f2!important;border-color:#b9e8d7!important}
+.practiceHub-screen .practice-activity-card.is-locked{opacity:.65}
+.practiceHub-screen .progressmeta{color:#68738b!important}
+.practiceHub-screen .progressline{background:#edf0f7!important}
+.practiceHub-screen .progressline i{background:#55c6a0!important}
+.practiceActivity-screen h2,.practiceActivity-screen .eyebrow{color:#17213b!important}
+.practiceActivity-screen .notice.good{background:#e9f8f1!important;color:#23835f!important}
+.practiceActivity-screen .notice.bad{background:#fff1ed!important;color:#b95b43!important}
+body.dark-theme .practiceHub-screen .panel,body.dark-theme .practiceActivity-screen .panel{background:#111c32!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .practiceHub-screen .practice-activity-card,body.dark-theme .practiceActivity-screen .practice-option{background:#14213a!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .practiceHub-screen .practice-activity-card b,body.dark-theme .practiceActivity-screen .practice-option span{color:#edf2ff!important}
+body.dark-theme .practiceHub-screen .practice-activity-card small{color:#aab6cf!important}
+body.dark-theme .practiceHub-screen .practice-activity-card.is-complete{background:#123b35!important;border-color:#23685a!important}
+body.dark-theme .practiceHub-screen .progressmeta{color:#c5d0e6!important}
+body.dark-theme .practiceHub-screen .progressline{background:#263653!important}
+body.dark-theme .practiceHub-screen .progressline i{background:#55c6a0!important}
+body.dark-theme .practiceActivity-screen h2{color:#edf2ff!important}
+body.dark-theme .practiceActivity-screen .eyebrow{color:#aebaff!important}
+body.dark-theme .practiceActivity-screen .notice.good{background:#123b32!important;color:#a9f0d5!important}
+body.dark-theme .practiceActivity-screen .notice.bad{background:#48251f!important;color:#ffd0c4!important}
+body.dark-theme .practiceActivity-screen .btn.secondary{background:#202f52!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .practiceActivity-screen input[type="radio"]{accent-color:#9ba9ff}
+
 
 </style>
 <style>
