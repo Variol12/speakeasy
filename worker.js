@@ -3,7 +3,8 @@ const RATE_WINDOW_MS = 60_000;
 const RATE_LIMIT = 12;
 const requestsByIp = new Map();
 const SESSION_DAYS = 30;
-const PASSWORD_ITERATIONS = 310000;
+// Cloudflare Workers WebCrypto currently caps PBKDF2 at 100,000 iterations.
+const PASSWORD_ITERATIONS = 100000;
 const SESSION_COOKIE = "se_session";
 const BUILD_VERSION = "5717798";
 
