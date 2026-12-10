@@ -149,7 +149,7 @@ async function verifyGoogleIdToken(token,clientId){
 }
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
@@ -227,6 +227,21 @@ async function handleAccountApi(request, env, url) {
     return json({ student: publicStudent(row, env) }, 200, { "set-cookie": sessionCookie(token) });
   }
 
+  if (path === "/api/auth/password" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Your session has expired. Please sign in again." }, 401);
+    let body; try { body = await request.json(); } catch { return json({ error: "Invalid request format." }, 400); }
+    const currentPassword = typeof body.currentPassword === "string" ? body.currentPassword : "";
+    const newPassword = typeof body.newPassword === "string" ? body.newPassword : "";
+    if (newPassword.length < 10 || newPassword.length > 128) return json({ error: "Your new password must contain 10 to 128 characters." }, 400);
+    const row = await env.DB.prepare("SELECT password_hash, password_salt FROM students WHERE id = ?").bind(student.id).first();
+    if (!row || !currentPassword || !constantTimeEqual(await passwordHash(currentPassword, row.password_salt), row.password_hash)) return json({ error: "Your current password is incorrect." }, 401);
+    const salt = randomHex(16), hash = await passwordHash(newPassword, salt);
+    await env.DB.prepare("UPDATE students SET password_hash = ?, password_salt = ?, updated_at = datetime('now') WHERE id = ?").bind(hash, salt, student.id).run();
+    return json({ success: true });
+  }
+
   if (path === "/api/auth/logout" && request.method === "POST") {
     if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
     const token = cookieValue(request, SESSION_COOKIE);
@@ -250,13 +265,32 @@ async function handleAccountApi(request, env, url) {
     if (!adminEmail || student.email.toLowerCase() !== adminEmail) return json({ error: "Ou pa gen otorizasyon administratè." }, 403);
     const totals = await env.DB.prepare("SELECT COUNT(*) AS students FROM students").first();
     const levels = await env.DB.prepare("SELECT COALESCE(selected_level, 'unselected') AS level, COUNT(*) AS count FROM students GROUP BY selected_level").all();
-    const rows = await env.DB.prepare("SELECT s.id, s.name, s.email, s.selected_level, s.created_at, COALESCE(d.data_json, '{}') AS data_json FROM students s LEFT JOIN student_data d ON d.student_id = s.id ORDER BY s.created_at DESC LIMIT 500").all();
+    const rows = await env.DB.prepare("SELECT s.id, s.name, s.email, s.selected_level, s.created_at, COALESCE(d.data_json, '{}') AS data_json, d.updated_at AS data_updated_at FROM students s LEFT JOIN student_data d ON d.student_id = s.id ORDER BY s.created_at DESC LIMIT 500").all();
+    const now = Date.now(), recentCutoff = now - 7 * 86400000;
+    const activityKeys = ["listeningCompleted","readingCompleted","writingCompleted","practiceCompleted","voicePracticeCompleted","grammarCompleted","dailyPracticeDone","pronunciationResults","vocabTestHistory","levelAssessmentHistory"];
+    const countItems = value => Array.isArray(value) ? value.length : value && typeof value === "object" ? Object.keys(value).length : 0;
     const students = (rows.results || []).map(row => {
       let data = {};
       try { data = JSON.parse(row.data_json || "{}"); } catch {}
-      return { id: row.id, name: row.name, email: row.email, level: row.selected_level || null, createdAt: row.created_at, completed: Array.isArray(data.completed) ? data.completed.length : 0 };
+      const lastActive = row.data_updated_at || null;
+      const lastActiveMs = lastActive ? Date.parse(lastActive.replace(" ", "T") + "Z") : 0;
+      const practiceActivities = activityKeys.reduce((sum,key)=>sum+countItems(data[key]),0);
+      const completed = countItems(data.completed);
+      const activities = completed + practiceActivities;
+      return { id: row.id, name: row.name, email: row.email, level: row.selected_level || null, createdAt: row.created_at, completed, practiceActivities, activities, lastActive, activeRecently: lastActiveMs >= recentCutoff, lastActiveLabel: lastActive ? lastActive.replace("T"," ").slice(0,16) + " UTC" : "No activity yet" };
     });
     return json({ totals: { students: totals?.students || 0, levels: levels.results || [] }, students });
+  }
+
+  if (path === "/api/student/profile" && request.method === "PUT") {
+    if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Your session has expired. Please sign in again." }, 401);
+    let body; try { body = await request.json(); } catch { return json({ error: "Invalid request format." }, 400); }
+    const name = typeof body.name === "string" ? body.name.trim().slice(0,80) : "";
+    if (name.length < 2) return json({ error: "Your full name must contain at least 2 characters." }, 400);
+    await env.DB.prepare("UPDATE students SET name = ?, updated_at = datetime('now') WHERE id = ?").bind(name, student.id).run();
+    return json({ success: true, name });
   }
 
   if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
@@ -273,7 +307,7 @@ async function handleAccountApi(request, env, url) {
     try { body = await request.json(); } catch { return json({ error: "Done yo pa nan bon fòma." }, 400); }
     const data = body?.data;
     if (!data || typeof data !== "object" || Array.isArray(data)) return json({ error: "Done elèv la pa valab." }, 400);
-    const allowed = ["completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","listeningCompleted","listeningDailyLog","grammarCompleted","readingCompleted","readingDailyLog","writingDrafts","writingCompleted","writingDailyLog","practiceCompleted","practiceDailyLog","voicePracticeCompleted","vocabTestHistory","learningEvents","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","teacherMessages","programStartDate","levelAssessments","levelAssessmentHistory","programCompletedAt"];
+    const allowed = ["completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","listeningCompleted","listeningDailyLog","grammarCompleted","readingCompleted","readingDailyLog","writingDrafts","writingCompleted","writingDailyLog","practiceCompleted","practiceDailyLog","voicePracticeCompleted","profilePicture","vocabTestHistory","learningEvents","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","teacherMessages","programStartDate","levelAssessments","levelAssessmentHistory","programCompletedAt"];
     const clean = {};
     for (const key of allowed) if (Object.prototype.hasOwnProperty.call(data, key)) clean[key] = data[key];
     const encoded = JSON.stringify(clean);
