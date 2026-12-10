@@ -586,6 +586,34 @@ const lessons=allLessons();let completed=store.get('completed',[]);let custom=st
 function hydrateStudentState(){completed=store.get('completed',[]);selected=store.get('selectedLevel','starter');if(!CUR.some(x=>x.id===selected))selected='starter';activeLevel=selected}
 function hasLevelSelection(){return !!user?.admin||localStorage.getItem(studentStorageKey('selectedLevel'))!==null}
 function ensureProgramStart(){let started=store.get('programStartDate',null);if(!started){started=new Date().toISOString();store.set('programStartDate',started)}return started}
+function programCycleKey(){
+ const raw=store.get('programStartDate',null)||ensureProgramStart();
+ const d=new Date(raw);
+ if(Number.isNaN(d.getTime()))return 'cycle-'+new Date().toISOString().slice(0,10).replace(/-/g,'');
+ return 'cycle-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+}
+function carryForwardPackArray(key,oldPrefix,separator){
+ const current=programCycleKey(),items=store.get(key,[]);
+ if(!Array.isArray(items))return [];
+ const old=oldPrefix+separator,newPrefix=current+separator;
+ let changed=false;
+ const migrated=items.map(id=>{
+  if(typeof id==='string'&&id.startsWith(old)){changed=true;return newPrefix+id.slice(old.length)}
+  return id;
+ });
+ if(changed)store.set(key,[...new Set(migrated)]);
+ return changed?[...new Set(migrated)]:items;
+}
+function carryForwardPackObject(key,oldPrefix,separator){
+ const current=programCycleKey(),data=store.get(key,{});
+ if(!data||typeof data!=='object'||Array.isArray(data))return {};
+ const old=oldPrefix+separator,newPrefix=current+separator;
+ let changed=false;
+ const migrated={...data};
+ Object.keys(data).forEach(k=>{if(k.startsWith(old)){const next=newPrefix+k.slice(old.length);if(!(next in migrated))migrated[next]=data[k];delete migrated[k];changed=true}});
+ if(changed)store.set(key,migrated);
+ return migrated;
+}
 function chooseStartingLevel(id){if(!CUR.some(x=>x.id===id)){toast('Chwazi yon nivo ki disponib.');return}selected=id;activeLevel=id;store.set('selectedLevel',id);ensureProgramStart();pageHistory=[];page='dashboard';render();toast('Nivo ou chwazi a pare. Kòmanse aprann!')}
 function chooseLevelPage(){const descriptions={starter:'Kòmanse depi nan baz la: mo, son, salitasyon ak fraz ki pi senp yo.',beginner:'Ranfòse baz ou ak fraz chak jou, kesyon ak konvèsasyon senp.',intermediate:'Devlope gramè, vokabilè ak kominikasyon pou sitiyasyon reyèl.',upper:'Travay sou presizyon, ekspresyon natirèl ak langaj ki pi konplèks.',advanced:'Metrize nuans, agimantasyon ak kominikasyon pwofesyonèl.'};return '<section class="panel placement-intro"><div class="placement-symbol">🎯</div><div class="eyebrow">CHWAZI KOTE POU KÒMANSE</div><h1 class="sectiontitle">Ki nivo anglè ou genyen?</h1><p class="subtext">Chwazi nivo ki pi byen koresponn ak sa ou deja konnen. Ou pral kòmanse dirèkteman ak leson nivo sa a; ou pa bezwen pase nan nivo ki pi ba yo.</p><div class="level-choice-grid">'+CUR.map(level=>'<button class="level-choice-card" onclick="chooseStartingLevel(\''+level.id+'\')"><span class="level-choice-band">'+level.band+'</span><strong>'+level.name+'</strong><span>'+(descriptions[level.id]||level.description||'Chwazi nivo sa a pou kòmanse aprann.')+'</span><b>Kòmanse nan nivo sa a →</b></button>').join('')+'</div><p class="subtext" style="margin-top:18px">Si ou pa sèten, ou ka chwazi Starter oswa fè tès evalyasyon nivo a.</p><button class="btn secondary" onclick="startPlacement()">Fè tès evalyasyon an</button></section>'}
 function migrateLegacyStudentData(email){const suffix=encodeURIComponent(email);for(const key of STUDENT_DATA_KEYS){const oldKey='se_'+key,newKey='se_user_'+suffix+'_'+key;if(localStorage.getItem(newKey)===null&&localStorage.getItem(oldKey)!==null)localStorage.setItem(newKey,localStorage.getItem(oldKey));localStorage.removeItem(oldKey)}}
@@ -742,8 +770,8 @@ function buildListeningExercise(level,scenarioIndex,variant){
 }
 const LISTENING_PRACTICE=LISTENING_LEVELS.flatMap(level=>LISTENING_SCENARIOS.flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildListeningExercise(level,i,v))));
 let listeningLevel=selected, listeningIndex=0,listeningAnswer=null,listeningTranscriptVisible=false;
-function listeningMonthDone(){const all=store.get("listeningCompleted",[]);return all.filter(x=>typeof x==="string"&&x.startsWith(LISTENING_MONTH+"|"))}
-function listeningExerciseId(d){return LISTENING_MONTH+"|"+d.id}
+function listeningMonthDone(){const all=carryForwardPackArray("listeningCompleted",LISTENING_MONTH,"|");return all.filter(x=>typeof x==="string"&&x.startsWith(programCycleKey()+"|"))}
+function listeningExerciseId(d){return programCycleKey()+"|"+d.id}
 function listeningLevelItems(){return LISTENING_PRACTICE.filter(x=>x.level===LISTENING_LEVELS.find(l=>l.id===listeningLevel)?.name)}
 function listeningLevelDone(){const done=new Set(listeningMonthDone());return listeningLevelItems().filter(x=>done.has(listeningExerciseId(x))).length}
 function listeningTodayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -810,8 +838,8 @@ function buildReadingExercise(level,scenarioIndex,variant){
 }
 const READING_PRACTICE=READING_LEVELS.flatMap(level=>READING_SCENARIOS.slice(0,12).flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildReadingExercise(level,i,v))));
 let readingLevel="starter",readingIndex=0,readingAnswers={},readingSubmitted=false;
-function readingMonthDone(){return store.get("readingCompleted",[]).filter(x=>typeof x==="string"&&x.startsWith(READING_MONTH+"|"))}
-function readingExerciseId(d){return READING_MONTH+"|"+d.id}
+function readingMonthDone(){return carryForwardPackArray("readingCompleted",READING_MONTH,"|").filter(x=>typeof x==="string"&&x.startsWith(programCycleKey()+"|"))}
+function readingExerciseId(d){return programCycleKey()+"|"+d.id}
 function readingLevelItems(){return READING_PRACTICE.filter(x=>x.level===READING_LEVELS.find(l=>l.id===readingLevel)?.name)}
 function readingLevelDone(){const done=new Set(readingMonthDone());return readingLevelItems().filter(x=>done.has(readingExerciseId(x))).length}
 function readingTodayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -861,14 +889,14 @@ const WRITING_TASKS=WRITING_LEVELS.flatMap(level=>WRITING_SCENARIOS.slice(0,12).
 let writingLevel=store.get("selectedLevel","starter"),writingIndex=0,writingSampleVisible=false;
 function writingEscape(v){return String(v||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function writingWordCount(v){const t=String(v||"").trim();return t?t.split(/\s+/).length:0}
-function writingId(t){return WRITING_MONTH+"|"+t.id}
-function writingMonthDone(){return store.get("writingCompleted",[]).filter(x=>typeof x==="string"&&x.startsWith(WRITING_MONTH+"|"))}
+function writingId(t){return programCycleKey()+"|"+t.id}
+function writingMonthDone(){return carryForwardPackArray("writingCompleted",WRITING_MONTH,"|").filter(x=>typeof x==="string"&&x.startsWith(programCycleKey()+"|"))}
 function writingLevelItems(){return WRITING_TASKS.filter(t=>t.level===WRITING_LEVELS.find(l=>l.id===writingLevel)?.name)}
 function writingLevelDone(){const done=new Set(writingMonthDone());return writingLevelItems().filter(t=>done.has(writingId(t))).length}
 function writingTodayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function writingTodayDone(){const log=store.get("writingDailyLog",{});return Number(log[writingTodayKey()]?.[writingLevel]||0)}
 function writingNextIndex(){const done=new Set(writingMonthDone());return writingLevelItems().findIndex(t=>!done.has(writingId(t)))}
-function writingDraftKey(t){return WRITING_MONTH+"|"+t.id}
+function writingDraftKey(t){carryForwardPackObject("writingDrafts",WRITING_MONTH,"|");return programCycleKey()+"|"+t.id}
 function saveWritingDraft(v){const drafts=store.get("writingDrafts",{}),t=writingLevelItems()[writingIndex];if(!t)return;drafts[writingDraftKey(t)]=v;store.set("writingDrafts",drafts);const el=$("writingWordCount");if(el)el.textContent=writingWordCount(v)+" words"}
 function selectWriting(i){if(i<0||i>=writingLevelItems().length)return;writingIndex=i;writingSampleVisible=false;render()}
 function writingPracticePage(){
