@@ -1,236 +1,2763 @@
 window.SPEAKEASY_CURRICULUM = [
-{ id:"starter",name:"Starter",band:"Pre-A1",color:"#eaf0ff",description:"Kòmanse depi nan baz la: son, salitasyon, non, chif ak mo ou itilize chak jou.",units:[
-{title:"Premye mo yo",lessons:[
-["The English alphabet","Aprann 26 lèt alfabè anglè a, non chak lèt, senk vwayèl yo, epi kèk mo egzanp.","Alfabè anglè a gen 26 lèt. Senk vwayèl yo se A, E, I, O, U; tout lòt lèt yo se konsòn. Non yon lèt pa toujou menm ak son lèt sa a fè nan yon mo. Aprann non lèt la an premye, epi pratike son li nan diferan mo. Nan anglè ameriken, yo rele lèt Z la zee; nan anglè britanik, yo rele l zed. Lè w ap eple yon mo, di non chak lèt youn apre lòt. Pa konfonn non lèt la ak son li fè nan yon mo.","A, ay, apple. B, bee, book. C, see, cat. D, dee, dog. E, ee, egg. F, ef, fish. G, jee, goat. H, aitch, hat. I, eye, ice. J, jay, juice. K, kay, kite. L, el, lion. M, em, moon. N, en, nose. O, oh, orange. P, pee, pen. Q, cue, queen. R, ar, rabbit. S, ess, sun. T, tee, table. U, you, umbrella. V, vee, van. W, double-you, water. X, ex, box. Y, why, yellow. Z, zee or zed, zebra. Vowels: A, E, I, O, U. Consonants: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z. Practice spelling: CAT = C-A-T; BOOK = B-O-O-K; FISH = F-I-S-H. Notice that a letter can sound different in different words: A in apple and A in name.","Repete alfabè a soti nan A rive nan Z san w pa gade. Apre sa, di non chak lèt ansanm ak mo egzanp li. Eple prenon ou lèt pa lèt. Pou fini, site senk vwayèl yo.",["How many letters are in the English alphabet?",["20","26","30"],1]],
-["Hello and goodbye","Aprann salye moun selon lè jounen an epi fini yon konvèsasyon avèk politès.","Greetings are words we use when we meet someone. Use Hello or Hi at any time. Use Good morning before noon, Good afternoon after noon, and Good evening in the evening. Use Good night when someone is going to sleep, not usually when you first meet them. To end a conversation, say Goodbye, Bye, or See you later. You can add a person name to sound friendly. How are you is a question; I am fine, thank you is one possible answer.","Hello! · Hi! · Good morning! · Good afternoon! · Good evening! · How are you? · I am fine, thank you. · I am doing well. · Goodbye! · Bye! · See you later! · Good night! Dialogue: A: Good morning, Ana. How are you? B: I am fine, thank you. How are you? A: I am doing well. See you later! B: Goodbye!","Choose a greeting for someone you meet at 9 a.m.",["Which greeting fits the morning?",["Good night","Good morning","See you yesterday"],1]],
-["Introducing yourself","Aprann prezante tèt ou epi mande non yon lòt moun.","Use I am or I am shortened to I am with your name: I am Alex. You can also say My name is Alex. Ask another person What is your name? When you meet someone for the first time, say Nice to meet you. A common reply is Nice to meet you, too. To share where you come from, say I am from Haiti. To describe your role, say I am a student. Keep your introduction short and speak clearly.","I am Alex. · My name is Ana. · What is your name? · Nice to meet you. · Nice to meet you, too. · I am from Haiti. · I am a student. · I am learning English. Dialogue: A: Hi! I am Maria. What is your name? B: My name is James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I am from Haiti.","Practice: Hello, I'm ___. What's your name?",["Complete: My ___ is Ana.",["name","names","named"],0]],
-["Please and thank you","Sèvi ak mo politès pou mande yon bagay, remèsye moun, epi eskize w.","Please makes a request more polite. Put it at the end or near the end of a request: Open the door, please. Thank you or Thanks shows that you are grateful. You're welcome is a common response to Thank you. Use Excuse me to get someone's attention or politely interrupt. Use I'm sorry when you make a mistake or hurt someone's feelings. You can say No, thank you to refuse politely. In everyday conversation, your tone of voice is also important.","Please. · Thank you. · Thanks a lot. · You're welcome. · Excuse me. · I'm sorry. · No, thank you. Dialogue: A: Excuse me. Can I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome. Request: Could you help me, please? Apology: I'm sorry I'm late.","Ask politely for a glass of water.",["What do you say after someone helps you?",["Thank you","Goodbye","Sorry you"],0]],
-["Numbers 1–10","Aprann konte soti nan youn rive nan dis, epi sèvi ak chif yo nan fraz senp.","1 one · 2 two · 3 three · 4 four · 5 five · 6 six · 7 seven · 8 eight · 9 nine · 10 ten. Count forward: one, two, three, four, five, six, seven, eight, nine, ten. Count backward: ten, nine, eight, seven, six, five, four, three, two, one. Examples: I have two hands. She has three books. There are five students. We have one teacher and six students. Dialogue: A: How many pens do you have? B: I have four pens. Remember: use a plural noun after numbers greater than one, for example two books.","I have one book. · I have two books. · She has three pens. · There are four chairs. · We have five students. · He is six years old. · I see seven birds. · There are eight apples. · I have nine pencils. · Ten children are in the classroom. Dialogue: A: How many books do you have? B: I have three books. A: How old are you? B: I am ten years old.","Konte dis bagay ki bò kote ou an anglè. Apre sa, ekri chif yo ak mo yo, soti nan one rive nan ten. Fè twa fraz ki sèvi ak diferan nonb.",["What number comes after seven?",["Six","Eight","Ten"],1]]
-]},
-{title:"Bagay ki bò kote mwen",lessons:[
-["Common classroom objects","Aprann non objè ou jwenn nan yon sal klas.","A noun is a word for a person, place, animal or thing. Classroom nouns include teacher, student, desk, chair, board, book, notebook, pen, pencil and eraser. Use a before a consonant sound: a book, a desk. Use an before a vowel sound: an eraser. Use this is to identify one object near you: This is a notebook. Use these are for more than one: These are pencils.","a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack. Sentences: This is a book. That is a desk. These are pencils. I have an eraser.","Point to five objects and name each one in English.",["Choose the correct phrase:",["a eraser","an eraser","the erasers"],1]],
-["Colors","Identify and use basic color words.","Color words describe the appearance of things. In a simple noun phrase, put the color before the noun: a red bag, a blue pen. Colors do not change for singular or plural nouns: a green apple, two green apples. You can ask What color is it? and answer It is blue. When you describe more than one thing, use They are: They are black shoes. Common color words include red, blue, green, yellow, black, white, orange, purple, pink, brown and gray. In British English, gray is often spelled grey.","red · blue · green · yellow · black · white · orange · purple · pink · brown · gray. Examples: The sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes. Dialogue: A: What color is your notebook? B: It is purple.","Describe the color of three objects near you.",["In 'a green apple', which word is the color?",["apple","a","green"],2]],
-["Days of the week","Name the seven days and talk about today.","There are seven days in a week. Their names always begin with a capital letter, even in the middle of a sentence. Use on before a day: on Monday, on Friday. Use today for the current day, tomorrow for the next day, and yesterday for the previous day. The weekend usually means Saturday and Sunday. To ask about the day, say What day is it today? Answer: Today is Monday. To talk about a regular activity, say I study English on Tuesdays.","Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday. Examples: Today is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I work on Fridays. · We rest on the weekend. Dialogue: A: What day is it today? B: It is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday.","Say today's day and the day after tomorrow.",["Which day comes after Friday?",["Thursday","Saturday","Sunday"],1]],
-["Family words","Talk about close family members.","Family words name people in your family. Use my before a family word when you talk about your own family: my mother, my father. Parents means mother and father. Siblings means brothers and sisters. Grandparents means grandmother and grandfather. Aunt is your mother's or father's sister; uncle is your mother's or father's brother. Cousin is the child of your aunt or uncle. Use he is for a male person and she is for a female person. Use they are for more than one person.","mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin. Examples: This is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins. Dialogue: A: Do you have any brothers or sisters? B: Yes, I have two sisters. A: What is your brother's name? B: His name is Daniel.","Introduce two people in your family using 'This is my…'.",["Your mother's son is your…",["brother","uncle","grandfather"],0]],
-["Everyday objects","Aprann non bagay ou itilize lakay ou ak nan lavi chak jou.","Itilize this pou yon sèl bagay ki toupre ou, epi that pou yon bagay ki pi lwen. These ak those sèvi pou plizyè bagay. This is vle di 'Sa a se…'; that is vle di 'Sa a se…' pou yon bagay ki pi lwen. These are sèvi pou plizyè bagay toupre, epi those are pou plizyè bagay ki pi lwen. Sonje: this/that pran is; these/those pran are.","This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.","Gade bagay ki bò kote ou. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those.",["Which word points to several nearby things?",["This","These","That"],1]]
-]},
-{title:"Fraz senp",lessons:[
-["The verb 'to be'","Aprann itilize am, is ak are pou pale sou moun ak bagay.","Vèb to be la ede w bay enfòmasyon sou yon moun oswa yon bagay. Chwazi fòm ki mache ak sijè a: I am; he, she, it is; you, we, they are. Nan fraz negatif, mete not apre vèb la: I am not tired. She is not here. They are not ready. Pou poze kesyon, mete am/is/are devan sijè a: Are you ready? Is he a student?","I am ready. · She is happy. · They are students. · We are friends. · He is not tired. · Are you okay?","Ranpli fraz sa yo ak am, is oswa are: I ___ happy. She ___ my sister. They ___ at home. Apre sa, fè yon fraz negatif ak yon kesyon.",["Choose: They ___ friends.",["is","am","are"],2]],
-["Pronouns","Aprann ranplase non moun ak non bagay yo ak pwonon sijè.","Pwonon sijè yo se I, you, he, she, it, we ak they. Itilize I lè w ap pale de tèt ou; you lè w ap pale ak yon moun; he pou yon gason; she pou yon fi; it pou yon bagay oswa yon bèt lè sa apwopriye; we pou ou menm ansanm ak lòt moun; they pou plizyè moun oswa bagay. Pa repete menm non an tout tan: Maria is kind. She is kind. Sonje: you ka vle di yon sèl moun oswa plizyè moun.","I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.","Ranplase non yo nan twa fraz ak bon pwonon sijè a. Pa egzanp: 'Paul is here' vin 'He is here'.",["Which pronoun replaces 'my friends'?",["He","They","It"],1]],
-["A or an","Aprann chwazi ant a ak an devan yon non nan sengilye.","Itilize a devan yon son konsòn: a book, a teacher, a university. Itilize an devan yon son vwayèl: an apple, an egg, an hour. Chwa a depann de son ou tande a, pa sèlman premye lèt mo a. Apre a oswa an, non an dwe nan sengilye: a chair, an orange. Pa itilize a oswa an devan non pliryèl oswa non ki pa konte nan sans nòmal yo.","a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book","Ekri senk non an anglè. Mete a oswa an devan chak non selon premye son an. Li yo awotvwa pou verifye chwa ou.",["Choose:",["an car","a car","a apple"],1]],
-["Singular and plural","Aprann fè diferans ant yon sèl bagay ak plizyè bagay epi fòme non pliryèl.","Yon non sengilye pale de yon sèl moun, bèt oswa bagay: one book. Yon non pliryèl pale de plis pase youn: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch oswa x souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen kèk non ki chanje nèt: child/children, man/men, woman/women, person/people. Apre yon nonb ki pi gran pase one, itilize fòm pliryèl la: three chairs. Sonje: one child, two children.","one book / two books · one bus / three buses · one box / four boxes · one child / two children · one person / many people","Mete non sa yo nan pliryèl: book, bus, dish, box, child. Apre sa, ekri de fraz: youn ak one epi youn ak yon nonb ki pi gran pase one.",["The plural of 'box' is…",["boxs","boxes","box"],1]],
-["There is and there are","Aprann di ki moun oswa ki bagay ki prezan nan yon kote.","Itilize There is lè w ap pale de yon sèl bagay oswa yon sèl moun: There is a chair. Itilize There are lè w ap pale de plizyè bagay oswa moun: There are three chairs. Pou fè fraz negatif, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are devan there: Is there a bathroom? Are there two windows? Nan repons kout, ou ka di Yes, there is. oswa No, there aren't. Itilize a/an devan yon non konte nan sengilye.","There is a desk in my room. · There are two windows. · There isn't a television. · There aren't any students here. · Is there a kitchen? · Are there three books on the table?","Dekri chanm ou oswa sal klas ou. Ekri de fraz ak There is, de fraz ak There are, epi yon kesyon ak Is there oswa Are there.",["___ two windows in the room.",["There is","There are","It are"],1]]
-]},
-{title:"Son ak pwononsyasyon",lessons:[
-["Short vowel sounds","Aprann konprann epi itilize short vowel sounds nan fraz ak konvèsasyon senp.","Vwayèl kout yo parèt nan mo tankou cat, bed, sit, hot ak cup. Koute son ki nan mitan mo a epi repete mo a byen klè.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Long vowel sounds","Aprann konprann epi itilize long vowel sounds nan fraz ak konvèsasyon senp.","Vwayèl long yo souvan fè son ki sanble ak non lèt la. Konpare cake ak cat, bike ak bit, home ak hot.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Beginning consonant sounds","Aprann konprann epi itilize beginning consonant sounds nan fraz ak konvèsasyon senp.","Koute premye son mo a. Pa ajoute yon vwayèl apre konsòn nan; pratike son an ak plizyè mo.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Ending consonant sounds","Aprann konprann epi itilize ending consonant sounds nan fraz ak konvèsasyon senp.","Dènye konsòn lan enpòtan pou sans mo a. Pwononse dènye son an byen klè san ou pa ajoute yon lòt silab.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Syllables and word stress","Aprann konprann epi itilize syllables and word stress nan fraz ak konvèsasyon senp.","Yon silab se yon pati nan mo ki gen yon son vwayèl. Bat men pou chak silab epi koute pati ki pi fò a.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Salitasyon ak konvèsasyon",lessons:[
-["Asking how someone feels","Aprann konprann epi itilize asking how someone feels nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann asking how someone feels. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Formal and informal greetings","Aprann konprann epi itilize formal and informal greetings nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann formal and informal greetings. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Introducing another person","Aprann konprann epi itilize introducing another person nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann introducing another person. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Asking someone to repeat","Aprann konprann epi itilize asking someone to repeat nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann asking someone to repeat. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Ending a conversation politely","Aprann konprann epi itilize ending a conversation politely nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann ending a conversation politely. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Idantite ak enfòmasyon pèsonèl",lessons:[
-["Age and birthdays","Aprann konprann epi itilize age and birthdays nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann age and birthdays. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Countries and nationalities","Aprann konprann epi itilize countries and nationalities nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann countries and nationalities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Languages you speak","Aprann konprann epi itilize languages you speak nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann languages you speak. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Jobs and occupations","Aprann konprann epi itilize jobs and occupations nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann jobs and occupations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Contact details","Aprann konprann epi itilize contact details nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann contact details. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Fanmi ak relasyon",lessons:[
-["Extended family members","Aprann konprann epi itilize extended family members nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann extended family members. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Describing family relationships","Aprann konprann epi itilize describing family relationships nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann describing family relationships. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Possessive apostrophe","Aprann konprann epi itilize possessive apostrophe nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann possessive apostrophe. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Family celebrations","Aprann konprann epi itilize family celebrations nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann family celebrations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Talking about pets","Aprann konprann epi itilize talking about pets nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann talking about pets. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Kay ak chanm",lessons:[
-["Rooms in a house","Aprann konprann epi itilize rooms in a house nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann rooms in a house. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Furniture","Aprann konprann epi itilize furniture nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann furniture. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Household appliances","Aprann konprann epi itilize household appliances nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann household appliances. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Describing a home","Aprann konprann epi itilize describing a home nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann describing a home. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Household chores","Aprann konprann epi itilize household chores nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann household chores. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Manje ak bwason",lessons:[
-["Fruits and vegetables","Aprann konprann epi itilize fruits and vegetables nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann fruits and vegetables. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Meals of the day","Aprann konprann epi itilize meals of the day nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann meals of the day. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Drinks and ordering","Aprann konprann epi itilize drinks and ordering nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann drinks and ordering. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Food preferences","Aprann konprann epi itilize food preferences nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann food preferences. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["At the table","Aprann konprann epi itilize at the table nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at the table. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Rad ak aparans",lessons:[
-["Clothes","Aprann konprann epi itilize clothes nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann clothes. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Clothing sizes","Aprann konprann epi itilize clothing sizes nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann clothing sizes. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Describing appearance","Aprann konprann epi itilize describing appearance nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann describing appearance. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Weather and clothing","Aprann konprann epi itilize weather and clothing nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann weather and clothing. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Clothing colors and patterns","Aprann konprann epi itilize clothing colors and patterns nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann clothing colors and patterns. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Tan, dat ak kalandriye",lessons:[
-["Months of the year","Aprann konprann epi itilize months of the year nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann months of the year. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Ordinal numbers and dates","Aprann konprann epi itilize ordinal numbers and dates nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann ordinal numbers and dates. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Telling the time: basics","Aprann konprann epi itilize telling the time: basics nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann telling the time: basics. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Parts of the day","Aprann konprann epi itilize parts of the day nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann parts of the day. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Making simple plans","Aprann konprann epi itilize making simple plans nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann making simple plans. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Lekòl ak aprantisaj",lessons:[
-["School subjects","Aprann konprann epi itilize school subjects nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann school subjects. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Classroom instructions","Aprann konprann epi itilize classroom instructions nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann classroom instructions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Asking for help in class","Aprann konprann epi itilize asking for help in class nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann asking for help in class. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["School supplies and materials","Aprann konprann epi itilize school supplies and materials nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann school supplies and materials. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Study habits","Aprann konprann epi itilize study habits nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann study habits. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Kò ak sante debaz",lessons:[
-["Parts of the body","Aprann konprann epi itilize parts of the body nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann parts of the body. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Common feelings","Aprann konprann epi itilize common feelings nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann common feelings. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Simple health problems","Aprann konprann epi itilize simple health problems nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann simple health problems. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["At the pharmacy","Aprann konprann epi itilize at the pharmacy nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at the pharmacy. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Healthy daily habits","Aprann konprann epi itilize healthy daily habits nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann healthy daily habits. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Vil ak kote",lessons:[
-["Places in a neighborhood","Aprann konprann epi itilize places in a neighborhood nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann places in a neighborhood. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Shops and services","Aprann konprann epi itilize shops and services nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann shops and services. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Asking where a place is","Aprann konprann epi itilize asking where a place is nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann asking where a place is. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Basic directions","Aprann konprann epi itilize basic directions nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann basic directions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Transportation in town","Aprann konprann epi itilize transportation in town nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann transportation in town. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Achte ak lajan",lessons:[
-["Prices and money","Aprann konprann epi itilize prices and money nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann prices and money. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Shopping phrases","Aprann konprann epi itilize shopping phrases nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann shopping phrases. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Quantities and containers","Aprann konprann epi itilize quantities and containers nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann quantities and containers. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["At the market","Aprann konprann epi itilize at the market nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at the market. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Paying and receipts","Aprann konprann epi itilize paying and receipts nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann paying and receipts. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Aksyon ak woutin",lessons:[
-["Common action verbs","Aprann konprann epi itilize common action verbs nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann common action verbs. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Morning routine","Aprann konprann epi itilize morning routine nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann morning routine. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Evening routine","Aprann konprann epi itilize evening routine nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann evening routine. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Free-time activities","Aprann konprann epi itilize free-time activities nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann free-time activities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Weekend activities","Aprann konprann epi itilize weekend activities nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann weekend activities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Konekte mo ak fraz",lessons:[
-["Basic adjectives","Aprann konprann epi itilize basic adjectives nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann basic adjectives. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Opposite adjectives","Aprann konprann epi itilize opposite adjectives nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann opposite adjectives. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["And, but, and because","Aprann konprann epi itilize and, but, and because nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann and, but, and because. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Basic question words","Aprann konprann epi itilize basic question words nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann basic question words. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Answering with short sentences","Aprann konprann epi itilize answering with short sentences nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann answering with short sentences. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Vèb ak estrikti debaz",lessons:[
-["Have and has","Aprann konprann epi itilize have and has nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann have and has. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Can for ability","Aprann konprann epi itilize can for ability nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann can for ability. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Imperatives and instructions","Aprann konprann epi itilize imperatives and instructions nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann imperatives and instructions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Basic negatives with not","Aprann konprann epi itilize basic negatives with not nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann basic negatives with not. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Yes/no questions","Aprann konprann epi itilize yes/no questions nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann yes/no questions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Pratik lavi chak jou",lessons:[
-["At a café","Aprann konprann epi itilize at a café nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at a café. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["At a bus stop","Aprann konprann epi itilize at a bus stop nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at a bus stop. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["At a hotel","Aprann konprann epi itilize at a hotel nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann at a hotel. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Asking for directions while traveling","Aprann konprann epi itilize asking for directions while traveling nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann asking for directions while traveling. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Review: everyday conversation","Aprann konprann epi itilize review: everyday conversation nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann review: everyday conversation. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]},
-{title:"Lòt sitiyasyon itil",lessons:[
-["Weather conversations","Aprann konprann epi itilize weather conversations nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann weather conversations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Seasons of the year","Aprann konprann epi itilize seasons of the year nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann seasons of the year. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Inviting and accepting","Aprann konprann epi itilize inviting and accepting nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann inviting and accepting. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","This is my friend. · I am learning English. · Could you help me, please?","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Making simple requests","Aprann konprann epi itilize making simple requests nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann making simple requests. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","I live in Haiti. · She is my sister. · We study every day.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]],
-["Apologizing and responding","Aprann konprann epi itilize apologizing and responding nan fraz ak konvèsasyon senp.","Nan leson sa a, ou pral aprann apologizing and responding. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.","Where is the bus stop? · How much is this? · I would like some water.","Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",["Which sentence is correct?",["I am learning English.","I learning English.","I am learn English."],0]]
-]}
-]},
-{ id:"beginner",name:"Beginner",band:"A1",description:"Fè fraz chak jou, poze kesyon, epi pale sou abitid, kote ak bezwen ou.",units:[
-{title:"Lavi chak jou",lessons:[
-["Present simple: positive","Aprann pale sou abitid, aktivite chak jou ak verite jeneral.","Itilize fòm nòmal vèb la ak I, you, we ak they: I work; They study. Avèk he, she ak it, ajoute -s oswa -es nan fen vèb la: work → works, watch → watches, go → goes. Si vèb la fini ak konsòn + y, souvan chanje y pou ies: study → studies. Men si gen vwayèl + y, ajoute -s sèlman: play → plays. Nan fraz pozitif, mete sijè a anvan vèb la. Pa ajoute -s apre I, you, we oswa they.","I study English every day. · She works every day. · He watches television at night. · They play football on Sundays. · My mother teaches English. · The bus goes to town.","Ekri senk fraz sou abitid ou. Itilize I nan omwen de fraz, epi fè omwen yon fraz ak he oswa she. Verifye si vèb la bezwen -s oswa -es.",["He ___ to school every day.",["go","goes","going"],1]],
-["Present simple: negatives","Aprann di sa ou pa fè oswa sa ki pa rive regilyèman.","Pou fè yon fraz negatif nan present simple, itilize do not (don't) ak I, you, we, they: I don't work. Pou he, she, it, itilize does not (doesn't): She doesn't work. Apre don't oswa doesn't, toujou itilize vèb la nan fòm debaz li, san -s: He doesn't like coffee, pa He doesn't likes coffee. Mete don't oswa doesn't apre sijè a epi anvan vèb prensipal la.","I don't drink coffee. · He doesn't drive. · We don't study on Sundays. · She doesn't like tea. · They don't live here.","Ekri kat fraz negatif sou abitid ou oswa bagay ou pa renmen. Itilize don't nan de fraz epi doesn't nan de lòt fraz. Sonje pa mete -s sou vèb ki vini apre doesn't.",["She doesn't ___ tea.",["likes","like","liking"],1]],
-["Present simple: questions","Aprann poze kesyon sou abitid ak aktivite chak jou.","Pou poze kesyon nan present simple, mete do oswa does devan sijè a. Itilize do ak I, you, we, they: Do you work? Itilize does ak he, she, it: Does she study? Apre do oswa does, vèb prensipal la rete nan fòm debaz li, san -s: Does he speak English? Repons kout yo itilize do oswa does tou: Yes, I do. No, she doesn't. Ou ka kòmanse kesyon ak mo tankou what, where, when, why ak how often.","Do you work every day? · Does she study English? · Where do they live? · What time do you wake up? · How often does he exercise? · Yes, I do. · No, she doesn't.","Ekri senk kesyon sou abitid yon zanmi oswa yon manm fanmi. Itilize do nan omwen de kesyon ak does nan omwen de lòt. Apre sa, ekri repons kout pou de kesyon.",["___ he speak English?",["Do","Does","Is"],1]],
-["Time and routines","Aprann di lè epi dekri aktivite ou fè pandan jounen an.","Itilize at devan yon lè presi: at seven o'clock, at 6:30. Itilize in the morning, in the afternoon ak in the evening pou pale sou pati jounen an. Men, ekspresyon nòmal la se at night. Pou di lè, ou ka itilize o'clock pou lè egzak: seven o'clock. Ou ka di half past six pou 6:30, epi quarter past eight pou 8:15. Lè w dekri abitid, present simple la sèvi anpil: I wake up, I eat breakfast, I go to work.","I wake up at 6:30. · I eat breakfast in the morning. · She works in the afternoon. · We study in the evening. · They go to bed at night. · The class starts at eight o'clock.","Ekri sis fraz pou dekri jounen ou depi lè ou leve jouk lè ou dòmi. Mete omwen de lè presi ak ekspresyon in the morning, in the afternoon, in the evening oswa at night.",["We usually eat dinner ___ 7 p.m.",["in","on","at"],2]],
-["Adverbs of frequency","Aprann montre konbyen fwa ou fè yon aktivite oswa yon bagay rive.","Adverbs of frequency yo montre frekans yon aksyon: always (toujou), usually (anjeneral), often (souvan), sometimes (pafwa), rarely (ra), never (pa janm). Yo vini anjeneral anvan vèb prensipal la: I usually walk. Men, avèk vèb to be, yo vini apre am, is oswa are: She is always early. Never deja gen sans negatif; pa mete don't devan li nan menm fraz nòmal la. Ou ka itilize How often? pou mande konbyen fwa yon moun fè yon bagay.","I always brush my teeth. · I usually walk to school. · She often reads at night. · We sometimes watch movies. · He rarely eats fast food. · They never arrive late. · She is always early. Dialogue: A: How often do you study English? B: I study every day.","Ekri sis fraz sou abitid ou. Itilize chak nan mo sa yo omwen yon fwa: always, usually, often, sometimes, rarely, never. Mete mo frekans lan nan bon pozisyon nan chak fraz.",["Which means 0% of the time?",["Always","Sometimes","Never"],2]]
-]},
-{title:"Moun ak kote",lessons:[
-["Describing people","Aprann dekri aparans ak pèsonalite yon moun avèk respè.","Pou dekri pèsonalite oswa aparans, itilize vèb to be ansanm ak yon adjektif: She is friendly. He is tall. Pou pale sou karakteristik yon moun genyen, itilize have ak I/you/we/they, epi has ak he/she/it: He has brown eyes. She has curly hair. Adjektif yo pa pran -s pou pliryèl: two tall students. Chwazi mo ki dekri moun san joure yo oswa fè yo santi yo mal.","kind · friendly · funny · quiet · confident · tall · short · young · old · curly hair · straight hair · brown eyes. Sentences: She is friendly and confident. · He has short, curly hair. · They are quiet students. · My teacher has brown eyes.","Chwazi yon pèsonaj imajinè. Ekri senk fraz pou dekri aparans ak pèsonalite li. Itilize is oswa are nan omwen de fraz, epi has oswa have nan omwen de lòt fraz.",["He ___ short hair.",["have","has","is"],1]],
-["Possessive adjectives","Aprann montre kiyès ki posede yon bagay avèk mo posesif.","Mo posesif yo se my, your, his, her, its, our ak their. Yo vini anvan yon non pou montre kiyès bagay la fè pati: my phone, her bag, their house. Itilize his pou yon gason, her pou yon fi, its pou yon bèt oswa bagay lè sa apwopriye, our pou nou menm, epi their pou plizyè moun. Pa konfonn your ak you're: your montre posesyon; you're vle di you are. Mo posesif yo pa chanje selon non an: my book, my books.","This is my phone. · Is that your bag? · His name is David. · Her sister is a doctor. · The dog is eating its food. · Our teacher is kind. · They love their new house.","Ekri sèt ti fraz, youn pou chak mo posesif: my, your, his, her, its, our ak their. Souliye non ki vini apre chak mo posesif.",["They love ___ new house.",["their","they","them"],0]],
-["Prepositions of place","Aprann di kote yon moun oswa yon bagay ye avèk prepozisyon kote.","Prepozisyon kote yo ede w esplike pozisyon yon moun oswa yon bagay. In vle di anndan yon espas; on vle di sou yon sifas; under vle di anba; next to vle di akote; between vle di nan mitan de bagay; behind vle di dèyè; in front of vle di devan; opposite vle di anfas. Itilize is ak yon sèl bagay, epi are ak plizyè bagay. Ou ka poze kesyon Where is…? oswa Where are…?","The keys are on the table. · The bag is under the chair. · The books are in the backpack. · The bank is next to the pharmacy. · The cat is between the boxes. · The car is in front of the house. · The school is opposite the park.","Chwazi senk objè lakay ou. Ekri yon fraz pou chak pou esplike kote li ye. Itilize omwen kat prepozisyon diferan.",["The cat is ___ the table (below it).",["on","under","between"],1]],
-["There is/are questions","Aprann poze kesyon pou konnen si yon kote gen yon bagay oswa plizyè bagay.","Pou poze kesyon sou yon sèl bagay, mete Is devan there: Is there a bank nearby? Pou plizyè bagay, itilize Are there: Are there any shops? Nan repons kout, di Yes, there is oswa No, there isn't pou sengilye; Yes, there are oswa No, there aren't pou pliryèl. Itilize any souvan nan kesyon pliryèl: Are there any parks? Ou ka itilize How many pou mande kantite: How many schools are there?","Is there a bank nearby? · Are there any shops? · Is there a hospital in this town? · Are there two bus stops? · Yes, there is. · No, there aren't. · How many schools are there?","Ekri senk kesyon sou sa ki disponib nan katye ou. Itilize Is there nan omwen de kesyon epi Are there nan omwen de lòt kesyon. Ajoute de repons kout.",["___ there any parks near here?",["Is","Are","Does"],1]],
-["Places in town","Aprann non kote nan vil la epi mande oswa bay direksyon senp.","Lè w ap mande kote yon sèvis oswa yon bilding ye, ou ka di Excuse me, where is the…? Pou bay direksyon, itilize go straight (kontinye dwat), turn left (vire agoch), turn right (vire adwat), cross the street (travèse lari a), next to (akote), opposite (anfas), ak on the corner (nan kwen an). Itilize politès tankou excuse me ak thank you lè w ap mande èd. Koute non lari ak pwen referans yo avèk atansyon.","Places: bank, hospital, school, pharmacy, supermarket, bus station, post office, police station, restaurant, library. Dialogue: A: Excuse me, where is the pharmacy? B: Go straight and turn left at the bank. It is next to the supermarket. A: Thank you. B: You're welcome.","Chwazi yon pwen depa ak yon kote nan katye ou. Ekri senk etap an anglè pou esplike kijan pou ale la. Itilize go straight, turn left oswa turn right, epi yon pwen referans.",["The opposite of left is…",["straight","right","behind"],1]]
-]},
-{title:"Manje, fè makèt ak bezwen",lessons:[
-["Countable and uncountable nouns","Aprann fè diferans ant non ou ka konte ak non ou pa konte youn pa youn.","Non konte yo gen fòm sengilye ak pliryèl: one apple, two apples. Ou ka itilize a/an ak yon non konte nan sengilye, epi numbers ak many ak non konte nan pliryèl. Non ki pa konte yo pa pran -s nan sans nòmal yo: water, rice, bread, information. Pa di an information oswa two waters lè w ap pale an jeneral. Pou pale de kantite, ou ka di some water, a glass of water, a piece of information. Gen kèk non ki ka konte nan yon sans espesyal, men aprann itilizasyon ki pi komen an dabò.","Countable: an apple, two apples, three eggs, a sandwich, four bananas. Uncountable: water, rice, bread, milk, sugar, information. Examples: I need two apples. · We have some rice. · Can I have a glass of water? · She gave me a piece of information.","Mete dis mo manje oswa bwason nan de gwoup: countable ak uncountable. Apre sa, ekri de fraz ak non konte epi de fraz ak non ki pa konte.",["Which is usually uncountable?",["apple","rice","orange"],1]],
-["Some and any","Aprann pale sou yon kantite san w pa bay yon chif presi.","Itilize some souvan nan fraz pozitif: We have some milk. Ou ka itilize some tou nan òf oswa demann lè w ap espere yon repons pozitif: Would you like some tea? Itilize any souvan nan kesyon ak fraz negatif: Do you have any bread? We don't have any eggs. Some ak any ka vini devan non konte pliryèl oswa non ki pa konte. Sonje: some apples, any apples, some water, any water.","There is some milk in the fridge. · We have some bananas. · Is there any bread? · Do you have any questions? · I don't have any money. · Would you like some coffee?","Ekri de fraz pozitif ak some, de kesyon ak any, epi de fraz negatif ak any. Ajoute yon òf ki kòmanse ak Would you like some…?",["Do you have ___ questions?",["some","any","a"],1]],
-["Like, love and hate","Aprann pale sou sa ou renmen, sa ou prefere ak sa ou pa renmen.","Itilize like, love ak hate devan yon non oswa yon vèb ki fini ak -ing: I like music. I love reading. I hate waiting. Apre he, she oswa it nan present simple, ajoute -s: She likes music; He loves cooking. Ou ka itilize don't like pou montre ou pa renmen yon bagay anpil, epi prefer pou di sa ou pito: I prefer tea to coffee. Apre enjoy, itilize fòm -ing: I enjoy reading, pa I enjoy read.","I like Haitian food. · She loves dancing. · He hates waiting. · We enjoy learning English. · They don't like cold coffee. · I prefer tea to coffee. Dialogue: A: What kind of music do you like? B: I love kompa, but I also enjoy jazz.","Ekri senk fraz sou sa ou renmen oswa ou pa renmen. Itilize like, love, hate, enjoy ak prefer. Fè omwen yon fraz sou manje oswa mizik.",["I enjoy ___ books.",["read","reading","reads"],1]],
-["How much and how many","Aprann mande kantite ak pri avèk kesyon ki kòrèk yo.","Itilize How many devan non konte nan pliryèl: How many apples? How many bottles? Itilize How much devan non ki pa konte: How much water? How much rice? Pou mande pri, itilize How much is it? pou yon sèl bagay oswa How much are they? pou plizyè bagay. Ou ka itilize a lot of pou anpil, a little pou yon ti kantite non ki pa konte, ak a few pou kèk non konte pliryèl.","How many oranges do you need? · How much sugar is in the tea? · How much is this shirt? · How much are these shoes? · I need a few tomatoes. · We have a little milk.","Ekri sis kesyon: de ak How many, de ak How much pou kantite, epi de pou mande pri. Verifye si non an konte oswa si li pa konte.",["How ___ sugar do you need?",["many","much","few"],1]],
-["Ordering food","Aprann kòmande manje ak bwason avèk politès nan yon restoran oswa yon kafe.","Pou kòmande, ou ka di I'd like… oswa Could I have…? Mete please pou fè demann lan pi janti. Pou mande meni an, di Could I see the menu, please? Pou mande pri a, di How much is this? Lè ou fini, mande bill oswa check la: Could we have the bill, please? Nan kèk peyi, yo itilize check olye bill. Koute si moun k ap sèvi a mande Anything else? Ou ka reponn That's all, thank you.","Server: Good evening. Are you ready to order? · Customer: Yes, I'd like grilled chicken and rice, please. · Server: Would you like something to drink? · Customer: Could I have some water, please? · Server: Anything else? · Customer: No, that's all. Could we have the bill, please?","Fè yon ti dyalòg kote youn nan nou se kliyan epi lòt la se moun k ap sèvi a. Kòmande yon plat, yon bwason, poze yon kesyon sou pri a, epi mande bill la avèk politès.",["Which is the most polite request?",["Give me coffee.","Could I have a coffee, please?","Coffee now."],1]]
-]}
-]},
-{ id:"intermediate",name:"Intermediate",band:"B1",description:"Rakonte istwa, esplike plan, konpare lide, epi kominike nan travay ak nan lavi sosyal.",units:[
-{title:"Tan pase ak tan k ap vini",lessons:[
-["Past simple: regular verbs","Aprann rakonte aksyon ki te fini nan tan pase avèk vèb regilye.","Pou fòme past simple ak pifò vèb regilye, ajoute -ed: work → worked, clean → cleaned. Si vèb la fini ak e, ajoute -d sèlman: live → lived. Pou kèk vèb ki fini ak konsòn + y, chanje y pou ied: study → studied. Gen kèk vèb ki double dènye konsòn nan: stop → stopped. Nan kesyon, itilize did + sijè + vèb debaz la: Did you work? Nan negatif, itilize didn't + vèb debaz la: I didn't work. Pa mete -ed sou vèb ki vini apre did oswa didn't.","I visited my aunt last weekend. · She cleaned the kitchen yesterday. · We studied for the exam. · He stopped the car near the bank. · Did you finish the report? · They didn't watch the movie.","Ekri sis fraz sou bagay ou te fè semèn pase a. Itilize omwen kat vèb regilye diferan. Fè yon kesyon ak did epi yon fraz negatif ak didn't.",["Did she ___ the email?",["sent","send","sending"],1]],
-["Past simple: irregular verbs","Aprann itilize vèb iregilye ki pi komen pou rakonte evènman ki fini nan tan pase.","Vèb iregilye yo pa pran -ed dapre yon sèl règ; fòm yo chanje. Aprann yo an gwoup epi repete yo nan fraz: go → went, see → saw, buy → bought, have → had, make → made, take → took, come → came, eat → ate. Nan fraz pozitif, itilize fòm pase a. Men, nan kesyon ak negatif, did ak didn't pran plas mak tan pase a, kidonk vèb prensipal la retounen nan fòm debaz li: Did you go? I didn't go. Pa di Did you went.","I went to the market yesterday. · She saw her friend downtown. · We bought fresh vegetables. · He had a busy day. · They made dinner together. · Did you take the bus? · I didn't eat breakfast.","Chwazi senk vèb iregilye epi ekri yon fraz pou chak nan past simple. Apre sa, pran de fraz epi transfòme yo an kesyon ak did oswa fraz negatif ak didn't.",["The past of 'take' is…",["taked","took","taken"],1]],
-["Past continuous","Aprann dekri yon aksyon ki te an kou nan yon moman nan tan pase oswa lè yon lòt aksyon te rive.","Fòme past continuous avèk was oswa were + vèb ki fini ak -ing. Itilize was ak I, he, she, it; itilize were ak you, we, they. Fòm sa a montre yon aksyon ki t ap kontinye nan yon moman pase: I was studying at 8 p.m. Souvan, past continuous vini ak past simple: aksyon ki t ap kontinye a sèvi kòm kontèks, epi aksyon ki pi kout la rive pandan li. Itilize while souvan ak aksyon ki t ap kontinye, epi when pou prezante aksyon ki entèwonp la. Sonje ekri was/were anvan vèb -ing lan.","I was cooking when she called. · They were studying at 8 p.m. · It was raining while we walked home. · What were you doing last night? · He wasn't sleeping when I arrived. · While I was driving, my phone rang.","Ekri senk fraz sou sa ki t ap pase yè nan yon lè presi. Itilize was oswa were + -ing. Ajoute de fraz kote yon aksyon kout rive pandan yon lòt aksyon t ap kontinye.",["I ___ sleeping when the phone rang.",["was","were","am"],0]],
-["Future with going to","Aprann pale sou plan ou deja genyen ak prediksyon ki baze sou siy ou kapab wè.","Fòme going to avèk am, is oswa are + going to + vèb debaz la. Itilize am ak I, is ak he/she/it, epi are ak you/we/they. Pou plan, pale de entansyon ou deja pran: I'm going to study tonight. Pou prediksyon ki baze sou prèv ou wè, itilize menm estrikti a: Look at those clouds. It's going to rain. Pou kesyon, mete am/is/are devan sijè a: Are you going to travel? Pou negatif, mete not apre vèb to be: She isn't going to come. Pa bliye vèb ki swiv going to rete nan fòm debaz li.","I'm going to study tonight. · She is going to visit her cousin. · We are going to move in June. · Look at those clouds! It's going to rain. · Are they going to join us? · He isn't going to drive today.","Ekri twa plan ou genyen pou semèn pwochèn ak going to. Apre sa, dekri de prediksyon ki baze sou siy ou ka obsève. Fè yon kesyon ak Are you going to…?",["They ___ going to travel.",["is","are","be"],1]],
-["Will and going to","Aprann chwazi ant will ak going to selon si se yon desizyon rapid, yon pwomès, yon prediksyon oswa yon plan ki deja fèt.","Itilize will souvan pou desizyon ou pran nan moman w ap pale a, òf, pwomès ak prediksyon jeneral: I'll answer the phone. It will be fine. Itilize going to pou plan ou te deja deside oswa prediksyon ki baze sou prèv ou wè: We're going to move. Look at the sky; it's going to rain. Apre will, itilize vèb debaz la san to: will go, will help. Fòm negatif la se will not oswa won't. Nan pale chak jou, I'll ak won't trè komen. Pa panse règ sa yo absoli nan tout kontèks; konsidere entansyon moun k ap pale a.","The phone is ringing. I'll answer it. · I promise I'll call you tonight. · We are going to move in June. · Look at those clouds; it's going to rain. · I think the team will win. · She won't forget your birthday.","Ekri yon ti dyalòg ki gen yon desizyon ou pran tousuit, yon pwomès, yon plan ou te deja fè, ak yon prediksyon. Itilize will ak going to nan bon kontèks.",["The phone is ringing. I ___ answer it.",["will","am going","was"],0]]
-]},
-{title:"Kominikasyon klè",lessons:[
-["Comparatives","Aprann konpare de moun, kote, objè oswa eksperyans avèk presizyon.","Pou konpare de bagay, itilize comparative adjectives. Avèk anpil adjektif kout, ajoute -er epi mete than apre li: tall → taller than, fast → faster than. Si adjektif la fini ak e, ajoute -r: large → larger. Si li fini ak konsòn + y, chanje y pou ier: easy → easier. Pou anpil adjektif ki pi long, mete more devan yo: more interesting, more expensive. Gen fòm iregilye enpòtan: good → better, bad → worse, far → farther/further. Pa itilize more ak -er ansanm. Konparezon an dwe gen de eleman klè.","This road is wider than the old one. · My new phone is more expensive than my old phone. · Today is hotter than yesterday. · This exercise is easier than the last one. · Her English is better than mine. · The bus is slower than the train.","Chwazi de vil, de telefòn oswa de aktivite. Ekri sis fraz pou konpare yo. Itilize omwen twa adjektif kout, de adjektif long ak youn nan fòm iregilye yo.",["This test is ___ than the last one.",["easy","easier","easiest"],1]],
-["Superlatives","Aprann idantifye yon moun oswa yon bagay ki gen pi wo oswa pi ba nivo nan yon gwoup.","Itilize superlative pou konpare yon eleman ak tout rès gwoup la. Avèk anpil adjektif kout, mete the devan epi ajoute -est: tall → the tallest, fast → the fastest. Si adjektif la fini ak e, ajoute -st: large → the largest. Si li fini ak konsòn + y, chanje y pou iest: easy → the easiest. Pou anpil adjektif long, itilize the most: the most interesting. Fòm iregilye yo gen ladan good → the best ak bad → the worst. Souvan, itilize in devan yon kote oswa gwoup epi of devan yon kantite moun oswa bagay: the tallest building in the city; the best of the three. Pa mete most ak -est ansanm.","Mount Everest is the highest mountain above sea level. · This is the most interesting book in the library. · She is the youngest person in her family. · That was the best meal of the trip. · It is the most comfortable chair in the room.","Dekri yon vil, yon fanmi oswa yon gwoup zanmi avèk senk fraz. Itilize omwen de superlative ki fini ak -est, de ki itilize the most, epi youn nan fòm the best oswa the worst.",["Mount Everest is the ___ mountain above sea level.",["higher","highest","most high"],1]],
-["Modal verbs: can, could, should","Aprann pale sou kapasite, mande pèmisyon oswa sèvis avèk politès, epi bay konsèy.","Modal verbs yo se vèb oksilyè ki bay sans espesyal. Can sèvi pou kapasite oswa pèmisyon: I can swim. Could ka pale sou kapasite nan tan pase oswa fè yon demann pi janti: I could swim when I was five; Could you help me? Should sèvi pou bay konsèy oswa rekòmandasyon: You should rest. Apre can, could ak should, mete vèb debaz la san to epi san -s: She can drive, pa She can drives. Pou negatif, itilize cannot/can't, couldn't oswa shouldn't. Pou kesyon, mete modal la devan sijè a: Could you repeat that?","I can speak three languages. · Could you open the window, please? · You should drink more water. · He can't attend the meeting today. · We shouldn't ignore the instructions. · When I was younger, I could run very fast.","Ekri de fraz sou kapasite ou avèk can oswa could. Apre sa, ekri twa konsèy pou yon zanmi avèk should ak shouldn't. Fini ak yon demann politès ki kòmanse ak Could you…?",["You ___ wear a seat belt.",["should","should to","are"],0]],
-["Giving opinions","Aprann prezante opinyon, dakò oswa pa dakò avèk respè, epi bay rezon ki soutni lide ou.","Pou prezante opinyon, itilize I think…, In my opinion… oswa From my point of view… Pou dakò, di I agree oswa That's a good point. Pou pa dakò san manke respè, di I see your point, but… oswa I respectfully disagree because… Apre ou bay opinyon an, ajoute yon rezon avèk because, yon egzanp avèk for example, oswa yon lòt detay avèk also. Evite di lòt moun nan pa gen rezon san ou pa esplike poukisa. Nan yon diskisyon, koute lide lòt moun epi reponn sou sijè a.","In my opinion, public transport should be improved because it saves time and money. · I agree with you because the plan is affordable. · I see your point, but I have a different concern. · For example, students need reliable internet access. · From my point of view, reading every day is useful. Dialogue: A: I think online classes are convenient. B: I agree, but students also need time to practice together.","Chwazi yon sijè tankou edikasyon, teknoloji oswa transpò. Ekri yon opinyon klè, bay de rezon ak yon egzanp. Apre sa, ekri yon repons kote ou dakò oswa pa dakò avèk respè.",["Which phrase introduces an opinion?",["In my opinion","At yesterday","On the quickly"],0]],
-["Linking ideas","Aprann konekte fraz ak lide pou pale epi ekri yon fason ki pi òganize.","Linking words yo montre relasyon ant lide yo. Itilize and pou ajoute yon enfòmasyon; but ak however pou montre kontrast; because pou bay rezon; so pou montre rezilta; although pou prezante yon kontrast nan menm fraz la; first, next, then ak finally pou òganize etap. Mete because devan rezon an: I stayed home because I was ill. Mete so devan rezilta a: I was ill, so I stayed home. Although ka vini nan kòmansman oswa nan mitan fraz: Although it was raining, we went out. Pa itilize but ak although ansanm pou menm kontrast la nan yon estrikti senp. Chwazi mo ki montre relasyon lojik ant de lide yo.","I wanted to go out, but it was raining. · I stayed home because I was ill. · It was raining, so we took a taxi. · Although the test was difficult, she passed. · First, read the instructions. Then, answer the questions. · The service is affordable; however, it is sometimes slow.","Konekte dis pè fraz kout avèk and, but, because, so, although, however, first, then oswa finally. Apre sa, ekri yon paragraf kout kote ou itilize omwen senk mo koneksyon diferan.",["I stayed home ___ I was ill.",["because","but","although"],0]]
-]},
-{title:"Anglè nan lavi reyèl",lessons:[
-["At work: professional phrases","Aprann pale avèk respè, klète ak pwofesyonalis nan travay, nan reyinyon ak nan kominikasyon avèk kliyan.","Nan yon anviwònman travay, chwazi fraz ki klè epi ki gen respè. Pou mande plis detay, itilize Could you clarify…? oswa Could you explain what you mean by…? Pou mande yon sèvis, kòmanse avèk Could you please…? Lè ou bezwen tan pou verifye yon enfòmasyon, di Let me check that for you. Pou bay nouvèl sou yon travay, itilize I'm working on… oswa I've completed… Pou fè konnen ou pral reponn pita, di I'll get back to you by… Sonje presize yon delè sèlman si ou kapab respekte li. Nan imèl, mete yon bonjou, objektif mesaj la, detay ki nesesè yo ak yon remèsiman. Evite mesaj ki twò kout oswa ki ka parèt tankou lòd.","Could you clarify the deadline for this task, please? · Would you mind sending me the latest report? · Let me check that for you. · I'm working on the customer requests. · I've completed the first part of the project. · I'll get back to you by Friday. · Thank you for bringing this to my attention. Dialogue: Manager: Do you have an update on the report? Employee: I'm checking the final figures. I'll send you the completed report by 3 p.m. Manager: Thank you for the update.","Ekri yon mesaj pwofesyonèl kote ou mande yon kòlèg klarifye yon travay. Apre sa, ekri yon ti repons kote ou esplike sa ou deja fè, sa ki rete pou fèt, epi ki lè ou kapab bay pwochen nouvèl la.",["Which phrase politely asks for more detail?",["Could you clarify?","You are wrong.","Tell me now."],0]],
-["Making appointments","Aprann pwopoze, konfime, deplase oswa anile yon randevou avèk bon jan enfòmasyon.","Pou pwopoze yon lè, mande Are you available on…? oswa Would … work for you? Itilize on devan jou ak dat, epi at devan lè: on Monday, at 2 p.m. Pou aksepte, di That works for me. Pou refize avèk respè, di I'm afraid I'm not available then. Pou chanje lè, itilize Could we reschedule…? Pou anile, di I need to cancel our appointment. Toujou repete jou, dat, lè ak kote a pou verifye tout moun konprann menm bagay la. Ou ka mande tou si reyinyon an ap fèt an pèsòn oswa sou entènèt.","Are you available on Thursday afternoon? · Would 10:30 a.m. work for you? · That works perfectly for me. · I'm afraid I'm not available then. · Could we reschedule for Friday? · Is the meeting in person or online? · Let me confirm: Monday, June 8, at 2 p.m. Dialogue: A: Would Wednesday at 11 work for you? B: I have another meeting then. Could we meet at 1 p.m.? A: Certainly. I'll send you an updated invitation.","Fè yon dyalòg kote ou pwopoze yon randevou, lòt moun nan pa disponib, epi nou jwenn yon lòt lè. Fini dyalòg la lè nou konfime jou, lè ak kote oswa platfòm reyinyon an.",["To arrange an appointment for a different time is to…",["cancel forever","reschedule","introduce"],1]],
-["Travel situations","Aprann mande enfòmasyon epi kominike avèk konfyans nan ayewopò, otèl ak lòt etap yon vwayaj.","Nan ayewopò, verifye nimewo vòl, pòt anbakman ak lè depa. Pou mande enfòmasyon, itilize Could you tell me where… is? oswa Has the flight been delayed? Nan kontwòl sekirite, swiv enstriksyon ajan yo epi prepare dokiman vwayaj ou. Nan otèl, bay non rezèvasyon an epi mande enfòmasyon sou sèvis yo. Itilize check in lè w rive, check out lè w ap kite. Si gen yon pwoblèm ak chanm nan, esplike pwoblèm nan avèk respè epi mande yon solisyon. Pou transpò, mande konbyen tan trajè a pran ak ki kote pou pran machin nan.","Could you tell me where gate 12 is? · Has flight 204 been delayed? · Where can I collect my luggage? · I have a reservation under the name Lee. · I'd like to check in, please. · Is breakfast included? · Could I have a room away from the elevator? · How long does it take to get to the city center? Dialogue: Guest: I have a reservation under the name Lee. Receptionist: Welcome. May I see your passport? Guest: Certainly. Is breakfast included? Receptionist: Yes, it is served from 7 to 10 a.m.","Fè yon jwèt wòl kote ou se yon vwayajè ki rive nan otèl. Bay non rezèvasyon an, mande si dejene ladan, poze yon kesyon sou chanm nan, epi mande ki lè ou dwe kite otèl la.",["Which phrase is commonly used when arriving at a hotel?",["I'd like to check in.","How many apples?","I am the weather."],0]],
-["Phone conversations","Aprann kòmanse, jere epi fini apèl telefòn pèsonèl oswa pwofesyonèl avèk politès.","Lè ou rele, prezante tèt ou avèk Hello, this is… Pou mande pale ak yon moun, di May I speak to…? Si ou bezwen tann, mande Could you hold for a moment, please? Si moun nan pa disponib, ou ka kite yon mesaj oswa mande ki lè li kapab rele tounen. Pou verifye enfòmasyon, di Let me make sure I understood. Si son an pa klè, itilize The line is breaking up. oswa Could you repeat that, please? Lè w ap fini, rezime pwochen etap la, remèsye moun nan epi di Goodbye. Pale klè, pa prese, epi kite lòt moun nan fini pale.","Hello, this is Sam speaking. · May I speak to Ms. Brown, please? · Could you hold for a moment, please? · I'm afraid she's in a meeting. Would you like to leave a message? · Could you ask her to call me back? · The line is breaking up. Could you repeat that? · Let me make sure I understood: you'll call tomorrow. Dialogue: A: Hello, this is Alex from customer support. B: Hi, Alex. How can I help you? A: Could you ask John to call me back this afternoon? B: Certainly. I'll pass along the message.","Pratike yon apèl telefòn anviwon yon minit. Prezante tèt ou, mande pale ak yon moun, kite yon mesaj, repete yon enfòmasyon pou verifye li, epi fini apèl la avèk politès.",["If you cannot hear clearly during a call, say…",["The line is breaking up.","I am a chair.","Good yesterday."],0]],
-["Describing problems and solutions","Aprann esplike yon pwoblèm etap pa etap, bay detay ki enpòtan epi pwopoze solisyon ki posib.","Lè ou esplike yon pwoblèm, kòmanse ak The issue is… oswa I'm having trouble with… Apre sa, di sa k ap pase, kilè li te kòmanse, ki etap ki lakòz li, epi ki efè li genyen. Itilize It seems that… lè ou poko sèten sou kòz la. Pou mande èd, di Could you help me with…? Pou pwopoze yon solisyon, itilize One possible solution is… oswa We could try… Apre nou teste solisyon an, esplike rezilta a. Si li pa mache, di The issue is still happening. Fè diferans ant sa ou konnen ak sa ou sispèk, epi rete konsantre sou aksyon ki ka rezoud pwoblèm nan.","I'm having trouble logging into my account. · The issue started this morning. · It happens whenever I reset my password. · It seems that the link has expired. · Could you help me check the settings? · One possible solution is to send a new link. · The issue is still happening after the update. Dialogue: A: Can you describe the problem? B: The app closes whenever I open the payment page. A: Let's clear the cache and try again. B: That worked. Thank you.","Chwazi yon pwoblèm ou ka rankontre nan travay, nan yon aplikasyon oswa pandan yon sèvis. Ekri kilè li kòmanse, sa ki lakòz li, efè li genyen, epi pwopoze de solisyon. Fini ak yon fraz ki esplike si solisyon an te mache.",["Which phrase introduces a possible solution?",["One possible solution is…","The problem yesterday is blue.","I solution."],0]]
-]},
-]},
-{ id:"upper",name:"Upper-intermediate",band:"B2",description:"Devlope fason pou eksprime lide ak presizyon, metrize gramè ki pi konplike, epi amelyore konpreyansyon ou.",units:[
-{title:"Gramè ki pi avanse",lessons:[
-["Present perfect","Connect past experiences or actions to the present.","have/has + past participle. Use ever/never for experience, already/yet for completion, and for/since for duration.","I've visited Canada. · She has worked here since 2021.","Write about three experiences and one ongoing situation.",["I have lived here ___ five years.",["since","for","during"],1]],
-["Present perfect vs past simple","Choose between life experience and a finished past time.","Present perfect: time is unfinished or not specified. Past simple: a finished time is stated: yesterday, in 2020, last week.","I've seen that film. · I saw it last Saturday.","Describe an experience, then say exactly when it happened.",["I ___ him yesterday.",["have seen","saw","seen"],1]],
-["First and second conditionals","Discuss real possibilities and imaginary situations.","First: if + present, will + verb (real future possibility). Second: if + past, would + verb (hypothetical).","If it rains, we'll stay in. · If I had more time, I'd travel.","Create two real and two hypothetical situations.",["If I won the lottery, I ___ a house.",["buy","will buy","would buy"],2]],
-["Passive voice","Focus on an action or result rather than its doer.","Be + past participle. The object becomes the subject: People speak English here → English is spoken here.","The emails were sent yesterday. · The bridge is being repaired.","Rewrite five active sentences in the passive.",["The room ___ cleaned every day.",["is","are","has"],0]],
-["Relative clauses","Add information about people, places and things.","Who for people, which for things, that for people/things in defining clauses, where for places. Use commas for non-defining clauses.","The woman who called is my manager. · This is the café where we met.","Combine short sentences using relative pronouns.",["A place ___ I feel relaxed is the beach.",["who","where","whose"],1]]
-]},
-{title:"Ekspresyon ki pi natirèl",lessons:[
-["Reported speech","Report what someone said without quoting exactly.","Backshift often occurs: present → past, will → would, can → could. Adjust pronouns and time expressions as needed.","'I'm busy,' she said. → She said she was busy.","Report three things someone told you recently.",["'I can swim.' → He said he ___ swim.",["can","could","will"],1]],
-["Phrasal verbs","Understand common verb + particle combinations.","Look after = take care of; find out = discover; put off = postpone; run out of = have none left. Learn them in context.","We ran out of time. · I'll look after the dog.","Write a short paragraph using three phrasal verbs.",["To postpone a meeting is to ___ it ___.",["put / off","look / after","find / out"],0]],
-["Hedging and cautious language","Sound measured rather than overly certain.","Use might, may, seems, appears, tends to, probably, and in some cases to express degrees of certainty.","It seems that costs may increase. · This is likely to help.","Rewrite three absolute claims in a more cautious tone.",["Which sounds less certain?",["This always fails.","This may cause problems.","This definitely fails."],1]],
-["Emphasis and contrast","Highlight the most important part of a message.","Use what-clauses: What matters is…; do-support: I do understand; contrast: not only…but also; even though / whereas.","What matters most is consistency. · I do appreciate your help.","Emphasize the key point in a short argument.",["Complete: What ___ is how we respond.",["matter","matters","mattering"],1]],
-["Collocations","Use words that naturally occur together.","Common combinations: make a decision, take a break, meet a deadline, heavy rain, deeply concerned. Learn phrases rather than isolated words.","We need to meet the deadline. · Let's take a break.","Make a personal list of ten useful collocations.",["The natural phrase is…",["do a decision","make a decision","create a decision"],1]]
-]},
-{title:"Travay ak diskisyon",lessons:[
-["Presenting an idea","Structure a clear short presentation.","Signpost: Today I'll discuss… First… Moving on to… To sum up… Use one key point per section.","Today I'll explain three ways to improve customer service.","Prepare a one-minute presentation with an opening and conclusion.",["Which phrase signals a conclusion?",["To sum up","Moving on","For example"],0]],
-["Negotiation language","Find agreement while protecting your needs.","Would you consider…? Could we meet halfway? That sounds reasonable. My main concern is… Avoid aggressive or vague language.","Could we agree on a later delivery date?","Role-play negotiating a deadline respectfully.",["Which phrase proposes compromise?",["Meet halfway","No discussion","You must"],0]],
-["Handling disagreement","Disagree constructively and keep discussion productive.","I understand your point; however… I see it differently because… Could we look at the evidence? Separate the idea from the person.","I see your point; however, the data suggests another option.","Write a respectful disagreement with one supporting reason.",["A constructive response should…",["attack the person","explain a reason","ignore all views"],1]],
-["Writing clear emails","Write concise, professional messages.","Use a meaningful subject, greeting, purpose, necessary details, clear action and polite closing. Keep paragraphs short.","Subject: Updated schedule · Could you confirm receipt?","Draft a five-sentence email confirming a meeting.",["A useful email subject should be…",["clear and specific","empty","a full essay"],0]],
-["Summarizing information","Identify main ideas and restate them briefly.","Find the central claim, key supporting points and conclusion. Paraphrase; do not copy every detail.","The article argues that daily practice improves language retention.","Summarize a short article in three sentences.",["A good summary focuses on…",["every minor detail","the main ideas","personal guesses"],1]]
-]}
-]},
-{ id:"advanced",name:"Advanced",band:"C1–C2",description:"Metrize presizyon nan langaj, ekspresyon idiomatik, agimantasyon akademik ak pwofesyonèl, ansanm ak kominikasyon avanse.",units:[
-{title:"Presizyon ak estil",lessons:[
-["Register and tone","Adapt language to formal, neutral and informal situations.","Register depends on audience, purpose and context. Compare: 'kids' (informal) with 'children' (neutral/formal); 'get' with 'obtain'.","Informal: Can you send it? · Formal: Could you please forward the document?","Rewrite a casual message for a formal workplace audience.",["Which is most formal?",["Give me the file.","Could you please provide the file?","Send it over."],1]],
-["Nuanced vocabulary","Choose precise words with the right connotation.","Distinguish similar words: economical (good value) vs economic (related to the economy); imply (suggest) vs infer (conclude).","The results indicate a modest improvement.","Choose five commonly confused words and write contrastive examples.",["A listener who draws a conclusion will…",["imply","infer","insist"],1]],
-["Idioms in context","Understand figurative expressions without overusing them.","Break the ice = ease social tension; get the ball rolling = start; on the same page = share understanding. Match idioms to context.","Let's get the ball rolling with introductions.","Use three idioms in a realistic dialogue.",["If a team is 'on the same page', they…",["agree or understand alike","read one book","are confused"],0]],
-["Concision and clarity","Remove unnecessary words while preserving meaning.","Prefer strong verbs, remove repeated ideas, and put the main point early. Avoid inflated phrases such as 'at this point in time'.","Wordy: due to the fact that → Concise: because.","Edit a paragraph to make it shorter and clearer.",["A concise sentence is…",["brief but complete","always vague","full of repetition"],0]],
-["Metaphor and nuance","Interpret figurative language and subtle meaning.","Metaphors describe one thing through another. Tone can be ironic, optimistic, skeptical or understated. Context determines interpretation.","The proposal opened a door to new opportunities.","Explain the meaning and tone of two metaphors you encounter.",["'A flood of information' suggests…",["a large amount","a small room","a literal river only"],0]]
-]},
-{title:"Agimantasyon ak analiz",lessons:[
-["Building a persuasive argument","Support a position with logic and credible evidence.","Structure: claim → reason → evidence → explanation → counterargument → conclusion. Address opposing views fairly.","Although the cost is significant, the long-term benefits justify the investment.","Write a short argument with one counterargument and response.",["A strong argument needs…",["evidence and reasoning","only confidence","personal attacks"],0]],
-["Evaluating evidence","Judge the strength and relevance of information.","Check source expertise, date, method, sample size, possible bias and whether conclusions follow from data. Correlation does not prove causation.","The study suggests an association, not necessarily a cause.","Evaluate a claim by listing two strengths and two limitations.",["Correlation alone proves…",["causation","nothing about causation by itself","the source is false"],1]],
-["Academic discussion","Participate in complex, evidence-based discussion.","Qualify claims, define terms, distinguish fact from interpretation and cite evidence accurately. Useful phrases: The evidence indicates…; A limitation is…","A possible interpretation is that the results reflect a wider trend.","Present a claim, its evidence and one limitation.",["A limitation in research is…",["a constraint affecting interpretation","a personal insult","the final title"],0]],
-["Synthesizing viewpoints","Combine several perspectives into a coherent account.","Identify themes, agreements and disagreements across sources. Synthesis is more than listing summaries; explain relationships between ideas.","Both studies emphasize access, although they propose different solutions.","Combine two opposing viewpoints into one balanced paragraph.",["Synthesis means…",["copying sources","connecting ideas across sources","listing titles only"],1]],
-["Critical reading","Recognize assumptions, framing and rhetorical choices.","Ask what is claimed, what is omitted, whose perspective is represented and which words influence the reader. Distinguish evidence from emotional appeal.","The headline frames the policy as a crisis before presenting evidence.","Analyze a headline for framing and missing context.",["A hidden assumption is…",["an unstated belief","a verified statistic","a punctuation mark"],0]]
-]},
-{title:"Professional mastery",lessons:[
-["Leadership communication","Communicate direction, expectations and feedback clearly.","Set context, define outcomes, invite questions and close with owners and deadlines. Effective feedback is specific and actionable.","The outcome we need is a draft by Friday; Alex will coordinate the review.","Give a short team briefing with a clear action and deadline.",["Effective instructions should be…",["specific and actionable","unclear","only implied"],0]],
-["Diplomatic language","Handle sensitive issues without obscuring the message.","Use tactful framing: There may be a concern with…; Could we revisit…?; I wonder whether… Pair courtesy with a clear request.","I wonder whether we could revisit the delivery timeline.","Rewrite a blunt criticism as a tactful, specific suggestion.",["Diplomacy should preserve…",["clarity and respect","confusion","personal attacks"],0]],
-["Interview excellence","Answer complex professional questions with evidence and reflection.","Use STAR: Situation, Task, Action, Result. Be specific about your contribution, quantify outcomes where accurate, and reflect on learning.","The challenge was… My responsibility was… I took action by… The result was…","Prepare a two-minute STAR answer about solving a problem.",["In STAR, R stands for…",["Reason","Result","Response"],1]],
-["Negotiating complex proposals","Balance interests, options and objective criteria.","Separate positions from underlying interests. Explore options, define non-negotiables and use objective standards. Confirm agreements in writing.","If we adjust the scope, could we keep the original delivery date?","Prepare a proposal with interests, options and a clear trade-off.",["A useful negotiation begins by identifying…",["underlying interests","who can shout louder","personal history"],0]],
-["Advanced fluency review","Integrate accuracy, range, listening and spontaneous expression.","Fluency combines clear organization, flexible vocabulary, accurate grammar and natural pacing. Notice recurring errors and target one improvement at a time.","State a nuanced view, qualify it, support it and respond to a counterpoint.","Record a three-minute talk, review it and note three improvements.",["The best improvement strategy is…",["targeted practice and reflection","avoid speaking","memorize random words"],0]]
-]}
-]}
+  {
+    "id": "starter",
+    "name": "Starter",
+    "band": "Pre-A1",
+    "color": "#eaf0ff",
+    "description": "Kòmanse depi nan baz la: son, salitasyon, non, chif ak mo ou itilize chak jou.",
+    "units": [
+      {
+        "title": "Premye mo yo",
+        "lessons": [
+          [
+            "The English alphabet",
+            "Aprann 26 lèt alfabè anglè a, non chak lèt, senk vwayèl yo, epi kèk mo egzanp.",
+            "Alfabè anglè a gen 26 lèt. Senk vwayèl yo se A, E, I, O, U; tout lòt lèt yo se konsòn. Non yon lèt pa toujou menm ak son lèt sa a fè nan yon mo. Aprann non lèt la an premye, epi pratike son li nan diferan mo. Nan anglè ameriken, yo rele lèt Z la zee; nan anglè britanik, yo rele l zed. Lè w ap eple yon mo, di non chak lèt youn apre lòt. Pa konfonn non lèt la ak son li fè nan yon mo.",
+            "A, ay, apple. B, bee, book. C, see, cat. D, dee, dog. E, ee, egg. F, ef, fish. G, jee, goat. H, aitch, hat. I, eye, ice. J, jay, juice. K, kay, kite. L, el, lion. M, em, moon. N, en, nose. O, oh, orange. P, pee, pen. Q, cue, queen. R, ar, rabbit. S, ess, sun. T, tee, table. U, you, umbrella. V, vee, van. W, double-you, water. X, ex, box. Y, why, yellow. Z, zee or zed, zebra. Vowels: A, E, I, O, U. Consonants: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z. Practice spelling: CAT = C-A-T; BOOK = B-O-O-K; FISH = F-I-S-H. Notice that a letter can sound different in different words: A in apple and A in name.",
+            "Repete alfabè a soti nan A rive nan Z san w pa gade. Apre sa, di non chak lèt ansanm ak mo egzanp li. Eple prenon ou lèt pa lèt. Pou fini, site senk vwayèl yo.",
+            [
+              "How many letters are in the English alphabet?",
+              [
+                "20",
+                "26",
+                "30"
+              ],
+              1
+            ]
+          ],
+          [
+            "Hello and goodbye",
+            "Aprann salye moun selon lè jounen an epi fini yon konvèsasyon avèk politès.",
+            "Greetings are words we use when we meet someone. Use Hello or Hi at any time. Use Good morning before noon, Good afternoon after noon, and Good evening in the evening. Use Good night when someone is going to sleep, not usually when you first meet them. To end a conversation, say Goodbye, Bye, or See you later. You can add a person name to sound friendly. How are you is a question; I am fine, thank you is one possible answer.",
+            "Hello! · Hi! · Good morning! · Good afternoon! · Good evening! · How are you? · I am fine, thank you. · I am doing well. · Goodbye! · Bye! · See you later! · Good night! Dialogue: A: Good morning, Ana. How are you? B: I am fine, thank you. How are you? A: I am doing well. See you later! B: Goodbye!",
+            "Choose a greeting for someone you meet at 9 a.m.",
+            [
+              "Which greeting fits the morning?",
+              [
+                "Good night",
+                "Good morning",
+                "See you yesterday"
+              ],
+              1
+            ]
+          ],
+          [
+            "Introducing yourself",
+            "Aprann prezante tèt ou epi mande non yon lòt moun.",
+            "Use I am or I am shortened to I am with your name: I am Alex. You can also say My name is Alex. Ask another person What is your name? When you meet someone for the first time, say Nice to meet you. A common reply is Nice to meet you, too. To share where you come from, say I am from Haiti. To describe your role, say I am a student. Keep your introduction short and speak clearly.",
+            "I am Alex. · My name is Ana. · What is your name? · Nice to meet you. · Nice to meet you, too. · I am from Haiti. · I am a student. · I am learning English. Dialogue: A: Hi! I am Maria. What is your name? B: My name is James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I am from Haiti.",
+            "Practice: Hello, I'm ___. What's your name?",
+            [
+              "Complete: My ___ is Ana.",
+              [
+                "name",
+                "names",
+                "named"
+              ],
+              0
+            ]
+          ],
+          [
+            "Please and thank you",
+            "Sèvi ak mo politès pou mande yon bagay, remèsye moun, epi eskize w.",
+            "Please makes a request more polite. Put it at the end or near the end of a request: Open the door, please. Thank you or Thanks shows that you are grateful. You're welcome is a common response to Thank you. Use Excuse me to get someone's attention or politely interrupt. Use I'm sorry when you make a mistake or hurt someone's feelings. You can say No, thank you to refuse politely. In everyday conversation, your tone of voice is also important.",
+            "Please. · Thank you. · Thanks a lot. · You're welcome. · Excuse me. · I'm sorry. · No, thank you. Dialogue: A: Excuse me. Can I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome. Request: Could you help me, please? Apology: I'm sorry I'm late.",
+            "Ask politely for a glass of water.",
+            [
+              "What do you say after someone helps you?",
+              [
+                "Thank you",
+                "Goodbye",
+                "Sorry you"
+              ],
+              0
+            ]
+          ],
+          [
+            "Numbers 1–10",
+            "Aprann konte soti nan youn rive nan dis, epi sèvi ak chif yo nan fraz senp.",
+            "1 one · 2 two · 3 three · 4 four · 5 five · 6 six · 7 seven · 8 eight · 9 nine · 10 ten. Count forward: one, two, three, four, five, six, seven, eight, nine, ten. Count backward: ten, nine, eight, seven, six, five, four, three, two, one. Examples: I have two hands. She has three books. There are five students. We have one teacher and six students. Dialogue: A: How many pens do you have? B: I have four pens. Remember: use a plural noun after numbers greater than one, for example two books.",
+            "I have one book. · I have two books. · She has three pens. · There are four chairs. · We have five students. · He is six years old. · I see seven birds. · There are eight apples. · I have nine pencils. · Ten children are in the classroom. Dialogue: A: How many books do you have? B: I have three books. A: How old are you? B: I am ten years old.",
+            "Konte dis bagay ki bò kote ou an anglè. Apre sa, ekri chif yo ak mo yo, soti nan one rive nan ten. Fè twa fraz ki sèvi ak diferan nonb.",
+            [
+              "What number comes after seven?",
+              [
+                "Six",
+                "Eight",
+                "Ten"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Bagay ki bò kote mwen",
+        "lessons": [
+          [
+            "Common classroom objects",
+            "Aprann non objè ou jwenn nan yon sal klas.",
+            "A noun is a word for a person, place, animal or thing. Classroom nouns include teacher, student, desk, chair, board, book, notebook, pen, pencil and eraser. Use a before a consonant sound: a book, a desk. Use an before a vowel sound: an eraser. Use this is to identify one object near you: This is a notebook. Use these are for more than one: These are pencils.",
+            "a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack. Sentences: This is a book. That is a desk. These are pencils. I have an eraser.",
+            "Point to five objects and name each one in English.",
+            [
+              "Choose the correct phrase:",
+              [
+                "a eraser",
+                "an eraser",
+                "the erasers"
+              ],
+              1
+            ]
+          ],
+          [
+            "Colors",
+            "Identify and use basic color words.",
+            "Color words describe the appearance of things. In a simple noun phrase, put the color before the noun: a red bag, a blue pen. Colors do not change for singular or plural nouns: a green apple, two green apples. You can ask What color is it? and answer It is blue. When you describe more than one thing, use They are: They are black shoes. Common color words include red, blue, green, yellow, black, white, orange, purple, pink, brown and gray. In British English, gray is often spelled grey.",
+            "red · blue · green · yellow · black · white · orange · purple · pink · brown · gray. Examples: The sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes. Dialogue: A: What color is your notebook? B: It is purple.",
+            "Describe the color of three objects near you.",
+            [
+              "In 'a green apple', which word is the color?",
+              [
+                "apple",
+                "a",
+                "green"
+              ],
+              2
+            ]
+          ],
+          [
+            "Days of the week",
+            "Name the seven days and talk about today.",
+            "There are seven days in a week. Their names always begin with a capital letter, even in the middle of a sentence. Use on before a day: on Monday, on Friday. Use today for the current day, tomorrow for the next day, and yesterday for the previous day. The weekend usually means Saturday and Sunday. To ask about the day, say What day is it today? Answer: Today is Monday. To talk about a regular activity, say I study English on Tuesdays.",
+            "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday. Examples: Today is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I work on Fridays. · We rest on the weekend. Dialogue: A: What day is it today? B: It is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday.",
+            "Say today's day and the day after tomorrow.",
+            [
+              "Which day comes after Friday?",
+              [
+                "Thursday",
+                "Saturday",
+                "Sunday"
+              ],
+              1
+            ]
+          ],
+          [
+            "Family words",
+            "Talk about close family members.",
+            "Family words name people in your family. Use my before a family word when you talk about your own family: my mother, my father. Parents means mother and father. Siblings means brothers and sisters. Grandparents means grandmother and grandfather. Aunt is your mother's or father's sister; uncle is your mother's or father's brother. Cousin is the child of your aunt or uncle. Use he is for a male person and she is for a female person. Use they are for more than one person.",
+            "mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin. Examples: This is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins. Dialogue: A: Do you have any brothers or sisters? B: Yes, I have two sisters. A: What is your brother's name? B: His name is Daniel.",
+            "Introduce two people in your family using 'This is my…'.",
+            [
+              "Your mother's son is your…",
+              [
+                "brother",
+                "uncle",
+                "grandfather"
+              ],
+              0
+            ]
+          ],
+          [
+            "Everyday objects",
+            "Aprann non bagay ou itilize lakay ou ak nan lavi chak jou.",
+            "Itilize this pou yon sèl bagay ki toupre ou, epi that pou yon bagay ki pi lwen. These ak those sèvi pou plizyè bagay. This is vle di 'Sa a se…'; that is vle di 'Sa a se…' pou yon bagay ki pi lwen. These are sèvi pou plizyè bagay toupre, epi those are pou plizyè bagay ki pi lwen. Sonje: this/that pran is; these/those pran are.",
+            "This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.",
+            "Gade bagay ki bò kote ou. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those.",
+            [
+              "Which word points to several nearby things?",
+              [
+                "This",
+                "These",
+                "That"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Fraz senp",
+        "lessons": [
+          [
+            "The verb 'to be'",
+            "Aprann itilize am, is ak are pou pale sou moun ak bagay.",
+            "Vèb to be la ede w bay enfòmasyon sou yon moun oswa yon bagay. Chwazi fòm ki mache ak sijè a: I am; he, she, it is; you, we, they are. Nan fraz negatif, mete not apre vèb la: I am not tired. She is not here. They are not ready. Pou poze kesyon, mete am/is/are devan sijè a: Are you ready? Is he a student?",
+            "I am ready. · She is happy. · They are students. · We are friends. · He is not tired. · Are you okay?",
+            "Ranpli fraz sa yo ak am, is oswa are: I ___ happy. She ___ my sister. They ___ at home. Apre sa, fè yon fraz negatif ak yon kesyon.",
+            [
+              "Choose: They ___ friends.",
+              [
+                "is",
+                "am",
+                "are"
+              ],
+              2
+            ]
+          ],
+          [
+            "Pronouns",
+            "Aprann ranplase non moun ak non bagay yo ak pwonon sijè.",
+            "Pwonon sijè yo se I, you, he, she, it, we ak they. Itilize I lè w ap pale de tèt ou; you lè w ap pale ak yon moun; he pou yon gason; she pou yon fi; it pou yon bagay oswa yon bèt lè sa apwopriye; we pou ou menm ansanm ak lòt moun; they pou plizyè moun oswa bagay. Pa repete menm non an tout tan: Maria is kind. She is kind. Sonje: you ka vle di yon sèl moun oswa plizyè moun.",
+            "I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.",
+            "Ranplase non yo nan twa fraz ak bon pwonon sijè a. Pa egzanp: 'Paul is here' vin 'He is here'.",
+            [
+              "Which pronoun replaces 'my friends'?",
+              [
+                "He",
+                "They",
+                "It"
+              ],
+              1
+            ]
+          ],
+          [
+            "A or an",
+            "Aprann chwazi ant a ak an devan yon non nan sengilye.",
+            "Itilize a devan yon son konsòn: a book, a teacher, a university. Itilize an devan yon son vwayèl: an apple, an egg, an hour. Chwa a depann de son ou tande a, pa sèlman premye lèt mo a. Apre a oswa an, non an dwe nan sengilye: a chair, an orange. Pa itilize a oswa an devan non pliryèl oswa non ki pa konte nan sans nòmal yo.",
+            "a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book",
+            "Ekri senk non an anglè. Mete a oswa an devan chak non selon premye son an. Li yo awotvwa pou verifye chwa ou.",
+            [
+              "Choose:",
+              [
+                "an car",
+                "a car",
+                "a apple"
+              ],
+              1
+            ]
+          ],
+          [
+            "Singular and plural",
+            "Aprann fè diferans ant yon sèl bagay ak plizyè bagay epi fòme non pliryèl.",
+            "Yon non sengilye pale de yon sèl moun, bèt oswa bagay: one book. Yon non pliryèl pale de plis pase youn: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch oswa x souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen kèk non ki chanje nèt: child/children, man/men, woman/women, person/people. Apre yon nonb ki pi gran pase one, itilize fòm pliryèl la: three chairs. Sonje: one child, two children.",
+            "one book / two books · one bus / three buses · one box / four boxes · one child / two children · one person / many people",
+            "Mete non sa yo nan pliryèl: book, bus, dish, box, child. Apre sa, ekri de fraz: youn ak one epi youn ak yon nonb ki pi gran pase one.",
+            [
+              "The plural of 'box' is…",
+              [
+                "boxs",
+                "boxes",
+                "box"
+              ],
+              1
+            ]
+          ],
+          [
+            "There is and there are",
+            "Aprann di ki moun oswa ki bagay ki prezan nan yon kote.",
+            "Itilize There is lè w ap pale de yon sèl bagay oswa yon sèl moun: There is a chair. Itilize There are lè w ap pale de plizyè bagay oswa moun: There are three chairs. Pou fè fraz negatif, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are devan there: Is there a bathroom? Are there two windows? Nan repons kout, ou ka di Yes, there is. oswa No, there aren't. Itilize a/an devan yon non konte nan sengilye.",
+            "There is a desk in my room. · There are two windows. · There isn't a television. · There aren't any students here. · Is there a kitchen? · Are there three books on the table?",
+            "Dekri chanm ou oswa sal klas ou. Ekri de fraz ak There is, de fraz ak There are, epi yon kesyon ak Is there oswa Are there.",
+            [
+              "___ two windows in the room.",
+              [
+                "There is",
+                "There are",
+                "It are"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Son ak pwononsyasyon",
+        "lessons": [
+          [
+            "Short vowel sounds",
+            "Aprann konprann epi itilize short vowel sounds nan fraz ak konvèsasyon senp.",
+            "Vwayèl kout yo parèt nan mo tankou cat, bed, sit, hot ak cup. Koute son ki nan mitan mo a epi repete mo a byen klè.",
+            "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/ · The cat sat on the mat.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word has the short /æ/ sound?",
+              [
+                "cat",
+                "cake",
+                "bike"
+              ],
+              0
+            ]
+          ],
+          [
+            "Long vowel sounds",
+            "Aprann konprann epi itilize long vowel sounds nan fraz ak konvèsasyon senp.",
+            "Vwayèl long yo souvan fè son ki sanble ak non lèt la. Konpare cake ak cat, bike ak bit, home ak hot.",
+            "cake · these · bike · home · cute · Jake made a cake at home.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word has a long A sound?",
+              [
+                "cat",
+                "cake",
+                "cap"
+              ],
+              1
+            ]
+          ],
+          [
+            "Beginning consonant sounds",
+            "Aprann konprann epi itilize beginning consonant sounds nan fraz ak konvèsasyon senp.",
+            "Koute premye son mo a. Pa ajoute yon vwayèl apre konsòn nan; pratike son an ak plizyè mo.",
+            "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table · Ben has a blue bag.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word begins with /f/?",
+              [
+                "van",
+                "fish",
+                "ship"
+              ],
+              1
+            ]
+          ],
+          [
+            "Ending consonant sounds",
+            "Aprann konprann epi itilize ending consonant sounds nan fraz ak konvèsasyon senp.",
+            "Dènye konsòn lan enpòtan pou sans mo a. Pwononse dènye son an byen klè san ou pa ajoute yon lòt silab.",
+            "caT · baG · buS · fiSH · teN · Say the final sound clearly.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What is the final sound in 'bus'?",
+              [
+                "/b/",
+                "/ʌ/",
+                "/s/"
+              ],
+              2
+            ]
+          ],
+          [
+            "Syllables and word stress",
+            "Aprann konprann epi itilize syllables and word stress nan fraz ak konvèsasyon senp.",
+            "Yon silab se yon pati nan mo ki gen yon son vwayèl. Bat men pou chak silab epi koute pati ki pi fò a.",
+            "ta-ble (2) · ba-na-na (3) · pen-cil (2) · com-pu-ter (3).",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "How many syllables are in 'banana'?",
+              [
+                "Two",
+                "Three",
+                "Four"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Salitasyon ak konvèsasyon",
+        "lessons": [
+          [
+            "Asking how someone feels",
+            "Aprann konprann epi itilize asking how someone feels nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann asking how someone feels. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "How are you? · I'm fine, thanks. · I'm a little tired. · I'm excited about the trip.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which is a natural answer to 'How are you?'",
+              [
+                "I'm fine, thanks.",
+                "At the station.",
+                "My name is fine."
+              ],
+              0
+            ]
+          ],
+          [
+            "Formal and informal greetings",
+            "Aprann konprann epi itilize formal and informal greetings nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann formal and informal greetings. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Good morning, Ms. Lee. · Hello, Mr. Brown. · Hi, Sam! · Hey, everyone!",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which greeting is more formal?",
+              [
+                "Hey!",
+                "Good morning, Mr. Brown.",
+                "What's up?"
+              ],
+              1
+            ]
+          ],
+          [
+            "Introducing another person",
+            "Aprann konprann epi itilize introducing another person nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann introducing another person. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "This is my friend, Ana. · I'd like you to meet my teacher. · Meet my brother, Paul. · Nice to meet you.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: '____ is my sister, Maria.'",
+              [
+                "These",
+                "This",
+                "Those"
+              ],
+              1
+            ]
+          ],
+          [
+            "Asking someone to repeat",
+            "Aprann konprann epi itilize asking someone to repeat nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann asking someone to repeat. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Could you repeat that, please? · Sorry, I didn't catch that. · Could you speak more slowly?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase politely asks someone to repeat?",
+              [
+                "Say it again now!",
+                "Could you repeat that, please?",
+                "I don't repeat."
+              ],
+              1
+            ]
+          ],
+          [
+            "Ending a conversation politely",
+            "Aprann konprann epi itilize ending a conversation politely nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann ending a conversation politely. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "It was nice talking to you. · See you tomorrow. · Have a wonderful evening. · Take care!",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase politely ends a conversation?",
+              [
+                "It was nice talking to you.",
+                "Who are you?",
+                "Open the window."
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Idantite ak enfòmasyon pèsonèl",
+        "lessons": [
+          [
+            "Age and birthdays",
+            "Aprann konprann epi itilize age and birthdays nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann age and birthdays. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "How old are you? · I'm eighteen years old. · When is your birthday? · My birthday is on June fifth.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'I am 16 ____ old.'",
+              [
+                "year",
+                "years",
+                "year's"
+              ],
+              1
+            ]
+          ],
+          [
+            "Countries and nationalities",
+            "Aprann konprann epi itilize countries and nationalities nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann countries and nationalities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Haiti — Haitian · Japan — Japanese · Brazil — Brazilian · Canada — Canadian.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "A person from Japan is…",
+              [
+                "Japanish",
+                "Japanese",
+                "Japanian"
+              ],
+              1
+            ]
+          ],
+          [
+            "Languages you speak",
+            "Aprann konprann epi itilize languages you speak nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann languages you speak. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I speak Haitian Creole and French. · Do you speak English? · He speaks Spanish. · She is learning Korean.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'They ____ French at home.'",
+              [
+                "speaks",
+                "speaking",
+                "speak"
+              ],
+              2
+            ]
+          ],
+          [
+            "Jobs and occupations",
+            "Aprann konprann epi itilize jobs and occupations nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann jobs and occupations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Choose the correct sentence.",
+              [
+                "He is an engineer.",
+                "He are an engineer.",
+                "He am an engineer."
+              ],
+              0
+            ]
+          ],
+          [
+            "Contact details",
+            "Aprann konprann epi itilize contact details nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann contact details. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "What is your phone number? · My email address is alex@example.com. · Could I have your contact details?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which question asks for an email?",
+              [
+                "What is your email address?",
+                "Where is your address?",
+                "How old is your email?"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Fanmi ak relasyon",
+        "lessons": [
+          [
+            "Extended family members",
+            "Aprann konprann epi itilize extended family members nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann extended family members. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "My niece is my brother's daughter. · My nephew is my sister's son. · My grandparents live nearby.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Your sister's daughter is your…",
+              [
+                "niece",
+                "nephew",
+                "aunt"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing family relationships",
+            "Aprann konprann epi itilize describing family relationships nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann describing family relationships. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "My parents live together. · My aunt is married to John. · He is my cousin. · She has two children.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'My aunt is ____ to John.'",
+              [
+                "marry",
+                "married",
+                "marrying"
+              ],
+              1
+            ]
+          ],
+          [
+            "Possessive apostrophe",
+            "Aprann konprann epi itilize possessive apostrophe nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann possessive apostrophe. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Maria's bag · my mother's car · James's phone · the teacher's desk · the students' books.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase shows the bag belongs to Maria?",
+              [
+                "Marias bag",
+                "Maria bag's",
+                "Maria's bag"
+              ],
+              2
+            ]
+          ],
+          [
+            "Family celebrations",
+            "Aprann konprann epi itilize family celebrations nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann family celebrations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Happy birthday! · Congratulations on your graduation! · Would you like to come to the party?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What do you say to someone who has graduated?",
+              [
+                "Good night!",
+                "Congratulations!",
+                "I'm hungry."
+              ],
+              1
+            ]
+          ],
+          [
+            "Talking about pets",
+            "Aprann konprann epi itilize talking about pets nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann talking about pets. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I have a dog named Max. · My cat likes sleeping. · Their rabbit is white. · The bird can sing.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which animal is commonly kept as a pet?",
+              [
+                "Tiger",
+                "Elephant",
+                "Rabbit"
+              ],
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Kay ak chanm",
+        "lessons": [
+          [
+            "Rooms in a house",
+            "Aprann konprann epi itilize rooms in a house nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann rooms in a house. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "The bed is in the bedroom. · We cook in the kitchen. · The sofa is in the living room. · The shower is in the bathroom.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Where do people usually cook?",
+              [
+                "Kitchen",
+                "Bedroom",
+                "Garage"
+              ],
+              0
+            ]
+          ],
+          [
+            "Furniture",
+            "Aprann konprann epi itilize furniture nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann furniture. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "There is a sofa in the living room. · The lamp is beside the bed. · We eat at the dining table.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which item is furniture?",
+              [
+                "Refrigerator",
+                "Sofa",
+                "Shampoo"
+              ],
+              1
+            ]
+          ],
+          [
+            "Household appliances",
+            "Aprann konprann epi itilize household appliances nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann household appliances. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · Heat soup in the microwave.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which appliance washes clothes?",
+              [
+                "Washing machine",
+                "Wardrobe",
+                "Bookshelf"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing a home",
+            "Aprann konprann epi itilize describing a home nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann describing a home. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Our apartment is bright and comfortable. · The kitchen is clean. · My room is small but quiet.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Choose the adjective in 'a comfortable home'.",
+              [
+                "home",
+                "a",
+                "comfortable"
+              ],
+              2
+            ]
+          ],
+          [
+            "Household chores",
+            "Aprann konprann epi itilize household chores nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann household chores. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I make my bed every morning. · She washes the dishes. · We sweep the floor. · He takes out the trash.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase means cleaning plates and cups?",
+              [
+                "Make the bed",
+                "Wash the dishes",
+                "Water the garden"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Manje ak bwason",
+        "lessons": [
+          [
+            "Fruits and vegetables",
+            "Aprann konprann epi itilize fruits and vegetables nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann fruits and vegetables. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I eat an apple every day. · Mangoes are sweet. · Carrots are orange. · We need onions and potatoes.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which one is a vegetable?",
+              [
+                "Mango",
+                "Carrot",
+                "Banana"
+              ],
+              1
+            ]
+          ],
+          [
+            "Meals of the day",
+            "Aprann konprann epi itilize meals of the day nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann meals of the day. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I eat eggs for breakfast. · We have lunch at noon. · Dinner is ready at seven.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which meal is usually eaten in the morning?",
+              [
+                "Dinner",
+                "Lunch",
+                "Breakfast"
+              ],
+              2
+            ]
+          ],
+          [
+            "Drinks and ordering",
+            "Aprann konprann epi itilize drinks and ordering nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann drinks and ordering. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "A glass of water · a cup of tea · orange juice · I'd like a coffee, please.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which sentence is a polite order?",
+              [
+                "Give coffee!",
+                "I'd like a coffee, please.",
+                "I coffee want."
+              ],
+              1
+            ]
+          ],
+          [
+            "Food preferences",
+            "Aprann konprann epi itilize food preferences nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann food preferences. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I love rice and beans. · He likes chicken. · They don't like onions. · She enjoys eating mangoes.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'She ____ vegetables.'",
+              [
+                "like",
+                "likes",
+                "liking"
+              ],
+              1
+            ]
+          ],
+          [
+            "At the table",
+            "Aprann konprann epi itilize at the table nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at the table. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Pass the salt, please. · Could I have a fork? · Would you like some more rice? · I'm full.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What do you use to eat soup?",
+              [
+                "Spoon",
+                "Shoelace",
+                "Ruler"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Rad ak aparans",
+        "lessons": [
+          [
+            "Clothes",
+            "Aprann konprann epi itilize clothes nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann clothes. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "He is wearing a blue shirt. · I need a warm jacket. · She bought a new dress.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which item do you wear on your feet?",
+              [
+                "Hat",
+                "Shoes",
+                "Scarf"
+              ],
+              1
+            ]
+          ],
+          [
+            "Clothing sizes",
+            "Aprann konprann epi itilize clothing sizes nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann clothing sizes. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Do you have this in a medium? · I need a larger size. · This shirt is too small.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which size comes between small and large?",
+              [
+                "Medium",
+                "Extra large",
+                "Tiny"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing appearance",
+            "Aprann konprann epi itilize describing appearance nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann describing appearance. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "He is tall and slim. · She has curly hair. · My brother wears glasses.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Choose the correct sentence.",
+              [
+                "She have curly hair.",
+                "She has curly hair.",
+                "She is curly hairs."
+              ],
+              1
+            ]
+          ],
+          [
+            "Weather and clothing",
+            "Aprann konprann epi itilize weather and clothing nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann weather and clothing. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "It's cold, so wear a coat. · Take an umbrella because it's raining. · I wear sunglasses on sunny days.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What should you take when it is raining?",
+              [
+                "Umbrella",
+                "Sunglasses only",
+                "Sandals"
+              ],
+              0
+            ]
+          ],
+          [
+            "Clothing colors and patterns",
+            "Aprann konprann epi itilize clothing colors and patterns nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann clothing colors and patterns. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "a red dress · a striped shirt · black dotted socks · a plain white T-shirt.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word describes a pattern?",
+              [
+                "Striped",
+                "Cotton",
+                "Large"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Tan, dat ak kalandriye",
+        "lessons": [
+          [
+            "Months of the year",
+            "Aprann konprann epi itilize months of the year nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann months of the year. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "January · February · March · April · May · June · July · August · September · October · November · December.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which month comes after April?",
+              [
+                "March",
+                "May",
+                "June"
+              ],
+              1
+            ]
+          ],
+          [
+            "Ordinal numbers and dates",
+            "Aprann konprann epi itilize ordinal numbers and dates nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann ordinal numbers and dates. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "first (1st) · second (2nd) · third (3rd) · fourth (4th). My appointment is on May 22nd.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What is the ordinal form of 3?",
+              [
+                "Three",
+                "Third",
+                "Threeth"
+              ],
+              1
+            ]
+          ],
+          [
+            "Telling the time: basics",
+            "Aprann konprann epi itilize telling the time: basics nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann telling the time: basics. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "What time is it? · It's three o'clock. · It's half past four. · It's a quarter past six.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What does 'half past seven' mean?",
+              [
+                "7:15",
+                "7:30",
+                "7:45"
+              ],
+              1
+            ]
+          ],
+          [
+            "Parts of the day",
+            "Aprann konprann epi itilize parts of the day nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann parts of the day. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase is correct?",
+              [
+                "in night",
+                "at the morning",
+                "in the evening"
+              ],
+              2
+            ]
+          ],
+          [
+            "Making simple plans",
+            "Aprann konprann epi itilize making simple plans nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann making simple plans. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Let's meet on Saturday. · What about 2 p.m.? · Are you free tomorrow? · That sounds good.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase makes a suggestion?",
+              [
+                "Let's meet on Saturday.",
+                "I met yesterday.",
+                "I am at home."
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Lekòl ak aprantisaj",
+        "lessons": [
+          [
+            "School subjects",
+            "Aprann konprann epi itilize school subjects nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann school subjects. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "My favorite subject is science. · We study mathematics on Monday. · History is interesting.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which subject studies numbers?",
+              [
+                "History",
+                "Mathematics",
+                "Music"
+              ],
+              1
+            ]
+          ],
+          [
+            "Classroom instructions",
+            "Aprann konprann epi itilize classroom instructions nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann classroom instructions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Open your textbook. · Listen carefully. · Write your name. · Work in pairs. · Raise your hand.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which instruction asks students to work together?",
+              [
+                "Work in pairs.",
+                "Close your eyes.",
+                "Write the date twice."
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking for help in class",
+            "Aprann konprann epi itilize asking for help in class nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann asking for help in class. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I don't understand this question. · Could you explain that again? · How do you spell this word?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase politely asks for an explanation?",
+              [
+                "Explain now!",
+                "Could you explain that again?",
+                "I no understand you."
+              ],
+              1
+            ]
+          ],
+          [
+            "School supplies and materials",
+            "Aprann konprann epi itilize school supplies and materials nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann school supplies and materials. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I need a notebook and two pencils. · Use a ruler to draw a line. · The worksheet is on your desk.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which item helps you draw a straight line?",
+              [
+                "Ruler",
+                "Eraser",
+                "Backpack"
+              ],
+              0
+            ]
+          ],
+          [
+            "Study habits",
+            "Aprann konprann epi itilize study habits nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann study habits. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I review my notes every evening. · She takes notes during class. · We practice vocabulary daily.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which habit helps you remember a lesson?",
+              [
+                "Ignore your notes",
+                "Review your notes",
+                "Skip every practice"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Kò ak sante debaz",
+        "lessons": [
+          [
+            "Parts of the body",
+            "Aprann konprann epi itilize parts of the body nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann parts of the body. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I have two hands and two feet. · She has brown eyes. · My shoulders hurt after exercise.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which body part is used for hearing?",
+              [
+                "Ears",
+                "Knees",
+                "Elbows"
+              ],
+              0
+            ]
+          ],
+          [
+            "Common feelings",
+            "Aprann konprann epi itilize common feelings nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann common feelings. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I feel excited about the trip. · He is worried about the test. · She feels calm today.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word describes a positive feeling?",
+              [
+                "Angry",
+                "Excited",
+                "Worried"
+              ],
+              1
+            ]
+          ],
+          [
+            "Simple health problems",
+            "Aprann konprann epi itilize simple health problems nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann simple health problems. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I have a headache. · She has a cough. · My stomach hurts. · He doesn't feel well.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which sentence describes a headache?",
+              [
+                "My head hurts.",
+                "My shoes hurt.",
+                "My book hurts."
+              ],
+              0
+            ]
+          ],
+          [
+            "At the pharmacy",
+            "Aprann konprann epi itilize at the pharmacy nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at the pharmacy. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Do you have bandages? · Where can I find tissues? · I need a thermometer.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Where would you go to buy a thermometer?",
+              [
+                "Pharmacy",
+                "Cinema",
+                "Library"
+              ],
+              0
+            ]
+          ],
+          [
+            "Healthy daily habits",
+            "Aprann konprann epi itilize healthy daily habits nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann healthy daily habits. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I drink water. · She washes her hands before eating. · We walk every morning. · You should get enough sleep.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which is a healthy daily habit?",
+              [
+                "Never drink water",
+                "Wash your hands",
+                "Sleep only two hours"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Vil ak kote",
+        "lessons": [
+          [
+            "Places in a neighborhood",
+            "Aprann konprann epi itilize places in a neighborhood nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann places in a neighborhood. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "There is a park near my home. · The library is across from the bank. · We wait at the bus stop.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Where can you borrow books?",
+              [
+                "Library",
+                "Bakery",
+                "Garage"
+              ],
+              0
+            ]
+          ],
+          [
+            "Shops and services",
+            "Aprann konprann epi itilize shops and services nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann shops and services. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I buy bread at the bakery. · She gets medicine at the pharmacy. · He works at a bookstore.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Where can you buy medicine?",
+              [
+                "Bookstore",
+                "Pharmacy",
+                "Bakery"
+              ],
+              1
+            ]
+          ],
+          [
+            "Asking where a place is",
+            "Aprann konprann epi itilize asking where a place is nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann asking where a place is. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Excuse me, where is the bank? · How can I get to the park? · Is the station near here?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which question asks for a location?",
+              [
+                "Where is the bank?",
+                "How old is the bank?",
+                "Who owns the bank?"
+              ],
+              0
+            ]
+          ],
+          [
+            "Basic directions",
+            "Aprann konprann epi itilize basic directions nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann basic directions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Go straight for two blocks. · Turn left at the light. · The bank is across from the school.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What does 'turn right' mean?",
+              [
+                "Vire agoch",
+                "Kontinye dwat",
+                "Vire adwat"
+              ],
+              2
+            ]
+          ],
+          [
+            "Transportation in town",
+            "Aprann konprann epi itilize transportation in town nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann transportation in town. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I go to work by bus. · She rides a bicycle. · We take a taxi. · He walks to school.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase is correct?",
+              [
+                "by foot",
+                "on foot",
+                "with foot"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Achte ak lajan",
+        "lessons": [
+          [
+            "Prices and money",
+            "Aprann konprann epi itilize prices and money nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann prices and money. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "How much is this? · The total is twelve dollars. · It's too expensive. · Do you have change?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which question asks for the price?",
+              [
+                "How much is this?",
+                "How old is this?",
+                "How far is this?"
+              ],
+              0
+            ]
+          ],
+          [
+            "Shopping phrases",
+            "Aprann konprann epi itilize shopping phrases nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann shopping phrases. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Can I try this on? · Do you have another color? · I'm just looking. · I'll take it.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What do you say when you decide to buy?",
+              [
+                "I'll take it.",
+                "I'm lost.",
+                "See you yesterday."
+              ],
+              0
+            ]
+          ],
+          [
+            "Quantities and containers",
+            "Aprann konprann epi itilize quantities and containers nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann quantities and containers. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "a bottle of water · a cup of tea · a bag of rice · a slice of bread · a kilo of apples.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase is a container of water?",
+              [
+                "a bottle of water",
+                "a water of bottle",
+                "a water kilo"
+              ],
+              0
+            ]
+          ],
+          [
+            "At the market",
+            "Aprann konprann epi itilize at the market nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at the market. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "How much are these mangoes? · I'd like a kilo, please. · Are these vegetables fresh?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which sentence asks for one kilogram?",
+              [
+                "I'd like a kilo, please.",
+                "I'd like one kilometer.",
+                "Give me one kilo yesterday."
+              ],
+              0
+            ]
+          ],
+          [
+            "Paying and receipts",
+            "Aprann konprann epi itilize paying and receipts nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann paying and receipts. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Can I pay by card? · Here is your receipt. · The total is ten dollars. · Keep the change.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What document shows what you bought?",
+              [
+                "Receipt",
+                "Invitation",
+                "Timetable"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Aksyon ak woutin",
+        "lessons": [
+          [
+            "Common action verbs",
+            "Aprann konprann epi itilize common action verbs nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann common action verbs. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I read books. · She writes emails. · They play football. · He listens to music. · We cook dinner.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word is an action verb?",
+              [
+                "Blue",
+                "Quickly",
+                "Listen"
+              ],
+              2
+            ]
+          ],
+          [
+            "Morning routine",
+            "Aprann konprann epi itilize morning routine nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann morning routine. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I wake up at six. · I brush my teeth. · She takes a shower. · We have breakfast.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What do you usually do after waking up?",
+              [
+                "Brush my teeth",
+                "Go to sleep",
+                "Eat dinner"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evening routine",
+            "Aprann konprann epi itilize evening routine nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann evening routine. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I come home at six. · We cook dinner. · He does his homework. · She relaxes before bed.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which activity is common in the evening?",
+              [
+                "Have breakfast",
+                "Do homework",
+                "Wake up for school"
+              ],
+              1
+            ]
+          ],
+          [
+            "Free-time activities",
+            "Aprann konprann epi itilize free-time activities nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann free-time activities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I enjoy reading novels. · He likes swimming. · They watch movies on Friday.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'He enjoys ____.'",
+              [
+                "swim",
+                "swimming",
+                "to swimming"
+              ],
+              1
+            ]
+          ],
+          [
+            "Weekend activities",
+            "Aprann konprann epi itilize weekend activities nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann weekend activities. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I visit my grandparents on weekends. · We play football on Saturday. · She rests on Sunday.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which days are usually the weekend?",
+              [
+                "Monday and Tuesday",
+                "Saturday and Sunday",
+                "Wednesday and Thursday"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Konekte mo ak fraz",
+        "lessons": [
+          [
+            "Basic adjectives",
+            "Aprann konprann epi itilize basic adjectives nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann basic adjectives. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "The tall building is new. · This exercise is easy. · She has a beautiful dress. · The bus is slow.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word is an adjective in 'a beautiful dress'?",
+              [
+                "dress",
+                "beautiful",
+                "a"
+              ],
+              1
+            ]
+          ],
+          [
+            "Opposite adjectives",
+            "Aprann konprann epi itilize opposite adjectives nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann opposite adjectives. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "big / small · hot / cold · old / new · fast / slow · happy / sad.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What is the opposite of 'expensive'?",
+              [
+                "Cheap",
+                "Tall",
+                "Heavy"
+              ],
+              0
+            ]
+          ],
+          [
+            "And, but, and because",
+            "Aprann konprann epi itilize and, but, and because nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann and, but, and because. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I like tea and coffee. · It is small but useful. · I study because I have an exam.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word gives a reason?",
+              [
+                "and",
+                "but",
+                "because"
+              ],
+              2
+            ]
+          ],
+          [
+            "Basic question words",
+            "Aprann konprann epi itilize basic question words nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann basic question words. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Who is your teacher? · What is your name? · Where do you live? · When does class start?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which question word asks about a place?",
+              [
+                "Who",
+                "Where",
+                "Why"
+              ],
+              1
+            ]
+          ],
+          [
+            "Answering with short sentences",
+            "Aprann konprann epi itilize answering with short sentences nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann answering with short sentences. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Where do you live? — I live in Haiti. · What do you study? — I study English.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which is a complete answer to 'Where do you live?'",
+              [
+                "In Haiti.",
+                "I live in Haiti.",
+                "Haiti where."
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Vèb ak estrikti debaz",
+        "lessons": [
+          [
+            "Have and has",
+            "Aprann konprann epi itilize have and has nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann have and has. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I have a notebook. · She has two brothers. · They have a new teacher. · Does he have a bicycle?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'My sister ____ a blue bag.'",
+              [
+                "have",
+                "has",
+                "having"
+              ],
+              1
+            ]
+          ],
+          [
+            "Can for ability",
+            "Aprann konprann epi itilize can for ability nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann can for ability. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I can swim. · She can speak English. · They can play chess. · Can you drive?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Choose the correct sentence.",
+              [
+                "She can sings.",
+                "She can sing.",
+                "She cans sing."
+              ],
+              1
+            ]
+          ],
+          [
+            "Imperatives and instructions",
+            "Aprann konprann epi itilize imperatives and instructions nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann imperatives and instructions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Please open the door. · Turn off the light. · Listen carefully. · Don't touch the hot pan.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which sentence is a negative instruction?",
+              [
+                "Open the book.",
+                "Please sit down.",
+                "Don't run."
+              ],
+              2
+            ]
+          ],
+          [
+            "Basic negatives with not",
+            "Aprann konprann epi itilize basic negatives with not nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann basic negatives with not. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I am not tired. · They are not ready. · He doesn't eat meat. · We don't live nearby.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Complete: 'She ____ like coffee.'",
+              [
+                "don't",
+                "doesn't",
+                "isn't"
+              ],
+              1
+            ]
+          ],
+          [
+            "Yes/no questions",
+            "Aprann konprann epi itilize yes/no questions nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann yes/no questions. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Are you ready? — Yes, I am. · Do they work here? — No, they don't. · Can she cook? — Yes, she can.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which is a yes/no question?",
+              [
+                "Where do you live?",
+                "Do you like music?",
+                "What is your name?"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Pratik lavi chak jou",
+        "lessons": [
+          [
+            "At a café",
+            "Aprann konprann epi itilize at a café nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at a café. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Could I see the menu? · I'd like a chicken sandwich. · Can I have a glass of water? · Could we have the bill?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What do you ask for to see food choices?",
+              [
+                "The menu",
+                "The timetable",
+                "The receipt"
+              ],
+              0
+            ]
+          ],
+          [
+            "At a bus stop",
+            "Aprann konprann epi itilize at a bus stop nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at a bus stop. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Does this bus go downtown? · One ticket, please. · What time does it leave? · Where is the next stop?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Where do you wait to catch a bus?",
+              [
+                "Bus stop",
+                "Airport gate",
+                "Train kitchen"
+              ],
+              0
+            ]
+          ],
+          [
+            "At a hotel",
+            "Aprann konprann epi itilize at a hotel nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann at a hotel. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I have a reservation. · I'd like to check in. · What time is breakfast? · Is Wi-Fi included?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which phrase do you use when arriving at a hotel?",
+              [
+                "I'd like to check in.",
+                "I'd like to check out a library.",
+                "I want a bus ticket."
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking for directions while traveling",
+            "Aprann konprann epi itilize asking for directions while traveling nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann asking for directions while traveling. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Is it far from here? · Can I walk there? · Which bus should I take? · Could you show me on the map?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which question asks about distance?",
+              [
+                "Is it far from here?",
+                "What is your name?",
+                "What time is dinner?"
+              ],
+              0
+            ]
+          ],
+          [
+            "Review: everyday conversation",
+            "Aprann konprann epi itilize review: everyday conversation nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann review: everyday conversation. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "A: Hello! How can I help you? B: I'd like a ticket, please. A: Where would you like to go? B: To the city center.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which response is polite when asking for a ticket?",
+              [
+                "Ticket now!",
+                "I'd like a ticket, please.",
+                "You ticket give."
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Lòt sitiyasyon itil",
+        "lessons": [
+          [
+            "Weather conversations",
+            "Aprann konprann epi itilize weather conversations nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann weather conversations. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "What's the weather like today? · It's sunny and warm. · It looks cloudy. · Is it going to rain?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which word describes rainy weather?",
+              [
+                "Sunny",
+                "Wet",
+                "Dry"
+              ],
+              1
+            ]
+          ],
+          [
+            "Seasons of the year",
+            "Aprann konprann epi itilize seasons of the year nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann seasons of the year. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "spring · summer · autumn/fall · winter · It is hot in summer. · Leaves change color in autumn.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which season is usually the coldest?",
+              [
+                "Summer",
+                "Winter",
+                "Spring"
+              ],
+              1
+            ]
+          ],
+          [
+            "Inviting and accepting",
+            "Aprann konprann epi itilize inviting and accepting nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann inviting and accepting. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Would you like to come to my party? · Are you free on Friday? · I'd love to! · That sounds great.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which response accepts an invitation?",
+              [
+                "I'd love to!",
+                "I don't know your name.",
+                "Close the door."
+              ],
+              0
+            ]
+          ],
+          [
+            "Making simple requests",
+            "Aprann konprann epi itilize making simple requests nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann making simple requests. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "Could you open the window, please? · Can I borrow your pen? · Would you mind helping me?",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "Which is the most polite request?",
+              [
+                "Give me your pen.",
+                "Could I borrow your pen, please?",
+                "Pen. Now."
+              ],
+              1
+            ]
+          ],
+          [
+            "Apologizing and responding",
+            "Aprann konprann epi itilize apologizing and responding nan fraz ak konvèsasyon senp.",
+            "Nan leson sa a, ou pral aprann apologizing and responding. Obsève mo ak ekspresyon yo, sonje kijan yo sèvi nan yon fraz, epi pratike yo nan sitiyasyon chak jou.",
+            "I'm sorry I'm late. · I apologize for the mistake. · That's okay. · No problem. · Please don't worry.",
+            "Li egzanp yo awotvwa. Ekri twa fraz pa ou sou sijè leson an, epi pratike yo san w pa gade.",
+            [
+              "What is a polite response to 'I'm sorry'?",
+              [
+                "That's okay.",
+                "Good morning.",
+                "How much is it?"
+              ],
+              0
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beginner",
+    "name": "Beginner",
+    "band": "A1",
+    "description": "Fè fraz chak jou, poze kesyon, epi pale sou abitid, kote ak bezwen ou.",
+    "units": [
+      {
+        "title": "Lavi chak jou",
+        "lessons": [
+          [
+            "Present simple: positive",
+            "Aprann pale sou abitid, aktivite chak jou ak verite jeneral.",
+            "Itilize fòm nòmal vèb la ak I, you, we ak they: I work; They study. Avèk he, she ak it, ajoute -s oswa -es nan fen vèb la: work → works, watch → watches, go → goes. Si vèb la fini ak konsòn + y, souvan chanje y pou ies: study → studies. Men si gen vwayèl + y, ajoute -s sèlman: play → plays. Nan fraz pozitif, mete sijè a anvan vèb la. Pa ajoute -s apre I, you, we oswa they.",
+            "I study English every day. · She works every day. · He watches television at night. · They play football on Sundays. · My mother teaches English. · The bus goes to town.",
+            "Ekri senk fraz sou abitid ou. Itilize I nan omwen de fraz, epi fè omwen yon fraz ak he oswa she. Verifye si vèb la bezwen -s oswa -es.",
+            [
+              "He ___ to school every day.",
+              [
+                "go",
+                "goes",
+                "going"
+              ],
+              1
+            ]
+          ],
+          [
+            "Present simple: negatives",
+            "Aprann di sa ou pa fè oswa sa ki pa rive regilyèman.",
+            "Pou fè yon fraz negatif nan present simple, itilize do not (don't) ak I, you, we, they: I don't work. Pou he, she, it, itilize does not (doesn't): She doesn't work. Apre don't oswa doesn't, toujou itilize vèb la nan fòm debaz li, san -s: He doesn't like coffee, pa He doesn't likes coffee. Mete don't oswa doesn't apre sijè a epi anvan vèb prensipal la.",
+            "I don't drink coffee. · He doesn't drive. · We don't study on Sundays. · She doesn't like tea. · They don't live here.",
+            "Ekri kat fraz negatif sou abitid ou oswa bagay ou pa renmen. Itilize don't nan de fraz epi doesn't nan de lòt fraz. Sonje pa mete -s sou vèb ki vini apre doesn't.",
+            [
+              "She doesn't ___ tea.",
+              [
+                "likes",
+                "like",
+                "liking"
+              ],
+              1
+            ]
+          ],
+          [
+            "Present simple: questions",
+            "Aprann poze kesyon sou abitid ak aktivite chak jou.",
+            "Pou poze kesyon nan present simple, mete do oswa does devan sijè a. Itilize do ak I, you, we, they: Do you work? Itilize does ak he, she, it: Does she study? Apre do oswa does, vèb prensipal la rete nan fòm debaz li, san -s: Does he speak English? Repons kout yo itilize do oswa does tou: Yes, I do. No, she doesn't. Ou ka kòmanse kesyon ak mo tankou what, where, when, why ak how often.",
+            "Do you work every day? · Does she study English? · Where do they live? · What time do you wake up? · How often does he exercise? · Yes, I do. · No, she doesn't.",
+            "Ekri senk kesyon sou abitid yon zanmi oswa yon manm fanmi. Itilize do nan omwen de kesyon ak does nan omwen de lòt. Apre sa, ekri repons kout pou de kesyon.",
+            [
+              "___ he speak English?",
+              [
+                "Do",
+                "Does",
+                "Is"
+              ],
+              1
+            ]
+          ],
+          [
+            "Time and routines",
+            "Aprann di lè epi dekri aktivite ou fè pandan jounen an.",
+            "Itilize at devan yon lè presi: at seven o'clock, at 6:30. Itilize in the morning, in the afternoon ak in the evening pou pale sou pati jounen an. Men, ekspresyon nòmal la se at night. Pou di lè, ou ka itilize o'clock pou lè egzak: seven o'clock. Ou ka di half past six pou 6:30, epi quarter past eight pou 8:15. Lè w dekri abitid, present simple la sèvi anpil: I wake up, I eat breakfast, I go to work.",
+            "I wake up at 6:30. · I eat breakfast in the morning. · She works in the afternoon. · We study in the evening. · They go to bed at night. · The class starts at eight o'clock.",
+            "Ekri sis fraz pou dekri jounen ou depi lè ou leve jouk lè ou dòmi. Mete omwen de lè presi ak ekspresyon in the morning, in the afternoon, in the evening oswa at night.",
+            [
+              "We usually eat dinner ___ 7 p.m.",
+              [
+                "in",
+                "on",
+                "at"
+              ],
+              2
+            ]
+          ],
+          [
+            "Adverbs of frequency",
+            "Aprann montre konbyen fwa ou fè yon aktivite oswa yon bagay rive.",
+            "Adverbs of frequency yo montre frekans yon aksyon: always (toujou), usually (anjeneral), often (souvan), sometimes (pafwa), rarely (ra), never (pa janm). Yo vini anjeneral anvan vèb prensipal la: I usually walk. Men, avèk vèb to be, yo vini apre am, is oswa are: She is always early. Never deja gen sans negatif; pa mete don't devan li nan menm fraz nòmal la. Ou ka itilize How often? pou mande konbyen fwa yon moun fè yon bagay.",
+            "I always brush my teeth. · I usually walk to school. · She often reads at night. · We sometimes watch movies. · He rarely eats fast food. · They never arrive late. · She is always early. Dialogue: A: How often do you study English? B: I study every day.",
+            "Ekri sis fraz sou abitid ou. Itilize chak nan mo sa yo omwen yon fwa: always, usually, often, sometimes, rarely, never. Mete mo frekans lan nan bon pozisyon nan chak fraz.",
+            [
+              "Which means 0% of the time?",
+              [
+                "Always",
+                "Sometimes",
+                "Never"
+              ],
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Moun ak kote",
+        "lessons": [
+          [
+            "Describing people",
+            "Aprann dekri aparans ak pèsonalite yon moun avèk respè.",
+            "Pou dekri pèsonalite oswa aparans, itilize vèb to be ansanm ak yon adjektif: She is friendly. He is tall. Pou pale sou karakteristik yon moun genyen, itilize have ak I/you/we/they, epi has ak he/she/it: He has brown eyes. She has curly hair. Adjektif yo pa pran -s pou pliryèl: two tall students. Chwazi mo ki dekri moun san joure yo oswa fè yo santi yo mal.",
+            "kind · friendly · funny · quiet · confident · tall · short · young · old · curly hair · straight hair · brown eyes. Sentences: She is friendly and confident. · He has short, curly hair. · They are quiet students. · My teacher has brown eyes.",
+            "Chwazi yon pèsonaj imajinè. Ekri senk fraz pou dekri aparans ak pèsonalite li. Itilize is oswa are nan omwen de fraz, epi has oswa have nan omwen de lòt fraz.",
+            [
+              "He ___ short hair.",
+              [
+                "have",
+                "has",
+                "is"
+              ],
+              1
+            ]
+          ],
+          [
+            "Possessive adjectives",
+            "Aprann montre kiyès ki posede yon bagay avèk mo posesif.",
+            "Mo posesif yo se my, your, his, her, its, our ak their. Yo vini anvan yon non pou montre kiyès bagay la fè pati: my phone, her bag, their house. Itilize his pou yon gason, her pou yon fi, its pou yon bèt oswa bagay lè sa apwopriye, our pou nou menm, epi their pou plizyè moun. Pa konfonn your ak you're: your montre posesyon; you're vle di you are. Mo posesif yo pa chanje selon non an: my book, my books.",
+            "This is my phone. · Is that your bag? · His name is David. · Her sister is a doctor. · The dog is eating its food. · Our teacher is kind. · They love their new house.",
+            "Ekri sèt ti fraz, youn pou chak mo posesif: my, your, his, her, its, our ak their. Souliye non ki vini apre chak mo posesif.",
+            [
+              "They love ___ new house.",
+              [
+                "their",
+                "they",
+                "them"
+              ],
+              0
+            ]
+          ],
+          [
+            "Prepositions of place",
+            "Aprann di kote yon moun oswa yon bagay ye avèk prepozisyon kote.",
+            "Prepozisyon kote yo ede w esplike pozisyon yon moun oswa yon bagay. In vle di anndan yon espas; on vle di sou yon sifas; under vle di anba; next to vle di akote; between vle di nan mitan de bagay; behind vle di dèyè; in front of vle di devan; opposite vle di anfas. Itilize is ak yon sèl bagay, epi are ak plizyè bagay. Ou ka poze kesyon Where is…? oswa Where are…?",
+            "The keys are on the table. · The bag is under the chair. · The books are in the backpack. · The bank is next to the pharmacy. · The cat is between the boxes. · The car is in front of the house. · The school is opposite the park.",
+            "Chwazi senk objè lakay ou. Ekri yon fraz pou chak pou esplike kote li ye. Itilize omwen kat prepozisyon diferan.",
+            [
+              "The cat is ___ the table (below it).",
+              [
+                "on",
+                "under",
+                "between"
+              ],
+              1
+            ]
+          ],
+          [
+            "There is/are questions",
+            "Aprann poze kesyon pou konnen si yon kote gen yon bagay oswa plizyè bagay.",
+            "Pou poze kesyon sou yon sèl bagay, mete Is devan there: Is there a bank nearby? Pou plizyè bagay, itilize Are there: Are there any shops? Nan repons kout, di Yes, there is oswa No, there isn't pou sengilye; Yes, there are oswa No, there aren't pou pliryèl. Itilize any souvan nan kesyon pliryèl: Are there any parks? Ou ka itilize How many pou mande kantite: How many schools are there?",
+            "Is there a bank nearby? · Are there any shops? · Is there a hospital in this town? · Are there two bus stops? · Yes, there is. · No, there aren't. · How many schools are there?",
+            "Ekri senk kesyon sou sa ki disponib nan katye ou. Itilize Is there nan omwen de kesyon epi Are there nan omwen de lòt kesyon. Ajoute de repons kout.",
+            [
+              "___ there any parks near here?",
+              [
+                "Is",
+                "Are",
+                "Does"
+              ],
+              1
+            ]
+          ],
+          [
+            "Places in town",
+            "Aprann non kote nan vil la epi mande oswa bay direksyon senp.",
+            "Lè w ap mande kote yon sèvis oswa yon bilding ye, ou ka di Excuse me, where is the…? Pou bay direksyon, itilize go straight (kontinye dwat), turn left (vire agoch), turn right (vire adwat), cross the street (travèse lari a), next to (akote), opposite (anfas), ak on the corner (nan kwen an). Itilize politès tankou excuse me ak thank you lè w ap mande èd. Koute non lari ak pwen referans yo avèk atansyon.",
+            "Places: bank, hospital, school, pharmacy, supermarket, bus station, post office, police station, restaurant, library. Dialogue: A: Excuse me, where is the pharmacy? B: Go straight and turn left at the bank. It is next to the supermarket. A: Thank you. B: You're welcome.",
+            "Chwazi yon pwen depa ak yon kote nan katye ou. Ekri senk etap an anglè pou esplike kijan pou ale la. Itilize go straight, turn left oswa turn right, epi yon pwen referans.",
+            [
+              "The opposite of left is…",
+              [
+                "straight",
+                "right",
+                "behind"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Manje, fè makèt ak bezwen",
+        "lessons": [
+          [
+            "Countable and uncountable nouns",
+            "Aprann fè diferans ant non ou ka konte ak non ou pa konte youn pa youn.",
+            "Non konte yo gen fòm sengilye ak pliryèl: one apple, two apples. Ou ka itilize a/an ak yon non konte nan sengilye, epi numbers ak many ak non konte nan pliryèl. Non ki pa konte yo pa pran -s nan sans nòmal yo: water, rice, bread, information. Pa di an information oswa two waters lè w ap pale an jeneral. Pou pale de kantite, ou ka di some water, a glass of water, a piece of information. Gen kèk non ki ka konte nan yon sans espesyal, men aprann itilizasyon ki pi komen an dabò.",
+            "Countable: an apple, two apples, three eggs, a sandwich, four bananas. Uncountable: water, rice, bread, milk, sugar, information. Examples: I need two apples. · We have some rice. · Can I have a glass of water? · She gave me a piece of information.",
+            "Mete dis mo manje oswa bwason nan de gwoup: countable ak uncountable. Apre sa, ekri de fraz ak non konte epi de fraz ak non ki pa konte.",
+            [
+              "Which is usually uncountable?",
+              [
+                "apple",
+                "rice",
+                "orange"
+              ],
+              1
+            ]
+          ],
+          [
+            "Some and any",
+            "Aprann pale sou yon kantite san w pa bay yon chif presi.",
+            "Itilize some souvan nan fraz pozitif: We have some milk. Ou ka itilize some tou nan òf oswa demann lè w ap espere yon repons pozitif: Would you like some tea? Itilize any souvan nan kesyon ak fraz negatif: Do you have any bread? We don't have any eggs. Some ak any ka vini devan non konte pliryèl oswa non ki pa konte. Sonje: some apples, any apples, some water, any water.",
+            "There is some milk in the fridge. · We have some bananas. · Is there any bread? · Do you have any questions? · I don't have any money. · Would you like some coffee?",
+            "Ekri de fraz pozitif ak some, de kesyon ak any, epi de fraz negatif ak any. Ajoute yon òf ki kòmanse ak Would you like some…?",
+            [
+              "Do you have ___ questions?",
+              [
+                "some",
+                "any",
+                "a"
+              ],
+              1
+            ]
+          ],
+          [
+            "Like, love and hate",
+            "Aprann pale sou sa ou renmen, sa ou prefere ak sa ou pa renmen.",
+            "Itilize like, love ak hate devan yon non oswa yon vèb ki fini ak -ing: I like music. I love reading. I hate waiting. Apre he, she oswa it nan present simple, ajoute -s: She likes music; He loves cooking. Ou ka itilize don't like pou montre ou pa renmen yon bagay anpil, epi prefer pou di sa ou pito: I prefer tea to coffee. Apre enjoy, itilize fòm -ing: I enjoy reading, pa I enjoy read.",
+            "I like Haitian food. · She loves dancing. · He hates waiting. · We enjoy learning English. · They don't like cold coffee. · I prefer tea to coffee. Dialogue: A: What kind of music do you like? B: I love kompa, but I also enjoy jazz.",
+            "Ekri senk fraz sou sa ou renmen oswa ou pa renmen. Itilize like, love, hate, enjoy ak prefer. Fè omwen yon fraz sou manje oswa mizik.",
+            [
+              "I enjoy ___ books.",
+              [
+                "read",
+                "reading",
+                "reads"
+              ],
+              1
+            ]
+          ],
+          [
+            "How much and how many",
+            "Aprann mande kantite ak pri avèk kesyon ki kòrèk yo.",
+            "Itilize How many devan non konte nan pliryèl: How many apples? How many bottles? Itilize How much devan non ki pa konte: How much water? How much rice? Pou mande pri, itilize How much is it? pou yon sèl bagay oswa How much are they? pou plizyè bagay. Ou ka itilize a lot of pou anpil, a little pou yon ti kantite non ki pa konte, ak a few pou kèk non konte pliryèl.",
+            "How many oranges do you need? · How much sugar is in the tea? · How much is this shirt? · How much are these shoes? · I need a few tomatoes. · We have a little milk.",
+            "Ekri sis kesyon: de ak How many, de ak How much pou kantite, epi de pou mande pri. Verifye si non an konte oswa si li pa konte.",
+            [
+              "How ___ sugar do you need?",
+              [
+                "many",
+                "much",
+                "few"
+              ],
+              1
+            ]
+          ],
+          [
+            "Ordering food",
+            "Aprann kòmande manje ak bwason avèk politès nan yon restoran oswa yon kafe.",
+            "Pou kòmande, ou ka di I'd like… oswa Could I have…? Mete please pou fè demann lan pi janti. Pou mande meni an, di Could I see the menu, please? Pou mande pri a, di How much is this? Lè ou fini, mande bill oswa check la: Could we have the bill, please? Nan kèk peyi, yo itilize check olye bill. Koute si moun k ap sèvi a mande Anything else? Ou ka reponn That's all, thank you.",
+            "Server: Good evening. Are you ready to order? · Customer: Yes, I'd like grilled chicken and rice, please. · Server: Would you like something to drink? · Customer: Could I have some water, please? · Server: Anything else? · Customer: No, that's all. Could we have the bill, please?",
+            "Fè yon ti dyalòg kote youn nan nou se kliyan epi lòt la se moun k ap sèvi a. Kòmande yon plat, yon bwason, poze yon kesyon sou pri a, epi mande bill la avèk politès.",
+            [
+              "Which is the most polite request?",
+              [
+                "Give me coffee.",
+                "Could I have a coffee, please?",
+                "Coffee now."
+              ],
+              1
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate",
+    "name": "Intermediate",
+    "band": "B1",
+    "description": "Rakonte istwa, esplike plan, konpare lide, epi kominike nan travay ak nan lavi sosyal.",
+    "units": [
+      {
+        "title": "Tan pase ak tan k ap vini",
+        "lessons": [
+          [
+            "Past simple: regular verbs",
+            "Aprann rakonte aksyon ki te fini nan tan pase avèk vèb regilye.",
+            "Pou fòme past simple ak pifò vèb regilye, ajoute -ed: work → worked, clean → cleaned. Si vèb la fini ak e, ajoute -d sèlman: live → lived. Pou kèk vèb ki fini ak konsòn + y, chanje y pou ied: study → studied. Gen kèk vèb ki double dènye konsòn nan: stop → stopped. Nan kesyon, itilize did + sijè + vèb debaz la: Did you work? Nan negatif, itilize didn't + vèb debaz la: I didn't work. Pa mete -ed sou vèb ki vini apre did oswa didn't.",
+            "I visited my aunt last weekend. · She cleaned the kitchen yesterday. · We studied for the exam. · He stopped the car near the bank. · Did you finish the report? · They didn't watch the movie.",
+            "Ekri sis fraz sou bagay ou te fè semèn pase a. Itilize omwen kat vèb regilye diferan. Fè yon kesyon ak did epi yon fraz negatif ak didn't.",
+            [
+              "Did she ___ the email?",
+              [
+                "sent",
+                "send",
+                "sending"
+              ],
+              1
+            ]
+          ],
+          [
+            "Past simple: irregular verbs",
+            "Aprann itilize vèb iregilye ki pi komen pou rakonte evènman ki fini nan tan pase.",
+            "Vèb iregilye yo pa pran -ed dapre yon sèl règ; fòm yo chanje. Aprann yo an gwoup epi repete yo nan fraz: go → went, see → saw, buy → bought, have → had, make → made, take → took, come → came, eat → ate. Nan fraz pozitif, itilize fòm pase a. Men, nan kesyon ak negatif, did ak didn't pran plas mak tan pase a, kidonk vèb prensipal la retounen nan fòm debaz li: Did you go? I didn't go. Pa di Did you went.",
+            "I went to the market yesterday. · She saw her friend downtown. · We bought fresh vegetables. · He had a busy day. · They made dinner together. · Did you take the bus? · I didn't eat breakfast.",
+            "Chwazi senk vèb iregilye epi ekri yon fraz pou chak nan past simple. Apre sa, pran de fraz epi transfòme yo an kesyon ak did oswa fraz negatif ak didn't.",
+            [
+              "The past of 'take' is…",
+              [
+                "taked",
+                "took",
+                "taken"
+              ],
+              1
+            ]
+          ],
+          [
+            "Past continuous",
+            "Aprann dekri yon aksyon ki te an kou nan yon moman nan tan pase oswa lè yon lòt aksyon te rive.",
+            "Fòme past continuous avèk was oswa were + vèb ki fini ak -ing. Itilize was ak I, he, she, it; itilize were ak you, we, they. Fòm sa a montre yon aksyon ki t ap kontinye nan yon moman pase: I was studying at 8 p.m. Souvan, past continuous vini ak past simple: aksyon ki t ap kontinye a sèvi kòm kontèks, epi aksyon ki pi kout la rive pandan li. Itilize while souvan ak aksyon ki t ap kontinye, epi when pou prezante aksyon ki entèwonp la. Sonje ekri was/were anvan vèb -ing lan.",
+            "I was cooking when she called. · They were studying at 8 p.m. · It was raining while we walked home. · What were you doing last night? · He wasn't sleeping when I arrived. · While I was driving, my phone rang.",
+            "Ekri senk fraz sou sa ki t ap pase yè nan yon lè presi. Itilize was oswa were + -ing. Ajoute de fraz kote yon aksyon kout rive pandan yon lòt aksyon t ap kontinye.",
+            [
+              "I ___ sleeping when the phone rang.",
+              [
+                "was",
+                "were",
+                "am"
+              ],
+              0
+            ]
+          ],
+          [
+            "Future with going to",
+            "Aprann pale sou plan ou deja genyen ak prediksyon ki baze sou siy ou kapab wè.",
+            "Fòme going to avèk am, is oswa are + going to + vèb debaz la. Itilize am ak I, is ak he/she/it, epi are ak you/we/they. Pou plan, pale de entansyon ou deja pran: I'm going to study tonight. Pou prediksyon ki baze sou prèv ou wè, itilize menm estrikti a: Look at those clouds. It's going to rain. Pou kesyon, mete am/is/are devan sijè a: Are you going to travel? Pou negatif, mete not apre vèb to be: She isn't going to come. Pa bliye vèb ki swiv going to rete nan fòm debaz li.",
+            "I'm going to study tonight. · She is going to visit her cousin. · We are going to move in June. · Look at those clouds! It's going to rain. · Are they going to join us? · He isn't going to drive today.",
+            "Ekri twa plan ou genyen pou semèn pwochèn ak going to. Apre sa, dekri de prediksyon ki baze sou siy ou ka obsève. Fè yon kesyon ak Are you going to…?",
+            [
+              "They ___ going to travel.",
+              [
+                "is",
+                "are",
+                "be"
+              ],
+              1
+            ]
+          ],
+          [
+            "Will and going to",
+            "Aprann chwazi ant will ak going to selon si se yon desizyon rapid, yon pwomès, yon prediksyon oswa yon plan ki deja fèt.",
+            "Itilize will souvan pou desizyon ou pran nan moman w ap pale a, òf, pwomès ak prediksyon jeneral: I'll answer the phone. It will be fine. Itilize going to pou plan ou te deja deside oswa prediksyon ki baze sou prèv ou wè: We're going to move. Look at the sky; it's going to rain. Apre will, itilize vèb debaz la san to: will go, will help. Fòm negatif la se will not oswa won't. Nan pale chak jou, I'll ak won't trè komen. Pa panse règ sa yo absoli nan tout kontèks; konsidere entansyon moun k ap pale a.",
+            "The phone is ringing. I'll answer it. · I promise I'll call you tonight. · We are going to move in June. · Look at those clouds; it's going to rain. · I think the team will win. · She won't forget your birthday.",
+            "Ekri yon ti dyalòg ki gen yon desizyon ou pran tousuit, yon pwomès, yon plan ou te deja fè, ak yon prediksyon. Itilize will ak going to nan bon kontèks.",
+            [
+              "The phone is ringing. I ___ answer it.",
+              [
+                "will",
+                "am going",
+                "was"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Kominikasyon klè",
+        "lessons": [
+          [
+            "Comparatives",
+            "Aprann konpare de moun, kote, objè oswa eksperyans avèk presizyon.",
+            "Pou konpare de bagay, itilize comparative adjectives. Avèk anpil adjektif kout, ajoute -er epi mete than apre li: tall → taller than, fast → faster than. Si adjektif la fini ak e, ajoute -r: large → larger. Si li fini ak konsòn + y, chanje y pou ier: easy → easier. Pou anpil adjektif ki pi long, mete more devan yo: more interesting, more expensive. Gen fòm iregilye enpòtan: good → better, bad → worse, far → farther/further. Pa itilize more ak -er ansanm. Konparezon an dwe gen de eleman klè.",
+            "This road is wider than the old one. · My new phone is more expensive than my old phone. · Today is hotter than yesterday. · This exercise is easier than the last one. · Her English is better than mine. · The bus is slower than the train.",
+            "Chwazi de vil, de telefòn oswa de aktivite. Ekri sis fraz pou konpare yo. Itilize omwen twa adjektif kout, de adjektif long ak youn nan fòm iregilye yo.",
+            [
+              "This test is ___ than the last one.",
+              [
+                "easy",
+                "easier",
+                "easiest"
+              ],
+              1
+            ]
+          ],
+          [
+            "Superlatives",
+            "Aprann idantifye yon moun oswa yon bagay ki gen pi wo oswa pi ba nivo nan yon gwoup.",
+            "Itilize superlative pou konpare yon eleman ak tout rès gwoup la. Avèk anpil adjektif kout, mete the devan epi ajoute -est: tall → the tallest, fast → the fastest. Si adjektif la fini ak e, ajoute -st: large → the largest. Si li fini ak konsòn + y, chanje y pou iest: easy → the easiest. Pou anpil adjektif long, itilize the most: the most interesting. Fòm iregilye yo gen ladan good → the best ak bad → the worst. Souvan, itilize in devan yon kote oswa gwoup epi of devan yon kantite moun oswa bagay: the tallest building in the city; the best of the three. Pa mete most ak -est ansanm.",
+            "Mount Everest is the highest mountain above sea level. · This is the most interesting book in the library. · She is the youngest person in her family. · That was the best meal of the trip. · It is the most comfortable chair in the room.",
+            "Dekri yon vil, yon fanmi oswa yon gwoup zanmi avèk senk fraz. Itilize omwen de superlative ki fini ak -est, de ki itilize the most, epi youn nan fòm the best oswa the worst.",
+            [
+              "Mount Everest is the ___ mountain above sea level.",
+              [
+                "higher",
+                "highest",
+                "most high"
+              ],
+              1
+            ]
+          ],
+          [
+            "Modal verbs: can, could, should",
+            "Aprann pale sou kapasite, mande pèmisyon oswa sèvis avèk politès, epi bay konsèy.",
+            "Modal verbs yo se vèb oksilyè ki bay sans espesyal. Can sèvi pou kapasite oswa pèmisyon: I can swim. Could ka pale sou kapasite nan tan pase oswa fè yon demann pi janti: I could swim when I was five; Could you help me? Should sèvi pou bay konsèy oswa rekòmandasyon: You should rest. Apre can, could ak should, mete vèb debaz la san to epi san -s: She can drive, pa She can drives. Pou negatif, itilize cannot/can't, couldn't oswa shouldn't. Pou kesyon, mete modal la devan sijè a: Could you repeat that?",
+            "I can speak three languages. · Could you open the window, please? · You should drink more water. · He can't attend the meeting today. · We shouldn't ignore the instructions. · When I was younger, I could run very fast.",
+            "Ekri de fraz sou kapasite ou avèk can oswa could. Apre sa, ekri twa konsèy pou yon zanmi avèk should ak shouldn't. Fini ak yon demann politès ki kòmanse ak Could you…?",
+            [
+              "You ___ wear a seat belt.",
+              [
+                "should",
+                "should to",
+                "are"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving opinions",
+            "Aprann prezante opinyon, dakò oswa pa dakò avèk respè, epi bay rezon ki soutni lide ou.",
+            "Pou prezante opinyon, itilize I think…, In my opinion… oswa From my point of view… Pou dakò, di I agree oswa That's a good point. Pou pa dakò san manke respè, di I see your point, but… oswa I respectfully disagree because… Apre ou bay opinyon an, ajoute yon rezon avèk because, yon egzanp avèk for example, oswa yon lòt detay avèk also. Evite di lòt moun nan pa gen rezon san ou pa esplike poukisa. Nan yon diskisyon, koute lide lòt moun epi reponn sou sijè a.",
+            "In my opinion, public transport should be improved because it saves time and money. · I agree with you because the plan is affordable. · I see your point, but I have a different concern. · For example, students need reliable internet access. · From my point of view, reading every day is useful. Dialogue: A: I think online classes are convenient. B: I agree, but students also need time to practice together.",
+            "Chwazi yon sijè tankou edikasyon, teknoloji oswa transpò. Ekri yon opinyon klè, bay de rezon ak yon egzanp. Apre sa, ekri yon repons kote ou dakò oswa pa dakò avèk respè.",
+            [
+              "Which phrase introduces an opinion?",
+              [
+                "In my opinion",
+                "At yesterday",
+                "On the quickly"
+              ],
+              0
+            ]
+          ],
+          [
+            "Linking ideas",
+            "Aprann konekte fraz ak lide pou pale epi ekri yon fason ki pi òganize.",
+            "Linking words yo montre relasyon ant lide yo. Itilize and pou ajoute yon enfòmasyon; but ak however pou montre kontrast; because pou bay rezon; so pou montre rezilta; although pou prezante yon kontrast nan menm fraz la; first, next, then ak finally pou òganize etap. Mete because devan rezon an: I stayed home because I was ill. Mete so devan rezilta a: I was ill, so I stayed home. Although ka vini nan kòmansman oswa nan mitan fraz: Although it was raining, we went out. Pa itilize but ak although ansanm pou menm kontrast la nan yon estrikti senp. Chwazi mo ki montre relasyon lojik ant de lide yo.",
+            "I wanted to go out, but it was raining. · I stayed home because I was ill. · It was raining, so we took a taxi. · Although the test was difficult, she passed. · First, read the instructions. Then, answer the questions. · The service is affordable; however, it is sometimes slow.",
+            "Konekte dis pè fraz kout avèk and, but, because, so, although, however, first, then oswa finally. Apre sa, ekri yon paragraf kout kote ou itilize omwen senk mo koneksyon diferan.",
+            [
+              "I stayed home ___ I was ill.",
+              [
+                "because",
+                "but",
+                "although"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Anglè nan lavi reyèl",
+        "lessons": [
+          [
+            "At work: professional phrases",
+            "Aprann pale avèk respè, klète ak pwofesyonalis nan travay, nan reyinyon ak nan kominikasyon avèk kliyan.",
+            "Nan yon anviwònman travay, chwazi fraz ki klè epi ki gen respè. Pou mande plis detay, itilize Could you clarify…? oswa Could you explain what you mean by…? Pou mande yon sèvis, kòmanse avèk Could you please…? Lè ou bezwen tan pou verifye yon enfòmasyon, di Let me check that for you. Pou bay nouvèl sou yon travay, itilize I'm working on… oswa I've completed… Pou fè konnen ou pral reponn pita, di I'll get back to you by… Sonje presize yon delè sèlman si ou kapab respekte li. Nan imèl, mete yon bonjou, objektif mesaj la, detay ki nesesè yo ak yon remèsiman. Evite mesaj ki twò kout oswa ki ka parèt tankou lòd.",
+            "Could you clarify the deadline for this task, please? · Would you mind sending me the latest report? · Let me check that for you. · I'm working on the customer requests. · I've completed the first part of the project. · I'll get back to you by Friday. · Thank you for bringing this to my attention. Dialogue: Manager: Do you have an update on the report? Employee: I'm checking the final figures. I'll send you the completed report by 3 p.m. Manager: Thank you for the update.",
+            "Ekri yon mesaj pwofesyonèl kote ou mande yon kòlèg klarifye yon travay. Apre sa, ekri yon ti repons kote ou esplike sa ou deja fè, sa ki rete pou fèt, epi ki lè ou kapab bay pwochen nouvèl la.",
+            [
+              "Which phrase politely asks for more detail?",
+              [
+                "Could you clarify?",
+                "You are wrong.",
+                "Tell me now."
+              ],
+              0
+            ]
+          ],
+          [
+            "Making appointments",
+            "Aprann pwopoze, konfime, deplase oswa anile yon randevou avèk bon jan enfòmasyon.",
+            "Pou pwopoze yon lè, mande Are you available on…? oswa Would … work for you? Itilize on devan jou ak dat, epi at devan lè: on Monday, at 2 p.m. Pou aksepte, di That works for me. Pou refize avèk respè, di I'm afraid I'm not available then. Pou chanje lè, itilize Could we reschedule…? Pou anile, di I need to cancel our appointment. Toujou repete jou, dat, lè ak kote a pou verifye tout moun konprann menm bagay la. Ou ka mande tou si reyinyon an ap fèt an pèsòn oswa sou entènèt.",
+            "Are you available on Thursday afternoon? · Would 10:30 a.m. work for you? · That works perfectly for me. · I'm afraid I'm not available then. · Could we reschedule for Friday? · Is the meeting in person or online? · Let me confirm: Monday, June 8, at 2 p.m. Dialogue: A: Would Wednesday at 11 work for you? B: I have another meeting then. Could we meet at 1 p.m.? A: Certainly. I'll send you an updated invitation.",
+            "Fè yon dyalòg kote ou pwopoze yon randevou, lòt moun nan pa disponib, epi nou jwenn yon lòt lè. Fini dyalòg la lè nou konfime jou, lè ak kote oswa platfòm reyinyon an.",
+            [
+              "To arrange an appointment for a different time is to…",
+              [
+                "cancel forever",
+                "reschedule",
+                "introduce"
+              ],
+              1
+            ]
+          ],
+          [
+            "Travel situations",
+            "Aprann mande enfòmasyon epi kominike avèk konfyans nan ayewopò, otèl ak lòt etap yon vwayaj.",
+            "Nan ayewopò, verifye nimewo vòl, pòt anbakman ak lè depa. Pou mande enfòmasyon, itilize Could you tell me where… is? oswa Has the flight been delayed? Nan kontwòl sekirite, swiv enstriksyon ajan yo epi prepare dokiman vwayaj ou. Nan otèl, bay non rezèvasyon an epi mande enfòmasyon sou sèvis yo. Itilize check in lè w rive, check out lè w ap kite. Si gen yon pwoblèm ak chanm nan, esplike pwoblèm nan avèk respè epi mande yon solisyon. Pou transpò, mande konbyen tan trajè a pran ak ki kote pou pran machin nan.",
+            "Could you tell me where gate 12 is? · Has flight 204 been delayed? · Where can I collect my luggage? · I have a reservation under the name Lee. · I'd like to check in, please. · Is breakfast included? · Could I have a room away from the elevator? · How long does it take to get to the city center? Dialogue: Guest: I have a reservation under the name Lee. Receptionist: Welcome. May I see your passport? Guest: Certainly. Is breakfast included? Receptionist: Yes, it is served from 7 to 10 a.m.",
+            "Fè yon jwèt wòl kote ou se yon vwayajè ki rive nan otèl. Bay non rezèvasyon an, mande si dejene ladan, poze yon kesyon sou chanm nan, epi mande ki lè ou dwe kite otèl la.",
+            [
+              "Which phrase is commonly used when arriving at a hotel?",
+              [
+                "I'd like to check in.",
+                "How many apples?",
+                "I am the weather."
+              ],
+              0
+            ]
+          ],
+          [
+            "Phone conversations",
+            "Aprann kòmanse, jere epi fini apèl telefòn pèsonèl oswa pwofesyonèl avèk politès.",
+            "Lè ou rele, prezante tèt ou avèk Hello, this is… Pou mande pale ak yon moun, di May I speak to…? Si ou bezwen tann, mande Could you hold for a moment, please? Si moun nan pa disponib, ou ka kite yon mesaj oswa mande ki lè li kapab rele tounen. Pou verifye enfòmasyon, di Let me make sure I understood. Si son an pa klè, itilize The line is breaking up. oswa Could you repeat that, please? Lè w ap fini, rezime pwochen etap la, remèsye moun nan epi di Goodbye. Pale klè, pa prese, epi kite lòt moun nan fini pale.",
+            "Hello, this is Sam speaking. · May I speak to Ms. Brown, please? · Could you hold for a moment, please? · I'm afraid she's in a meeting. Would you like to leave a message? · Could you ask her to call me back? · The line is breaking up. Could you repeat that? · Let me make sure I understood: you'll call tomorrow. Dialogue: A: Hello, this is Alex from customer support. B: Hi, Alex. How can I help you? A: Could you ask John to call me back this afternoon? B: Certainly. I'll pass along the message.",
+            "Pratike yon apèl telefòn anviwon yon minit. Prezante tèt ou, mande pale ak yon moun, kite yon mesaj, repete yon enfòmasyon pou verifye li, epi fini apèl la avèk politès.",
+            [
+              "If you cannot hear clearly during a call, say…",
+              [
+                "The line is breaking up.",
+                "I am a chair.",
+                "Good yesterday."
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing problems and solutions",
+            "Aprann esplike yon pwoblèm etap pa etap, bay detay ki enpòtan epi pwopoze solisyon ki posib.",
+            "Lè ou esplike yon pwoblèm, kòmanse ak The issue is… oswa I'm having trouble with… Apre sa, di sa k ap pase, kilè li te kòmanse, ki etap ki lakòz li, epi ki efè li genyen. Itilize It seems that… lè ou poko sèten sou kòz la. Pou mande èd, di Could you help me with…? Pou pwopoze yon solisyon, itilize One possible solution is… oswa We could try… Apre nou teste solisyon an, esplike rezilta a. Si li pa mache, di The issue is still happening. Fè diferans ant sa ou konnen ak sa ou sispèk, epi rete konsantre sou aksyon ki ka rezoud pwoblèm nan.",
+            "I'm having trouble logging into my account. · The issue started this morning. · It happens whenever I reset my password. · It seems that the link has expired. · Could you help me check the settings? · One possible solution is to send a new link. · The issue is still happening after the update. Dialogue: A: Can you describe the problem? B: The app closes whenever I open the payment page. A: Let's clear the cache and try again. B: That worked. Thank you.",
+            "Chwazi yon pwoblèm ou ka rankontre nan travay, nan yon aplikasyon oswa pandan yon sèvis. Ekri kilè li kòmanse, sa ki lakòz li, efè li genyen, epi pwopoze de solisyon. Fini ak yon fraz ki esplike si solisyon an te mache.",
+            [
+              "Which phrase introduces a possible solution?",
+              [
+                "One possible solution is…",
+                "The problem yesterday is blue.",
+                "I solution."
+              ],
+              0
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upper",
+    "name": "Upper-intermediate",
+    "band": "B2",
+    "description": "Devlope fason pou eksprime lide ak presizyon, metrize gramè ki pi konplike, epi amelyore konpreyansyon ou.",
+    "units": [
+      {
+        "title": "Gramè ki pi avanse",
+        "lessons": [
+          [
+            "Present perfect",
+            "Connect past experiences or actions to the present.",
+            "have/has + past participle. Use ever/never for experience, already/yet for completion, and for/since for duration.",
+            "I've visited Canada. · She has worked here since 2021.",
+            "Write about three experiences and one ongoing situation.",
+            [
+              "I have lived here ___ five years.",
+              [
+                "since",
+                "for",
+                "during"
+              ],
+              1
+            ]
+          ],
+          [
+            "Present perfect vs past simple",
+            "Choose between life experience and a finished past time.",
+            "Present perfect: time is unfinished or not specified. Past simple: a finished time is stated: yesterday, in 2020, last week.",
+            "I've seen that film. · I saw it last Saturday.",
+            "Describe an experience, then say exactly when it happened.",
+            [
+              "I ___ him yesterday.",
+              [
+                "have seen",
+                "saw",
+                "seen"
+              ],
+              1
+            ]
+          ],
+          [
+            "First and second conditionals",
+            "Discuss real possibilities and imaginary situations.",
+            "First: if + present, will + verb (real future possibility). Second: if + past, would + verb (hypothetical).",
+            "If it rains, we'll stay in. · If I had more time, I'd travel.",
+            "Create two real and two hypothetical situations.",
+            [
+              "If I won the lottery, I ___ a house.",
+              [
+                "buy",
+                "will buy",
+                "would buy"
+              ],
+              2
+            ]
+          ],
+          [
+            "Passive voice",
+            "Focus on an action or result rather than its doer.",
+            "Be + past participle. The object becomes the subject: People speak English here → English is spoken here.",
+            "The emails were sent yesterday. · The bridge is being repaired.",
+            "Rewrite five active sentences in the passive.",
+            [
+              "The room ___ cleaned every day.",
+              [
+                "is",
+                "are",
+                "has"
+              ],
+              0
+            ]
+          ],
+          [
+            "Relative clauses",
+            "Add information about people, places and things.",
+            "Who for people, which for things, that for people/things in defining clauses, where for places. Use commas for non-defining clauses.",
+            "The woman who called is my manager. · This is the café where we met.",
+            "Combine short sentences using relative pronouns.",
+            [
+              "A place ___ I feel relaxed is the beach.",
+              [
+                "who",
+                "where",
+                "whose"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Ekspresyon ki pi natirèl",
+        "lessons": [
+          [
+            "Reported speech",
+            "Report what someone said without quoting exactly.",
+            "Backshift often occurs: present → past, will → would, can → could. Adjust pronouns and time expressions as needed.",
+            "'I'm busy,' she said. → She said she was busy.",
+            "Report three things someone told you recently.",
+            [
+              "'I can swim.' → He said he ___ swim.",
+              [
+                "can",
+                "could",
+                "will"
+              ],
+              1
+            ]
+          ],
+          [
+            "Phrasal verbs",
+            "Understand common verb + particle combinations.",
+            "Look after = take care of; find out = discover; put off = postpone; run out of = have none left. Learn them in context.",
+            "We ran out of time. · I'll look after the dog.",
+            "Write a short paragraph using three phrasal verbs.",
+            [
+              "To postpone a meeting is to ___ it ___.",
+              [
+                "put / off",
+                "look / after",
+                "find / out"
+              ],
+              0
+            ]
+          ],
+          [
+            "Hedging and cautious language",
+            "Sound measured rather than overly certain.",
+            "Use might, may, seems, appears, tends to, probably, and in some cases to express degrees of certainty.",
+            "It seems that costs may increase. · This is likely to help.",
+            "Rewrite three absolute claims in a more cautious tone.",
+            [
+              "Which sounds less certain?",
+              [
+                "This always fails.",
+                "This may cause problems.",
+                "This definitely fails."
+              ],
+              1
+            ]
+          ],
+          [
+            "Emphasis and contrast",
+            "Highlight the most important part of a message.",
+            "Use what-clauses: What matters is…; do-support: I do understand; contrast: not only…but also; even though / whereas.",
+            "What matters most is consistency. · I do appreciate your help.",
+            "Emphasize the key point in a short argument.",
+            [
+              "Complete: What ___ is how we respond.",
+              [
+                "matter",
+                "matters",
+                "mattering"
+              ],
+              1
+            ]
+          ],
+          [
+            "Collocations",
+            "Use words that naturally occur together.",
+            "Common combinations: make a decision, take a break, meet a deadline, heavy rain, deeply concerned. Learn phrases rather than isolated words.",
+            "We need to meet the deadline. · Let's take a break.",
+            "Make a personal list of ten useful collocations.",
+            [
+              "The natural phrase is…",
+              [
+                "do a decision",
+                "make a decision",
+                "create a decision"
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Travay ak diskisyon",
+        "lessons": [
+          [
+            "Presenting an idea",
+            "Structure a clear short presentation.",
+            "Signpost: Today I'll discuss… First… Moving on to… To sum up… Use one key point per section.",
+            "Today I'll explain three ways to improve customer service.",
+            "Prepare a one-minute presentation with an opening and conclusion.",
+            [
+              "Which phrase signals a conclusion?",
+              [
+                "To sum up",
+                "Moving on",
+                "For example"
+              ],
+              0
+            ]
+          ],
+          [
+            "Negotiation language",
+            "Find agreement while protecting your needs.",
+            "Would you consider…? Could we meet halfway? That sounds reasonable. My main concern is… Avoid aggressive or vague language.",
+            "Could we agree on a later delivery date?",
+            "Role-play negotiating a deadline respectfully.",
+            [
+              "Which phrase proposes compromise?",
+              [
+                "Meet halfway",
+                "No discussion",
+                "You must"
+              ],
+              0
+            ]
+          ],
+          [
+            "Handling disagreement",
+            "Disagree constructively and keep discussion productive.",
+            "I understand your point; however… I see it differently because… Could we look at the evidence? Separate the idea from the person.",
+            "I see your point; however, the data suggests another option.",
+            "Write a respectful disagreement with one supporting reason.",
+            [
+              "A constructive response should…",
+              [
+                "attack the person",
+                "explain a reason",
+                "ignore all views"
+              ],
+              1
+            ]
+          ],
+          [
+            "Writing clear emails",
+            "Write concise, professional messages.",
+            "Use a meaningful subject, greeting, purpose, necessary details, clear action and polite closing. Keep paragraphs short.",
+            "Subject: Updated schedule · Could you confirm receipt?",
+            "Draft a five-sentence email confirming a meeting.",
+            [
+              "A useful email subject should be…",
+              [
+                "clear and specific",
+                "empty",
+                "a full essay"
+              ],
+              0
+            ]
+          ],
+          [
+            "Summarizing information",
+            "Identify main ideas and restate them briefly.",
+            "Find the central claim, key supporting points and conclusion. Paraphrase; do not copy every detail.",
+            "The article argues that daily practice improves language retention.",
+            "Summarize a short article in three sentences.",
+            [
+              "A good summary focuses on…",
+              [
+                "every minor detail",
+                "the main ideas",
+                "personal guesses"
+              ],
+              1
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced",
+    "name": "Advanced",
+    "band": "C1–C2",
+    "description": "Metrize presizyon nan langaj, ekspresyon idiomatik, agimantasyon akademik ak pwofesyonèl, ansanm ak kominikasyon avanse.",
+    "units": [
+      {
+        "title": "Presizyon ak estil",
+        "lessons": [
+          [
+            "Register and tone",
+            "Adapt language to formal, neutral and informal situations.",
+            "Register depends on audience, purpose and context. Compare: 'kids' (informal) with 'children' (neutral/formal); 'get' with 'obtain'.",
+            "Informal: Can you send it? · Formal: Could you please forward the document?",
+            "Rewrite a casual message for a formal workplace audience.",
+            [
+              "Which is most formal?",
+              [
+                "Give me the file.",
+                "Could you please provide the file?",
+                "Send it over."
+              ],
+              1
+            ]
+          ],
+          [
+            "Nuanced vocabulary",
+            "Choose precise words with the right connotation.",
+            "Distinguish similar words: economical (good value) vs economic (related to the economy); imply (suggest) vs infer (conclude).",
+            "The results indicate a modest improvement.",
+            "Choose five commonly confused words and write contrastive examples.",
+            [
+              "A listener who draws a conclusion will…",
+              [
+                "imply",
+                "infer",
+                "insist"
+              ],
+              1
+            ]
+          ],
+          [
+            "Idioms in context",
+            "Understand figurative expressions without overusing them.",
+            "Break the ice = ease social tension; get the ball rolling = start; on the same page = share understanding. Match idioms to context.",
+            "Let's get the ball rolling with introductions.",
+            "Use three idioms in a realistic dialogue.",
+            [
+              "If a team is 'on the same page', they…",
+              [
+                "agree or understand alike",
+                "read one book",
+                "are confused"
+              ],
+              0
+            ]
+          ],
+          [
+            "Concision and clarity",
+            "Remove unnecessary words while preserving meaning.",
+            "Prefer strong verbs, remove repeated ideas, and put the main point early. Avoid inflated phrases such as 'at this point in time'.",
+            "Wordy: due to the fact that → Concise: because.",
+            "Edit a paragraph to make it shorter and clearer.",
+            [
+              "A concise sentence is…",
+              [
+                "brief but complete",
+                "always vague",
+                "full of repetition"
+              ],
+              0
+            ]
+          ],
+          [
+            "Metaphor and nuance",
+            "Interpret figurative language and subtle meaning.",
+            "Metaphors describe one thing through another. Tone can be ironic, optimistic, skeptical or understated. Context determines interpretation.",
+            "The proposal opened a door to new opportunities.",
+            "Explain the meaning and tone of two metaphors you encounter.",
+            [
+              "'A flood of information' suggests…",
+              [
+                "a large amount",
+                "a small room",
+                "a literal river only"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Agimantasyon ak analiz",
+        "lessons": [
+          [
+            "Building a persuasive argument",
+            "Support a position with logic and credible evidence.",
+            "Structure: claim → reason → evidence → explanation → counterargument → conclusion. Address opposing views fairly.",
+            "Although the cost is significant, the long-term benefits justify the investment.",
+            "Write a short argument with one counterargument and response.",
+            [
+              "A strong argument needs…",
+              [
+                "evidence and reasoning",
+                "only confidence",
+                "personal attacks"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluating evidence",
+            "Judge the strength and relevance of information.",
+            "Check source expertise, date, method, sample size, possible bias and whether conclusions follow from data. Correlation does not prove causation.",
+            "The study suggests an association, not necessarily a cause.",
+            "Evaluate a claim by listing two strengths and two limitations.",
+            [
+              "Correlation alone proves…",
+              [
+                "causation",
+                "nothing about causation by itself",
+                "the source is false"
+              ],
+              1
+            ]
+          ],
+          [
+            "Academic discussion",
+            "Participate in complex, evidence-based discussion.",
+            "Qualify claims, define terms, distinguish fact from interpretation and cite evidence accurately. Useful phrases: The evidence indicates…; A limitation is…",
+            "A possible interpretation is that the results reflect a wider trend.",
+            "Present a claim, its evidence and one limitation.",
+            [
+              "A limitation in research is…",
+              [
+                "a constraint affecting interpretation",
+                "a personal insult",
+                "the final title"
+              ],
+              0
+            ]
+          ],
+          [
+            "Synthesizing viewpoints",
+            "Combine several perspectives into a coherent account.",
+            "Identify themes, agreements and disagreements across sources. Synthesis is more than listing summaries; explain relationships between ideas.",
+            "Both studies emphasize access, although they propose different solutions.",
+            "Combine two opposing viewpoints into one balanced paragraph.",
+            [
+              "Synthesis means…",
+              [
+                "copying sources",
+                "connecting ideas across sources",
+                "listing titles only"
+              ],
+              1
+            ]
+          ],
+          [
+            "Critical reading",
+            "Recognize assumptions, framing and rhetorical choices.",
+            "Ask what is claimed, what is omitted, whose perspective is represented and which words influence the reader. Distinguish evidence from emotional appeal.",
+            "The headline frames the policy as a crisis before presenting evidence.",
+            "Analyze a headline for framing and missing context.",
+            [
+              "A hidden assumption is…",
+              [
+                "an unstated belief",
+                "a verified statistic",
+                "a punctuation mark"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Professional mastery",
+        "lessons": [
+          [
+            "Leadership communication",
+            "Communicate direction, expectations and feedback clearly.",
+            "Set context, define outcomes, invite questions and close with owners and deadlines. Effective feedback is specific and actionable.",
+            "The outcome we need is a draft by Friday; Alex will coordinate the review.",
+            "Give a short team briefing with a clear action and deadline.",
+            [
+              "Effective instructions should be…",
+              [
+                "specific and actionable",
+                "unclear",
+                "only implied"
+              ],
+              0
+            ]
+          ],
+          [
+            "Diplomatic language",
+            "Handle sensitive issues without obscuring the message.",
+            "Use tactful framing: There may be a concern with…; Could we revisit…?; I wonder whether… Pair courtesy with a clear request.",
+            "I wonder whether we could revisit the delivery timeline.",
+            "Rewrite a blunt criticism as a tactful, specific suggestion.",
+            [
+              "Diplomacy should preserve…",
+              [
+                "clarity and respect",
+                "confusion",
+                "personal attacks"
+              ],
+              0
+            ]
+          ],
+          [
+            "Interview excellence",
+            "Answer complex professional questions with evidence and reflection.",
+            "Use STAR: Situation, Task, Action, Result. Be specific about your contribution, quantify outcomes where accurate, and reflect on learning.",
+            "The challenge was… My responsibility was… I took action by… The result was…",
+            "Prepare a two-minute STAR answer about solving a problem.",
+            [
+              "In STAR, R stands for…",
+              [
+                "Reason",
+                "Result",
+                "Response"
+              ],
+              1
+            ]
+          ],
+          [
+            "Negotiating complex proposals",
+            "Balance interests, options and objective criteria.",
+            "Separate positions from underlying interests. Explore options, define non-negotiables and use objective standards. Confirm agreements in writing.",
+            "If we adjust the scope, could we keep the original delivery date?",
+            "Prepare a proposal with interests, options and a clear trade-off.",
+            [
+              "A useful negotiation begins by identifying…",
+              [
+                "underlying interests",
+                "who can shout louder",
+                "personal history"
+              ],
+              0
+            ]
+          ],
+          [
+            "Advanced fluency review",
+            "Integrate accuracy, range, listening and spontaneous expression.",
+            "Fluency combines clear organization, flexible vocabulary, accurate grammar and natural pacing. Notice recurring errors and target one improvement at a time.",
+            "State a nuanced view, qualify it, support it and respond to a counterpoint.",
+            "Record a three-minute talk, review it and note three improvements.",
+            [
+              "The best improvement strategy is…",
+              [
+                "targeted practice and reflection",
+                "avoid speaking",
+                "memorize random words"
+              ],
+              0
+            ]
+          ]
+        ]
+      }
+    ]
+  }
 ];
