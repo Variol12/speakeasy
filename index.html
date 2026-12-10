@@ -653,7 +653,7 @@ const tutorModes=[
  {id:'lesson',label:'Èd sou leson',hint:'Mande èd sou yon leson SpeakEasy.'}
 ];
 function tutorEscape(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function teacherEscape(value){return String(value??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]))}
+function teacherEscape(value){return String(value??'').replace(/[&<>"']/g,function(c){return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':c==='"'?'&quot;':'&#39;'})}
 function teacherContactPage(){
  const messages=store.get('teacherMessages',[]);
  const rows=messages.slice().reverse().map((m,index)=>'<article class="panel" style="margin-top:12px"><div class="panelhead"><b>'+teacherEscape(m.topic)+'</b><small>'+new Date(m.createdAt).toLocaleString()+'</small></div><p style="white-space:pre-wrap">'+teacherEscape(m.message)+'</p><div class="subtext">Sove sou aparèy sa a · Poko voye bay yon pwofesè</div><button class="btn secondary" style="margin-top:10px" onclick="deleteTeacherMessage(\''+m.id+'\')">Efase</button></article>').join('');
