@@ -68,10 +68,10 @@ const PRACTICE_VARIANTS = [
 ];
 let practiceActivityIndex = 0;
 let practiceFeedback = null;
-function practiceDoneIds(){return store.get('practiceCompleted',[])}
+function practiceDoneIds(){return carryForwardPackArray('practiceCompleted',PRACTICE_MONTH,'-')}
 function practiceDailyLog(){return store.get('practiceDailyLog',{})}
 function practiceToday(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function practiceMonthId(){return PRACTICE_MONTH}
+function practiceMonthId(){return typeof programCycleKey==='function'?programCycleKey():PRACTICE_MONTH}
 function practiceActivities(){
  const seeds=PRACTICE_BANK[selected]||PRACTICE_BANK.starter;
  const activities=[];
@@ -111,7 +111,7 @@ advanced:['Given the available evidence, we should reconsider our initial assump
 let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null;
 function voicePracticeItems(){const templates=VOICE_TEMPLATES[selected]||VOICE_TEMPLATES.starter;const items=[];templates.forEach((t,ti)=>VOICE_CONTEXTS.forEach((c,ci)=>items.push({phrase:t.replace('{context}',c),id:voicePracticeId(ti*9+ci),number:ti*9+ci})));return items}
 function voicePracticeId(i){return 'voice-'+practiceMonthId()+'-'+selected+'-'+i}
-function voicePracticeDone(){return store.get('voicePracticeCompleted',[])}
+function voicePracticeDone(){return carryForwardPackArray('voicePracticeCompleted','voice-'+PRACTICE_MONTH,'-')}
 function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
 function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0)index=89;else if(index>next){toast('Complete the previous speaking activity first.');return}if(index===next&&practiceAtDailyLimit()){showPage('practiceHub');toast('You have reached today’s 3-activity limit for this level.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
 function voicePracticeSpeak(){
