@@ -137,11 +137,37 @@ function publicStudent(row, env) {
   const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
   return { id: row.id, name: row.name, email: row.email, selectedLevel: row.selected_level || null, admin: !!adminEmail && row.email.toLowerCase() === adminEmail };
 }
+function base64UrlBytes(value){const n=value.replace(/-/g,"+").replace(/_/g,"/");const b=n+"=".repeat((4-n.length%4)%4);const s=atob(b);return Uint8Array.from(s,c=>c.charCodeAt(0))}
+function decodeJwtPart(value){return JSON.parse(new TextDecoder().decode(base64UrlBytes(value)))}
+async function verifyGoogleIdToken(token,clientId){
+ if(typeof token!=="string"||token.length>10000)throw new Error("Invalid credential");const p=token.split(".");if(p.length!==3)throw new Error("Invalid credential");
+ const h=decodeJwtPart(p[0]),c=decodeJwtPart(p[1]),now=Math.floor(Date.now()/1000);
+ if(h.alg!=="RS256"||typeof h.kid!=="string"||!["accounts.google.com","https://accounts.google.com"].includes(c.iss)||c.aud!==clientId||!c.sub||c.exp<=now||(c.iat&&c.iat>now+120)||c.email_verified!==true||typeof c.email!=="string"||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.email))throw new Error("Google claims invalid");
+ const r=await fetch("https://www.googleapis.com/oauth2/v3/certs",{cf:{cacheTtl:300,cacheEverything:true}});if(!r.ok)throw new Error("Google verification unavailable");const set=await r.json(),j=(set.keys||[]).find(x=>x.kid===h.kid&&x.alg==="RS256"&&x.use==="sig");if(!j)throw new Error("Google key missing");
+ const k=await crypto.subtle.importKey("jwk",j,{name:"RSASSA-PKCS1-v1_5",hash:"SHA-256"},false,["verify"]);if(!await crypto.subtle.verify("RSASSA-PKCS1-v1_5",k,base64UrlBytes(p[2]),new TextEncoder().encode(p[0]+"."+p[1])))throw new Error("Google signature invalid");
+ return{sub:c.sub,email:c.email.trim().toLowerCase(),name:typeof c.name==="string"?c.name.trim().slice(0,80):""};
+}
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
   if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+
+  if (path === "/api/auth/google/config" && request.method === "GET") return json({clientId:typeof env.GOOGLE_CLIENT_ID==="string"?env.GOOGLE_CLIENT_ID.trim():""});
+  if (path === "/api/auth/google" && request.method === "POST") {
+    if(!validOrigin(request,url))return json({error:"Demann sa a pa soti nan sit SpeakEasy la."},403);
+    if(!allowRequest("google:"+ip))return json({error:"Twòp tantativ. Tann yon minit epi eseye ankò."},429);
+    if(typeof env.GOOGLE_CLIENT_ID!=="string"||!env.GOOGLE_CLIENT_ID.trim())return json({error:"Google Sign-In poko konfigire sou SpeakEasy."},503);
+    let body;try{body=await request.json()}catch{return json({error:"Fòma demann lan pa valab."},400)}
+    let who;try{who=await verifyGoogleIdToken(body.credential,env.GOOGLE_CLIENT_ID.trim())}catch(e){console.warn("Google verification failed:",e?.message||String(e));return json({error:"Nou pa t kapab verifye kont Google sa a. Eseye ankò."},401)}
+    const linked=await env.DB.prepare("SELECT id,name,email,selected_level FROM students WHERE google_sub=? LIMIT 1").bind(who.sub).first();
+    if(linked){const t=await createSession(env,linked.id);return json({student:publicStudent(linked,env),created:false},200,{"set-cookie":sessionCookie(t)})}
+    const emailRow=await env.DB.prepare("SELECT id FROM students WHERE email=? COLLATE NOCASE LIMIT 1").bind(who.email).first();
+    if(emailRow)return json({error:"Gen yon kont SpeakEasy ki deja sèvi ak imèl sa a. Konekte ak modpas kont ou an premye; pwogrè ou yo ap rete an sekirite."},409);
+    const id=crypto.randomUUID(),salt=randomHex(16),hash=randomHex(32),token=randomHex(32),tokenHash=await sha256Hex(token),expires=Math.floor(Date.now()/1000)+SESSION_DAYS*86400;
+    try{await env.DB.batch([env.DB.prepare("INSERT INTO students (id,name,email,password_hash,password_salt,google_sub) VALUES (?,?,?,?,?,?)").bind(id,who.name||who.email.split("@")[0],who.email,hash,salt,who.sub),env.DB.prepare("INSERT INTO sessions (id,student_id,token_hash,expires_at) VALUES (?,?,?,?)").bind(crypto.randomUUID(),id,tokenHash,expires)])}catch(e){console.error("Google account create failed:",e);return json({error:"Nou pa t kapab kreye kont Google la kounye a. Eseye ankò."},503)}
+    return json({student:publicStudent({id,name:who.name||who.email.split("@")[0],email:who.email,selected_level:null},env),created:true},201,{"set-cookie":sessionCookie(token)});
+  }
 
   if (path === "/api/auth/register" && request.method === "POST") {
     if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
