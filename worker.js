@@ -179,6 +179,8 @@ async function handleAccountApi(request, env, url) {
     const password = typeof body.password === "string" ? body.password : "";
     if (name.length < 2) return json({ error: "Antre non ou (omwen 2 karaktè)." }, 400);
     if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Antre yon adrès imèl ki valab." }, 400);
+    const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
+    if (adminEmail && email === adminEmail) return json({ error: "Adrès administratè a rezève. Konekte nan kont administratè a olye ou kreye yon kont elèv." }, 403);
     if (password.length < 10 || password.length > 128) return json({ error: "Modpas la dwe gen ant 10 ak 128 karaktè." }, 400);
     const salt = randomHex(16);
     const hash = await passwordHash(password, salt);
