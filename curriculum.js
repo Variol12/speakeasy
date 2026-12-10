@@ -62,7 +62,7 @@ window.SPEAKEASY_CURRICULUM = [
             "Sèvi ak mo politès pou mande yon bagay, remèsye moun, epi eskize w.",
             "Please fè yon demann pi janti. Thank you oswa Thanks sèvi pou remèsye; You're welcome se yon repons nòmal. Sèvi ak Excuse me pou atire atansyon oswa entèwonp avèk respè. Sèvi ak I'm sorry lè ou fè yon erè. Ton vwa ou enpòtan tou lè w ap pale avèk politès.",
             "Please. · Thank you. · Thanks a lot. · You're welcome. · Excuse me. · I'm sorry. · No, thank you. Dialogue: A: Excuse me. Can I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome. Request: Could you help me, please? Apology: I'm sorry I'm late.",
-            "Ask politely for a glass of water.",
+            "Fè yon ti dyalòg kote ou mande yon vè dlo avèk politès, remèsye moun ki ba ou li, epi reponn lè yon lòt moun remèsye ou. Mete ekspresyon anglè sa yo nan dyalòg la: “Please”, “Thank you” ak “You're welcome”. Apre sa, pratike dyalòg la awotvwa pandan w ap itilize yon ton janti.",
             [
               "What do you say after someone helps you?",
               [
@@ -298,7 +298,7 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Beginning consonant sounds",
-            "Aprann konprann epi itilize beginning consonant sounds nan fraz ak konvèsasyon senp.",
+            "Aprann rekonèt epi pwononse son konsòn ki parèt nan kòmansman mo anglè yo.",
             "Koute premye son mo a. Pa ajoute yon vwayèl apre konsòn nan; pratike son an ak plizyè mo.",
             "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table · Ben has a blue bag.",
             "Chwazi egzanp sa yo: /b/ ball; /f/ fish; /s/ sun. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
