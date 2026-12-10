@@ -34,9 +34,30 @@ async function sha256Hex(value) {
 }
 async function passwordHash(password, saltHex) {
   const salt = Uint8Array.from(saltHex.match(/.{2}/g), pair => parseInt(pair, 16));
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: PASSWORD_ITERATIONS, hash: "SHA-256" }, key, 256);
-  return bytesToHex(new Uint8Array(bits));
+  let stage = "importKey";
+  try {
+    const key = await crypto.subtle.importKey(
+      "raw",
+      new TextEncoder().encode(password),
+      { name: "PBKDF2" },
+      false,
+      ["deriveBits"]
+    );
+    stage = "deriveBits";
+    const bits = await crypto.subtle.deriveBits(
+      { name: "PBKDF2", salt, iterations: PASSWORD_ITERATIONS, hash: "SHA-256" },
+      key,
+      256
+    );
+    return bytesToHex(new Uint8Array(bits));
+  } catch (error) {
+    console.error("SpeakEasy password hashing failure:", {
+      stage,
+      name: error?.name || "UnknownError",
+      message: error?.message || String(error)
+    });
+    throw error;
+  }
 }
 function constantTimeEqual(a, b) {
   if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
