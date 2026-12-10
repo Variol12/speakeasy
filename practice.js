@@ -93,11 +93,73 @@ function practiceActivities(){
 }
 function practiceActivityId(index){return practiceMonthId()+'-'+selected+'-'+index}
 function practiceTodayIds(){const log=practiceDailyLog();const row=log[practiceToday()];return Array.isArray(row)?row:[]}
-function practiceDailyCount(){return practiceTodayIds().length}
+function practiceDailyCount(){return practiceTodayIds().filter(id=>String(id).includes('-'+selected+'-')).length}
 function practiceAtDailyLimit(){return practiceDailyCount()>=PRACTICE_DAILY_LIMIT}
 function practiceDailyMessage(){
  return '<div class="notice good practice-daily-limit" style="margin-top:16px"><b>Bravo! 🎉</b><p><strong>English:</strong> You have completed your 3 activities for today! Great job. Come back tomorrow for 3 new activities.</p><p><strong>Kreyòl:</strong> Ou fini 3 aktivite ou yo pou jodi a! Bèl travay. Tounen demen pou 3 nouvo aktivite.</p></div>';
 }
+
+/* Voice Practice: 90 prompts per level, sharing the three-per-level daily Practice cap. */
+const VOICE_CONTEXTS=['before class','after lunch','this morning','with my family','at school','at home','on the phone','during the weekend','in the evening'];
+const VOICE_TEMPLATES={
+starter:['I practice English {context}.','I read a short story {context}.','I speak with my friend {context}.','I ask a question {context}.','I listen carefully {context}.','I write new words {context}.','I need some help {context}.','I feel happy {context}.','I want to learn more {context}.','I am ready to begin {context}.'],
+beginner:['I usually prepare my breakfast {context}.','My sister walks to the market {context}.','We are planning a short trip {context}.','Could you tell me where the bus stop is {context}?','I finished my homework before dinner {context}.','They are waiting for their teacher {context}.','I would like to order a cup of tea {context}.','The weather is getting warmer {context}.','I am going to visit my cousin {context}.','Please remember to bring your notebook {context}.'],
+intermediate:['I would appreciate your help with this task {context}.','The team has already reviewed the latest results {context}.','Could you explain what happened during the meeting {context}?','We need to find a practical solution to this problem {context}.','I have been studying English for several years {context}.','The customer asked us to provide more information {context}.','Although it was difficult, we completed the assignment {context}.','I will send you the updated document as soon as possible {context}.','It is important to communicate clearly with everyone {context}.','If we work together, we can reach our goal {context}.'],
+upper:['Although the schedule changed, we completed the project {context}.','I would like to clarify one important point before we continue {context}.','The proposal offers several advantages, but it also presents challenges {context}.','We should consider the long-term consequences of this decision {context}.','Her explanation was persuasive because it included reliable evidence {context}.','Please let me know if you would recommend a different approach {context}.','Despite the unexpected delay, the team remained focused {context}.','The results suggest that our original strategy needs improvement {context}.','I understand your concerns, and I would like to address them {context}.','The information should be reviewed carefully before it is shared {context}.'],
+advanced:['Given the available evidence, we should reconsider our initial assumption {context}.','The findings appear to indicate a significant change in consumer behavior {context}.','I would welcome a more detailed explanation of the proposed methodology {context}.','Notwithstanding the difficulties, the organization maintained its commitments {context}.','It is essential that we distinguish verified facts from reasonable interpretations {context}.','The outcome may depend on factors that have not yet been fully assessed {context}.','A comprehensive review would help us identify the underlying causes {context}.','Were additional resources available, we could expand the project considerably {context}.','The recommendation should be evaluated in light of its broader implications {context}.','I appreciate the opportunity to discuss the matter from a different perspective {context}.']
+};
+let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null;
+function voicePracticeItems(){const templates=VOICE_TEMPLATES[selected]||VOICE_TEMPLATES.starter;const items=[];templates.forEach((t,ti)=>VOICE_CONTEXTS.forEach((c,ci)=>items.push({phrase:t.replace('{context}',c),id:voicePracticeId(ti*9+ci),number:ti*9+ci})));return items}
+function voicePracticeId(i){return 'voice-'+practiceMonthId()+'-'+selected+'-'+i}
+function voicePracticeDone(){return store.get('voicePracticeCompleted',[])}
+function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
+function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0)index=89;else if(index>next){toast('Complete the previous speaking activity first.');return}if(index===next&&practiceAtDailyLimit()){showPage('practiceHub');toast('You have reached today’s 3-activity limit for this level.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
+function voicePracticeSpeak(){const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;if(!phrase)return;if(!('speechSynthesis'in window)){voicePracticeStatus='Audio playback is not supported by this browser.';render();return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(phrase);u.lang='en-US';u.rate=selected==='starter'?.82:selected==='beginner'?.88:.94;window.speechSynthesis.speak(u)}
+function voicePracticeNormalize(v){return String(v||'').toLowerCase().replace(/[^a-z0-9\s']/g,' ').replace(/\s+/g,' ').trim()}
+function voicePracticeDistance(a,b){const row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const old=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old}}return row[b.length]}
+function voicePracticeSimilarity(target,spoken){const a=voicePracticeNormalize(target).split(' ').filter(Boolean),b=voicePracticeNormalize(spoken).split(' ').filter(Boolean);if(!a.length||!b.length)return 0;return Math.max(0,1-voicePracticeDistance(a,b)/Math.max(a.length,b.length))}
+function voicePracticeStart(){
+ if(practiceAtDailyLimit()){voicePracticeStatus='You have completed your 3 activities for this level today. Come back tomorrow.';render();return}
+ const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Recognition){voicePracticeStatus='Live speech checking is not supported in this browser. Try a browser that supports microphone speech recognition.';render();return}
+ try{
+  if(voiceRecognition){try{voiceRecognition.abort()}catch(e){}}
+  voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='Listening… Speak the full English phrase clearly.';render();
+  const rec=new Recognition();voiceRecognition=rec;rec.lang='en-US';rec.interimResults=false;rec.maxAlternatives=3;
+  rec.onresult=event=>{
+   const alts=Array.from(event.results?.[0]||[]).map(x=>x.transcript||''),target=voicePracticeItems()[voicePracticeIndex]?.phrase||'';
+   const spoken=alts.sort((a,b)=>voicePracticeSimilarity(target,b)-voicePracticeSimilarity(target,a))[0]||'';
+   voicePracticeTranscript=spoken;
+   if(voicePracticeSimilarity(target,spoken)>=.78){
+    const item=voicePracticeItems()[voicePracticeIndex],done=voicePracticeDone();
+    if(!done.includes(item.id)){done.push(item.id);store.set('voicePracticeCompleted',done);const log=practiceDailyLog(),day=practiceToday(),ids=Array.isArray(log[day])?log[day]:[];if(!ids.includes(item.id))ids.push(item.id);log[day]=ids;store.set('practiceDailyLog',log);logLearningEvent('practice','Voice: '+item.phrase)}
+    voicePracticeFeedback={ok:true,message:'Great match! SpeakEasy recognized the target phrase.'};
+   }else voicePracticeFeedback={ok:false,message:'Almost there. Listen once more and try to say the whole phrase.'};
+   voicePracticeStatus='';render();
+  };
+  rec.onerror=event=>{const m={'not-allowed':'Microphone access was blocked. Allow microphone access in your browser settings and try again.','service-not-allowed':'Speech recognition is unavailable. Check your browser permissions.','no-speech':'No speech was detected. Try again and speak a little louder.','audio-capture':'No microphone was found. Check your device microphone.'};voicePracticeStatus=m[event.error]||'Speech recognition stopped. Please try again.';render()};
+  rec.onend=()=>{if(voicePracticeStatus==='Listening… Speak the full English phrase clearly.'){voicePracticeStatus='No complete phrase was recognized. Try again.';render()}};
+  rec.start();
+ }catch(e){voicePracticeStatus='Could not start the microphone. Check browser permissions and try again.';render()}
+}
+function voicePracticeNext(){if(practiceAtDailyLimit()){showPage('practiceHub');return}const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}voicePracticeOpen(next)}
+function voicePracticePage(){
+ const items=voicePracticeItems(),done=voicePracticeDone(),next=voicePracticeNextIndex(),completed=done.length,limited=practiceAtDailyLimit();
+ if(next>=0&&voicePracticeIndex!==next&&!done.includes(items[voicePracticeIndex]?.id)){voicePracticeIndex=next}
+ const current=items[Math.min(voicePracticeIndex,89)];
+ return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
+ '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>'+completed+'/90 completed</span></div><div class="progressline"><i style="width:'+(completed/90*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+practiceDailyCount()+'/3 activities for this level</b><span>'+(limited?'Daily limit reached.':'Regular and voice Practice share this daily limit.')+'</span></div>'+(limited?practiceDailyMessage():'')+
+ (next<0?'<div class="notice good">Excellent work! You completed all 90 voice activities for this level.</div>':
+ '<div class="voicePractice-card"><div class="eyebrow">ACTIVITY '+(voicePracticeIndex+1)+' OF 90</div><h2>Listen to the phrase</h2><p class="voicePractice-instruction">First, play the example. Then tap the microphone and repeat the exact English phrase.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'>🎙 Record & check</button></div>'+
+ (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
+ (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
+ (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
+ (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
+ (voicePracticeFeedback?.ok?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next voice activity →</button>':'')+
+ '<p class="voicePractice-note">Your microphone is used for live speech recognition. SpeakEasy checks the words recognized by your browser; it does not grade your accent or store an audio recording. Speech recognition availability depends on your browser.</p></div>')+
+ '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\\'practiceHub\\')">← Back to Practice</button></div></section></div>';
+}
+
 function practiceHubPage(){
  const list=practiceActivities(),done=practiceDoneIds(),today=practiceDailyCount();
  const next=list.findIndex((x,i)=>!done.includes(practiceActivityId(i)));
@@ -107,6 +169,7 @@ function practiceHubPage(){
  return '<div class="practiceHub-screen">'+pageHead('PRATIK ANGLE','Sant pratik mwen','Fè jiska 3 aktivite chak jou. Pase chak egzèsis pou debloke pwochen an.')+
  '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(practiceActivityId(i))).length+'/90 aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(list.filter((x,i)=>done.includes(practiceActivityId(i))).length/90*100)+'%"></i></div><div class="practice-daily-progress"><b>Aktivite jodi a: '+today+'/3</b><span>'+(reachedDaily?'Limit jodi a rive.':'Ou ka fè '+(3-today)+' lòt aktivite jodi a.')+'</span></div>'+
  (reachedDaily?practiceDailyMessage():'')+
+ '<div class="voicePractice-entry"><div><b>🎙 Voice Practice</b><small>Listen, speak, and check the words you say.</small></div><button class="btn" onclick="voicePracticeOpen(voicePracticeNextIndex()<0?89:voicePracticeNextIndex())">Start voice practice →</button></div>'+
  '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px">'+list.slice(0,visible).map((a,i)=>{const ok=done.includes(practiceActivityId(i)),isNext=i===next,canOpen=ok||(isNext&&!reachedDaily);return '<button class="activity practice-activity-card '+(ok?'is-complete':isNext?'is-next':'is-locked')+'" style="text-align:left;border:1px solid var(--line);border-radius:14px;padding:15px;cursor:'+(canOpen?'pointer':'not-allowed')+'" '+(canOpen?'onclick="openPracticeActivity('+i+')"':'disabled')+'><div class="acticon">'+(ok?'✓':isNext?'▶':'🔒')+'</div><div style="flex:1"><b>'+seEscape(a[0])+'</b><small>'+seEscape(a[1])+' · '+(ok?'Fini':isNext?(reachedDaily?'Tounen demen':'Aktivite aktyèl'):'Fè aktivite anvan an')+'</small></div></button>'}).join('')+'</div>'+(next<0?'<div class="notice good" style="margin-top:16px">Bravo! Ou fini tout 90 aktivite mwa sa a pou nivo sa a.</div>':'')+'</section></div>';
 }
 function openPracticeActivity(index){
