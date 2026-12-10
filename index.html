@@ -793,7 +793,7 @@ function buildReadingExercise(level,scenarioIndex,variant){
  ["Where did the activity take place?",pq,pq.indexOf(place),"The activity took place at "+place+"."],
  ["What was the result of the plan?",rq,rq.indexOf(result),"The passage explains that "+result+"."]]};
 }
-const READING_PRACTICE=READING_LEVELS.flatMap(level=>READING_SCENARIOS.flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildReadingExercise(level,i,v))));
+const READING_PRACTICE=READING_LEVELS.flatMap(level=>READING_SCENARIOS.slice(0,12).flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildReadingExercise(level,i,v))));
 let readingLevel="starter",readingIndex=0,readingAnswers={},readingSubmitted=false;
 function readingMonthDone(){return store.get("readingCompleted",[]).filter(x=>typeof x==="string"&&x.startsWith(READING_MONTH+"|"))}
 function readingExerciseId(d){return READING_MONTH+"|"+d.id}
