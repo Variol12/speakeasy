@@ -424,7 +424,36 @@ body.dark-theme .level-choice-card:focus-visible{
   box-shadow:0 12px 32px rgba(0,0,0,.48)!important
 }
 
- .admin-student-table{width:100%;border-collapse:collapse;font-size:12px}.admin-student-table th,.admin-student-table td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}.admin-student-table th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.admin-student-table td small{display:block;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}.table-wrap{overflow-x:auto} body.dark-theme .admin-student-table td{color:var(--ink)} </style>
+ .admin-student-table{width:100%;border-collapse:collapse;font-size:12px}.admin-student-table th,.admin-student-table td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}.admin-student-table th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.admin-student-table td small{display:block;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}.table-wrap{overflow-x:auto} body.dark-theme .admin-student-table td{color:var(--ink)} 
+/* Practice screens: keep both themes readable and consistent. */
+body:not(.dark-theme) .practiceHub-page,
+body:not(.dark-theme) .practiceActivity-page{color:var(--ink)}
+body:not(.dark-theme) .practiceHub-page .activity,
+body:not(.dark-theme) .practiceActivity-page .activity{background:rgba(255,255,255,.88)!important;color:var(--ink)!important;border-color:var(--line)!important}
+body.dark-theme .practiceHub-page,
+body.dark-theme .practiceActivity-page{color:var(--ink)!important}
+body.dark-theme .practiceHub-page .panel,
+body.dark-theme .practiceActivity-page .panel{background:rgba(13,23,42,.94)!important;color:var(--ink)!important;border-color:var(--line)!important}
+body.dark-theme .practiceHub-page .activity,
+body.dark-theme .practiceActivity-page .activity{background:#14213a!important;color:var(--ink)!important;border-color:#344563!important}
+body.dark-theme .practiceHub-page .activity b,
+body.dark-theme .practiceActivity-page .activity b,
+body.dark-theme .practiceActivity-page h2,
+body.dark-theme .practiceActivity-page span,
+body.dark-theme .practiceHub-page .progressmeta,
+body.dark-theme .practiceHub-page .progressmeta b{color:var(--ink)!important}
+body.dark-theme .practiceHub-page .activity small{color:var(--muted)!important}
+body.dark-theme .practiceHub-page .acticon{background:#202f52!important;color:#b9c3ff!important}
+body.dark-theme .practiceActivity-page input[type="radio"]{accent-color:#9ba9ff}
+body.dark-theme .practiceActivity-page .notice.good{background:#123b32!important;color:#a9f0d5!important}
+body.dark-theme .practiceActivity-page .notice.bad{background:#48251f!important;color:#ffd0c4!important}
+body.dark-theme .practiceActivity-page .btn.secondary{background:#202f52!important;color:var(--ink)!important;border-color:#344563!important}
+body.dark-theme .practiceHub-page .progressline{background:#26344e!important}
+body.dark-theme .practiceHub-page .progressline i{background:#55c6a0!important}
+body.dark-theme .practiceHub-page .eyebrow,
+body.dark-theme .practiceActivity-page .eyebrow{color:#aebaff!important}
+
+</style>
 <style>
 /* Student leaderboard preview */
 .leaderboard-summary{display:flex;align-items:center;gap:16px;max-width:850px}
@@ -664,7 +693,7 @@ const SPEAKEASY_CATEGORIES={
   ['Vokabilè anglè','Aprann nouvo mo ak kat memwa.','🗂️','vocabulary']
  ]},
  practice:{title:'Pratike anglè',description:'Mete sa ou aprann yo an pratik atravè aktivite chak jou.',items:[
-  ['Sant pratik','50 aktivite anglè ki debloke youn apre lòt.','🧩','practiceHub'],
+  ['Sant pratik','Fè egzèsis anglè etap pa etap.','🧩','practiceHub'],
   ['Pratik pale anglè','Koute fraz epi pratike pale.','🎙️','speakingPractice'],
   ['Konpreyansyon oral','Koute konvèsasyon epi reponn kesyon.','🎧','listeningPractice'],
   ['Pratik lekti anglè','Li tèks epi teste konpreyansyon ou.','📚','readingPractice'],
