@@ -9,5 +9,7 @@
   },
   "ai": {
     "binding": "AI"
-  }
+  },
+  // Add the D1 binding after creating the database; see README.md.
+  // "d1_databases": [{ "binding": "DB", "database_name": "speakeasy-db", "database_id": "PASTE_REAL_D1_DATABASE_ID_HERE" }]
 }
