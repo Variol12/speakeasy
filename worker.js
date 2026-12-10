@@ -289,8 +289,26 @@ async function handleAccountApi(request, env, url) {
     let body; try { body = await request.json(); } catch { return json({ error: "Invalid request format." }, 400); }
     const name = typeof body.name === "string" ? body.name.trim().slice(0,80) : "";
     if (name.length < 2) return json({ error: "Your full name must contain at least 2 characters." }, 400);
+    let profilePicture;
+    if (Object.prototype.hasOwnProperty.call(body, "profilePicture")) {
+      profilePicture = body.profilePicture;
+      if (typeof profilePicture !== "string" || !/^data:image\\/(jpeg|png|webp);base64,/.test(profilePicture) || profilePicture.length > 300000) {
+        return json({ error: "That profile photo is not valid or is too large. Choose a smaller image." }, 400);
+      }
+    }
     await env.DB.prepare("UPDATE students SET name = ?, updated_at = datetime('now') WHERE id = ?").bind(name, student.id).run();
-    return json({ success: true, name });
+    if (profilePicture !== undefined) {
+      const row = await env.DB.prepare("SELECT data_json FROM student_data WHERE student_id = ?").bind(student.id).first();
+      let data = {};
+      try { data = row ? JSON.parse(row.data_json) : {}; } catch { data = {}; }
+      data.profilePicture = profilePicture;
+      const encoded = JSON.stringify(data);
+      if (encoded.length > 500000) return json({ error: "Your saved learning data is too large for this photo. Choose a smaller image." }, 413);
+      await env.DB.prepare(
+        "INSERT INTO student_data (student_id, data_json, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(student_id) DO UPDATE SET data_json = excluded.data_json, updated_at = excluded.updated_at"
+      ).bind(student.id, encoded).run();
+    }
+    return json({ success: true, name, photoSaved: profilePicture !== undefined });
   }
 
   if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
