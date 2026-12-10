@@ -192,7 +192,8 @@ async function handleAccountApi(request, env, url) {
     });
     return json({ totals: { students: totals?.students || 0, levels: levels.results || [] }, students });
   }
-\n  if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
+
+  if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
     if (request.method === "PUT" && !validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
     const student = await getSessionStudent(request, env);
     if (!student) return json({ error: "Sesyon ou fini. Konekte ankò." }, 401);
