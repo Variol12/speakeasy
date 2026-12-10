@@ -29,7 +29,7 @@ function systemPrompt(level, mode) {
     starter: "Starter (debutan nèt)",
     beginner: "Beginner (debutan)",
     intermediate: "Intermediate (entèmedyè)",
-    upperIntermediate: "Upper-intermediate (entèmedyè siperyè)",
+    upper: "Upper-intermediate (entèmedyè siperyè)",
     advanced: "Advanced (avanse)"
   };
   const modes = {
@@ -74,7 +74,7 @@ export default {
       if (length > 16_000) return json({ error: "Mesaj la twò long." }, 413);
       let body;
       try { body = await request.json(); } catch { return json({ error: "Fòma mesaj la pa valab." }, 400); }
-      const allowedLevels = ["starter", "beginner", "intermediate", "upperIntermediate", "advanced"];
+      const allowedLevels = ["starter", "beginner", "intermediate", "upper", "advanced"];
       const allowedModes = ["chat", "conversation", "grammar", "vocabulary", "lesson"];
       const level = allowedLevels.includes(body.level) ? body.level : "beginner";
       const mode = allowedModes.includes(body.mode) ? body.mode : "chat";
