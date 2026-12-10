@@ -1,46 +1,54 @@
 # SpeakEasy
 
-**Aprann Anglais Avan Konfyans.**
+**Aprann Anglè Avèk Konfyans.**
 
-A responsive English-learning platform template with a student portal, guided curriculum and administrator demo area.
+A responsive English-learning platform with a guided curriculum, student portal and administrator demo area.
 
-## Included in this version
-
-- Student sign-in and registration screens (browser-local demo accounts)
-- Student dashboard with next lesson, level overview and completion indicators
+## Included
 - Five learning stages: Starter, Beginner, Intermediate, Upper-intermediate and Advanced
-- 15 topic units and 75 structured lessons
-- Lesson explanations, examples, practice prompts and multiple-choice knowledge checks
-- Student profile and progress views
-- Admin dashboard with a lesson-creation form and custom lesson management
-- Responsive layout for desktop and mobile
-- Original blue, lavender and white SpeakEasy visual direction
+- Guided lessons, explanations in Haitian Creole, English examples and quizzes
+- Student dashboard, lesson progression and learning tools
+- Cloudflare Worker API for student registration, sign-in, sessions and progress synchronization
+- Cloudflare D1 schema and initial migration
+- AI English Tutor API through Cloudflare Workers AI
 
-## Run / deploy
+## Cloudflare deployment
 
-The project is a static site. Serve or deploy the repository root, keeping `index.html` and `curriculum.js` together. The current `wrangler.jsonc` is configured for Cloudflare static assets.
+The project uses Cloudflare Workers with static assets. The Worker serves the website and handles the `/api/*` routes.
 
-## Demo access
+### Required D1 setup (one-time)
+1. In the Cloudflare dashboard, open **Workers & Pages → D1 SQL Database**.
+2. Create a database named **speakeasy-db**.
+3. Open the database's **Console** and run the SQL in `migrations/0001_init.sql` (or `schema.sql`).
+4. Copy the database UUID shown in the D1 database overview.
+5. Add this binding to `wrangler.jsonc`, replacing the UUID with the real one:
+   ```json
+   "d1_databases": [
+     {
+       "binding": "DB",
+       "database_name": "speakeasy-db",
+       "database_id": "PASTE_REAL_D1_DATABASE_ID_HERE"
+     }
+   ]
+   ```
+   Place the property at the top level beside `assets` and `ai`.
+6. Commit the updated `wrangler.jsonc` and deploy the Worker.
 
-- Student: use **Create an account** on the sign-in screen. Demo accounts are stored in the current browser.
-- Admin email: `admin@speakeasy.app`
-- Admin password: `SpeakEasy2026!`
+Until the D1 database is created, its schema is applied and the `DB` binding is configured, registration and sign-in return a setup message. The site should not be treated as production-ready before this setup and live testing are complete.
 
-## Important production limitations
+## Student accounts and data
+- Passwords are hashed on the server using PBKDF2-SHA-256 with a unique random salt.
+- Sessions use random tokens in Secure, HttpOnly, SameSite=Lax cookies; only token hashes are stored in D1.
+- Student learning progress is stored in D1 and synchronized across browsers after sign-in.
+- The browser keeps a local working copy for responsiveness; the server is the cross-device source of truth.
+- The current API has basic per-isolate IP throttling. Before a large public launch, add durable rate limiting, email verification, password reset, monitoring, backups and privacy/retention policies.
+- Existing browser-only demo accounts do not automatically become server accounts. Students must create a new account. Local progress is imported on the first successful account session if no cloud progress exists.
 
-This is a functional frontend prototype, not a production-ready multi-user service. Authentication and demo learner records use browser local storage; they are not secure, cannot be shared across devices, and must not be used for real student data. Admin lesson additions are also stored locally in the current browser. A production release still needs a backend/database, secure authentication and role-based authorization, server-side lesson management, synchronized student progress, password recovery, and appropriate privacy/security controls.
-
-The curriculum is a substantial starter course, not a claim to contain every possible English lesson. Audio recordings, speech recognition, teacher/student messaging, certificates, payments and live analytics are not connected yet.
-
+## Admin access
+The former hardcoded demo admin password has been removed from the client. Admin authentication and role management need a separate protected provisioning workflow before the admin dashboard can be used with real accounts.
 
 ## AI English Tutor
+The tutor API uses the Cloudflare Workers AI binding and model `@cf/meta/llama-3.2-3b-instruct`. The `AI` binding remains configured in `wrangler.jsonc`. AI usage and Cloudflare plan limits apply.
 
-The student portal includes an AI Tutor interface under **Kominote ak sipò**. It supports question-and-answer help, conversation practice, grammar explanations, vocabulary learning and lesson help. Student-facing guidance is in Haitian Creole, while English is used for the learning examples and conversation practice.
-
-The tutor API runs through `worker.js` and a Cloudflare Workers AI binding. The model is `@cf/meta/llama-3.2-3b-instruct`. Configure and deploy the project using the updated `wrangler.jsonc`; the AI binding must be available in the Cloudflare account. The browser never receives a provider API key.
-
-**Usage and production notes:** Cloudflare currently includes 10,000 Workers AI Neurons per day on its Free plan. When that free allocation is exhausted, further AI requests fail on Free; usage beyond it requires the Workers Paid plan and is billed according to Cloudflare's pricing. The API has basic per-IP throttling and message-size limits, but the existing demo login is browser-local, not secure authentication. Before opening the tutor to a public student population, add real student authentication, durable rate limiting, monitoring and privacy controls. Chat history is currently kept only in the open browser session and is not saved to a database.
-
-## Haitian Creole learning experience
-
-The student-facing interface is being localized into Haitian Creole (Kreyòl ayisyen). The 75 core lesson explanations are presented in Haitian Creole, while lesson titles, English examples and quiz questions remain in English to support English-language learning. Student profile access is available from the avatar in the top-right corner of the dashboard; the separate profile shortcut card has been removed.
+## Production limitations
+This is an evolving application. Complete the D1 setup and test account creation, login, logout, session expiry and cross-device progress before inviting real students. Add account recovery, email verification, durable rate limiting, security monitoring and backups before a broad public launch.
