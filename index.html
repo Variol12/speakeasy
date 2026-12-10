@@ -718,9 +718,10 @@ function buildListeningExercise(level,scenarioIndex,variant){
  if(levelIndex>=2)dialogue.push([b,middle[3]]);
  if(levelIndex>=3)dialogue.push([a,middle[4]]);
  if(levelIndex>=4)dialogue.push([b,"That makes sense. I will take responsibility for the next step and keep the team informed."]);
- const q=levelIndex>=3?"Which detail determines when the task should happen?":sc.question;
- const correct=levelIndex>=3?detail:thing;
- const options=[correct,other,sc.things[(variant*3+scenarioIndex+7)%10]];
+ const timingQuestion=levelIndex>=3||scenarioIndex===4;
+ const q=levelIndex>=3?"Which detail determines when the task should happen?":(scenarioIndex===4?"When is the appointment or booking?":sc.question);
+ const correct=timingQuestion?detail:thing;
+ const options=timingQuestion?[correct,sc.details[(variant*7+scenarioIndex+3)%10],sc.details[(variant*7+scenarioIndex+6)%10]]:[correct,other,sc.things[(variant*3+scenarioIndex+7)%10]];
  const rotate=(variant+scenarioIndex)%3;const shuffled=options.map((_,i)=>options[(i+rotate)%3]);
  return {id:level.id+"-"+scenarioIndex+"-"+variant,title,level:level.name,dialogue,question:q,options:shuffled,correct:shuffled.indexOf(correct),explanation:levelIndex>=3?"The speakers specify this timing detail: "+detail+".":"The conversation identifies "+thing+" as the correct detail."};
 }
