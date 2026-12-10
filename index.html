@@ -1110,7 +1110,7 @@ function progressPage(){
  +'<section class="panel" style="margin-top:17px"><div class="panelhead"><h2>Kont elèv ou</h2></div><div class="activity"><div class="acticon">👤</div><div><b>'+String(user?.name||'Elèv')+'</b><small>'+String(user?.email||'')+'</small></div></div><p class="subtext" style="margin:10px 0 0">Pwogrè sa a asosye ak kont ou sou aparèy sa a. Li poko senkronize ak lòt aparèy.</p></section>';
 }
 function profilePage(){
- const photo=store.get('profilePicture',''),level=CUR.find(l=>l.id===selected)||CUR[0],total=levelLessons(selected).length,done=levelLessons(selected).filter(x=>isLessonPassed(x.id)).length,pct=total?Math.round(done/total*100):0;
+ const currentLevelId=store.get('selectedLevel',selected||'starter'),level=CUR.find(l=>l.id===currentLevelId)||CUR[0],total=levelLessons(currentLevelId).length,done=levelLessons(currentLevelId).filter(x=>isLessonPassed(x.id)).length,pct=total?Math.round(done/total*100):0,photo=store.get('profilePicture','');
  const picture=photo?'<img src="'+photo+'" alt="Profile picture" style="width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #e7eaff">':'<div class="avatar" style="width:88px;height:88px;font-size:27px">'+initials(user?.name)+'</div>';
  return pageHead('YOUR ACCOUNT','My profile','Manage your personal information, learning progress and account security.')
  +'<section class="panel" style="max-width:760px;margin-bottom:18px"><div style="display:flex;align-items:center;gap:17px;flex-wrap:wrap;margin-bottom:22px">'+picture+'<div style="flex:1;min-width:180px"><h2 style="margin:0 0 5px;font:800 20px Plus Jakarta Sans">'+tutorEscape(user?.name||'Student')+'</h2><div class="subtext" style="margin:0">'+tutorEscape(user?.email||'')+'</div><span class="pill" style="margin-top:9px;display:inline-block">Student account</span></div></div><div class="field"><label>PROFILE PICTURE</label><input id="profilePhotoInput" type="file" accept="image/*" onchange="handleProfilePhoto(this)"><small class="subtext">Choose a photo from your device. It will be resized before saving.</small></div><div class="field"><label>FULL NAME</label><input id="profileName" maxlength="80" value="'+tutorEscape(user?.name||'')+'" autocomplete="name"></div><div class="field"><label>EMAIL ADDRESS</label><input value="'+tutorEscape(user?.email||'')+'" disabled></div><button class="btn" onclick="saveProfile()">Save profile</button></section>'
@@ -1126,13 +1126,15 @@ async function handleProfilePhoto(input){
   const dataUrl=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(file)});
   const img=await new Promise((resolve,reject)=>{const image=new Image();image.onload=()=>resolve(image);image.onerror=reject;image.src=dataUrl});
   const canvas=document.createElement('canvas'),side=320;canvas.width=side;canvas.height=side;const ctx=canvas.getContext('2d'),scale=Math.max(side/img.width,side/img.height),w=img.width*scale,hh=img.height*scale;ctx.drawImage(img,(side-w)/2,(side-hh)/2,w,hh);
-  pendingProfilePicture=canvas.toDataURL('image/jpeg',0.78);if(pendingProfilePicture.length>380000)pendingProfilePicture=canvas.toDataURL('image/jpeg',0.58);toast('Photo ready. Save your profile to keep it.');
+  pendingProfilePicture=canvas.toDataURL('image/jpeg',0.68);if(pendingProfilePicture.length>240000)pendingProfilePicture=canvas.toDataURL('image/jpeg',0.42);if(pendingProfilePicture.length>300000)throw new Error('Photo is too large after compression');toast('Photo ready. Save your profile to keep it.');
  }catch(e){toast('We could not read that photo. Try another image.')}
 }
 async function saveProfile(){
  const name=$('profileName')?.value.trim()||'';if(name.length<2||name.length>80){toast('Enter a name between 2 and 80 characters.');return}
  try{
-  await accountApi('/api/student/profile',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({name})});
+  const payload={name};
+  if(pendingProfilePicture)payload.profilePicture=pendingProfilePicture;
+  await accountApi('/api/student/profile',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
   user.name=name;store.set('user',user);
   if(pendingProfilePicture){store.set('profilePicture',pendingProfilePicture);pendingProfilePicture=null}
   syncUser();toast('Your profile has been saved.');render();
