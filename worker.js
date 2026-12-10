@@ -5,6 +5,7 @@ const requestsByIp = new Map();
 const SESSION_DAYS = 30;
 const PASSWORD_ITERATIONS = 310000;
 const SESSION_COOKIE = "se_session";
+const BUILD_VERSION = "5717798";
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -240,6 +241,23 @@ async function handleAccountApi(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/health" && request.method === "GET") {
+      if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
+      try {
+        await env.DB.prepare("SELECT 1 AS ok").first();
+        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data')").all();
+        const found = new Set((tables.results || []).map(row => row.name));
+        const missing = ["students", "sessions", "student_data"].filter(name => !found.has(name));
+        if (missing.length) return json({ status: "error", build: BUILD_VERSION, database: "connected", missingTables: missing }, 503);
+        await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students LIMIT 0").all();
+        await env.DB.prepare("SELECT id, student_id, token_hash, expires_at FROM sessions LIMIT 0").all();
+        await env.DB.prepare("SELECT student_id, data_json, updated_at FROM student_data LIMIT 0").all();
+        return json({ status: "ok", build: BUILD_VERSION, database: "connected", schema: "ready" });
+      } catch (error) {
+        console.error("SpeakEasy health check failed:", error);
+        return json({ status: "error", build: BUILD_VERSION, database: "connected", schema: "invalid" }, 503);
+      }
+    }
     try {
       const accountResponse = await handleAccountApi(request, env, url);
       if (accountResponse) return accountResponse;
