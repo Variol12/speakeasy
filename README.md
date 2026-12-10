@@ -2,7 +2,7 @@
 
 **Aprann Anglè Avèk Konfyans.**
 
-A responsive English-learning platform with a guided curriculum, student portal and administrator demo area.
+A responsive English-learning platform with a guided curriculum and student portal. Secure administrator roles are not yet provisioned.
 
 ## Included
 - Five learning stages: Starter, Beginner, Intermediate, Upper-intermediate and Advanced
