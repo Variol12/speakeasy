@@ -1109,7 +1109,7 @@ function engagementType(k){return ({completed:'lesson',scores:'quiz',listeningCo
 function recordEngagementChanges(k,v,old){
  const type=engagementType(k);if(!type||!user||user.admin||!accountSessionReady)return;
  const a=Array.isArray(old)?old:(old&&typeof old==='object'?old:{}),b=Array.isArray(v)?v:(v&&typeof v==='object'?v:{});let changed=[];
- if(Array.isArray(b)){const seen=new Set(a);changed=b.filter(x=>!seen.has(x))}
+ if(Array.isArray(b)){const seen=new Set(Array.isArray(old)?old:[]);changed=b.filter(x=>!seen.has(x))}
  else if(type==='daily-practice'){for(const [key,val] of Object.entries(b)){const before=Number(a[key]||0),after=Number(val||0);for(let n=before;n<Math.min(after,before+8);n++)changed.push(key+'#'+n)}}
  else for(const [key,val] of Object.entries(b)){if(JSON.stringify(a[key])!==JSON.stringify(val)&&val!==false&&val!==null)changed.push(key)}
  if(!changed.length)return;
