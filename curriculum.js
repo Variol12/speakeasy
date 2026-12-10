@@ -2508,10 +2508,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Register and tone",
-            "Adapt language to formal, neutral and informal situations.",
-            "Register depends on audience, purpose and context. Compare: 'kids' (informal) with 'children' (neutral/formal); 'get' with 'obtain'.",
+            "Chwazi nivo langaj ki mache ak moun k ap koute a, objektif mesaj la, ak sitiyasyon an.",
+            "Register se nivo langaj ou chwazi selon relasyon ou ak moun k ap koute a, sijè a, ak anviwònman an. Ton se atitid mesaj la fè moun santi: li ka respèkte, dirèk, cho, pridan oswa kritik. Nan yon imèl travay, evite ekspresyon twò familye; nan yon konvèsasyon ak zanmi, yon langaj twò fòmèl ka parèt frèt. Fòmèl pa vle di itilize mo difisil san nesesite. Pi bon chwa a se langaj ki klè, natirèl epi adapte ak kontèks la. Kenbe menm nivo respè a pandan w ap ajiste dirèkteman ak distans sosyal la.",
             "Informal: Can you send it? · Formal: Could you please forward the document?",
-            "Rewrite a casual message for a formal workplace audience.",
+            "Pran yon mesaj ou ta voye bay yon zanmi epi ekri yon lòt vèsyon pou yon direktè. Chanje salitasyon, chwa mo, ak ton an san w pa chanje enfòmasyon prensipal la. Eksplike poukisa chak chanjman adapte ak moun k ap resevwa mesaj la.",
             [
               "Which is most formal?",
               [
@@ -2524,10 +2524,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Nuanced vocabulary",
-            "Choose precise words with the right connotation.",
-            "Distinguish similar words: economical (good value) vs economic (related to the economy); imply (suggest) vs infer (conclude).",
+            "Distenge mo ki sanble, men ki gen sans, fòs oswa konotasyon diferan.",
+            "Presizyon nan vokabilè mande plis pase konnen tradiksyon yon mo. De mo ka sanble, men yo pa toujou ka ranplase youn lòt. Konotasyon se santiman oswa lide yon mo pote anplis sans dirèk li. Pa egzanp, 'slim' souvan gen yon sans pozitif, tandiske 'skinny' ka sonnen negatif selon kontèks la. Verifye kolokasyon yo, nivo fòmèl la, epi ki objè oswa aksyon mo a ka dekri. Lè w pa sèten, konsilte yon diksyonè ki bay egzanp nan fraz konplè.",
             "The results indicate a modest improvement.",
-            "Choose five commonly confused words and write contrastive examples.",
+            "Chwazi senk pè mo anglè ki souvan konfonn. Pou chak pè, ekri definisyon kout, yon diferans nan konotasyon oswa itilizasyon, epi de fraz ki montre diferans lan. Fè yon dènye verifikasyon sou kolokasyon yo.",
             [
               "A listener who draws a conclusion will…",
               [
@@ -2540,10 +2540,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Idioms in context",
-            "Understand figurative expressions without overusing them.",
-            "Break the ice = ease social tension; get the ball rolling = start; on the same page = share understanding. Match idioms to context.",
+            "Entèprete ekspresyon idiomatik selon kontèks la epi sèvi avè yo san fòse yo.",
+            "Yon idiom se yon ekspresyon ki gen yon sans moun pa ka toujou konprann lè yo tradui chak mo apa. Sans li depann de sitiyasyon an, relasyon ant moun yo, ak rejis langaj la. Gen idiom ki natirèl nan pale chak jou, men ki pa apwopriye nan yon rapò akademik oswa yon dokiman ofisyèl. Aprann ekspresyon an ansanm ak sitiyasyon kote moun itilize l. Pa mete twòp idiom nan yon sèl mesaj; sa ka fè pawòl la parèt atifisyèl oswa difisil pou konprann.",
             "Let's get the ball rolling with introductions.",
-            "Use three idioms in a realistic dialogue.",
+            "Chwazi twa idiom epi kreye yon ti dyalòg natirèl pou chak. Idantifye ki sans ekspresyon an genyen nan dyalòg la, epi di si li ta apwopriye nan yon reyinyon fòmèl, yon diskisyon ant zanmi, oswa yon tèks akademik.",
             [
               "If a team is 'on the same page', they…",
               [
@@ -2556,10 +2556,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Concision and clarity",
-            "Remove unnecessary words while preserving meaning.",
-            "Prefer strong verbs, remove repeated ideas, and put the main point early. Avoid inflated phrases such as 'at this point in time'.",
+            "Fè mesaj yo pi kout, pi dirèk epi pi fasil pou konprann san pèdi sans yo.",
+            "Yon mesaj kout pa nesesèman yon mesaj ki klè. Bon konsizyon retire repetisyon, mo ki pa pote enfòmasyon, ak fraz ki kache lide prensipal la. Mete aksyon oswa konklizyon ki pi enpòtan an bonè. Itilize vèb presi olye ekspresyon ki long, men pa retire detay lektè a bezwen pou konprann. Nan ekriti pwofesyonèl, verifye chak fraz: èske li ajoute yon lide, yon prèv, oswa yon etap? Si non, retire l oswa konbine l ak yon lòt fraz.",
             "Wordy: due to the fact that → Concise: because.",
-            "Edit a paragraph to make it shorter and clearer.",
+            "Ekri yon paragraf 120 mo sou yon sijè travay oswa etid. Revize l pou rive anviwon 75 mo. Retire repetisyon, ranplase ekspresyon ki long ak vèb presi, epi verifye tèks final la toujou gen tout enfòmasyon esansyèl yo.",
             [
               "A concise sentence is…",
               [
@@ -2572,10 +2572,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Metaphor and nuance",
-            "Interpret figurative language and subtle meaning.",
-            "Metaphors describe one thing through another. Tone can be ironic, optimistic, skeptical or understated. Context determines interpretation.",
+            "Analize metafò, imaj langaj, ironi ak siyifikasyon ki pa parèt dirèkteman.",
+            "Metafò sèvi ak yon imaj pou fè konprann yon lide: yon 'obstacle' ka vin yon 'wall', oswa yon opòtinite ka 'open a door'. Langaj imajine ka fè yon mesaj pi vivan, men entèpretasyon an dwe soti nan kontèks la. Nuans gen ladan diferans sibtil nan sans, emosyon oswa atitid. Ironi ka vle di pawòl yo pa koresponn ak entansyon reyèl moun nan; li depann anpil de sitiyasyon ak ton vwa. Pa pran tout ekspresyon literalman, men pa envante yon sans san prèv nan tèks la.",
             "The proposal opened a door to new opportunities.",
-            "Explain the meaning and tone of two metaphors you encounter.",
+            "Chwazi de fraz ki gen metafò oswa ironi. Eksplike sans literal yo, sans moun nan vle transmèt la, ak endis nan kontèks ki ede w entèprete yo. Ekri yon lòt fraz ki transmèt menm lide a san langaj imajine.",
             [
               "'A flood of information' suggests…",
               [
@@ -2593,10 +2593,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Building a persuasive argument",
-            "Support a position with logic and credible evidence.",
-            "Structure: claim → reason → evidence → explanation → counterargument → conclusion. Address opposing views fairly.",
+            "Konstwi yon agiman solid ki konekte pozisyon, rezon, prèv ak repons pou objeksyon.",
+            "Yon agiman konvenkan pa depann sèlman de yon opinyon ki fò. Li prezante yon reklamasyon presi, bay rezon ki soutni l, epi itilize prèv ki fyab ak enpòtan. Eksplike kijan prèv la konekte ak reklamasyon an olye ou kite lektè a fè koneksyon an poukont li. Konsidere pi bon objeksyon yon moun ki pa dakò ta ka leve, reponn li avèk respè, epi rekonèt limit pozisyon ou lè sa nesesè. Konklizyon an dwe sòti nan sa ou deja demontre, pa prezante yon nouvo reklamasyon san sipò.",
             "Although the cost is significant, the long-term benefits justify the investment.",
-            "Write a short argument with one counterargument and response.",
+            "Chwazi yon sijè kote gen omwen de pozisyon rezonab. Ekri yon tèz, de rezon, yon prèv pou chak rezon, yon objeksyon serye, epi repons ou. Souliye kote ou eksplike lyen ant prèv la ak reklamasyon an.",
             [
               "A strong argument needs…",
               [
@@ -2609,10 +2609,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Evaluating evidence",
-            "Judge the strength and relevance of information.",
-            "Check source expertise, date, method, sample size, possible bias and whether conclusions follow from data. Correlation does not prove causation.",
+            "Evalye fyabilite, enpòtans ak limit prèv anvan ou aksepte yon reklamasyon.",
+            "Pou evalye prèv, egzamine kiyès ki pwodui li, ki metòd yo itilize, kilè yo ranmase done yo, epi si echantiyon an reprezante gwoup y ap pale a. Chèche konfli enterè, patipri, ak enfòmasyon ki manke. Yon gwo kantite done pa otomatikman vle di rezilta a serye. Korelasyon montre de bagay varye ansanm; li pa pwouve youn lakòz lòt. Konklizyon an dwe rete nan limit sa done yo pèmèt. Konpare plizyè sous endepandan olye ou konte sou yon sèl deklarasyon.",
             "The study suggests an association, not necessarily a cause.",
-            "Evaluate a claim by listing two strengths and two limitations.",
+            "Jwenn yon reklamasyon nan yon atik oswa rapò. Idantifye sous la, metòd oswa prèv li bay, de fòs li, de limit li, epi ekri yon konklizyon pridan ki pa ale pi lwen pase sa prèv la montre.",
             [
               "Correlation alone proves…",
               [
@@ -2625,10 +2625,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Academic discussion",
-            "Participate in complex, evidence-based discussion.",
-            "Qualify claims, define terms, distinguish fact from interpretation and cite evidence accurately. Useful phrases: The evidence indicates…; A limitation is…",
+            "Patisipe nan diskisyon akademik avèk agiman nuanse, prèv ak repons ki byen estriktire.",
+            "Nan diskisyon akademik, se pa sèlman bay opinyon; se esplike baz opinyon an epi fè diferans ant reyalite, entèpretasyon ak ipotèz. Defini tèm enpòtan yo pou tout moun konprann menm bagay la. Lè prèv yo pa konplè, kalifye deklarasyon ou olye ou pale tankou tout bagay sèten. Koute agiman lòt moun, repete lide yo fidèlman anvan ou reponn, epi site sous yo avèk presizyon. Ou ka pa dakò ak yon konklizyon san ou pa atake moun ki prezante l.",
             "A possible interpretation is that the results reflect a wider trend.",
-            "Present a claim, its evidence and one limitation.",
+            "Prepare yon entèvansyon de minit sou yon kesyon akademik. Prezante yon reklamasyon, bay prèv, rekonèt yon limit, epi reponn yon kont-agiman avèk respè. Revize pou retire deklarasyon absoli ki pa gen ase sipò.",
             [
               "A limitation in research is…",
               [
@@ -2641,10 +2641,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Synthesizing viewpoints",
-            "Combine several perspectives into a coherent account.",
-            "Identify themes, agreements and disagreements across sources. Synthesis is more than listing summaries; explain relationships between ideas.",
+            "Konbine plizyè sous pou montre relasyon, pwen dakò ak dezakò ant diferan opinyon.",
+            "Sentez pa vle di mete plizyè rezime youn apre lòt. Ou dwe jwenn tèm komen yo, montre kote sous yo dakò oswa pa dakò, epi esplike poukisa diferans sa yo enpòtan. Konpare metòd, kontèks, ak kalite prèv chak sous itilize. Pa fòse sous yo dakò si yo pa dakò. Yon bon sentez òganize enfòmasyon selon lide oswa kesyon, pa sèlman selon non otè yo. Kenbe distenksyon ant sa sous yo di ak entèpretasyon pa w.",
             "Both studies emphasize access, although they propose different solutions.",
-            "Combine two opposing viewpoints into one balanced paragraph.",
+            "Li de tèks sou menm sijè a. Fè yon tablo ak pwen kote yo dakò, pwen kote yo diferan, ak prèv chak bay. Apre sa, ekri yon paragraf sentez ki konekte sous yo epi ki prezève diferans enpòtan yo.",
             [
               "Synthesis means…",
               [
@@ -2657,10 +2657,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Critical reading",
-            "Recognize assumptions, framing and rhetorical choices.",
-            "Ask what is claimed, what is omitted, whose perspective is represented and which words influence the reader. Distinguish evidence from emotional appeal.",
+            "Detekte sipozisyon, patipri, estrateji retorik ak enfòmasyon yon tèks kite deyò.",
+            "Lekti kritik mande pou w poze kesyon sou fason yon tèks konstwi mesaj li. Idantifye reklamasyon prensipal la, prèv yo chwazi, sa yo pa mansyone, ak moun ki gen pèspektiv yo reprezante. Chwa mo ka prezante yon sitiyasyon kòm yon kriz, yon siksè oswa yon menas anvan prèv yo parèt. Separe done verifyab ak apèl emosyonèl. Chèche sipozisyon ki pa deklare dirèkteman, epi mande ki lòt eksplikasyon ki posib. Lekti kritik pa vle di rejte tout bagay; li vle di evalye ak bon rezon.",
             "The headline frames the policy as a crisis before presenting evidence.",
-            "Analyze a headline for framing and missing context.",
+            "Chwazi yon tit nouvèl oswa yon paragraf opinyon. Idantifye reklamasyon an, mo ki enfliyanse lektè a, yon sipozisyon ki kache, yon enfòmasyon ki manke, ak yon kesyon ou ta poze pou verifye mesaj la.",
             [
               "A hidden assumption is…",
               [
@@ -2678,10 +2678,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Leadership communication",
-            "Communicate direction, expectations and feedback clearly.",
-            "Set context, define outcomes, invite questions and close with owners and deadlines. Effective feedback is specific and actionable.",
+            "Kominike vizyon, responsablite, atant ak fidbak yon fason ki klè e ki motive ekip la.",
+            "Bon kominikasyon lidèchip mete kontèks la an premye, esplike rezilta ekip la dwe rive jwenn, epi defini responsablite ak delè. Bay enstriksyon ki mezire epi ki ka verifye. Lè w bay fidbak, dekri konpòtman oswa rezilta ou obsève, eksplike enpak li, epi pwopoze yon pwochen etap konkrè. Pa konfonn klète ak otoritaris: envite kesyon, koute kontrent ekip la, epi konfime tout moun konprann desizyon an. Fèmen reyinyon an ak yon rezime aksyon, responsab ak dat limit.",
             "The outcome we need is a draft by Friday; Alex will coordinate the review.",
-            "Give a short team briefing with a clear action and deadline.",
+            "Prepare yon ti brèf pou yon ekip sou yon pwojè. Prezante objektif la, twa aksyon priyoritè, responsab chak aksyon ak delè yo. Ajoute yon fraz ki envite kesyon epi fini ak yon rezime desizyon yo.",
             [
               "Effective instructions should be…",
               [
@@ -2694,10 +2694,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Diplomatic language",
-            "Handle sensitive issues without obscuring the message.",
-            "Use tactful framing: There may be a concern with…; Could we revisit…?; I wonder whether… Pair courtesy with a clear request.",
+            "Abòde dezakò oswa sijè sansib avèk tak, respè ak yon mesaj ki rete klè.",
+            "Langaj diplomatik diminye tansyon san li pa kache pwoblèm nan. Ou ka rekonèt pwen lòt moun nan, prezante enkyetid ou kòm yon pwoblèm pou rezoud ansanm, epi fè yon demann espesifik. Evite akizasyon jeneral tankou blame yon moun; dekri sitiyasyon an ak konsekans li pito. Fè diferans ant yon ton dous ak yon mesaj vag: respè pa mande pou w abandone pozisyon w. Nan negosyasyon oswa fidbak, chwazi mo ki louvri dyalòg pandan w ap kenbe limit ak atant yo klè.",
             "I wonder whether we could revisit the delivery timeline.",
-            "Rewrite a blunt criticism as a tactful, specific suggestion.",
+            "Pran twa deklarasyon ki twò brit oswa akizatè. Reekri yo pou yo rete respèkte, presi epi oryante sou solisyon. Pou chak, make pwoblèm ou idantifye a ak aksyon oswa chanjman ou mande a.",
             [
               "Diplomacy should preserve…",
               [
@@ -2710,10 +2710,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Interview excellence",
-            "Answer complex professional questions with evidence and reflection.",
-            "Use STAR: Situation, Task, Action, Result. Be specific about your contribution, quantify outcomes where accurate, and reflect on learning.",
+            "Bay repons pwofesyonèl ki estriktire, konvenkan epi apiye sou eksperyans reyèl.",
+            "Nan yon entèvyou avanse, repons lan dwe montre jijman, kapasite pou rezoud pwoblèm ak aprantisaj. Metòd STAR ede òganize repons lan: Sitiyasyon, Travay oswa responsablite, Aksyon ou te pran, ak Rezilta. Mete aksan sou kontribisyon pa w, pa sèlman sa ekip la te fè. Bay detay oswa mezi sèlman lè yo egzak. Pou kesyon sou echèk oswa konfli, esplike sa ou aprann ak sa ou ta fè diferan. Evite repons ki twò long; chwazi yon egzanp ki dirèkteman reponn kesyon an.",
             "The challenge was… My responsibility was… I took action by… The result was…",
-            "Prepare a two-minute STAR answer about solving a problem.",
+            "Prepare repons STAR pou yon kesyon sou yon pwoblèm ou te rezoud, yon dezakò ou te jere, ak yon objektif ou te atenn. Pratike chak repons nan anviwon de minit epi verifye aksyon pa w ak rezilta a parèt klè.",
             [
               "In STAR, R stands for…",
               [
@@ -2726,10 +2726,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Negotiating complex proposals",
-            "Balance interests, options and objective criteria.",
-            "Separate positions from underlying interests. Explore options, define non-negotiables and use objective standards. Confirm agreements in writing.",
+            "Negosye pwopozisyon konplèks lè w separe enterè, pozisyon, opsyon ak kritè objektif.",
+            "Nan negosyasyon, pozisyon se sa yon pati mande; enterè se rezon ki dèyè demann lan. Chèche konprann enterè toude bò yo anvan ou pwopoze solisyon. Idantifye sa ki pa negosyab, sa ki ka ajiste, ak altènativ ki ka satisfè plizyè bezwen. Sèvi ak kritè objektif tankou pri mache, delè reyalis oswa estanda kalite pou evalye opsyon yo. Fè echanj klè: si yon kondisyon chanje, presize sa lòt pati a dwe ajiste. Anvan ou fini, rezime sa ki dakò, responsablite yo ak etap swivi yo alekri.",
             "If we adjust the scope, could we keep the original delivery date?",
-            "Prepare a proposal with interests, options and a clear trade-off.",
+            "Prepare yon pwopozisyon pou yon negosyasyon travay. Ekri enterè chak pati, de opsyon posib, kritè objektif pou konpare yo, ak yon echanj kote toude bò yo jwenn yon avantaj. Fini ak kondisyon ki dwe konfime alekri.",
             [
               "A useful negotiation begins by identifying…",
               [
@@ -2742,10 +2742,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Advanced fluency review",
-            "Integrate accuracy, range, listening and spontaneous expression.",
-            "Fluency combines clear organization, flexible vocabulary, accurate grammar and natural pacing. Notice recurring errors and target one improvement at a time.",
+            "Rasanble presizyon, fleksibilite, koyerans ak natiralite nan kominikasyon avanse.",
+            "Nan nivo avanse, fasilite pa vle di pale vit oswa itilize mo ra. Li vle di devlope lide san twòp ezitasyon, chwazi vokabilè ki egzak, varye estrikti fraz, epi adapte ton ak kontèks. Koyerans ede moun swiv agiman ou; presizyon limite erè ki chanje sans; fleksibilite pèmèt ou reformile lè yon moun pa konprann. Evalye pwòp travay ou avèk objektif espesifik: òganizasyon, gramè, pwononsyasyon, vokabilè oswa repons espontane. Travay sou youn oswa de feblès alafwa epi suiv pwogrè ou.",
             "State a nuanced view, qualify it, support it and respond to a counterpoint.",
-            "Record a three-minute talk, review it and note three improvements.",
+            "Anrejistre yon prezantasyon twa minit sou yon sijè konplèks. Revize òganizasyon lide yo, presizyon vokabilè, varyasyon fraz ak natiralite. Chwazi twa amelyorasyon konkrè, repete prezantasyon an, epi konpare de vèsyon yo.",
             [
               "The best improvement strategy is…",
               [
