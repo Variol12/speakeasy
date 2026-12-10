@@ -245,7 +245,7 @@ async function handleAccountApi(request, env, url) {
     try { body = await request.json(); } catch { return json({ error: "Done yo pa nan bon fòma." }, 400); }
     const data = body?.data;
     if (!data || typeof data !== "object" || Array.isArray(data)) return json({ error: "Done elèv la pa valab." }, 400);
-    const allowed = ["completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","listeningCompleted","grammarCompleted","readingCompleted","writingDrafts","writingCompleted","vocabTestHistory","learningEvents","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","teacherMessages"];
+    const allowed = ["completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","listeningCompleted","grammarCompleted","readingCompleted","writingDrafts","writingCompleted","vocabTestHistory","learningEvents","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","teacherMessages","programStartDate","levelAssessments","levelAssessmentHistory","programCompletedAt"];
     const clean = {};
     for (const key of allowed) if (Object.prototype.hasOwnProperty.call(data, key)) clean[key] = data[key];
     const encoded = JSON.stringify(clean);
