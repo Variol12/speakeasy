@@ -957,8 +957,14 @@ async function submitAuth(){
   const result=await response.json().catch(()=>({}));
   if(!response.ok)throw new Error(result.error||'Nou pa kapab konekte w kounye a.');
   user=result.student;store.set('user',user);migrateLegacyStudentData(email);hydrateStudentState();accountSessionReady=true;
-  if(registering){await syncStudentData('push');closeAuth();page='chooseLevel';pageHistory=[];render();toast('Kont ou kreye. Chwazi nivo ou pou kòmanse.')}
-  else{await syncStudentData('pull');hydrateStudentState();closeAuth();page=hasLevelSelection()?'dashboard':'chooseLevel';pageHistory=[];render();toast(hasLevelSelection()?'Byenvini ankò! Pwogrè ou senkronize.':'Chwazi nivo ou pou kòmanse.')}
+  closeAuth();page=registering?'chooseLevel':(hasLevelSelection()?'dashboard':'chooseLevel');pageHistory=[];render();
+  try{
+   if(registering){await syncStudentData('push');toast('Kont ou kreye. Chwazi nivo ou pou kòmanse.')}
+   else{await syncStudentData('pull');hydrateStudentState();render();toast(hasLevelSelection()?'Byenvini ankò! Pwogrè ou senkronize.':'Chwazi nivo ou pou kòmanse.')}
+  }catch(syncError){
+   console.warn('SpeakEasy account connected, but progress sync failed:',syncError?.message);
+   toast('Ou konekte, men senkronizasyon pwogrè a pa disponib kounye a.');
+  }
  }catch(error){toast(error?.message||'Nou pa kapab verifye kont lan kounye a. Eseye ankò.')}
  finally{if(submit){submit.disabled=false;submit.textContent=authMode==='login'?'Konekte →':'Kreye kont →'}}
 }
@@ -970,10 +976,11 @@ async function bootstrapAccountSession(){
   if(!response.ok)throw new Error('NO_SESSION');
   const result=await response.json();if(!result.student)throw new Error('NO_SESSION');
   user=result.student;store.set('user',user);migrateLegacyStudentData(user.email);hydrateStudentState();accountSessionReady=true;
-  await syncStudentData('pull');hydrateStudentState();
   if(!user.admin&&!hasLevelSelection())page='chooseLevel';
   render();
- }catch(error){accountSessionReady=false;user=null;store.set('user',null);openAuth('login');if(error?.message!=='NO_SESSION')toast('Baz done kont yo poko aktive. Fòk administratè a konekte D1 sou Cloudflare.')}
+  try{await syncStudentData('pull');hydrateStudentState();render()}
+  catch(syncError){console.warn('SpeakEasy session restored, but progress sync failed:',syncError?.message);toast('Kont ou konekte, men senkronizasyon an pa disponib kounye a.')}
+ }catch(error){accountSessionReady=false;user=null;store.set('user',null);openAuth('login')}
 }
 bootstrapAccountSession();
 </script></body></html>
