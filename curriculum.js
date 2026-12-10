@@ -2245,10 +2245,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Present perfect",
-            "Connect past experiences or actions to the present.",
-            "have/has + past participle. Use ever/never for experience, already/yet for completion, and for/since for duration.",
+            "Sèvi ak present perfect pou pale de eksperyans, rezilta ak sitiyasyon ki konekte ak prezan an.",
+            "Aprann sèvi ak present perfect pou konekte yon eksperyans oswa yon aksyon pase ak moman prezan an. Objektif la se pa bay yon lè pase ki fini, men montre eksperyans, rezilta oswa dire yon sitiyasyon.\n\nFòm prensipal la se have/has + past participle. Itilize have ak I/you/we/they, epi has ak he/she/it. Ever sèvi nan kesyon sou eksperyans; never montre yon bagay ou pa janm fè. Already souvan montre yon aksyon fini pi bonè pase sa yo te espere; yet sèvi nan kesyon ak fraz negatif. For bay dire a, tankou for three years; since bay pwen depa a, tankou since 2021. Pa itilize present perfect ak yon lè pase ki fini tankou yesterday oswa last year.",
             "I've visited Canada. · She has worked here since 2021.",
-            "Write about three experiences and one ongoing situation.",
+            "Ekri twa fraz sou eksperyans ou te fè nan lavi a san ou pa bay dat egzak. Apre sa, ekri de fraz sou yon bagay ki te kòmanse nan pase epi ki toujou vre kounye a. Fè yon kesyon avèk ever epi yon repons avèk never. Souliye have/has ak past participle nan chak fraz.",
             [
               "I have lived here ___ five years.",
               [
@@ -2261,10 +2261,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Present perfect vs past simple",
-            "Choose between life experience and a finished past time.",
-            "Present perfect: time is unfinished or not specified. Past simple: a finished time is stated: yesterday, in 2020, last week.",
+            "Chwazi ant present perfect ak past simple selon si tan an fini oswa si moman aksyon an presize.",
+            "Chwazi ant present perfect ak past simple selon si tan an fini oswa si ou presize kilè aksyon an te fèt. Diferans sa a enpòtan pou rakonte eksperyans avèk presizyon.\n\nPresent perfect sèvi pou eksperyans oswa aksyon ki gen rapò ak prezan an, sitou lè lè a pa presize oswa peryòd la poko fini: I've seen that film. Past simple sèvi lè aksyon an fèt nan yon tan ki fini: I saw it last Saturday. Mo tankou yesterday, last week, in 2020 ak two days ago souvan mande past simple. Pa mete present perfect ak yon lè pase ki fini.",
             "I've seen that film. · I saw it last Saturday.",
-            "Describe an experience, then say exactly when it happened.",
+            "Ekri kat pè fraz sou menm eksperyans: premye fraz la san dat avèk present perfect; dezyèm nan avèk yon dat ki fini avèk past simple. Itilize already, never, yesterday ak last year nan fraz ki apwopriye yo. Eksplike poukisa ou chwazi chak tan.",
             [
               "I ___ him yesterday.",
               [
@@ -2277,10 +2277,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "First and second conditionals",
-            "Discuss real possibilities and imaginary situations.",
-            "First: if + present, will + verb (real future possibility). Second: if + past, would + verb (hypothetical).",
+            "Pale de konsekans posib ak sitiyasyon imajinè avèk premye ak dezyèm kondisyonèl.",
+            "Sèvi ak kondisyonèl yo pou pale de konsekans yon kondisyon. Premye kondisyonèl la pale de yon posibilite reyèl nan lavni; dezyèm nan pale de yon sitiyasyon imajinè oswa mwens pwobab.\n\nFirst conditional: if + present simple, will + vèb debaz. Pa egzanp, If it rains, we'll stay in. Menm si w ap pale de lavni, apre if la ou itilize present simple, pa will. Second conditional: if + past simple, would + vèb debaz. Li sèvi pou imajine yon sitiyasyon: If I had more time, I'd travel. Nan fraz kondisyonèl la, were ka sèvi ak tout sijè nan estil fòmèl: If I were you.",
             "If it rains, we'll stay in. · If I had more time, I'd travel.",
-            "Create two real and two hypothetical situations.",
+            "Ekri twa kondisyonèl sou sitiyasyon reyèl ou ka rankontre semèn sa a. Apre sa, ekri twa sitiyasyon imajinè sou lajan, vwayaj oswa travay. Make kondisyon an ak rezilta a, epi verifye fòm vèb ki vini apre if la.",
             [
               "If I won the lottery, I ___ a house.",
               [
@@ -2293,10 +2293,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Passive voice",
-            "Focus on an action or result rather than its doer.",
-            "Be + past participle. The object becomes the subject: People speak English here → English is spoken here.",
+            "Mete aksyon oswa rezilta a devan olye ou mete moun ki fè aksyon an devan.",
+            "Sèvi ak passive voice lè aksyon an oswa rezilta a pi enpòtan pase moun ki fè aksyon an. Li itil nan nouvèl, rapò, enstriksyon ak kominikasyon pwofesyonèl.\n\nFòm debaz la se yon fòm vèb be + past participle. Tan an parèt sou be: is made (prezan), was made (pase), will be made (lavni), has been made (present perfect). Objè fraz aktif la vin sijè fraz pasif la: People speak English here → English is spoken here. Ajoute by + moun ki fè aksyon an sèlman lè enfòmasyon sa a enpòtan. Pou aksyon k ap fèt kounye a, sèvi ak is being repaired.",
             "The emails were sent yesterday. · The bridge is being repaired.",
-            "Rewrite five active sentences in the passive.",
+            "Pran sis fraz aktif epi transfòme yo an pasif. Kenbe menm tan vèb la. Nan de fraz, retire moun ki fè aksyon an paske li pa enpòtan; nan de lòt, ajoute by + moun oswa òganizasyon an.",
             [
               "The room ___ cleaned every day.",
               [
@@ -2309,10 +2309,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Relative clauses",
-            "Add information about people, places and things.",
-            "Who for people, which for things, that for people/things in defining clauses, where for places. Use commas for non-defining clauses.",
+            "Ajoute enfòmasyon presi sou moun, bagay ak kote avèk relative clauses.",
+            "Relative clauses ajoute enfòmasyon sou yon moun, yon bagay oswa yon kote san ou pa bezwen kreye yon lòt fraz apa. Yo fè ekriti ak pale vin pi presi epi pi natirèl.\n\nWho sèvi pou moun; which pou bagay; that ka sèvi pou moun oswa bagay nan relative clause ki defini moun oswa bagay la. Where sèvi pou kote; whose montre posesyon. Nan defining clauses, enfòmasyon an nesesè pou idantifye non an, kidonk pa mete vigil. Nan non-defining clauses, enfòmasyon an se yon detay anplis, kidonk mete vigil epi pa itilize that. Ou ka retire relative pronoun nan kèk defining clauses lè li se objè, men pa lè li se sijè.",
             "The woman who called is my manager. · This is the café where we met.",
-            "Combine short sentences using relative pronouns.",
+            "Konbine sis pè fraz avèk who, which, that, where oswa whose. Fè twa defining clauses san vigil epi de non-defining clauses avèk vigil. Apre sa, li fraz yo epi verifye si detay la nesesè pou idantifye moun oswa bagay la.",
             [
               "A place ___ I feel relaxed is the beach.",
               [
@@ -2330,10 +2330,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Reported speech",
-            "Report what someone said without quoting exactly.",
-            "Backshift often occurs: present → past, will → would, can → could. Adjust pronouns and time expressions as needed.",
+            "Rapòte pawòl ak kesyon lòt moun te di san ou pa site yo egzakteman.",
+            "Reported speech pèmèt ou rakonte sa yon lòt moun te di san ou pa repete pawòl li egzakteman. Li itil nan reyinyon, rapò, entèvyou ak konvèsasyon chak jou.\n\nLè vèb ki prezante pawòl la nan pase, tan an souvan fè yon pa dèyè: present simple vin past simple; present continuous vin past continuous; will vin would; can vin could. Pronon yo ak ekspresyon tan oswa kote yo ka chanje selon sitiyasyon an: today ka vin that day, tomorrow ka vin the next day. Si enfòmasyon an toujou vre oswa se yon verite jeneral, ou pa oblije toujou fè backshift. Kesyon rapòte yo pran lòd deklarasyon, san do/does/did devan sijè a.",
             "'I'm busy,' she said. → She said she was busy.",
-            "Report three things someone told you recently.",
+            "Pran senk deklarasyon dirèk epi rapòte yo avèk said oswa told. Ajoute de kesyon rapòte. Chanje pronon ak mo tan yo selon moun k ap pale a ak moman w ap rakonte a. Souliye chanjman tan vèb yo.",
             [
               "'I can swim.' → He said he ___ swim.",
               [
@@ -2346,10 +2346,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Phrasal verbs",
-            "Understand common verb + particle combinations.",
-            "Look after = take care of; find out = discover; put off = postpone; run out of = have none left. Learn them in context.",
+            "Konprann epi itilize phrasal verbs komen nan kontèks natirèl.",
+            "Phrasal verbs se konbinezon yon vèb ak yon patikil tankou up, off, out oswa after. Sans yo pafwa diferan anpil ak sans chak mo pou kont li; se poutèt sa li pi bon aprann yo nan fraz ak sitiyasyon.\n\nLook after vle di pran swen; find out vle di dekouvri; put off vle di ranvwaye; run out of vle di pa gen anyen ki rete. Gen phrasal verbs ki separe: put the meeting off / put off the meeting. Lè objè a se yon pwonon, li dwe antre nan mitan an: put it off, pa put off it. Gen lòt ki pa separe, tankou look after him.",
             "We ran out of time. · I'll look after the dog.",
-            "Write a short paragraph using three phrasal verbs.",
+            "Kreye yon ti istwa oswa yon paragraf ki itilize omwen sis phrasal verbs. Apre sa, chwazi twa ladan yo epi ekri yon lòt fraz pou chak nan yon kontèks diferan. Idantifye sa ki ka separe ak sa ki pa ka separe.",
             [
               "To postpone a meeting is to ___ it ___.",
               [
@@ -2362,10 +2362,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Hedging and cautious language",
-            "Sound measured rather than overly certain.",
-            "Use might, may, seems, appears, tends to, probably, and in some cases to express degrees of certainty.",
+            "Eksprime nivo sètitid ak prekosyon avèk langaj ki mezire.",
+            "Hedging se fason pou pale oswa ekri san ou pa prezante yon opinyon kòm yon verite absoli. Li itil nan analiz, rapò, diskisyon ak sitiyasyon kote prèv yo pa konplè.\n\nMo tankou might, may ak could montre posiblite. Seems, appears ak tends to fè yon deklarasyon sonnen mwens kategorik. Probably montre yon gwo chans men li pa garanti. In some cases limite deklarasyon an pou pa fè l sanble aplike tout kote. Chwazi nivo prekosyon an selon fòs prèv ou genyen; pa itilize hedging pou kache yon enfòmasyon ki deja sèten.",
             "It seems that costs may increase. · This is likely to help.",
-            "Rewrite three absolute claims in a more cautious tone.",
+            "Pran senk deklarasyon ki twò kategorik epi re-ekri yo avèk omwen de kalite hedging. Pou chak, note si nouvo fraz la montre posiblite, tandans oswa yon limit. Fè yon ti paragraf analiz kote ou separe sa ou konnen ak sa ou sipoze.",
             [
               "Which sounds less certain?",
               [
@@ -2378,10 +2378,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Emphasis and contrast",
-            "Highlight the most important part of a message.",
-            "Use what-clauses: What matters is…; do-support: I do understand; contrast: not only…but also; even though / whereas.",
+            "Mete aksan sou lide enpòtan epi montre kontrast avèk estrikti avanse.",
+            "Sèvi ak estrikti emphasis pou mete aksan sou lide ki pi enpòtan an. Sèvi ak estrikti contrast pou montre diferans, opozisyon oswa yon lide ki pa t atann.\n\nWhat-clauses mete sijè prensipal la devan: What matters is… Do-support ka mete aksan sou yon vèb nan fraz pozitif: I do understand. Not only…but also konekte de pwen ki gen menm enpòtans; lè not only kòmanse fraz la, souvan gen envèsyon: Not only did she call, but she also wrote. Even though prezante yon kontrast; whereas konpare de reyalite diferan.",
             "What matters most is consistency. · I do appreciate your help.",
-            "Emphasize the key point in a short argument.",
+            "Ekri yon ti agiman sou yon sijè ou konnen. Mete yon fraz What matters is…, yon fraz ki sèvi ak do pou mete aksan, epi yon fraz not only…but also. Ajoute yon kontrast avèk even though oswa whereas.",
             [
               "Complete: What ___ is how we respond.",
               [
@@ -2394,10 +2394,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Collocations",
-            "Use words that naturally occur together.",
-            "Common combinations: make a decision, take a break, meet a deadline, heavy rain, deeply concerned. Learn phrases rather than isolated words.",
+            "Itilize konbinezon mo anglè ki sonnen natirèl.",
+            "Collocations se mo ki souvan mache ansanm nan anglè. Lè ou itilize bon konbinezon an, fraz ou yo sonnen pi natirèl menm si lòt konbinezon ta ka konprann.\n\nGen konbinezon ki itilize make, tankou make a decision; lòt yo itilize take, tankou take a break. Ou ka meet a deadline, pay attention, deeply concerned oswa heavy rain. Pa tradui konbinezon sa yo mo pou mo soti nan kreyòl oswa franse. Aprann yo kòm yon sèl gwoup mo epi note yon fraz egzanp pou chak.",
             "We need to meet the deadline. · Let's take a break.",
-            "Make a personal list of ten useful collocations.",
+            "Kreye yon lis dis collocations ki itil nan lavi pèsonèl oswa pwofesyonèl. Ekri yon fraz orijinal pou chak. Apre sa, chwazi senk epi fè yon ti paragraf ki itilize yo san fòse yo antre.",
             [
               "The natural phrase is…",
               [
@@ -2415,10 +2415,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Presenting an idea",
-            "Structure a clear short presentation.",
-            "Signpost: Today I'll discuss… First… Moving on to… To sum up… Use one key point per section.",
+            "Òganize epi prezante yon lide avèk ouvèti, pwen prensipal ak konklizyon.",
+            "Yon bon prezantasyon òganize lide yo pou odyans lan ka swiv mesaj la. Nan nivo sa a, objektif la se pa sèlman pale; se montre estrikti, prèv ak yon konklizyon ki klè.\n\nKòmanse avèk yon ouvèti ki anonse sijè a ak objektif la. Sèvi ak signposting tankou First, Moving on to, Another key point ak To sum up pou make tranzisyon. Devlope yon pwen prensipal nan chak pati, bay yon egzanp oswa prèv, epi fini ak yon konklizyon. Evite mete twòp lide nan yon sèl seksyon.",
             "Today I'll explain three ways to improve customer service.",
-            "Prepare a one-minute presentation with an opening and conclusion.",
+            "Prepare yon prezantasyon 2–3 minit sou yon lide pou amelyore yon sèvis oswa yon pwosesis. Ekri ouvèti a, twa pwen prensipal, yon egzanp pou chak, epi konklizyon an. Anrejistre prezantasyon an epi verifye si tranzisyon yo klè.",
             [
               "Which phrase signals a conclusion?",
               [
@@ -2431,10 +2431,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Negotiation language",
-            "Find agreement while protecting your needs.",
-            "Would you consider…? Could we meet halfway? That sounds reasonable. My main concern is… Avoid aggressive or vague language.",
+            "Negosye avèk respè, pwopoze konpwomi epi klarifye kondisyon.",
+            "Negosyasyon se yon echanj kote de pati ap chèche yon antant. Bon langaj negosyasyon pèmèt ou defann bezwen ou pandan w ap montre ou konprann bezwen lòt pati a.\n\nSèvi ak Would you consider…? pou pwopoze yon opsyon san bay lòd. Could we meet halfway? pwopoze yon konpwomi. My main concern is… esplike sa ki pi enpòtan pou ou. That sounds reasonable montre ouvèti. Poze kesyon pou klarifye kondisyon yo, repete pwen ki dakò yo, epi konfime sa chak pati pral fè. Evite menas, deklarasyon vag oswa pwomès ou pa ka kenbe.",
             "Could we agree on a later delivery date?",
-            "Role-play negotiating a deadline respectfully.",
+            "Fè yon jwèt wòl kote ou menm ak yon patnè ap negosye yon delè oswa yon pri. Fè yon pwopozisyon, esplike enkyetid ou, reponn ak yon kont-pwopozisyon, epi chèche yon konpwomi. Fini avèk yon rezime kondisyon nou dakò sou yo.",
             [
               "Which phrase proposes compromise?",
               [
@@ -2447,10 +2447,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Handling disagreement",
-            "Disagree constructively and keep discussion productive.",
-            "I understand your point; however… I see it differently because… Could we look at the evidence? Separate the idea from the person.",
+            "Eksprime dezakò avèk respè epi soutni opinyon ou avèk rezon.",
+            "Pa dakò avèk yon lide pa vle di ou dwe atake moun ki prezante li. Yon dezakò konstriktif rete sou sijè a, bay rezon, epi kite espas pou lòt pèspektiv.\n\nKòmanse avèk I understand your point; however… oswa I see it differently because… pou rekonèt sa lòt moun nan di anvan ou prezante opinyon ou. Sèvi ak Could we look at the evidence? pou retounen sou enfòmasyon. Separe moun nan ak lide a, poze kesyon pou klarifye, epi evite jeneralizasyon oswa pawòl ki fèmen diskisyon an.",
             "I see your point; however, the data suggests another option.",
-            "Write a respectful disagreement with one supporting reason.",
+            "Ekri yon repons kote ou pa dakò ak yon pwopozisyon. Kòmanse pa rekonèt yon pwen pozitif, bay omwen de rezon oswa prèv, epi pwopoze yon lòt opsyon. Revize tèks la pou asire ou kritike lide a, pa moun nan.",
             [
               "A constructive response should…",
               [
@@ -2463,10 +2463,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Writing clear emails",
-            "Write concise, professional messages.",
-            "Use a meaningful subject, greeting, purpose, necessary details, clear action and polite closing. Keep paragraphs short.",
+            "Ekri imèl pwofesyonèl ki klè, kout epi ki gen yon objektif presi.",
+            "Yon imèl pwofesyonèl dwe fasil pou konprann epi fasil pou moun nan reponn. Mete objektif la bonè, bay detay ki nesesè sèlman, epi fè aksyon ou espere a parèt klè.\n\nChwazi yon sijè kout ki presize objektif imèl la. Kòmanse ak yon salitasyon ki adapte ak relasyon an. Nan premye fraz la, esplike poukisa w ap ekri. Mete detay yo nan paragraf kout, epi si gen yon aksyon pou moun nan fè, di sa dirèkteman avèk yon dat oswa yon delè si sa nesesè. Fini avèk yon closing ki apwopriye. Evite paragraf twò long ak mo ki pa nesesè.",
             "Subject: Updated schedule · Could you confirm receipt?",
-            "Draft a five-sentence email confirming a meeting.",
+            "Ekri yon imèl 6–8 fraz pou konfime yon reyinyon. Mete sijè, salitasyon, objektif, dat/lè, yon demann konfimasyon ak yon fèmti politès. Apre sa, revize imèl la pou retire repetisyon epi verifye si moun k ap resevwa a konnen egzakteman sa pou l fè.",
             [
               "A useful email subject should be…",
               [
@@ -2479,10 +2479,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Summarizing information",
-            "Identify main ideas and restate them briefly.",
-            "Find the central claim, key supporting points and conclusion. Paraphrase; do not copy every detail.",
+            "Idantifye lide prensipal epi rezime enfòmasyon san chanje sans sous la.",
+            "Yon rezime bay sans prensipal yon tèks san li pa repete tout detay yo. Bon rezime rete fidèl ak sous la, kout, epi pa ajoute opinyon pèsonèl kòm si se te enfòmasyon ki nan tèks la.\n\nIdantifye sijè prensipal la, reklamasyon oswa lide santral la, de oswa twa pwen ki soutni li, epi konklizyon an. Parafraze avèk pwòp mo ou olye ou kopye fraz yo. Retire egzanp segondè ak repetisyon, men kenbe detay ki nesesè pou sans la pa chanje. Si tèks la prezante plizyè pèspektiv, mansyone yo san favorize youn san prèv.",
             "The article argues that daily practice improves language retention.",
-            "Summarize a short article in three sentences.",
+            "Li yon atik kout oswa yon tèks leson. Ekri yon rezime 3–5 fraz ki bay lide santral la ak pwen sipò ki pi enpòtan yo. Konpare rezime a ak sous la pou verifye ou pa ajoute opinyon oswa chanje sans.",
             [
               "A good summary focuses on…",
               [
