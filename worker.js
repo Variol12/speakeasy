@@ -110,12 +110,13 @@ async function createSession(env, studentId) {
     .bind(crypto.randomUUID(), studentId, tokenHash, expires).run();
   return token;
 }
-function publicStudent(row) {
-  return { id: row.id, name: row.name, email: row.email, selectedLevel: row.selected_level || null, admin: false };
+function publicStudent(row, env) {
+  const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
+  return { id: row.id, name: row.name, email: row.email, selectedLevel: row.selected_level || null, admin: !!adminEmail && row.email.toLowerCase() === adminEmail };
 }
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
@@ -140,7 +141,7 @@ async function handleAccountApi(request, env, url) {
       return json({ error: "Adrès imèl sa a deja gen yon kont. Konekte pito." }, 409);
     }
     const token = await createSession(env, id);
-    const student = { id, name, email, selectedLevel: null, admin: false };
+    const student = publicStudent({ id, name, email, selected_level: null }, env);
     return json({ student }, 201, { "set-cookie": sessionCookie(token) });
   }
 
@@ -157,7 +158,7 @@ async function handleAccountApi(request, env, url) {
     const candidate = await passwordHash(password, row.password_salt);
     if (!constantTimeEqual(candidate, row.password_hash)) return json({ error: "Imèl oswa modpas la pa kòrèk." }, 401);
     const token = await createSession(env, row.id);
-    return json({ student: publicStudent(row) }, 200, { "set-cookie": sessionCookie(token) });
+    return json({ student: publicStudent(row, env) }, 200, { "set-cookie": sessionCookie(token) });
   }
 
   if (path === "/api/auth/logout" && request.method === "POST") {
@@ -173,10 +174,25 @@ async function handleAccountApi(request, env, url) {
   if (path === "/api/auth/me" && request.method === "GET") {
     const student = await getSessionStudent(request, env);
     if (!student) return json({ student: null }, 401);
-    return json({ student: publicStudent(student) });
+    return json({ student: publicStudent(student, env) });
   }
 
-  if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
+  if (path === "/api/admin/data" && request.method === "GET") {
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
+    const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
+    if (!adminEmail || student.email.toLowerCase() !== adminEmail) return json({ error: "Ou pa gen otorizasyon administratè." }, 403);
+    const totals = await env.DB.prepare("SELECT COUNT(*) AS students FROM students").first();
+    const levels = await env.DB.prepare("SELECT COALESCE(selected_level, 'unselected') AS level, COUNT(*) AS count FROM students GROUP BY selected_level").all();
+    const rows = await env.DB.prepare("SELECT s.id, s.name, s.email, s.selected_level, s.created_at, COALESCE(d.data_json, '{}') AS data_json FROM students s LEFT JOIN student_data d ON d.student_id = s.id ORDER BY s.created_at DESC LIMIT 500").all();
+    const students = (rows.results || []).map(row => {
+      let data = {};
+      try { data = JSON.parse(row.data_json || "{}"); } catch {}
+      return { id: row.id, name: row.name, email: row.email, level: row.selected_level || null, createdAt: row.created_at, completed: Array.isArray(data.completed) ? data.completed.length : 0 };
+    });
+    return json({ totals: { students: totals?.students || 0, levels: levels.results || [] }, students });
+  }
+\n  if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
     if (request.method === "PUT" && !validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
     const student = await getSessionStudent(request, env);
     if (!student) return json({ error: "Sesyon ou fini. Konekte ankò." }, 401);
