@@ -372,8 +372,8 @@ async function handleAccountApi(request, env, url) {
       const encoded = JSON.stringify(data);
       if (encoded.length > 500000) return json({ error: "Your saved learning data is too large for this photo. Choose a smaller image." }, 413);
       await env.DB.prepare(
-        "INSERT INTO student_data (student_id, data_json, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(student_id) DO UPDATE SET data_json = excluded.data_json, updated_at = excluded.updated_at"
-      ).bind(student.id, encoded).run();
+        "INSERT INTO student_data (student_id, data_json, updated_at) VALUES (?, ?, COALESCE((SELECT created_at FROM students WHERE id = ?), datetime('now'))) ON CONFLICT(student_id) DO UPDATE SET data_json = excluded.data_json"
+      ).bind(student.id, encoded, student.id).run();
     }
     return json({ success: true, name, photoSaved: profilePicture !== undefined });
   }
