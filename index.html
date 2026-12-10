@@ -434,7 +434,8 @@ const KREYOL_EXPLANATIONS = {"The English alphabet":"Alfabè anglè a gen 26 lè
 const CUR=window.SPEAKEASY_CURRICULUM||[];const $=id=>document.getElementById(id);
 const STUDENT_DATA_KEYS=new Set(['completed','selectedLevel','scores','dailyPracticeDone','knownVocabulary','listeningCompleted','grammarCompleted','readingCompleted','writingDrafts','writingCompleted','vocabTestHistory','learningEvents','personalDictionary','dailyGoal','studyReminderEnabled','pronunciationResults','teacherMessages']);
 function studentStorageKey(k){return STUDENT_DATA_KEYS.has(k)&&user&&!user.admin?'se_user_'+encodeURIComponent(user.email)+'_'+k:'se_'+k}
-const store={get(k,d){try{return JSON.parse(localStorage.getItem(studentStorageKey(k)))??d}catch(e){return d}},set(k,v){localStorage.setItem(studentStorageKey(k),JSON.stringify(v))}};
+let accountSessionReady=false,studentSyncTimer=null,studentSyncBusy=false;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(studentStorageKey(k)))??d}catch(e){return d}},set(k,v){localStorage.setItem(studentStorageKey(k),JSON.stringify(v));if(STUDENT_DATA_KEYS.has(k)&&accountSessionReady&&user&&!user.admin)queueStudentSync()}};
 let darkTheme=store.get('darkTheme',false);
 function applyTheme(){document.body.classList.toggle('dark-theme',!!darkTheme);let b=$('themeToggle');if(b){b.textContent=darkTheme?'☀':'☾';b.setAttribute('aria-label',darkTheme?'Retounen nan tèm klè':'Aktive tèm nwa');b.title=darkTheme?'Retounen nan tèm klè':'Aktive tèm nwa'}}
 function toggleTheme(){darkTheme=!darkTheme;store.set('darkTheme',darkTheme);applyTheme()}
@@ -864,11 +865,51 @@ async function sendTutorMessage(){
 
 function render(){if(!user){openAuth('login');return}if(!user.admin&&!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();$('streak').textContent='0'}
 function syncUser(){$('topAvatar').textContent=initials(user?.name);$('adminNav').classList.toggle('hidden',!user?.admin)}
-function openAuth(mode){authMode=mode;$('authOverlay').classList.remove('hidden');$('authBox').innerHTML='<div class="brand" style="padding:0 0 22px"><img class="brand-logo auth-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div><h2>'+(mode==='login'?'Byenvini ankò':'Kreye kont elèv ou')+'</h2><p>'+(mode==='login'?'Konekte pou kontinye aprann anglè.':'Antre nan SpeakEasy epi aprann nan ritm pa w.')+'</p>'+(mode==='register'?'<div class="field"><label>NON OU</label><input id="authName" placeholder="Non ou"></div>':'')+'<div class="field"><label>ADRÈS IMÈL</label><input id="authEmail" type="email" placeholder="you@example.com"></div><div class="field"><label>MODPAS</label><input id="authPassword" type="password" placeholder="Omwen 8 karaktè"></div><button class="btn" style="width:100%;margin-top:8px" onclick="submitAuth()">'+(mode==='login'?'Konekte →':'Kreye kont →')+'</button><div class="authswitch">'+(mode==='login'?'Ou nouvo nan SpeakEasy?':'Ou deja gen yon kont?')+' <button onclick="openAuth(\''+(mode==='login'?'register':'login')+'\')">'+(mode==='login'?'Kreye yon kont':'Konekte')+'</button></div><div class="adminbanner" style="margin-top:18px;margin-bottom:0"><b>Vèsyon demonstrasyon</b><br>Kont ak pwogrè yo estoke nan navigatè sa a sèlman. Pa sèvi ak yon modpas ou itilize sou lòt sèvis.</div><div class="authswitch"><button onclick="closeAuth()">Fèmen</button></div>'}
-function closeAuth(){$('authOverlay').classList.add('hidden')}
+async function accountApi(path,options={}){const response=await fetch(path,{credentials:'same-origin',...options});const body=await response.json().catch(()=>({}));if(!response.ok)throw new Error(body.error||'Sèvis kont lan pa disponib.');return body}
+function collectStudentData(){const data={};for(const key of STUDENT_DATA_KEYS){const raw=localStorage.getItem(studentStorageKey(key));if(raw!==null){try{data[key]=JSON.parse(raw)}catch(e){}}}return data}
+async function syncStudentData(direction='pull'){
+ if(!user||user.admin)return;
+ if(direction==='pull'){
+  const remote=await accountApi('/api/student/data');
+  if(remote.data&&Object.keys(remote.data).length){for(const [key,value] of Object.entries(remote.data)){if(STUDENT_DATA_KEYS.has(key))localStorage.setItem(studentStorageKey(key),JSON.stringify(value))}}
+  else{await accountApi('/api/student/data',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:collectStudentData()})})}
+ }else{
+  await accountApi('/api/student/data',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:collectStudentData()})});
+ }
+}
+function queueStudentSync(){if(studentSyncTimer)clearTimeout(studentSyncTimer);studentSyncTimer=setTimeout(async()=>{if(!accountSessionReady||!user||user.admin||studentSyncBusy)return;studentSyncBusy=true;try{await syncStudentData('push')}catch(error){console.warn('SpeakEasy progress sync failed:',error.message)}finally{studentSyncBusy=false}},700)}
+function openAuth(mode){authMode=mode;$('authOverlay').classList.remove('hidden');$('authBox').innerHTML='<div class="brand" style="padding:0 0 22px"><img class="brand-logo auth-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div><h2>'+(mode==='login'?'Byenvini ankò':'Kreye kont elèv ou')+'</h2><p>'+(mode==='login'?'Konekte pou kontinye aprann anglè.':'Antre nan SpeakEasy epi aprann nan ritm pa w.')+'</p>'+(mode==='register'?'<div class="field"><label>NON OU</label><input id="authName" placeholder="Non ou"></div>':'')+'<div class="field"><label>ADRÈS IMÈL</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com"></div><div class="field"><label>MODPAS</label><input id="authPassword" type="password" autocomplete="'+(mode==='login'?'current-password':'new-password')+'" placeholder="'+(mode==='login'?'Modpas ou':'Omwen 10 karaktè')+'"></div><button class="btn" style="width:100%;margin-top:8px" onclick="submitAuth()">'+(mode==='login'?'Konekte →':'Kreye kont →')+'</button><div class="authswitch">'+(mode==='login'?'Ou nouvo nan SpeakEasy?':'Ou deja gen yon kont?')+' <button onclick="openAuth(\\''+(mode==='login'?'register':'login')+'\\')">'+(mode==='login'?'Kreye yon kont':'Konekte')+'</button></div><div class="adminbanner" style="margin-top:18px;margin-bottom:0"><b>Kont sekirize</b><br>Kont ou ak pwogrè ou yo anrejistre sou sèvè SpeakEasy la. Itilize yon modpas solid ki pa sèvi sou lòt sèvis.</div>'}function closeAuth(){$('authOverlay').classList.add('hidden')}
 async function hashStudentPassword(password,saltValue){if(!crypto?.subtle)throw new Error('Navigatè sa a pa sipòte pwoteksyon modpas demonstrasyon an.');const salt=saltValue?Uint8Array.from(atob(saltValue),c=>c.charCodeAt(0)):crypto.getRandomValues(new Uint8Array(16));const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:120000,hash:'SHA-256'},key,256);const bytes=Array.from(new Uint8Array(bits),b=>String.fromCharCode(b)).join('');return{salt:btoa(String.fromCharCode(...salt)),hash:btoa(bytes)}}
-async function submitAuth(){let email=$('authEmail').value.trim().toLowerCase(),pass=$('authPassword').value;if(!email||!pass){toast('Antre adrès imèl ou ak modpas ou.');return}if(email==='admin@speakeasy.app'&&pass==='SpeakEasy2026!'){user={name:'SpeakEasy Admin',email,admin:true};store.set('user',user);closeAuth();showPage('admin');toast('Ou konekte kòm administratè demonstrasyon.');return}try{if(authMode==='register'){let name=$('authName').value.trim();if(!name||pass.length<8){toast('Antre non ou epi chwazi yon modpas ki gen omwen 8 karaktè.');return}let existing=users.find(x=>x.email===email);if(existing?.passwordHash){toast('Adrès imèl sa a deja gen yon kont. Konekte pito.');return}const secured=await hashStudentPassword(pass);if(!users.length||(existing&&!existing.passwordHash&&users.length===1))migrateLegacyStudentData(email);const account={...(existing||{}),name,email,passwordHash:secured.hash,passwordSalt:secured.salt,createdAt:existing?.createdAt||new Date().toISOString(),role:'student'};if(existing)users=users.map(x=>x.email===email?account:x);else users.push(account);store.set('users',users);user={name,email,admin:false,createdAt:account.createdAt};store.set('user',user);hydrateStudentState();closeAuth();page='chooseLevel';pageHistory=[];render();toast('Kont ou pare. Chwazi nivo ou pou kòmanse.');return}let existing=users.find(x=>x.email===email);if(!existing){toast('Nou pa jwenn kont sa a sou navigatè sa a. Kreye yon kont dabò.');return}if(!existing.passwordHash||!existing.passwordSalt){toast('Kont ansyen demonstrasyon sa a pa gen modpas verifyab. Kreye yon nouvo kont pou kontinye.');return}const candidate=await hashStudentPassword(pass,existing.passwordSalt);if(candidate.hash!==existing.passwordHash){toast('Modpas la pa kòrèk. Eseye ankò.');return}user={name:existing.name,email,admin:false,createdAt:existing.createdAt||null};store.set('user',user);hydrateStudentState();closeAuth();page=hasLevelSelection()?'dashboard':'chooseLevel';pageHistory=[];render();toast(hasLevelSelection()?'Byenvini ankò!':'Chwazi nivo ou pou kòmanse.')}catch(error){toast(error?.message||'Nou pa kapab verifye kont lan kounye a. Eseye ankò.')}}
-function logout(){user=null;store.set('user',null);page='dashboard';openAuth('login')}
+async function submitAuth(){
+ const email=$('authEmail').value.trim().toLowerCase(),pass=$('authPassword').value;
+ if(!email||!pass){toast('Antre adrès imèl ou ak modpas ou.');return}
+ const submit=$('authBox').querySelector('.btn');if(submit){submit.disabled=true;submit.textContent='Tanpri tann…'}
+ try{
+  const registering=authMode==='register';
+  const name=registering?$('authName').value.trim():'';
+  if(registering&&name.length<2){toast('Antre non ou.');return}
+  if(registering&&pass.length<10){toast('Modpas la dwe gen omwen 10 karaktè.');return}
+  const response=await fetch(registering?'/api/auth/register':'/api/auth/login',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(registering?{name,email,password:pass}:{email,password:pass})});
+  const result=await response.json().catch(()=>({}));
+  if(!response.ok)throw new Error(result.error||'Nou pa kapab konekte w kounye a.');
+  user=result.student;store.set('user',user);migrateLegacyStudentData(email);hydrateStudentState();accountSessionReady=true;
+  if(registering){await syncStudentData('push');closeAuth();page='chooseLevel';pageHistory=[];render();toast('Kont ou kreye. Chwazi nivo ou pou kòmanse.')}
+  else{await syncStudentData('pull');hydrateStudentState();closeAuth();page=hasLevelSelection()?'dashboard':'chooseLevel';pageHistory=[];render();toast(hasLevelSelection()?'Byenvini ankò! Pwogrè ou senkronize.':'Chwazi nivo ou pou kòmanse.')}
+ }catch(error){toast(error?.message||'Nou pa kapab verifye kont lan kounye a. Eseye ankò.')}
+ finally{if(submit){submit.disabled=false;submit.textContent=authMode==='login'?'Konekte →':'Kreye kont →'}}
+}
+async function logout(){accountSessionReady=false;try{await fetch('/api/auth/logout',{method:'POST',credentials:'same-origin'})}catch(e){}user=null;store.set('user',null);page='dashboard';pageHistory=[];openAuth('login')}
 $('authOverlay').addEventListener('click',e=>{if(e.target===$('authOverlay'))closeAuth()});
-if(user){hydrateStudentState();if(!user.admin&&!hasLevelSelection())page='chooseLevel';render()}else{openAuth('login')}
+async function bootstrapAccountSession(){
+ try{
+  const response=await fetch('/api/auth/me',{credentials:'same-origin'});
+  if(!response.ok)throw new Error('NO_SESSION');
+  const result=await response.json();if(!result.student)throw new Error('NO_SESSION');
+  user=result.student;store.set('user',user);migrateLegacyStudentData(user.email);hydrateStudentState();accountSessionReady=true;
+  await syncStudentData('pull');hydrateStudentState();
+  if(!user.admin&&!hasLevelSelection())page='chooseLevel';
+  render();
+ }catch(error){accountSessionReady=false;user=null;store.set('user',null);openAuth('login');if(error?.message!=='NO_SESSION')toast('Baz done kont yo poko aktive. Fòk administratè a konekte D1 sou Cloudflare.')}
+}
+bootstrapAccountSession();
 </script></body></html>
