@@ -1,0 +1,86 @@
+/* SpeakEasy Practice track — sequential, level-based activities. */
+const PRACTICE_BANK = {
+ starter: [
+  ["Greetings","Everyday English","Choose the best reply: “Good morning!”",["Good morning!","Good night!","Goodbye!"],0,"“Good morning” se yon fason pou salye yon moun nan maten."],
+  ["Introducing yourself","Conversation","Complete: “My name ___ Marie.”",["are","is","am"],1,"Nou itilize “is” ak “my name”: My name is Marie."],
+  ["Basic vocabulary","Vocabulary","What does “water” mean?",["Pen","Dlo","Manje"],1,"Water vle di dlo."],
+  ["Polite requests","Real-life English","Choose the polite request.",["Give me water.","Water now!","Could I have some water, please?"],2,"“Could I have… please?” se yon fason polit pou mande yon bagay."],
+  ["Simple sentences","Sentence building","Choose the correct sentence.",["I am a student.","I is a student.","I are a student."],0,"Avèk “I”, nou itilize “am”."],
+  ["Numbers and prices","Real-life English","A shirt costs five dollars. How much is it?",["Five dollars","Fifteen dollars","Free"],0,"“Costs five dollars” vle di li koute senk dola."],
+  ["Daily actions","Vocabulary","Which word means “manje”?",["Sleep","Eat","Read"],1,"Eat vle di manje."],
+  ["Asking questions","Conversation","Complete: “What ___ your name?”",["are","do","is"],2,"Kesyon an se: What is your name?" ],
+  ["Places in town","Vocabulary","Where can you buy medicine?",["At a pharmacy","At a school","At a park"],0,"Pharmacy vle di famasi."],
+  ["Making plans","Everyday English","Choose a natural invitation.",["You come now.","Would you like to study with me?","Study you me?"],1,"“Would you like to…?” se yon fason natirèl pou envite yon moun."]
+ ],
+ beginner: [
+  ["Daily routine","Vocabulary","Complete: “I ___ breakfast at seven.”",["have","has","having"],0,"Avèk “I”, nou itilize have: I have breakfast."],
+  ["At a restaurant","Conversation","The server asks, “What would you like?”",["I would like chicken, please.","I am chicken.","Where chicken?"],0,"“I would like…” se yon fason polit pou pase kòmann."],
+  ["Past activities","Grammar","Yesterday, she ___ to the market.",["go","goes","went"],2,"Pou aksyon ki fini nan pase, go vin went."],
+  ["Asking directions","Real-life English","What does “turn left” mean?",["Vire adwat","Vire agoch","Ale dwat"],1,"Turn left vle di vire agoch."],
+  ["Describing people","Vocabulary","A person who helps others is…",["helpful","expensive","empty"],0,"Helpful vle di yon moun ki renmen ede."],
+  ["Building questions","Sentence building","Choose the correct question.",["Where you live?","Where do you live?","Where does you live?"],1,"Pou kesyon ak you nan present simple, itilize do."],
+  ["Shopping","Real-life English","You want to know the price. What do you ask?",["How much is this?","How old is this?","How many time?"],0,"How much is this? vle di Konbyen sa koute?"],
+  ["Future plans","Grammar","Tomorrow, we ___ visit our friends.",["visited","will","will visit"],2,"Pou pale de lavni, nou ka itilize will + vèb."],
+  ["Making suggestions","Conversation","Choose a friendly suggestion.",["Let's take a break.","You break now.","Break taking."],0,"“Let's…” sèvi pou pwopoze yon aktivite ansanm."],
+  ["Comparisons","Grammar","An elephant is ___ than a cat.",["big","bigger","biggest"],1,"Pou konpare de bagay, big vin bigger."]
+ ],
+ intermediate: [
+  ["Workplace communication","Real-life English","Choose the most professional reply to a request.",["No, do it yourself.","Certainly. I’ll take care of it.","Whatever."],1,"Repons lan pwofesyonèl paske li montre ou dispoze pran responsabilite."],
+  ["Present perfect","Grammar","I ___ here since 2022.",["work","worked","have worked"],2,"Since + yon moman nan tan mache byen ak present perfect."],
+  ["Clarifying information","Conversation","You did not understand. What should you say?",["Could you clarify that, please?","Speak better.","I don't care."],0,"Could you clarify that, please? mande yon eksplikasyon avèk respè."],
+  ["Word choice","Vocabulary","Choose a synonym for “assist”.",["ignore","help","delay"],1,"Assist vle di help, sa vle di ede."],
+  ["Cause and effect","Sentence building","Choose the best connector: “It was raining, ___ we stayed inside.”",["so","although","unless"],0,"So montre konsekans: lapli t ap tonbe, kidonk nou te rete andedan."],
+  ["Customer service","Real-life English","A customer reports a problem. What is the best first response?",["That is not my problem.","I’m sorry about that. Let me check.","You are wrong."],1,"Repons lan montre respè epi li pwopoze chèche solisyon."],
+  ["Modal verbs","Grammar","You ___ wear a seat belt in a car.",["should","might to","can to"],0,"Should sèvi pou bay konsèy oswa montre sa ki rekòmande."],
+  ["Making arrangements","Conversation","Choose the clearest confirmation.",["Thursday at 2 p.m. works for me.","Maybe some day.","I don't know what time."],0,"Fraz la konfime jou ak lè a klèman."],
+  ["Precise vocabulary","Vocabulary","If a task is “urgent”, it is…",["not important","needing quick attention","already finished"],1,"Urgent vle di yon bagay ki bezwen atansyon rapid."],
+  ["Conditional sentences","Grammar","If I have time, I ___ you.",["will call","called yesterday","calling"],0,"First conditional: If + present, will + verb."]
+ ],
+ upper: [
+  ["Diplomatic disagreement","Conversation","Disagree politely in a meeting.",["That idea is stupid.","I see your point, although I have a different view.","You are completely wrong."],1,"Fraz la rekonèt opinyon lòt moun epi li prezante dezakò avèk respè."],
+  ["Advanced connectors","Sentence building","Choose the best connector: “___ the delay, the team met its target.”",["Despite","Because","Unless"],0,"Despite + non montre kontrast."],
+  ["Professional writing","Real-life English","Choose the best email opening to a new client.",["Hey buddy!","Dear Ms. James,","Yo!"],1,"Dear Ms. James se yon ouvèti pwofesyonèl."],
+  ["Passive voice","Grammar","The report ___ yesterday.",["completed","was completed","has completing"],1,"Pasif nan pase: was/were + past participle."],
+  ["Nuanced vocabulary","Vocabulary","“Reliable” is closest in meaning to…",["dependable","temporary","uncertain"],0,"Reliable vle di yon moun oswa yon bagay ou ka konte sou li."],
+  ["Summarizing","Reading and response","A summary should include…",["every small detail","the main ideas","personal guesses"],1,"Yon rezime konsantre sou lide prensipal yo."],
+  ["Giving feedback","Conversation","Choose constructive feedback.",["This is terrible.","The structure is clear; adding evidence could make it stronger.","You never do anything right."],1,"Feedback konstriktif bay yon pwen pozitif ak yon amelyorasyon presi."],
+  ["Reported speech","Grammar","He said that he ___ busy.",["is","was","be"],1,"Lè rapòte pawòl nan pase, is souvan chanje pou was."],
+  ["Negotiation","Real-life English","Ask for a reasonable adjustment.",["Would you be open to discussing a revised deadline?","Change it now.","No deadline."],0,"Fraz la mande negosyasyon avèk respè."],
+  ["Complex sentences","Sentence building","Choose the grammatically correct sentence.",["Although she was tired, she finished the project.","Although she tired, but finished project.","Despite she was tired, she finished."],0,"Although konekte de lide san nou pa ajoute but nan menm estrikti a."]
+ ],
+ advanced: [
+  ["Strategic communication","Conversation","A colleague challenges your proposal. What is the strongest response?",["Let’s examine the evidence and compare the alternatives.","You clearly did not understand.","There is nothing to discuss."],0,"Repons lan rete pwofesyonèl epi li oryante diskisyon an sou prèv."],
+  ["Concession and contrast","Sentence building","Choose the best completion: “Much as I ___ the concern, the evidence suggests otherwise.”",["appreciate","appreciating","am appreciate"],0,"“Much as I appreciate…” se yon estrikti avanse pou rekonèt yon pwen anvan ou fè kontrast."],
+  ["Formal register","Vocabulary","Which word is most formal?",["get","obtain","grab"],1,"Obtain pi fòmèl pase get oswa grab."],
+  ["Hedging claims","Professional English","Which sentence avoids overstating a conclusion?",["This proves everything.","The findings appear to indicate a possible trend.","There is no doubt whatsoever."],1,"Appear to indicate a possible trend prezante yon konklizyon avèk prekosyon."],
+  ["Inversion","Grammar","Choose the correct sentence.",["Rarely I have seen such results.","Rarely have I seen such results.","Rarely seen I have such results."],1,"Apre Rarely nan kòmansman fraz, nou itilize envèsyon: have I seen."],
+  ["Evaluating arguments","Critical thinking","A strong argument should rely mainly on…",["verifiable evidence and clear reasoning","personal attacks","unsupported assumptions"],0,"Bon agiman bezwen prèv ki ka verifye ak rezònman klè."],
+  ["Concise writing","Editing","Choose the clearest revision of “Due to the fact that we were late, we missed the start.”",["Because we were late, we missed the start.","In view of the fact of lateness, we missed start.","We were late due to the fact."],0,"Because fè fraz la pi kout epi pi klè."],
+  ["Idiomatic language","Vocabulary","“To take something into account” means to…",["ignore it","consider it","write it down only"],1,"Ekspresyon an vle di pran yon bagay an konsiderasyon."],
+  ["Managing uncertainty","Professional English","Choose the most accurate statement when evidence is incomplete.",["The outcome is guaranteed.","The available evidence is insufficient to reach a firm conclusion.","This can never happen."],1,"Fraz la rekonèt limit prèv yo san li pa fè yon deklarasyon twò fò."],
+  ["Complex conditionals","Grammar","If the team had acted sooner, it ___ the issue.",["would have prevented","will prevent","prevents"],0,"Third conditional: If + past perfect, would have + past participle."]
+ ]
+};
+let practiceActivityIndex = 0;
+let practiceFeedback = null;
+function practiceDoneIds(){return store.get('practiceCompleted',[])}
+function practiceActivities(){return PRACTICE_BANK[selected]||PRACTICE_BANK.starter}
+function practiceHubPage(){
+ const list=practiceActivities(),done=practiceDoneIds(),next=list.findIndex((x,i)=>!done.includes(selected+'-'+i)),level=(CUR.find(x=>x.id===selected)||CUR[0]).name;
+ const visible=Math.max(1,next<0?list.length:next+1);
+ return pageHead('PRATIK ANGLE','Sant pratik mwen','Fè aktivite yo youn apre lòt. Pase chak egzèsis pou debloke pwochen an.')+
+ '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(selected+'-'+i)).length+'/'+list.length+' aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(done.filter(x=>x.startsWith(selected+'-')).length/list.length*100)+'%"></i></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px">'+list.slice(0,visible).map((a,i)=>{const ok=done.includes(selected+'-'+i);return '<button class="activity" style="text-align:left;border:1px solid var(--line);border-radius:14px;padding:15px;background:'+(ok?'var(--mint)':'white')+';cursor:'+(ok||i===next?'pointer':'not-allowed')+'" '+(ok||i===next?'onclick="openPracticeActivity('+i+')"':'disabled')+'><div class="acticon">'+(ok?'✓':i===next?'▶':'🔒')+'</div><div style="flex:1"><b>'+seEscape(a[0])+'</b><small>'+seEscape(a[1])+' · '+(ok?'Fini':i===next?'Aktivite aktyèl':'Fè aktivite anvan an')+'</small></div></button>'}).join('')+'</div>'+(next<0?'<div class="notice good" style="margin-top:16px">Bravo! Ou fini tout aktivite pratik ki disponib pou nivo sa a.</div>':'')+'</section>';
+}
+function openPracticeActivity(index){const list=practiceActivities(),done=practiceDoneIds(),next=list.findIndex((x,i)=>!done.includes(selected+'-'+i));if(index>next){toast('Pase aktivite anvan an pou debloke sa a.');return}practiceActivityIndex=index;practiceFeedback=null;showPage('practiceActivity');window.scrollTo({top:0,behavior:'instant'})}
+function practiceActivityPage(){
+ const a=practiceActivities()[practiceActivityIndex];if(!a)return practiceHubPage();const done=practiceDoneIds(),id=selected+'-'+practiceActivityIndex,passed=done.includes(id);
+ return pageHead('AKTIVITE '+(practiceActivityIndex+1)+' SOU '+practiceActivities().length,a[0],a[1]+' · Li kesyon an epi chwazi pi bon repons lan.')+
+ '<section class="panel" style="max-width:780px"><div class="eyebrow">KESYON AN ANGLÈ</div><h2 style="line-height:1.5">'+seEscape(a[2])+'</h2><div class="grid" style="gap:10px;margin:20px 0">'+a[3].map((option,i)=>'<label class="activity" style="display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:'+(passed?'default':'pointer')+'"><input type="radio" name="practiceAnswer" value="'+i+'" '+(passed?'disabled':'')+'><span>'+seEscape(option)+'</span></label>').join('')+'</div><div id="practiceFeedback">'+(practiceFeedback?'<div class="notice '+(practiceFeedback.ok?'good':'bad')+'"><b>'+(practiceFeedback.ok?'Bon repons!':'Eseye ankò.')+'</b><p>'+seEscape(practiceFeedback.message)+'</p></div>':'')+'</div>'+(passed?'<div class="notice good">✓ Aktivite sa a deja fini.</div>':'<button class="btn" onclick="checkPracticeAnswer()">Verifye repons mwen</button>')+'<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn secondary" onclick="showPage(\'practiceHub\')">Retounen nan aktivite yo</button>'+(practiceFeedback?.ok?'<button class="btn" onclick="goToNextPractice()">Pwochen aktivite →</button>':'')+'</div></section>';
+}
+function checkPracticeAnswer(){
+ const a=practiceActivities()[practiceActivityIndex],chosen=document.querySelector('input[name="practiceAnswer"]:checked');if(!chosen){toast('Chwazi yon repons anvan.');return}
+ const ok=Number(chosen.value)===a[4];practiceFeedback={ok,message:ok?a[5]:'Bon repons lan se “'+a[3][a[4]]+'”. '+a[5]};
+ if(ok){const done=practiceDoneIds(),id=selected+'-'+practiceActivityIndex;if(!done.includes(id)){done.push(id);store.set('practiceCompleted',done);logLearningEvent('practice',a[0])}}
+ render();
+}
+function goToNextPractice(){const list=practiceActivities();if(practiceActivityIndex<list.length-1){openPracticeActivity(practiceActivityIndex+1)}else{showPage('practiceHub')}}
