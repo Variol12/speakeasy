@@ -5490,7 +5490,7 @@ window.SPEAKEASY_CURRICULUM = [
             ]
           ],
           [
-            "近 false friends and precise word choice",
+            "False friends and confusing words",
             "Devlope kapasite pou konprann, itilize epi adapte 近 false friends and precise word choice nan kominikasyon reyèl.",
             "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. 近 false friends and precise word choice mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
             "A useful way to approach 近 false friends and precise word choice is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
