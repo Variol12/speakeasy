@@ -70,10 +70,11 @@ export default {
       }
       const ip = request.headers.get("CF-Connecting-IP") || "unknown";
       if (!allowRequest(ip)) return json({ error: "Ou voye twòp mesaj twò vit. Tann yon minit epi eseye ankò." }, 429);
-      const length = Number(request.headers.get("content-length") || 0);
-      if (length > 16_000) return json({ error: "Mesaj la twò long." }, 413);
+      let rawBody;
+      try { rawBody = await request.text(); } catch { return json({ error: "Nou pa kapab li mesaj la." }, 400); }
+      if (rawBody.length > 16_000) return json({ error: "Mesaj la twò long." }, 413);
       let body;
-      try { body = await request.json(); } catch { return json({ error: "Fòma mesaj la pa valab." }, 400); }
+      try { body = JSON.parse(rawBody); } catch { return json({ error: "Fòma mesaj la pa valab." }, 400); }
       const allowedLevels = ["starter", "beginner", "intermediate", "upper", "advanced"];
       const allowedModes = ["chat", "conversation", "grammar", "vocabulary", "lesson"];
       const level = allowedLevels.includes(body.level) ? body.level : "beginner";
