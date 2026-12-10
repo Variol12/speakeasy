@@ -114,7 +114,40 @@ function voicePracticeId(i){return 'voice-'+practiceMonthId()+'-'+selected+'-'+i
 function voicePracticeDone(){return store.get('voicePracticeCompleted',[])}
 function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
 function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0)index=89;else if(index>next){toast('Complete the previous speaking activity first.');return}if(index===next&&practiceAtDailyLimit()){showPage('practiceHub');toast('You have reached today’s 3-activity limit for this level.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
-function voicePracticeSpeak(){const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;if(!phrase)return;if(!('speechSynthesis'in window)){voicePracticeStatus='Audio playback is not supported by this browser.';render();return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(phrase);u.lang='en-US';u.rate=selected==='starter'?.82:selected==='beginner'?.88:.94;window.speechSynthesis.speak(u)}
+function voicePracticeSpeak(){
+ const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;
+ if(!phrase)return;
+ const synth=window.speechSynthesis;
+ if(!synth||typeof window.SpeechSynthesisUtterance!=='function'){
+  voicePracticeStatus='Audio playback is not available in this browser. Please try Safari or Chrome with sound enabled.';
+  render();return;
+ }
+ try{
+  if(synth.speaking||synth.pending)synth.cancel();
+  const utterance=new SpeechSynthesisUtterance(phrase);
+  utterance.lang='en-US';
+  utterance.rate=selected==='starter'?.82:selected==='beginner'?.88:.94;
+  utterance.pitch=1;
+  const voices=synth.getVoices?synth.getVoices():[];
+  const englishVoice=voices.find(v=>/^en(-|_)?US$/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang));
+  if(englishVoice)utterance.voice=englishVoice;
+  utterance.onstart=()=>{voicePracticeStatus='Playing the English example…';render()};
+  utterance.onend=()=>{voicePracticeStatus='Example finished. Tap the microphone and repeat the phrase.';render()};
+  utterance.onerror=(event)=>{
+   voicePracticeStatus=event.error==='not-allowed'
+    ?'Your browser blocked audio playback. Check silent mode, sound settings, and browser permissions.'
+    :'The audio could not play. Check that your device is not muted, then tap Listen again.';
+   render();
+  };
+  voicePracticeStatus='Starting audio…';
+  /* Speak directly inside the button click so mobile browsers retain the user gesture. */
+  synth.resume();
+  synth.speak(utterance);
+ }catch(error){
+  voicePracticeStatus='Audio playback could not start. Check your device sound and try again.';
+  render();
+ }
+}
 function voicePracticeNormalize(v){return String(v||'').toLowerCase().replace(/[^a-z0-9\s']/g,' ').replace(/\s+/g,' ').trim()}
 function voicePracticeDistance(a,b){const row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const old=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old}}return row[b.length]}
 function voicePracticeSimilarity(target,spoken){const a=voicePracticeNormalize(target).split(' ').filter(Boolean),b=voicePracticeNormalize(spoken).split(' ').filter(Boolean);if(!a.length||!b.length)return 0;return Math.max(0,1-voicePracticeDistance(a,b)/Math.max(a.length,b.length))}
