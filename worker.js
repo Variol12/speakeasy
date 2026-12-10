@@ -263,23 +263,87 @@ async function handleAccountApi(request, env, url) {
     if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
     const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
     if (!adminEmail || student.email.toLowerCase() !== adminEmail) return json({ error: "Ou pa gen otorizasyon administratè." }, 403);
+
     const totals = await env.DB.prepare("SELECT COUNT(*) AS students FROM students").first();
     const levels = await env.DB.prepare("SELECT COALESCE(selected_level, 'unselected') AS level, COUNT(*) AS count FROM students GROUP BY selected_level").all();
-    const rows = await env.DB.prepare("SELECT s.id, s.name, s.email, s.selected_level, s.created_at, COALESCE(d.data_json, '{}') AS data_json, d.updated_at AS data_updated_at FROM students s LEFT JOIN student_data d ON d.student_id = s.id ORDER BY s.created_at DESC LIMIT 500").all();
+    const rows = await env.DB.prepare("SELECT s.id, s.name, s.email, s.selected_level, s.created_at, COALESCE(d.data_json, '{}') AS data_json, d.updated_at AS data_updated_at FROM students s LEFT JOIN student_data d ON d.student_id = s.id ORDER BY s.created_at DESC").all();
     const now = Date.now(), recentCutoff = now - 7 * 86400000;
-    const activityKeys = ["listeningCompleted","readingCompleted","writingCompleted","practiceCompleted","voicePracticeCompleted","grammarCompleted","dailyPracticeDone","pronunciationResults","vocabTestHistory","levelAssessmentHistory"];
     const countItems = value => Array.isArray(value) ? value.length : value && typeof value === "object" ? Object.keys(value).length : 0;
+    const safeArray = value => Array.isArray(value) ? value : [];
+    const safeObject = value => value && typeof value === "object" && !Array.isArray(value) ? value : {};
+    const countPassed = value => Object.values(safeObject(value)).filter(Boolean).length;
     const students = (rows.results || []).map(row => {
       let data = {};
       try { data = JSON.parse(row.data_json || "{}"); } catch {}
-      const lastActive = row.data_updated_at || null;
-      const lastActiveMs = lastActive ? Date.parse(lastActive.replace(" ", "T") + "Z") : 0;
-      const practiceActivities = activityKeys.reduce((sum,key)=>sum+countItems(data[key]),0);
+      const lastProgressUpdate = row.data_updated_at || null;
+      const lastProgressMs = lastProgressUpdate ? Date.parse(lastProgressUpdate.replace(" ", "T") + "Z") : 0;
+      const practice = {
+        listening: countItems(data.listeningCompleted),
+        reading: countItems(data.readingCompleted),
+        writing: countItems(data.writingCompleted),
+        speaking: countItems(data.voicePracticeCompleted),
+        grammar: countItems(data.grammarCompleted),
+        otherPractice: countItems(data.practiceCompleted),
+        dailyPractice: countItems(data.dailyPracticeDone),
+        pronunciation: countItems(data.pronunciationResults)
+      };
+      const practiceActivities = Object.values(practice).reduce((sum, value) => sum + value, 0);
       const completed = countItems(data.completed);
-      const activities = completed + practiceActivities;
-      return { id: row.id, name: row.name, email: row.email, level: row.selected_level || null, createdAt: row.created_at, completed, practiceActivities, activities, lastActive, activeRecently: lastActiveMs >= recentCutoff, lastActiveLabel: lastActive ? lastActive.replace("T"," ").slice(0,16) + " UTC" : "No activity yet" };
+      const lessonQuizzesPassed = countPassed(data.scores);
+      const vocabularyTests = safeArray(data.vocabTestHistory);
+      const levelAssessments = safeArray(data.levelAssessmentHistory);
+      const passedLevels = Object.values(safeObject(data.levelAssessments)).filter(item => item && item.passed).length;
+      const studyDates = new Set();
+      for (const key of ["listeningDailyLog","readingDailyLog","writingDailyLog","practiceDailyLog"]) {
+        for (const day of Object.keys(safeObject(data[key]))) if (/^\\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
+      }
+      for (const day of safeArray(data.dailyPracticeDone)) if (typeof day === "string" && /^\\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
+      const learningDays = studyDates.size;
+      const learningActions = completed + practiceActivities + vocabularyTests.length + levelAssessments.length;
+      const cleanHistory = (items, type) => items.slice(0, 8).map(item => ({
+        type,
+        level: typeof item?.level === "string" ? item.level : "",
+        score: Number.isFinite(Number(item?.score)) ? Number(item.score) : null,
+        total: Number.isFinite(Number(item?.total)) ? Number(item.total) : null,
+        passed: typeof item?.passed === "boolean" ? item.passed : null,
+        date: String(item?.completedAt || item?.date || "").slice(0, 40)
+      }));
+      const assessmentHistory = [
+        ...cleanHistory(levelAssessments, "Level assessment"),
+        ...cleanHistory(vocabularyTests, "Vocabulary test")
+      ].sort((a,b) => String(b.date).localeCompare(String(a.date))).slice(0, 8);
+      return {
+        id: row.id, name: row.name, email: row.email,
+        level: row.selected_level || data.selectedLevel || null,
+        createdAt: row.created_at,
+        completed, lessonQuizzesPassed, practice, practiceActivities,
+        vocabularyTests: vocabularyTests.length,
+        levelAssessments: levelAssessments.length,
+        passedLevels, learningDays, learningActions,
+        lastProgressUpdate,
+        activeRecently: lastProgressMs >= recentCutoff,
+        assessmentHistory,
+        programStartDate: data.programStartDate || null,
+        programCompletedAt: data.programCompletedAt || null
+      };
     });
-    return json({ totals: { students: totals?.students || 0, levels: levels.results || [] }, students });
+    const activeRecently = students.filter(item => item.activeRecently).length;
+    const totalCompleted = students.reduce((sum,item) => sum + item.completed, 0);
+    const totalPractice = students.reduce((sum,item) => sum + item.practiceActivities, 0);
+    const totalQuizPasses = students.reduce((sum,item) => sum + item.lessonQuizzesPassed, 0);
+    return json({
+      totals: {
+        students: totals?.students || 0,
+        levels: levels.results || [],
+        activeRecently,
+        noRecentProgress: students.length - activeRecently,
+        completedLessons: totalCompleted,
+        practiceActivities: totalPractice,
+        lessonQuizzesPassed: totalQuizPasses,
+        learningActions: students.reduce((sum,item) => sum + item.learningActions, 0)
+      },
+      students
+    });
   }
 
   if (path === "/api/student/profile" && request.method === "PUT") {
