@@ -298,9 +298,9 @@ async function handleAccountApi(request, env, url) {
       const passedLevels = Object.values(safeObject(data.levelAssessments)).filter(item => item && item.passed).length;
       const studyDates = new Set();
       for (const key of ["listeningDailyLog","readingDailyLog","writingDailyLog","practiceDailyLog"]) {
-        for (const day of Object.keys(safeObject(data[key]))) if (/^\\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
+        for (const day of Object.keys(safeObject(data[key]))) if (/^\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
       }
-      for (const day of safeArray(data.dailyPracticeDone)) if (typeof day === "string" && /^\\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
+      for (const day of safeArray(data.dailyPracticeDone)) if (typeof day === "string" && /^\d{4}-\\d{2}-\\d{2}$/.test(day)) studyDates.add(day);
       const learningDays = studyDates.size;
       const learningActions = completed + practiceActivities + vocabularyTests.length + levelAssessments.length;
       const cleanHistory = (items, type) => items.slice(0, 8).map(item => ({
