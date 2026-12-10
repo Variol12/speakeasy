@@ -292,7 +292,7 @@ async function handleAccountApi(request, env, url) {
     let profilePicture;
     if (Object.prototype.hasOwnProperty.call(body, "profilePicture")) {
       profilePicture = body.profilePicture;
-      if (typeof profilePicture !== "string" || !/^data:image\\/(jpeg|png|webp);base64,/.test(profilePicture) || profilePicture.length > 300000) {
+      if (typeof profilePicture !== "string" || !/^data:image\/(jpeg|png|webp);base64,/.test(profilePicture) || profilePicture.length > 300000) {
         return json({ error: "That profile photo is not valid or is too large. Choose a smaller image." }, 400);
       }
     }
