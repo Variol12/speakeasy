@@ -134,13 +134,28 @@ async function handleAccountApi(request, env, url) {
     const salt = randomHex(16);
     const hash = await passwordHash(password, salt);
     const id = crypto.randomUUID();
+    const token = randomHex(32);
+    const tokenHash = await sha256Hex(token);
+    const expires = Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400;
     try {
-      await env.DB.prepare("INSERT INTO students (id, name, email, password_hash, password_salt) VALUES (?, ?, ?, ?, ?)")
-        .bind(id, name, email, hash, salt).run();
-    } catch {
-      return json({ error: "Adrès imèl sa a deja gen yon kont. Konekte pito." }, 409);
+      // Create the student and session together so a failed session insert
+      // cannot leave behind an account that the student cannot use.
+      await env.DB.batch([
+        env.DB.prepare("INSERT INTO students (id, name, email, password_hash, password_salt) VALUES (?, ?, ?, ?, ?)")
+          .bind(id, name, email, hash, salt),
+        env.DB.prepare("INSERT INTO sessions (id, student_id, token_hash, expires_at) VALUES (?, ?, ?, ?)")
+          .bind(crypto.randomUUID(), id, tokenHash, expires)
+      ]);
+    } catch (error) {
+      console.error("SpeakEasy registration database error:", error);
+      try {
+        const existing = await env.DB.prepare("SELECT id FROM students WHERE email = ? COLLATE NOCASE LIMIT 1").bind(email).first();
+        if (existing) return json({ error: "Adrès imèl sa a deja gen yon kont. Eseye konekte pito." }, 409);
+      } catch (checkError) {
+        console.error("SpeakEasy registration diagnostic query failed:", checkError);
+      }
+      return json({ error: "Nou pa t kapab kreye kont lan paske baz done a rankontre yon erè. Tanpri eseye ankò pita." }, 503);
     }
-    const token = await createSession(env, id);
     const student = publicStudent({ id, name, email, selected_level: null }, env);
     return json({ student }, 201, { "set-cookie": sessionCookie(token) });
   }
@@ -225,8 +240,16 @@ async function handleAccountApi(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const accountResponse = await handleAccountApi(request, env, url);
-    if (accountResponse) return accountResponse;
+    try {
+      const accountResponse = await handleAccountApi(request, env, url);
+      if (accountResponse) return accountResponse;
+    } catch (error) {
+      console.error("SpeakEasy account API failure:", error);
+      if (url.pathname.startsWith("/api/")) {
+        return json({ error: "Sèvis kont SpeakEasy la rankontre yon erè tanporè. Tanpri eseye ankò." }, 503);
+      }
+      throw error;
+    }
     if (url.pathname === "/api/tutor") {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       const origin = request.headers.get("Origin");
