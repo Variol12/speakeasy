@@ -855,10 +855,9 @@ function writingTodayDone(){const log=store.get("writingDailyLog",{});return Num
 function writingNextIndex(){const done=new Set(writingMonthDone());return writingLevelItems().findIndex(t=>!done.has(writingId(t)))}
 function writingDraftKey(t){return WRITING_MONTH+"|"+t.id}
 function saveWritingDraft(v){const drafts=store.get("writingDrafts",{}),t=writingLevelItems()[writingIndex];if(!t)return;drafts[writingDraftKey(t)]=v;store.set("writingDrafts",drafts);const el=$("writingWordCount");if(el)el.textContent=writingWordCount(v)+" words"}
-function selectWritingLevel(id){if(!WRITING_LEVELS.some(l=>l.id===id))return;writingLevel=id;writingIndex=Math.max(0,writingNextIndex());writingSampleVisible=false;render()}
 function selectWriting(i){if(i<0||i>=writingLevelItems().length)return;writingIndex=i;writingSampleVisible=false;render()}
 function writingPracticePage(){
- const studentLevel=store.get("selectedLevel","starter");if(WRITING_LEVELS.some(l=>l.id===studentLevel)&&writingLevel!==studentLevel){writingLevel=studentLevel;writingIndex=Math.max(0,writingNextIndex());writingSampleVisible=false}
+ const savedStudentLevel=store.get("selectedLevel","starter");const studentLevel=WRITING_LEVELS.some(l=>l.id===savedStudentLevel)?savedStudentLevel:"starter";if(writingLevel!==studentLevel){writingLevel=studentLevel;writingIndex=Math.max(0,writingNextIndex());writingSampleVisible=false}
  const items=writingLevelItems(),t=items[writingIndex],done=writingLevelDone(),today=writingTodayDone(),dailyBlocked=today>=WRITING_DAILY_LIMIT,allDone=done>=items.length,monthLabel=new Date().toLocaleString("en-US",{month:"long",year:"numeric"}),drafts=store.get("writingDrafts",{}),draft=t?(drafts[writingDraftKey(t)]||""):"",words=writingWordCount(draft),completed=t&&new Set(writingMonthDone()).has(writingId(t)),pct=Math.round(done/items.length*100);
  if(!t)return '<section class="panel writing-wrap"><h1>Pratik ekri anglè</h1><p>All writing activities for this level are complete.</p></section>';
  const sample=t.sample.split(String.fromCharCode(10)).map(x=>'<p>'+writingEscape(x)+'</p>').join("");
