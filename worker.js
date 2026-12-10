@@ -2,14 +2,16 @@ const MODEL = "@cf/meta/llama-3.2-3b-instruct";
 const RATE_WINDOW_MS = 60_000;
 const RATE_LIMIT = 12;
 const requestsByIp = new Map();
+const SESSION_DAYS = 30;
+const PASSWORD_ITERATIONS = 310000;
+const SESSION_COOKIE = "se_session";
 
-function json(data, status = 200) {
+function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" }
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers }
   });
 }
-
 function allowRequest(ip) {
   const now = Date.now();
   const recent = (requestsByIp.get(ip) || []).filter(time => now - time < RATE_WINDOW_MS);
@@ -23,7 +25,39 @@ function allowRequest(ip) {
   }
   return true;
 }
-
+function bytesToHex(bytes) { return Array.from(bytes, b => b.toString(16).padStart(2, "0")).join(""); }
+function randomHex(size = 32) { const bytes = new Uint8Array(size); crypto.getRandomValues(bytes); return bytesToHex(bytes); }
+async function sha256Hex(value) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  return bytesToHex(new Uint8Array(digest));
+}
+async function passwordHash(password, saltHex) {
+  const salt = Uint8Array.from(saltHex.match(/.{2}/g), pair => parseInt(pair, 16));
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: PASSWORD_ITERATIONS, hash: "SHA-256" }, key, 256);
+  return bytesToHex(new Uint8Array(bits));
+}
+function constantTimeEqual(a, b) {
+  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
+  let mismatch = 0;
+  for (let i = 0; i < a.length; i++) mismatch |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return mismatch === 0;
+}
+function cookieValue(request, name) {
+  const raw = request.headers.get("Cookie") || "";
+  for (const part of raw.split(";")) {
+    const index = part.indexOf("=");
+    if (index > -1 && part.slice(0, index).trim() === name) return part.slice(index + 1).trim();
+  }
+  return "";
+}
+function sessionCookie(token, maxAge = SESSION_DAYS * 86400) {
+  return `${SESSION_COOKIE}=${token}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
+}
+function validOrigin(request, url) {
+  const origin = request.headers.get("Origin");
+  return !!origin && origin === url.origin;
+}
 function systemPrompt(level, mode) {
   const levels = {
     starter: "Starter (debutan nèt)",
@@ -58,9 +92,124 @@ RÈG LANG KI OBLIGATWA:
 Objektif prensipal: ede elèv la aprann anglè ak konfyans.`;
 }
 
+async function getSessionStudent(request, env) {
+  const token = cookieValue(request, SESSION_COOKIE);
+  if (!token || !/^[a-f0-9]{64}$/.test(token)) return null;
+  const tokenHash = await sha256Hex(token);
+  const now = Math.floor(Date.now() / 1000);
+  const row = await env.DB.prepare(
+    "SELECT students.id, students.name, students.email, students.selected_level, sessions.id AS session_id FROM sessions JOIN students ON students.id = sessions.student_id WHERE sessions.token_hash = ? AND sessions.expires_at > ? LIMIT 1"
+  ).bind(tokenHash, now).first();
+  return row || null;
+}
+async function createSession(env, studentId) {
+  const token = randomHex(32);
+  const tokenHash = await sha256Hex(token);
+  const expires = Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400;
+  await env.DB.prepare("INSERT INTO sessions (id, student_id, token_hash, expires_at) VALUES (?, ?, ?, ?)")
+    .bind(crypto.randomUUID(), studentId, tokenHash, expires).run();
+  return token;
+}
+function publicStudent(row) {
+  return { id: row.id, name: row.name, email: row.email, selectedLevel: row.selected_level || null, admin: false };
+}
+async function handleAccountApi(request, env, url) {
+  const path = url.pathname;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data") return null;
+  if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+
+  if (path === "/api/auth/register" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    if (!allowRequest("register:" + ip)) return json({ error: "Twòp tantativ. Tann yon minit epi eseye ankò." }, 429);
+    let body;
+    try { body = await request.json(); } catch { return json({ error: "Fòma demann lan pa valab." }, 400); }
+    const name = typeof body.name === "string" ? body.name.trim().slice(0, 80) : "";
+    const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const password = typeof body.password === "string" ? body.password : "";
+    if (name.length < 2) return json({ error: "Antre non ou (omwen 2 karaktè)." }, 400);
+    if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Antre yon adrès imèl ki valab." }, 400);
+    if (password.length < 10 || password.length > 128) return json({ error: "Modpas la dwe gen ant 10 ak 128 karaktè." }, 400);
+    const salt = randomHex(16);
+    const hash = await passwordHash(password, salt);
+    const id = crypto.randomUUID();
+    try {
+      await env.DB.prepare("INSERT INTO students (id, name, email, password_hash, password_salt) VALUES (?, ?, ?, ?, ?)")
+        .bind(id, name, email, hash, salt).run();
+    } catch {
+      return json({ error: "Adrès imèl sa a deja gen yon kont. Konekte pito." }, 409);
+    }
+    const token = await createSession(env, id);
+    const student = { id, name, email, selectedLevel: null, admin: false };
+    return json({ student }, 201, { "set-cookie": sessionCookie(token) });
+  }
+
+  if (path === "/api/auth/login" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    if (!allowRequest("login:" + ip)) return json({ error: "Twòp tantativ. Tann yon minit epi eseye ankò." }, 429);
+    let body;
+    try { body = await request.json(); } catch { return json({ error: "Fòma demann lan pa valab." }, 400); }
+    const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const password = typeof body.password === "string" ? body.password : "";
+    if (!email || !password || password.length > 128) return json({ error: "Imèl oswa modpas la pa kòrèk." }, 401);
+    const row = await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students WHERE email = ? COLLATE NOCASE LIMIT 1").bind(email).first();
+    if (!row) return json({ error: "Imèl oswa modpas la pa kòrèk." }, 401);
+    const candidate = await passwordHash(password, row.password_salt);
+    if (!constantTimeEqual(candidate, row.password_hash)) return json({ error: "Imèl oswa modpas la pa kòrèk." }, 401);
+    const token = await createSession(env, row.id);
+    return json({ student: publicStudent(row) }, 200, { "set-cookie": sessionCookie(token) });
+  }
+
+  if (path === "/api/auth/logout" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    const token = cookieValue(request, SESSION_COOKIE);
+    if (token && /^[a-f0-9]{64}$/.test(token)) {
+      const tokenHash = await sha256Hex(token);
+      await env.DB.prepare("DELETE FROM sessions WHERE token_hash = ?").bind(tokenHash).run();
+    }
+    return json({ success: true }, 200, { "set-cookie": sessionCookie("", 0) });
+  }
+
+  if (path === "/api/auth/me" && request.method === "GET") {
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ student: null }, 401);
+    return json({ student: publicStudent(student) });
+  }
+
+  if (path === "/api/student/data" && (request.method === "GET" || request.method === "PUT")) {
+    if (request.method === "PUT" && !validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Sesyon ou fini. Konekte ankò." }, 401);
+    if (request.method === "GET") {
+      const row = await env.DB.prepare("SELECT data_json, updated_at FROM student_data WHERE student_id = ?").bind(student.id).first();
+      let data = {};
+      try { data = row ? JSON.parse(row.data_json) : {}; } catch { data = {}; }
+      return json({ data, updatedAt: row?.updated_at || null });
+    }
+    let body;
+    try { body = await request.json(); } catch { return json({ error: "Done yo pa nan bon fòma." }, 400); }
+    const data = body?.data;
+    if (!data || typeof data !== "object" || Array.isArray(data)) return json({ error: "Done elèv la pa valab." }, 400);
+    const allowed = ["completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","listeningCompleted","grammarCompleted","readingCompleted","writingDrafts","writingCompleted","vocabTestHistory","learningEvents","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","teacherMessages"];
+    const clean = {};
+    for (const key of allowed) if (Object.prototype.hasOwnProperty.call(data, key)) clean[key] = data[key];
+    const encoded = JSON.stringify(clean);
+    if (encoded.length > 500000) return json({ error: "Done pwogrè yo twò gwo." }, 413);
+    const selected = typeof clean.selectedLevel === "string" && ["starter","beginner","intermediate","upper","advanced"].includes(clean.selectedLevel) ? clean.selectedLevel : null;
+    await env.DB.prepare(
+      "INSERT INTO student_data (student_id, data_json, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(student_id) DO UPDATE SET data_json = excluded.data_json, updated_at = datetime('now')"
+    ).bind(student.id, encoded).run();
+    await env.DB.prepare("UPDATE students SET selected_level = ?, updated_at = datetime('now') WHERE id = ?").bind(selected, student.id).run();
+    return json({ success: true, updatedAt: new Date().toISOString() });
+  }
+  return json({ error: "Wout sa a pa disponib." }, 404);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const accountResponse = await handleAccountApi(request, env, url);
+    if (accountResponse) return accountResponse;
     if (url.pathname === "/api/tutor") {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       const origin = request.headers.get("Origin");
@@ -69,7 +218,7 @@ export default {
         return json({ error: "Sèvis AI a poko aktive sou Cloudflare." }, 503);
       }
       const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-      if (!allowRequest(ip)) return json({ error: "Ou voye twòp mesaj twò vit. Tann yon minit epi eseye ankò." }, 429);
+      if (!allowRequest("tutor:" + ip)) return json({ error: "Ou voye twòp mesaj twò vit. Tann yon minit epi eseye ankò." }, 429);
       let rawBody;
       try { rawBody = await request.text(); } catch { return json({ error: "Nou pa kapab li mesaj la." }, 400); }
       if (rawBody.length > 16_000) return json({ error: "Mesaj la twò long." }, 413);
