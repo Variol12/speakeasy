@@ -390,6 +390,40 @@ body.dark-theme .tutor-chat{background:#0b1425;border-color:#293650}
 body.dark-theme .tutor-bubble{background:#111c32;color:#edf2ff;border-color:#293650}
 @media(max-width:680px){.tutor-panel{padding:15px}.tutor-toolbar{grid-template-columns:1fr;gap:13px}.tutor-chat{height:48vh;min-height:250px;padding:12px}.tutor-message{max-width:94%}.tutor-compose{gap:7px}.tutor-send{min-width:78px;padding:0 10px}.tutor-intro small{max-width:220px}.tutor-status{font-size:9px}}
 
+
+/* Level selection cards: explicit theme colors, protected from global glass styles */
+.level-choice-card{
+  appearance:none!important;-webkit-appearance:none!important;
+  background:rgba(248,250,255,.96)!important;
+  color:#17213b!important;
+  border:1px solid #dce3f2!important;
+  box-shadow:0 8px 24px rgba(20,35,75,.12)!important;
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+}
+.level-choice-card strong{color:#17213b!important}
+.level-choice-card>span:last-of-type{color:#58647d!important}
+.level-choice-card>b{color:#394bd0!important}
+.level-choice-card .level-choice-band{background:#e9edff!important;color:#394bd0!important}
+.level-choice-card:hover,.level-choice-card:focus-visible{
+  background:#fff!important;border-color:#5265e8!important;
+  box-shadow:0 12px 30px rgba(48,68,160,.2)!important;
+  outline:none;transform:translateY(-2px)
+}
+body.dark-theme .level-choice-card{
+  background:rgba(13,23,42,.96)!important;
+  color:#edf2ff!important;border-color:#344563!important;
+  box-shadow:0 10px 28px rgba(0,0,0,.35)!important;
+}
+body.dark-theme .level-choice-card strong{color:#f2f5ff!important}
+body.dark-theme .level-choice-card>span:last-of-type{color:#b8c5dc!important}
+body.dark-theme .level-choice-card>b{color:#aebaff!important}
+body.dark-theme .level-choice-card .level-choice-band{background:#202f52!important;color:#c5ceff!important}
+body.dark-theme .level-choice-card:hover,
+body.dark-theme .level-choice-card:focus-visible{
+  background:#172844!important;border-color:#8290ff!important;
+  box-shadow:0 12px 32px rgba(0,0,0,.48)!important
+}
+
 </style>
 <style>
 /* Student leaderboard preview */
