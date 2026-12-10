@@ -33,6 +33,14 @@ This is a functional frontend prototype, not a production-ready multi-user servi
 The curriculum is a substantial starter course, not a claim to contain every possible English lesson. Audio recordings, speech recognition, teacher/student messaging, certificates, payments and live analytics are not connected yet.
 
 
+## AI English Tutor
+
+The student portal includes an AI Tutor interface under **Kominote ak sipò**. It supports question-and-answer help, conversation practice, grammar explanations, vocabulary learning and lesson help. Student-facing guidance is in Haitian Creole, while English is used for the learning examples and conversation practice.
+
+The tutor API runs through `worker.js` and a Cloudflare Workers AI binding. The model is `@cf/meta/llama-3.2-3b-instruct`. Configure and deploy the project using the updated `wrangler.jsonc`; the AI binding must be available in the Cloudflare account. The browser never receives a provider API key.
+
+**Usage and production notes:** Cloudflare currently includes 10,000 Workers AI Neurons per day on its Free plan. When that free allocation is exhausted, further AI requests fail on Free; usage beyond it requires the Workers Paid plan and is billed according to Cloudflare's pricing. The API has basic per-IP throttling and message-size limits, but the existing demo login is browser-local, not secure authentication. Before opening the tutor to a public student population, add real student authentication, durable rate limiting, monitoring and privacy controls. Chat history is currently kept only in the open browser session and is not saved to a database.
+
 ## Haitian Creole learning experience
 
 The student-facing interface is being localized into Haitian Creole (Kreyòl ayisyen). The 75 core lesson explanations are presented in Haitian Creole, while lesson titles, English examples and quiz questions remain in English to support English-language learning. Student profile access is available from the avatar in the top-right corner of the dashboard; the separate profile shortcut card has been removed.
