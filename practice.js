@@ -144,7 +144,7 @@ function voicePracticeStart(){
 }
 function voicePracticeNext(){if(practiceAtDailyLimit()){showPage('practiceHub');return}const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}voicePracticeOpen(next)}
 function voicePracticePage(){
- const items=voicePracticeItems(),done=voicePracticeDone(),next=voicePracticeNextIndex(),completed=done.length,limited=practiceAtDailyLimit();
+ const items=voicePracticeItems(),done=voicePracticeDone(),next=voicePracticeNextIndex(),completed=done.filter(id=>String(id).includes('-'+selected+'-')).length,limited=practiceAtDailyLimit();
  if(next>=0&&voicePracticeIndex!==next&&!done.includes(items[voicePracticeIndex]?.id)){voicePracticeIndex=next}
  const current=items[Math.min(voicePracticeIndex,89)];
  return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
@@ -157,7 +157,7 @@ function voicePracticePage(){
  (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
  (voicePracticeFeedback?.ok?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next voice activity →</button>':'')+
  '<p class="voicePractice-note">Your microphone is used for live speech recognition. SpeakEasy checks the words recognized by your browser; it does not grade your accent or store an audio recording. Speech recognition availability depends on your browser.</p></div>')+
- '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\\'practiceHub\\')">← Back to Practice</button></div></section></div>';
+ '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\'practiceHub\')">← Back to Practice</button></div></section></div>';
 }
 
 function practiceHubPage(){
