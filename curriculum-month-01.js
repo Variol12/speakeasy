@@ -37,6 +37,9 @@
    })
   }))
  }));
- window.SPEAKEASY_CURRICULUM=window.SPEAKEASY_CURRICULUM||[];
- window.SPEAKEASY_CURRICULUM.push(...unitsByLevel);
+ const existing=window.SPEAKEASY_CURRICULUM=window.SPEAKEASY_CURRICULUM||[];
+ unitsByLevel.forEach(pack=>{
+  const target=existing.find(level=>level.id===pack.id);
+  if(target) target.units.push(...pack.units);
+ });
 })();
