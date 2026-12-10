@@ -1968,6 +1968,1451 @@ window.SPEAKEASY_CURRICULUM = [
             ]
           ]
         ]
+      },
+      {
+        "title": "Daily routines and habits",
+        "lessons": [
+          [
+            "Morning routines",
+            "Devlope kapasite pou konprann, itilize epi adapte morning routines nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Morning routines mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain morning routines. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Morning routines”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice morning routines?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Getting ready for work",
+            "Devlope kapasite pou konprann, itilize epi adapte getting ready for work nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Getting ready for work mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain getting ready for work. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Getting ready for work”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice getting ready for work?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing daily schedules",
+            "Devlope kapasite pou konprann, itilize epi adapte describing daily schedules nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing daily schedules mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing daily schedules. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing daily schedules”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing daily schedules?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Frequency adverbs",
+            "Devlope kapasite pou konprann, itilize epi adapte frequency adverbs nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Frequency adverbs mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain frequency adverbs. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Frequency adverbs”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice frequency adverbs?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about weekends",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about weekends nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about weekends mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about weekends. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about weekends”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about weekends?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "People and personality",
+        "lessons": [
+          [
+            "Physical descriptions",
+            "Devlope kapasite pou konprann, itilize epi adapte physical descriptions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Physical descriptions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain physical descriptions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Physical descriptions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice physical descriptions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Personality adjectives",
+            "Devlope kapasite pou konprann, itilize epi adapte personality adjectives nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Personality adjectives mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain personality adjectives. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Personality adjectives”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice personality adjectives?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing feelings",
+            "Devlope kapasite pou konprann, itilize epi adapte describing feelings nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing feelings mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing feelings. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing feelings”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing feelings?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about similarities",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about similarities nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about similarities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about similarities. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about similarities”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about similarities?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Respectful introductions",
+            "Devlope kapasite pou konprann, itilize epi adapte respectful introductions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Respectful introductions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain respectful introductions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Respectful introductions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice respectful introductions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Home and neighborhood",
+        "lessons": [
+          [
+            "Rooms and furniture",
+            "Devlope kapasite pou konprann, itilize epi adapte rooms and furniture nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Rooms and furniture mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain rooms and furniture. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Rooms and furniture”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice rooms and furniture?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Household chores",
+            "Devlope kapasite pou konprann, itilize epi adapte household chores nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Household chores mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain household chores. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Household chores”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice household chores?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing your neighborhood",
+            "Devlope kapasite pou konprann, itilize epi adapte describing your neighborhood nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing your neighborhood mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing your neighborhood. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing your neighborhood”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing your neighborhood?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving simple directions",
+            "Devlope kapasite pou konprann, itilize epi adapte giving simple directions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Giving simple directions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain giving simple directions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Giving simple directions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice giving simple directions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Places in the community",
+            "Devlope kapasite pou konprann, itilize epi adapte places in the community nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Places in the community mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain places in the community. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Places in the community”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice places in the community?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Food and cooking",
+        "lessons": [
+          [
+            "Food groups and ingredients",
+            "Devlope kapasite pou konprann, itilize epi adapte food groups and ingredients nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Food groups and ingredients mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain food groups and ingredients. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Food groups and ingredients”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice food groups and ingredients?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Meals and meal times",
+            "Devlope kapasite pou konprann, itilize epi adapte meals and meal times nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Meals and meal times mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain meals and meal times. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Meals and meal times”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice meals and meal times?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Ordering at a restaurant",
+            "Devlope kapasite pou konprann, itilize epi adapte ordering at a restaurant nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Ordering at a restaurant mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain ordering at a restaurant. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Ordering at a restaurant”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice ordering at a restaurant?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about likes and dislikes",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about likes and dislikes nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about likes and dislikes mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about likes and dislikes. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about likes and dislikes”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about likes and dislikes?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Simple cooking instructions",
+            "Devlope kapasite pou konprann, itilize epi adapte simple cooking instructions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Simple cooking instructions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain simple cooking instructions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Simple cooking instructions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice simple cooking instructions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Shopping and money",
+        "lessons": [
+          [
+            "Clothing sizes and prices",
+            "Devlope kapasite pou konprann, itilize epi adapte clothing sizes and prices nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Clothing sizes and prices mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain clothing sizes and prices. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Clothing sizes and prices”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice clothing sizes and prices?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking about cost",
+            "Devlope kapasite pou konprann, itilize epi adapte asking about cost nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking about cost mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking about cost. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking about cost”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking about cost?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Comparing two products",
+            "Devlope kapasite pou konprann, itilize epi adapte comparing two products nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Comparing two products mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain comparing two products. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Comparing two products”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice comparing two products?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Paying at a store",
+            "Devlope kapasite pou konprann, itilize epi adapte paying at a store nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Paying at a store mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain paying at a store. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Paying at a store”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice paying at a store?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Returning an item politely",
+            "Devlope kapasite pou konprann, itilize epi adapte returning an item politely nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Returning an item politely mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain returning an item politely. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Returning an item politely”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice returning an item politely?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Time and plans",
+        "lessons": [
+          [
+            "Telling the time",
+            "Devlope kapasite pou konprann, itilize epi adapte telling the time nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Telling the time mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain telling the time. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Telling the time”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice telling the time?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Dates and birthdays",
+            "Devlope kapasite pou konprann, itilize epi adapte dates and birthdays nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Dates and birthdays mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain dates and birthdays. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Dates and birthdays”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice dates and birthdays?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making simple plans",
+            "Devlope kapasite pou konprann, itilize epi adapte making simple plans nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Making simple plans mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain making simple plans. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Making simple plans”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice making simple plans?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Inviting and accepting",
+            "Devlope kapasite pou konprann, itilize epi adapte inviting and accepting nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Inviting and accepting mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain inviting and accepting. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Inviting and accepting”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice inviting and accepting?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Changing an appointment",
+            "Devlope kapasite pou konprann, itilize epi adapte changing an appointment nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Changing an appointment mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain changing an appointment. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Changing an appointment”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice changing an appointment?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Health and the body",
+        "lessons": [
+          [
+            "Parts of the body",
+            "Devlope kapasite pou konprann, itilize epi adapte parts of the body nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Parts of the body mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain parts of the body. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Parts of the body”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice parts of the body?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Common symptoms",
+            "Devlope kapasite pou konprann, itilize epi adapte common symptoms nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Common symptoms mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain common symptoms. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Common symptoms”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice common symptoms?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing pain",
+            "Devlope kapasite pou konprann, itilize epi adapte describing pain nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing pain mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing pain. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing pain”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing pain?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "At the pharmacy",
+            "Devlope kapasite pou konprann, itilize epi adapte at the pharmacy nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. At the pharmacy mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain at the pharmacy. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “At the pharmacy”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice at the pharmacy?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Healthy daily habits",
+            "Devlope kapasite pou konprann, itilize epi adapte healthy daily habits nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Healthy daily habits mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain healthy daily habits. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Healthy daily habits”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice healthy daily habits?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "School and learning",
+        "lessons": [
+          [
+            "Subjects and school supplies",
+            "Devlope kapasite pou konprann, itilize epi adapte subjects and school supplies nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Subjects and school supplies mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain subjects and school supplies. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Subjects and school supplies”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice subjects and school supplies?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Classroom instructions",
+            "Devlope kapasite pou konprann, itilize epi adapte classroom instructions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Classroom instructions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain classroom instructions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Classroom instructions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice classroom instructions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking for clarification",
+            "Devlope kapasite pou konprann, itilize epi adapte asking for clarification nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking for clarification mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking for clarification. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking for clarification”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking for clarification?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about abilities",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about abilities nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about abilities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about abilities. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about abilities”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about abilities?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Study habits",
+            "Devlope kapasite pou konprann, itilize epi adapte study habits nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Study habits mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain study habits. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Study habits”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice study habits?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Work and responsibilities",
+        "lessons": [
+          [
+            "Jobs and workplaces",
+            "Devlope kapasite pou konprann, itilize epi adapte jobs and workplaces nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Jobs and workplaces mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain jobs and workplaces. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Jobs and workplaces”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice jobs and workplaces?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing job duties",
+            "Devlope kapasite pou konprann, itilize epi adapte describing job duties nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing job duties mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing job duties. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing job duties”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing job duties?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Work schedules",
+            "Devlope kapasite pou konprann, itilize epi adapte work schedules nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Work schedules mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain work schedules. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Work schedules”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice work schedules?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking for help at work",
+            "Devlope kapasite pou konprann, itilize epi adapte asking for help at work nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking for help at work mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking for help at work. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking for help at work”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking for help at work?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Simple workplace messages",
+            "Devlope kapasite pou konprann, itilize epi adapte simple workplace messages nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Simple workplace messages mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain simple workplace messages. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Simple workplace messages”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice simple workplace messages?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Travel and transport",
+        "lessons": [
+          [
+            "Means of transportation",
+            "Devlope kapasite pou konprann, itilize epi adapte means of transportation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Means of transportation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain means of transportation. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Means of transportation”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice means of transportation?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Buying a ticket",
+            "Devlope kapasite pou konprann, itilize epi adapte buying a ticket nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Buying a ticket mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain buying a ticket. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Buying a ticket”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice buying a ticket?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking for travel information",
+            "Devlope kapasite pou konprann, itilize epi adapte asking for travel information nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking for travel information mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking for travel information. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking for travel information”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking for travel information?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "At the hotel",
+            "Devlope kapasite pou konprann, itilize epi adapte at the hotel nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. At the hotel mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain at the hotel. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “At the hotel”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice at the hotel?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing a short trip",
+            "Devlope kapasite pou konprann, itilize epi adapte describing a short trip nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing a short trip mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing a short trip. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing a short trip”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing a short trip?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Weather and seasons",
+        "lessons": [
+          [
+            "Weather vocabulary",
+            "Devlope kapasite pou konprann, itilize epi adapte weather vocabulary nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Weather vocabulary mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain weather vocabulary. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Weather vocabulary”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice weather vocabulary?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing today's weather",
+            "Devlope kapasite pou konprann, itilize epi adapte describing today's weather nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing today's weather mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing today's weather. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing today's weather”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing today's weather?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Seasons and activities",
+            "Devlope kapasite pou konprann, itilize epi adapte seasons and activities nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Seasons and activities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain seasons and activities. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Seasons and activities”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice seasons and activities?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Choosing clothes for the weather",
+            "Devlope kapasite pou konprann, itilize epi adapte choosing clothes for the weather nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Choosing clothes for the weather mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain choosing clothes for the weather. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Choosing clothes for the weather”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice choosing clothes for the weather?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making weather plans",
+            "Devlope kapasite pou konprann, itilize epi adapte making weather plans nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Making weather plans mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain making weather plans. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Making weather plans”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice making weather plans?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Past experiences",
+        "lessons": [
+          [
+            "Regular past-tense verbs",
+            "Devlope kapasite pou konprann, itilize epi adapte regular past-tense verbs nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Regular past-tense verbs mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain regular past-tense verbs. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Regular past-tense verbs”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice regular past-tense verbs?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Common irregular past verbs",
+            "Devlope kapasite pou konprann, itilize epi adapte common irregular past verbs nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Common irregular past verbs mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain common irregular past verbs. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Common irregular past verbs”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice common irregular past verbs?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about yesterday",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about yesterday nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about yesterday mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about yesterday. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about yesterday”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about yesterday?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing a past weekend",
+            "Devlope kapasite pou konprann, itilize epi adapte describing a past weekend nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing a past weekend mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing a past weekend. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing a past weekend”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing a past weekend?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking about past events",
+            "Devlope kapasite pou konprann, itilize epi adapte asking about past events nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking about past events mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking about past events. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking about past events”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking about past events?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Future intentions",
+        "lessons": [
+          [
+            "Using going to",
+            "Devlope kapasite pou konprann, itilize epi adapte using going to nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Using going to mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain using going to. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Using going to”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice using going to?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Using will for decisions",
+            "Devlope kapasite pou konprann, itilize epi adapte using will for decisions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Using will for decisions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain using will for decisions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Using will for decisions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice using will for decisions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Future time expressions",
+            "Devlope kapasite pou konprann, itilize epi adapte future time expressions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Future time expressions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain future time expressions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Future time expressions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice future time expressions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making plans with friends",
+            "Devlope kapasite pou konprann, itilize epi adapte making plans with friends nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Making plans with friends mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain making plans with friends. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Making plans with friends”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice making plans with friends?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about personal goals",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about personal goals nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Talking about personal goals mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain talking about personal goals. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Talking about personal goals”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice talking about personal goals?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Everyday conversations",
+        "lessons": [
+          [
+            "Starting a conversation",
+            "Devlope kapasite pou konprann, itilize epi adapte starting a conversation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Starting a conversation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain starting a conversation. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Starting a conversation”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice starting a conversation?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Keeping a conversation going",
+            "Devlope kapasite pou konprann, itilize epi adapte keeping a conversation going nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Keeping a conversation going mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain keeping a conversation going. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Keeping a conversation going”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice keeping a conversation going?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Asking follow-up questions",
+            "Devlope kapasite pou konprann, itilize epi adapte asking follow-up questions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Asking follow-up questions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain asking follow-up questions. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Asking follow-up questions”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice asking follow-up questions?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Ending a conversation politely",
+            "Devlope kapasite pou konprann, itilize epi adapte ending a conversation politely nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Ending a conversation politely mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain ending a conversation politely. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Ending a conversation politely”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice ending a conversation politely?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Telephone basics",
+            "Devlope kapasite pou konprann, itilize epi adapte telephone basics nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Telephone basics mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain telephone basics. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Telephone basics”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice telephone basics?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Useful grammar patterns",
+        "lessons": [
+          [
+            "Object pronouns",
+            "Devlope kapasite pou konprann, itilize epi adapte object pronouns nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Object pronouns mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain object pronouns. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Object pronouns”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice object pronouns?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Possessive adjectives",
+            "Devlope kapasite pou konprann, itilize epi adapte possessive adjectives nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Possessive adjectives mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain possessive adjectives. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Possessive adjectives”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice possessive adjectives?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Countable and uncountable nouns",
+            "Devlope kapasite pou konprann, itilize epi adapte countable and uncountable nouns nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Countable and uncountable nouns mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain countable and uncountable nouns. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Countable and uncountable nouns”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice countable and uncountable nouns?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Some and any",
+            "Devlope kapasite pou konprann, itilize epi adapte some and any nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Some and any mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain some and any. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Some and any”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice some and any?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Much and many",
+            "Devlope kapasite pou konprann, itilize epi adapte much and many nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Much and many mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain much and many. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Much and many”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice much and many?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Reading and writing",
+        "lessons": [
+          [
+            "Understanding short messages",
+            "Devlope kapasite pou konprann, itilize epi adapte understanding short messages nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Understanding short messages mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain understanding short messages. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Understanding short messages”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice understanding short messages?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reading simple notices",
+            "Devlope kapasite pou konprann, itilize epi adapte reading simple notices nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Reading simple notices mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain reading simple notices. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Reading simple notices”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice reading simple notices?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a personal message",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a personal message nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Writing a personal message mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain writing a personal message. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Writing a personal message”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice writing a personal message?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a short email",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a short email nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Writing a short email mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain writing a short email. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Writing a short email”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice writing a short email?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Completing a simple form",
+            "Devlope kapasite pou konprann, itilize epi adapte completing a simple form nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Completing a simple form mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain completing a simple form. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Completing a simple form”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice completing a simple form?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Building confidence",
+        "lessons": [
+          [
+            "Describing a picture",
+            "Devlope kapasite pou konprann, itilize epi adapte describing a picture nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Describing a picture mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain describing a picture. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Describing a picture”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice describing a picture?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining a simple problem",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining a simple problem nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Explaining a simple problem mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain explaining a simple problem. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Explaining a simple problem”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice explaining a simple problem?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving a short opinion",
+            "Devlope kapasite pou konprann, itilize epi adapte giving a short opinion nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Giving a short opinion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain giving a short opinion. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Giving a short opinion”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice giving a short opinion?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Retelling a short story",
+            "Devlope kapasite pou konprann, itilize epi adapte retelling a short story nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Retelling a short story mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain retelling a short story. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Retelling a short story”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice retelling a short story?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ],
+          [
+            "Beginner level review",
+            "Devlope kapasite pou konprann, itilize epi adapte beginner level review nan kominikasyon reyèl.",
+            "Nan nivo sa a, konsantre sou fraz ki klè, vokabilè itil, ak estrikti ki pi souvan parèt nan lavi chak jou. Beginner level review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "I can explain beginner level review. · Could you help me with this? · I would like to practice. · Let me try again.",
+            "Ekri 4 fraz kout sou “Beginner level review”. Li yo awotvwa, epi chanje yon detay nan chak fraz pou pratike ankò.",
+            [
+              "Which approach helps you practice beginner level review?",
+              [
+                "Use clear examples and practice in context",
+                "Avoid using complete sentences",
+                "Memorize words without understanding"
+              ],
+              0
+            ]
+          ]
+        ]
       }
     ]
   },
@@ -2226,6 +3671,1451 @@ window.SPEAKEASY_CURRICULUM = [
                 "One possible solution is…",
                 "The problem yesterday is blue.",
                 "I solution."
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Narrating experiences",
+        "lessons": [
+          [
+            "Past simple and past continuous",
+            "Devlope kapasite pou konprann, itilize epi adapte past simple and past continuous nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Past simple and past continuous mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is past simple and past continuous. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Past simple and past continuous”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about past simple and past continuous clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Sequencing events clearly",
+            "Devlope kapasite pou konprann, itilize epi adapte sequencing events clearly nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Sequencing events clearly mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is sequencing events clearly. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Sequencing events clearly”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about sequencing events clearly clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing an unexpected event",
+            "Devlope kapasite pou konprann, itilize epi adapte describing an unexpected event nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Describing an unexpected event mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is describing an unexpected event. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Describing an unexpected event”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about describing an unexpected event clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Past perfect in context",
+            "Devlope kapasite pou konprann, itilize epi adapte past perfect in context nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Past perfect in context mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is past perfect in context. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Past perfect in context”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about past perfect in context clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Telling a memorable story",
+            "Devlope kapasite pou konprann, itilize epi adapte telling a memorable story nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Telling a memorable story mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is telling a memorable story. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Telling a memorable story”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about telling a memorable story clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Future forms and possibilities",
+        "lessons": [
+          [
+            "Will and going to distinctions",
+            "Devlope kapasite pou konprann, itilize epi adapte will and going to distinctions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Will and going to distinctions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is will and going to distinctions. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Will and going to distinctions”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about will and going to distinctions clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Present continuous for arrangements",
+            "Devlope kapasite pou konprann, itilize epi adapte present continuous for arrangements nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Present continuous for arrangements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is present continuous for arrangements. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Present continuous for arrangements”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about present continuous for arrangements clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Future continuous",
+            "Devlope kapasite pou konprann, itilize epi adapte future continuous nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Future continuous mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is future continuous. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Future continuous”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about future continuous clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Future perfect basics",
+            "Devlope kapasite pou konprann, itilize epi adapte future perfect basics nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Future perfect basics mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is future perfect basics. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Future perfect basics”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about future perfect basics clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making predictions with evidence",
+            "Devlope kapasite pou konprann, itilize epi adapte making predictions with evidence nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Making predictions with evidence mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is making predictions with evidence. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Making predictions with evidence”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about making predictions with evidence clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Conditionals and choices",
+        "lessons": [
+          [
+            "Zero conditional",
+            "Devlope kapasite pou konprann, itilize epi adapte zero conditional nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Zero conditional mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is zero conditional. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Zero conditional”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about zero conditional clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "First conditional",
+            "Devlope kapasite pou konprann, itilize epi adapte first conditional nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. First conditional mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is first conditional. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “First conditional”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about first conditional clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Second conditional",
+            "Devlope kapasite pou konprann, itilize epi adapte second conditional nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Second conditional mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is second conditional. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Second conditional”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about second conditional clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Unless and provided that",
+            "Devlope kapasite pou konprann, itilize epi adapte unless and provided that nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Unless and provided that mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is unless and provided that. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Unless and provided that”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about unless and provided that clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making hypothetical decisions",
+            "Devlope kapasite pou konprann, itilize epi adapte making hypothetical decisions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Making hypothetical decisions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is making hypothetical decisions. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Making hypothetical decisions”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about making hypothetical decisions clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Explaining opinions",
+        "lessons": [
+          [
+            "Giving reasons and examples",
+            "Devlope kapasite pou konprann, itilize epi adapte giving reasons and examples nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Giving reasons and examples mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is giving reasons and examples. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Giving reasons and examples”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about giving reasons and examples clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Agreeing and disagreeing politely",
+            "Devlope kapasite pou konprann, itilize epi adapte agreeing and disagreeing politely nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Agreeing and disagreeing politely mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is agreeing and disagreeing politely. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Agreeing and disagreeing politely”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about agreeing and disagreeing politely clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Qualifying an opinion",
+            "Devlope kapasite pou konprann, itilize epi adapte qualifying an opinion nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Qualifying an opinion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is qualifying an opinion. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Qualifying an opinion”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about qualifying an opinion clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Comparing advantages and disadvantages",
+            "Devlope kapasite pou konprann, itilize epi adapte comparing advantages and disadvantages nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Comparing advantages and disadvantages mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is comparing advantages and disadvantages. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Comparing advantages and disadvantages”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about comparing advantages and disadvantages clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reaching a balanced conclusion",
+            "Devlope kapasite pou konprann, itilize epi adapte reaching a balanced conclusion nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Reaching a balanced conclusion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is reaching a balanced conclusion. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Reaching a balanced conclusion”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about reaching a balanced conclusion clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Communication strategies",
+        "lessons": [
+          [
+            "Clarifying meaning",
+            "Devlope kapasite pou konprann, itilize epi adapte clarifying meaning nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Clarifying meaning mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is clarifying meaning. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Clarifying meaning”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about clarifying meaning clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Paraphrasing a difficult idea",
+            "Devlope kapasite pou konprann, itilize epi adapte paraphrasing a difficult idea nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Paraphrasing a difficult idea mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is paraphrasing a difficult idea. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Paraphrasing a difficult idea”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about paraphrasing a difficult idea clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Checking understanding",
+            "Devlope kapasite pou konprann, itilize epi adapte checking understanding nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Checking understanding mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is checking understanding. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Checking understanding”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about checking understanding clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Interrupting politely",
+            "Devlope kapasite pou konprann, itilize epi adapte interrupting politely nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Interrupting politely mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is interrupting politely. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Interrupting politely”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about interrupting politely clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Handling misunderstandings",
+            "Devlope kapasite pou konprann, itilize epi adapte handling misunderstandings nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Handling misunderstandings mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is handling misunderstandings. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Handling misunderstandings”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about handling misunderstandings clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Workplace communication",
+        "lessons": [
+          [
+            "Describing professional experience",
+            "Devlope kapasite pou konprann, itilize epi adapte describing professional experience nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Describing professional experience mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is describing professional experience. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Describing professional experience”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about describing professional experience clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining responsibilities",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining responsibilities nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Explaining responsibilities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is explaining responsibilities. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Explaining responsibilities”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about explaining responsibilities clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving progress updates",
+            "Devlope kapasite pou konprann, itilize epi adapte giving progress updates nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Giving progress updates mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is giving progress updates. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Giving progress updates”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about giving progress updates clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a clear work email",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a clear work email nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Writing a clear work email mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is writing a clear work email. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Writing a clear work email”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about writing a clear work email clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Participating in a meeting",
+            "Devlope kapasite pou konprann, itilize epi adapte participating in a meeting nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Participating in a meeting mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is participating in a meeting. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Participating in a meeting”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about participating in a meeting clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Travel and problem solving",
+        "lessons": [
+          [
+            "Handling travel delays",
+            "Devlope kapasite pou konprann, itilize epi adapte handling travel delays nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Handling travel delays mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is handling travel delays. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Handling travel delays”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about handling travel delays clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making a complaint politely",
+            "Devlope kapasite pou konprann, itilize epi adapte making a complaint politely nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Making a complaint politely mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is making a complaint politely. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Making a complaint politely”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about making a complaint politely clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Changing a reservation",
+            "Devlope kapasite pou konprann, itilize epi adapte changing a reservation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Changing a reservation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is changing a reservation. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Changing a reservation”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about changing a reservation clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining a lost item",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining a lost item nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Explaining a lost item mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is explaining a lost item. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Explaining a lost item”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about explaining a lost item clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Solving a travel problem",
+            "Devlope kapasite pou konprann, itilize epi adapte solving a travel problem nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Solving a travel problem mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is solving a travel problem. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Solving a travel problem”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about solving a travel problem clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Media and technology",
+        "lessons": [
+          [
+            "Discussing online habits",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing online habits nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Discussing online habits mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is discussing online habits. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Discussing online habits”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about discussing online habits clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing an app or service",
+            "Devlope kapasite pou konprann, itilize epi adapte describing an app or service nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Describing an app or service mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is describing an app or service. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Describing an app or service”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about describing an app or service clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Digital privacy vocabulary",
+            "Devlope kapasite pou konprann, itilize epi adapte digital privacy vocabulary nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Digital privacy vocabulary mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is digital privacy vocabulary. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Digital privacy vocabulary”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about digital privacy vocabulary clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluating online information",
+            "Devlope kapasite pou konprann, itilize epi adapte evaluating online information nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Evaluating online information mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is evaluating online information. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Evaluating online information”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about evaluating online information clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about technology changes",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about technology changes nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Talking about technology changes mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is talking about technology changes. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Talking about technology changes”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about talking about technology changes clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Relationships and society",
+        "lessons": [
+          [
+            "Resolving everyday conflict",
+            "Devlope kapasite pou konprann, itilize epi adapte resolving everyday conflict nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Resolving everyday conflict mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is resolving everyday conflict. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Resolving everyday conflict”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about resolving everyday conflict clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Setting personal boundaries",
+            "Devlope kapasite pou konprann, itilize epi adapte setting personal boundaries nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Setting personal boundaries mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is setting personal boundaries. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Setting personal boundaries”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about setting personal boundaries clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing social expectations",
+            "Devlope kapasite pou konprann, itilize epi adapte describing social expectations nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Describing social expectations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is describing social expectations. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Describing social expectations”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about describing social expectations clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Discussing community issues",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing community issues nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Discussing community issues mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is discussing community issues. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Discussing community issues”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about discussing community issues clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Showing empathy in conversation",
+            "Devlope kapasite pou konprann, itilize epi adapte showing empathy in conversation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Showing empathy in conversation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is showing empathy in conversation. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Showing empathy in conversation”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about showing empathy in conversation clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Grammar for precision",
+        "lessons": [
+          [
+            "Present perfect and past simple",
+            "Devlope kapasite pou konprann, itilize epi adapte present perfect and past simple nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Present perfect and past simple mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is present perfect and past simple. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Present perfect and past simple”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about present perfect and past simple clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Present perfect continuous",
+            "Devlope kapasite pou konprann, itilize epi adapte present perfect continuous nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Present perfect continuous mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is present perfect continuous. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Present perfect continuous”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about present perfect continuous clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Relative clauses",
+            "Devlope kapasite pou konprann, itilize epi adapte relative clauses nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Relative clauses mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is relative clauses. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Relative clauses”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about relative clauses clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reported statements",
+            "Devlope kapasite pou konprann, itilize epi adapte reported statements nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Reported statements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is reported statements. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Reported statements”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about reported statements clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Gerunds and infinitives",
+            "Devlope kapasite pou konprann, itilize epi adapte gerunds and infinitives nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Gerunds and infinitives mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is gerunds and infinitives. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Gerunds and infinitives”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about gerunds and infinitives clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Vocabulary and collocations",
+        "lessons": [
+          [
+            "Make and do collocations",
+            "Devlope kapasite pou konprann, itilize epi adapte make and do collocations nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Make and do collocations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is make and do collocations. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Make and do collocations”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about make and do collocations clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Phrasal verbs for daily life",
+            "Devlope kapasite pou konprann, itilize epi adapte phrasal verbs for daily life nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Phrasal verbs for daily life mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is phrasal verbs for daily life. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Phrasal verbs for daily life”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about phrasal verbs for daily life clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Word families",
+            "Devlope kapasite pou konprann, itilize epi adapte word families nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Word families mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is word families. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Word families”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about word families clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Common dependent prepositions",
+            "Devlope kapasite pou konprann, itilize epi adapte common dependent prepositions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Common dependent prepositions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is common dependent prepositions. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Common dependent prepositions”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about common dependent prepositions clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Choosing natural collocations",
+            "Devlope kapasite pou konprann, itilize epi adapte choosing natural collocations nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Choosing natural collocations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is choosing natural collocations. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Choosing natural collocations”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about choosing natural collocations clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Reading for meaning",
+        "lessons": [
+          [
+            "Identifying the main argument",
+            "Devlope kapasite pou konprann, itilize epi adapte identifying the main argument nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Identifying the main argument mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is identifying the main argument. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Identifying the main argument”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about identifying the main argument clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Finding supporting details",
+            "Devlope kapasite pou konprann, itilize epi adapte finding supporting details nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Finding supporting details mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is finding supporting details. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Finding supporting details”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about finding supporting details clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Understanding reference words",
+            "Devlope kapasite pou konprann, itilize epi adapte understanding reference words nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Understanding reference words mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is understanding reference words. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Understanding reference words”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about understanding reference words clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Guessing meaning from context",
+            "Devlope kapasite pou konprann, itilize epi adapte guessing meaning from context nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Guessing meaning from context mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is guessing meaning from context. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Guessing meaning from context”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about guessing meaning from context clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Recognizing the writer's attitude",
+            "Devlope kapasite pou konprann, itilize epi adapte recognizing the writer's attitude nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Recognizing the writer's attitude mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is recognizing the writer's attitude. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Recognizing the writer's attitude”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about recognizing the writer's attitude clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Writing with structure",
+        "lessons": [
+          [
+            "Organizing a clear paragraph",
+            "Devlope kapasite pou konprann, itilize epi adapte organizing a clear paragraph nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Organizing a clear paragraph mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is organizing a clear paragraph. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Organizing a clear paragraph”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about organizing a clear paragraph clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Using linking expressions",
+            "Devlope kapasite pou konprann, itilize epi adapte using linking expressions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Using linking expressions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is using linking expressions. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Using linking expressions”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about using linking expressions clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a complaint email",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a complaint email nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Writing a complaint email mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is writing a complaint email. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Writing a complaint email”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about writing a complaint email clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a short report",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a short report nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Writing a short report mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is writing a short report. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Writing a short report”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about writing a short report clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Editing for clarity",
+            "Devlope kapasite pou konprann, itilize epi adapte editing for clarity nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Editing for clarity mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is editing for clarity. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Editing for clarity”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about editing for clarity clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Listening and speaking",
+        "lessons": [
+          [
+            "Understanding connected speech",
+            "Devlope kapasite pou konprann, itilize epi adapte understanding connected speech nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Understanding connected speech mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is understanding connected speech. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Understanding connected speech”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about understanding connected speech clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Following a longer explanation",
+            "Devlope kapasite pou konprann, itilize epi adapte following a longer explanation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Following a longer explanation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is following a longer explanation. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Following a longer explanation”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about following a longer explanation clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Taking useful notes",
+            "Devlope kapasite pou konprann, itilize epi adapte taking useful notes nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Taking useful notes mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is taking useful notes. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Taking useful notes”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about taking useful notes clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Summarizing what you heard",
+            "Devlope kapasite pou konprann, itilize epi adapte summarizing what you heard nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Summarizing what you heard mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is summarizing what you heard. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Summarizing what you heard”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about summarizing what you heard clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving a short presentation",
+            "Devlope kapasite pou konprann, itilize epi adapte giving a short presentation nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Giving a short presentation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is giving a short presentation. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Giving a short presentation”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about giving a short presentation clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Money and practical decisions",
+        "lessons": [
+          [
+            "Discussing a budget",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing a budget nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Discussing a budget mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is discussing a budget. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Discussing a budget”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about discussing a budget clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Comparing financial options",
+            "Devlope kapasite pou konprann, itilize epi adapte comparing financial options nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Comparing financial options mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is comparing financial options. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Comparing financial options”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about comparing financial options clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining a purchase decision",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining a purchase decision nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Explaining a purchase decision mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is explaining a purchase decision. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Explaining a purchase decision”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about explaining a purchase decision clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about saving goals",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about saving goals nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Talking about saving goals mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is talking about saving goals. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Talking about saving goals”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about talking about saving goals clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Negotiating a simple agreement",
+            "Devlope kapasite pou konprann, itilize epi adapte negotiating a simple agreement nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Negotiating a simple agreement mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is negotiating a simple agreement. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Negotiating a simple agreement”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about negotiating a simple agreement clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Culture and current issues",
+        "lessons": [
+          [
+            "Describing cultural traditions",
+            "Devlope kapasite pou konprann, itilize epi adapte describing cultural traditions nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Describing cultural traditions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is describing cultural traditions. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Describing cultural traditions”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about describing cultural traditions clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Discussing education issues",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing education issues nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Discussing education issues mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is discussing education issues. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Discussing education issues”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about discussing education issues clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Talking about the environment",
+            "Devlope kapasite pou konprann, itilize epi adapte talking about the environment nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Talking about the environment mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is talking about the environment. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Talking about the environment”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about talking about the environment clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Exploring different perspectives",
+            "Devlope kapasite pou konprann, itilize epi adapte exploring different perspectives nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Exploring different perspectives mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is exploring different perspectives. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Exploring different perspectives”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about exploring different perspectives clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Avoiding overgeneralizations",
+            "Devlope kapasite pou konprann, itilize epi adapte avoiding overgeneralizations nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Avoiding overgeneralizations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is avoiding overgeneralizations. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Avoiding overgeneralizations”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about avoiding overgeneralizations clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Independent communication",
+        "lessons": [
+          [
+            "Speaking without a script",
+            "Devlope kapasite pou konprann, itilize epi adapte speaking without a script nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Speaking without a script mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is speaking without a script. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Speaking without a script”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about speaking without a script clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Expanding answers naturally",
+            "Devlope kapasite pou konprann, itilize epi adapte expanding answers naturally nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Expanding answers naturally mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is expanding answers naturally. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Expanding answers naturally”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about expanding answers naturally clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Supporting claims with examples",
+            "Devlope kapasite pou konprann, itilize epi adapte supporting claims with examples nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Supporting claims with examples mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is supporting claims with examples. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Supporting claims with examples”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about supporting claims with examples clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Self-correcting while speaking",
+            "Devlope kapasite pou konprann, itilize epi adapte self-correcting while speaking nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Self-correcting while speaking mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is self-correcting while speaking. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Self-correcting while speaking”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about self-correcting while speaking clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
+              ],
+              0
+            ]
+          ],
+          [
+            "Intermediate level review",
+            "Devlope kapasite pou konprann, itilize epi adapte intermediate level review nan kominikasyon reyèl.",
+            "Nan nivo sa a, konekte lide yo, bay plis detay, epi chwazi estrikti ki adapte ak kontèks la. Intermediate level review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "One important point is intermediate level review. · For example, this can happen in everyday situations. · Although the details differ, the main idea remains clear.",
+            "Prepare yon repons 6–8 fraz sou “Intermediate level review”. Bay yon rezon, yon egzanp, epi poze tèt ou yon kesyon swivi pou devlope repons lan.",
+            [
+              "What makes communication about intermediate level review clearer?",
+              [
+                "Connect ideas and support them with relevant details",
+                "Give unrelated answers",
+                "Ignore the listener's questions"
               ],
               0
             ]
@@ -2494,6 +5384,1451 @@ window.SPEAKEASY_CURRICULUM = [
             ]
           ]
         ]
+      },
+      {
+        "title": "Complex grammar in context",
+        "lessons": [
+          [
+            "Advanced tense contrasts",
+            "Devlope kapasite pou konprann, itilize epi adapte advanced tense contrasts nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Advanced tense contrasts mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach advanced tense contrasts is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Advanced tense contrasts”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling advanced tense contrasts at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Mixed conditionals",
+            "Devlope kapasite pou konprann, itilize epi adapte mixed conditionals nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Mixed conditionals mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach mixed conditionals is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Mixed conditionals”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling mixed conditionals at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Inversion for emphasis",
+            "Devlope kapasite pou konprann, itilize epi adapte inversion for emphasis nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Inversion for emphasis mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach inversion for emphasis is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Inversion for emphasis”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling inversion for emphasis at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Cleft sentences",
+            "Devlope kapasite pou konprann, itilize epi adapte cleft sentences nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Cleft sentences mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach cleft sentences is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Cleft sentences”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling cleft sentences at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Ellipsis and substitution",
+            "Devlope kapasite pou konprann, itilize epi adapte ellipsis and substitution nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Ellipsis and substitution mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach ellipsis and substitution is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Ellipsis and substitution”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling ellipsis and substitution at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Nuanced vocabulary",
+        "lessons": [
+          [
+            "Connotation and denotation",
+            "Devlope kapasite pou konprann, itilize epi adapte connotation and denotation nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Connotation and denotation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach connotation and denotation is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Connotation and denotation”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling connotation and denotation at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "近 false friends and precise word choice",
+            "Devlope kapasite pou konprann, itilize epi adapte 近 false friends and precise word choice nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. 近 false friends and precise word choice mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach 近 false friends and precise word choice is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “近 false friends and precise word choice”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling 近 false friends and precise word choice at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Register-sensitive vocabulary",
+            "Devlope kapasite pou konprann, itilize epi adapte register-sensitive vocabulary nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Register-sensitive vocabulary mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach register-sensitive vocabulary is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Register-sensitive vocabulary”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling register-sensitive vocabulary at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Collocations in professional English",
+            "Devlope kapasite pou konprann, itilize epi adapte collocations in professional english nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Collocations in professional English mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach collocations in professional english is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Collocations in professional English”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling collocations in professional english at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Avoiding vague language",
+            "Devlope kapasite pou konprann, itilize epi adapte avoiding vague language nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Avoiding vague language mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach avoiding vague language is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Avoiding vague language”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling avoiding vague language at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Natural spoken English",
+        "lessons": [
+          [
+            "Discourse markers in conversation",
+            "Devlope kapasite pou konprann, itilize epi adapte discourse markers in conversation nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Discourse markers in conversation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach discourse markers in conversation is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Discourse markers in conversation”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling discourse markers in conversation at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Hedging and softening statements",
+            "Devlope kapasite pou konprann, itilize epi adapte hedging and softening statements nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Hedging and softening statements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach hedging and softening statements is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Hedging and softening statements”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling hedging and softening statements at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Idiomatic phrasal verbs",
+            "Devlope kapasite pou konprann, itilize epi adapte idiomatic phrasal verbs nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Idiomatic phrasal verbs mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach idiomatic phrasal verbs is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Idiomatic phrasal verbs”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling idiomatic phrasal verbs at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Implied meaning and inference",
+            "Devlope kapasite pou konprann, itilize epi adapte implied meaning and inference nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Implied meaning and inference mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach implied meaning and inference is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Implied meaning and inference”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling implied meaning and inference at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Managing turn-taking naturally",
+            "Devlope kapasite pou konprann, itilize epi adapte managing turn-taking naturally nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Managing turn-taking naturally mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach managing turn-taking naturally is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Managing turn-taking naturally”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling managing turn-taking naturally at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Argument and persuasion",
+        "lessons": [
+          [
+            "Building a line of argument",
+            "Devlope kapasite pou konprann, itilize epi adapte building a line of argument nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Building a line of argument mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach building a line of argument is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Building a line of argument”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling building a line of argument at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Anticipating counterarguments",
+            "Devlope kapasite pou konprann, itilize epi adapte anticipating counterarguments nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Anticipating counterarguments mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach anticipating counterarguments is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Anticipating counterarguments”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling anticipating counterarguments at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Conceding and rebutting",
+            "Devlope kapasite pou konprann, itilize epi adapte conceding and rebutting nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Conceding and rebutting mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach conceding and rebutting is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Conceding and rebutting”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling conceding and rebutting at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Using evidence persuasively",
+            "Devlope kapasite pou konprann, itilize epi adapte using evidence persuasively nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Using evidence persuasively mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach using evidence persuasively is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Using evidence persuasively”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling using evidence persuasively at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Drawing careful conclusions",
+            "Devlope kapasite pou konprann, itilize epi adapte drawing careful conclusions nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Drawing careful conclusions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach drawing careful conclusions is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Drawing careful conclusions”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling drawing careful conclusions at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Professional communication",
+        "lessons": [
+          [
+            "Leading a meeting",
+            "Devlope kapasite pou konprann, itilize epi adapte leading a meeting nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Leading a meeting mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach leading a meeting is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Leading a meeting”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling leading a meeting at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Giving constructive feedback",
+            "Devlope kapasite pou konprann, itilize epi adapte giving constructive feedback nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Giving constructive feedback mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach giving constructive feedback is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Giving constructive feedback”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling giving constructive feedback at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing executive summaries",
+            "Devlope kapasite pou konprann, itilize epi adapte writing executive summaries nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Writing executive summaries mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach writing executive summaries is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Writing executive summaries”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling writing executive summaries at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Presenting recommendations",
+            "Devlope kapasite pou konprann, itilize epi adapte presenting recommendations nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Presenting recommendations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach presenting recommendations is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Presenting recommendations”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling presenting recommendations at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Managing difficult conversations",
+            "Devlope kapasite pou konprann, itilize epi adapte managing difficult conversations nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Managing difficult conversations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach managing difficult conversations is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Managing difficult conversations”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling managing difficult conversations at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Academic skills",
+        "lessons": [
+          [
+            "Synthesizing multiple sources",
+            "Devlope kapasite pou konprann, itilize epi adapte synthesizing multiple sources nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Synthesizing multiple sources mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach synthesizing multiple sources is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Synthesizing multiple sources”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling synthesizing multiple sources at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Paraphrasing accurately",
+            "Devlope kapasite pou konprann, itilize epi adapte paraphrasing accurately nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Paraphrasing accurately mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach paraphrasing accurately is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Paraphrasing accurately”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling paraphrasing accurately at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Integrating quotations",
+            "Devlope kapasite pou konprann, itilize epi adapte integrating quotations nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Integrating quotations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach integrating quotations is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Integrating quotations”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling integrating quotations at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a critical response",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a critical response nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Writing a critical response mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach writing a critical response is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Writing a critical response”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling writing a critical response at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Referencing claims responsibly",
+            "Devlope kapasite pou konprann, itilize epi adapte referencing claims responsibly nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Referencing claims responsibly mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach referencing claims responsibly is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Referencing claims responsibly”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling referencing claims responsibly at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Media and critical thinking",
+        "lessons": [
+          [
+            "Detecting loaded language",
+            "Devlope kapasite pou konprann, itilize epi adapte detecting loaded language nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Detecting loaded language mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach detecting loaded language is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Detecting loaded language”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling detecting loaded language at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Separating fact from interpretation",
+            "Devlope kapasite pou konprann, itilize epi adapte separating fact from interpretation nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Separating fact from interpretation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach separating fact from interpretation is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Separating fact from interpretation”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling separating fact from interpretation at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluating source credibility",
+            "Devlope kapasite pou konprann, itilize epi adapte evaluating source credibility nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Evaluating source credibility mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach evaluating source credibility is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Evaluating source credibility”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling evaluating source credibility at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Recognizing logical fallacies",
+            "Devlope kapasite pou konprann, itilize epi adapte recognizing logical fallacies nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Recognizing logical fallacies mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach recognizing logical fallacies is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Recognizing logical fallacies”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling recognizing logical fallacies at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Analyzing persuasive media",
+            "Devlope kapasite pou konprann, itilize epi adapte analyzing persuasive media nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Analyzing persuasive media mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach analyzing persuasive media is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Analyzing persuasive media”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling analyzing persuasive media at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Workplace problem solving",
+        "lessons": [
+          [
+            "Explaining a complex process",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining a complex process nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Explaining a complex process mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach explaining a complex process is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Explaining a complex process”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling explaining a complex process at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reporting a project risk",
+            "Devlope kapasite pou konprann, itilize epi adapte reporting a project risk nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Reporting a project risk mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach reporting a project risk is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Reporting a project risk”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling reporting a project risk at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Proposing process improvements",
+            "Devlope kapasite pou konprann, itilize epi adapte proposing process improvements nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Proposing process improvements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach proposing process improvements is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Proposing process improvements”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling proposing process improvements at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Negotiating priorities",
+            "Devlope kapasite pou konprann, itilize epi adapte negotiating priorities nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Negotiating priorities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach negotiating priorities is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Negotiating priorities”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling negotiating priorities at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Documenting decisions",
+            "Devlope kapasite pou konprann, itilize epi adapte documenting decisions nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Documenting decisions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach documenting decisions is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Documenting decisions”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling documenting decisions at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Social issues and debate",
+        "lessons": [
+          [
+            "Discussing inequality carefully",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing inequality carefully nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Discussing inequality carefully mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach discussing inequality carefully is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Discussing inequality carefully”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling discussing inequality carefully at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Debating public policy",
+            "Devlope kapasite pou konprann, itilize epi adapte debating public policy nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Debating public policy mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach debating public policy is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Debating public policy”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling debating public policy at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Exploring ethical dilemmas",
+            "Devlope kapasite pou konprann, itilize epi adapte exploring ethical dilemmas nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Exploring ethical dilemmas mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach exploring ethical dilemmas is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Exploring ethical dilemmas”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling exploring ethical dilemmas at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Balancing competing interests",
+            "Devlope kapasite pou konprann, itilize epi adapte balancing competing interests nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Balancing competing interests mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach balancing competing interests is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Balancing competing interests”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling balancing competing interests at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Facilitating respectful debate",
+            "Devlope kapasite pou konprann, itilize epi adapte facilitating respectful debate nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Facilitating respectful debate mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach facilitating respectful debate is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Facilitating respectful debate”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling facilitating respectful debate at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Precision in writing",
+        "lessons": [
+          [
+            "Sentence variety and rhythm",
+            "Devlope kapasite pou konprann, itilize epi adapte sentence variety and rhythm nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Sentence variety and rhythm mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach sentence variety and rhythm is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Sentence variety and rhythm”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling sentence variety and rhythm at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Cohesion across paragraphs",
+            "Devlope kapasite pou konprann, itilize epi adapte cohesion across paragraphs nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Cohesion across paragraphs mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach cohesion across paragraphs is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Cohesion across paragraphs”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling cohesion across paragraphs at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Avoiding ambiguity",
+            "Devlope kapasite pou konprann, itilize epi adapte avoiding ambiguity nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Avoiding ambiguity mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach avoiding ambiguity is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Avoiding ambiguity”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling avoiding ambiguity at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Concise formal writing",
+            "Devlope kapasite pou konprann, itilize epi adapte concise formal writing nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Concise formal writing mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach concise formal writing is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Concise formal writing”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling concise formal writing at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Proofreading complex sentences",
+            "Devlope kapasite pou konprann, itilize epi adapte proofreading complex sentences nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Proofreading complex sentences mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach proofreading complex sentences is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Proofreading complex sentences”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling proofreading complex sentences at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Advanced listening",
+        "lessons": [
+          [
+            "Following different accents",
+            "Devlope kapasite pou konprann, itilize epi adapte following different accents nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Following different accents mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach following different accents is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Following different accents”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling following different accents at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Identifying implied opinions",
+            "Devlope kapasite pou konprann, itilize epi adapte identifying implied opinions nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Identifying implied opinions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach identifying implied opinions is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Identifying implied opinions”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling identifying implied opinions at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Tracking a multi-speaker discussion",
+            "Devlope kapasite pou konprann, itilize epi adapte tracking a multi-speaker discussion nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Tracking a multi-speaker discussion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach tracking a multi-speaker discussion is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Tracking a multi-speaker discussion”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling tracking a multi-speaker discussion at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Understanding fast connected speech",
+            "Devlope kapasite pou konprann, itilize epi adapte understanding fast connected speech nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Understanding fast connected speech mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach understanding fast connected speech is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Understanding fast connected speech”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling understanding fast connected speech at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Summarizing nuanced viewpoints",
+            "Devlope kapasite pou konprann, itilize epi adapte summarizing nuanced viewpoints nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Summarizing nuanced viewpoints mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach summarizing nuanced viewpoints is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Summarizing nuanced viewpoints”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling summarizing nuanced viewpoints at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Presentation and storytelling",
+        "lessons": [
+          [
+            "Opening a persuasive presentation",
+            "Devlope kapasite pou konprann, itilize epi adapte opening a persuasive presentation nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Opening a persuasive presentation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach opening a persuasive presentation is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Opening a persuasive presentation”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling opening a persuasive presentation at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Structuring a compelling narrative",
+            "Devlope kapasite pou konprann, itilize epi adapte structuring a compelling narrative nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Structuring a compelling narrative mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach structuring a compelling narrative is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Structuring a compelling narrative”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling structuring a compelling narrative at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Using signposting language",
+            "Devlope kapasite pou konprann, itilize epi adapte using signposting language nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Using signposting language mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach using signposting language is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Using signposting language”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling using signposting language at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Handling challenging questions",
+            "Devlope kapasite pou konprann, itilize epi adapte handling challenging questions nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Handling challenging questions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach handling challenging questions is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Handling challenging questions”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling handling challenging questions at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Closing with a clear takeaway",
+            "Devlope kapasite pou konprann, itilize epi adapte closing with a clear takeaway nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Closing with a clear takeaway mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach closing with a clear takeaway is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Closing with a clear takeaway”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling closing with a clear takeaway at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Idioms and figurative language",
+        "lessons": [
+          [
+            "Metaphors in everyday English",
+            "Devlope kapasite pou konprann, itilize epi adapte metaphors in everyday english nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Metaphors in everyday English mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach metaphors in everyday english is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Metaphors in everyday English”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling metaphors in everyday english at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Idioms in professional contexts",
+            "Devlope kapasite pou konprann, itilize epi adapte idioms in professional contexts nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Idioms in professional contexts mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach idioms in professional contexts is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Idioms in professional contexts”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling idioms in professional contexts at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Irony and understatement",
+            "Devlope kapasite pou konprann, itilize epi adapte irony and understatement nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Irony and understatement mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach irony and understatement is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Irony and understatement”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling irony and understatement at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Proverbs and cultural references",
+            "Devlope kapasite pou konprann, itilize epi adapte proverbs and cultural references nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Proverbs and cultural references mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach proverbs and cultural references is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Proverbs and cultural references”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling proverbs and cultural references at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Choosing figurative language carefully",
+            "Devlope kapasite pou konprann, itilize epi adapte choosing figurative language carefully nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Choosing figurative language carefully mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach choosing figurative language carefully is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Choosing figurative language carefully”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling choosing figurative language carefully at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Research and analysis",
+        "lessons": [
+          [
+            "Formulating a research question",
+            "Devlope kapasite pou konprann, itilize epi adapte formulating a research question nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Formulating a research question mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach formulating a research question is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Formulating a research question”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling formulating a research question at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Comparing conflicting findings",
+            "Devlope kapasite pou konprann, itilize epi adapte comparing conflicting findings nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Comparing conflicting findings mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach comparing conflicting findings is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Comparing conflicting findings”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling comparing conflicting findings at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Interpreting trends cautiously",
+            "Devlope kapasite pou konprann, itilize epi adapte interpreting trends cautiously nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Interpreting trends cautiously mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach interpreting trends cautiously is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Interpreting trends cautiously”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling interpreting trends cautiously at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining limitations",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining limitations nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Explaining limitations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach explaining limitations is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Explaining limitations”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling explaining limitations at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing an evidence-based conclusion",
+            "Devlope kapasite pou konprann, itilize epi adapte writing an evidence-based conclusion nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Writing an evidence-based conclusion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach writing an evidence-based conclusion is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Writing an evidence-based conclusion”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling writing an evidence-based conclusion at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Negotiation and diplomacy",
+        "lessons": [
+          [
+            "Identifying underlying interests",
+            "Devlope kapasite pou konprann, itilize epi adapte identifying underlying interests nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Identifying underlying interests mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach identifying underlying interests is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Identifying underlying interests”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling identifying underlying interests at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making tactful proposals",
+            "Devlope kapasite pou konprann, itilize epi adapte making tactful proposals nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Making tactful proposals mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach making tactful proposals is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Making tactful proposals”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling making tactful proposals at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Expressing reservations diplomatically",
+            "Devlope kapasite pou konprann, itilize epi adapte expressing reservations diplomatically nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Expressing reservations diplomatically mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach expressing reservations diplomatically is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Expressing reservations diplomatically”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling expressing reservations diplomatically at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Finding mutually beneficial options",
+            "Devlope kapasite pou konprann, itilize epi adapte finding mutually beneficial options nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Finding mutually beneficial options mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach finding mutually beneficial options is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Finding mutually beneficial options”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling finding mutually beneficial options at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Confirming negotiated agreements",
+            "Devlope kapasite pou konprann, itilize epi adapte confirming negotiated agreements nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Confirming negotiated agreements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach confirming negotiated agreements is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Confirming negotiated agreements”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling confirming negotiated agreements at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Fluency and flexibility",
+        "lessons": [
+          [
+            "Reformulating under pressure",
+            "Devlope kapasite pou konprann, itilize epi adapte reformulating under pressure nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Reformulating under pressure mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach reformulating under pressure is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Reformulating under pressure”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling reformulating under pressure at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Explaining abstract concepts",
+            "Devlope kapasite pou konprann, itilize epi adapte explaining abstract concepts nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Explaining abstract concepts mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach explaining abstract concepts is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Explaining abstract concepts”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling explaining abstract concepts at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Moving between formal and informal styles",
+            "Devlope kapasite pou konprann, itilize epi adapte moving between formal and informal styles nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Moving between formal and informal styles mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach moving between formal and informal styles is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Moving between formal and informal styles”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling moving between formal and informal styles at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Responding spontaneously",
+            "Devlope kapasite pou konprann, itilize epi adapte responding spontaneously nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Responding spontaneously mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach responding spontaneously is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Responding spontaneously”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling responding spontaneously at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Developing a personal speaking style",
+            "Devlope kapasite pou konprann, itilize epi adapte developing a personal speaking style nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Developing a personal speaking style mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach developing a personal speaking style is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Developing a personal speaking style”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling developing a personal speaking style at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Upper-intermediate mastery",
+        "lessons": [
+          [
+            "Integrated grammar review",
+            "Devlope kapasite pou konprann, itilize epi adapte integrated grammar review nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Integrated grammar review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach integrated grammar review is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Integrated grammar review”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling integrated grammar review at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Vocabulary precision review",
+            "Devlope kapasite pou konprann, itilize epi adapte vocabulary precision review nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Vocabulary precision review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach vocabulary precision review is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Vocabulary precision review”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling vocabulary precision review at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Listening and inference review",
+            "Devlope kapasite pou konprann, itilize epi adapte listening and inference review nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Listening and inference review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach listening and inference review is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Listening and inference review”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling listening and inference review at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing and argument review",
+            "Devlope kapasite pou konprann, itilize epi adapte writing and argument review nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Writing and argument review mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach writing and argument review is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Writing and argument review”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling writing and argument review at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ],
+          [
+            "Upper-intermediate level assessment",
+            "Devlope kapasite pou konprann, itilize epi adapte upper-intermediate level assessment nan kominikasyon reyèl.",
+            "Nan nivo sa a, travay sou nuans, presizyon, natiralite, ak fason lide yo konekte nan diskou oswa ekriti. Upper-intermediate level assessment mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A useful way to approach upper-intermediate level assessment is to consider the context. · This distinction matters because it changes the emphasis. · The evidence points towards a more nuanced interpretation.",
+            "Prepare yon ti diskisyon sou “Upper-intermediate level assessment”. Bay yon pozisyon, ajoute yon egzanp, rekonèt yon lòt pèspektiv, epi fini ak yon konklizyon nuanse.",
+            [
+              "What is essential when handling upper-intermediate level assessment at this level?",
+              [
+                "Adapt language to context and express nuance",
+                "Use the same wording in every situation",
+                "Make claims without explanation"
+              ],
+              0
+            ]
+          ]
+        ]
       }
     ]
   },
@@ -2752,6 +7087,1451 @@ window.SPEAKEASY_CURRICULUM = [
                 "targeted practice and reflection",
                 "avoid speaking",
                 "memorize random words"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Rhetorical precision",
+        "lessons": [
+          [
+            "Rhetorical devices and effect",
+            "Devlope kapasite pou konprann, itilize epi adapte rhetorical devices and effect nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Rhetorical devices and effect mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of rhetorical devices and effect requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Rhetorical devices and effect”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of rhetorical devices and effect?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Parallelism and balance",
+            "Devlope kapasite pou konprann, itilize epi adapte parallelism and balance nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Parallelism and balance mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of parallelism and balance requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Parallelism and balance”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of parallelism and balance?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Strategic repetition",
+            "Devlope kapasite pou konprann, itilize epi adapte strategic repetition nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Strategic repetition mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of strategic repetition requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Strategic repetition”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of strategic repetition?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Understatement and emphasis",
+            "Devlope kapasite pou konprann, itilize epi adapte understatement and emphasis nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Understatement and emphasis mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of understatement and emphasis requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Understatement and emphasis”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of understatement and emphasis?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Adapting rhetoric to purpose",
+            "Devlope kapasite pou konprann, itilize epi adapte adapting rhetoric to purpose nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Adapting rhetoric to purpose mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of adapting rhetoric to purpose requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Adapting rhetoric to purpose”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of adapting rhetoric to purpose?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Advanced syntax and style",
+        "lessons": [
+          [
+            "Complex noun phrases",
+            "Devlope kapasite pou konprann, itilize epi adapte complex noun phrases nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Complex noun phrases mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of complex noun phrases requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Complex noun phrases”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of complex noun phrases?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Participial clauses",
+            "Devlope kapasite pou konprann, itilize epi adapte participial clauses nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Participial clauses mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of participial clauses requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Participial clauses”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of participial clauses?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Fronting and inversion",
+            "Devlope kapasite pou konprann, itilize epi adapte fronting and inversion nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Fronting and inversion mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of fronting and inversion requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Fronting and inversion”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of fronting and inversion?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Nominalization in formal prose",
+            "Devlope kapasite pou konprann, itilize epi adapte nominalization in formal prose nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Nominalization in formal prose mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of nominalization in formal prose requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Nominalization in formal prose”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of nominalization in formal prose?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Controlling sentence complexity",
+            "Devlope kapasite pou konprann, itilize epi adapte controlling sentence complexity nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Controlling sentence complexity mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of controlling sentence complexity requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Controlling sentence complexity”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of controlling sentence complexity?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Lexical sophistication",
+        "lessons": [
+          [
+            "Fine shades of meaning",
+            "Devlope kapasite pou konprann, itilize epi adapte fine shades of meaning nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Fine shades of meaning mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of fine shades of meaning requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Fine shades of meaning”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of fine shades of meaning?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Academic word partnerships",
+            "Devlope kapasite pou konprann, itilize epi adapte academic word partnerships nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Academic word partnerships mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of academic word partnerships requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Academic word partnerships”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of academic word partnerships?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Specialist terminology in context",
+            "Devlope kapasite pou konprann, itilize epi adapte specialist terminology in context nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Specialist terminology in context mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of specialist terminology in context requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Specialist terminology in context”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of specialist terminology in context?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluative language",
+            "Devlope kapasite pou konprann, itilize epi adapte evaluative language nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Evaluative language mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of evaluative language requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Evaluative language”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of evaluative language?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Avoiding lexical overstatement",
+            "Devlope kapasite pou konprann, itilize epi adapte avoiding lexical overstatement nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Avoiding lexical overstatement mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of avoiding lexical overstatement requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Avoiding lexical overstatement”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of avoiding lexical overstatement?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Critical argumentation",
+        "lessons": [
+          [
+            "Testing hidden assumptions",
+            "Devlope kapasite pou konprann, itilize epi adapte testing hidden assumptions nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Testing hidden assumptions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of testing hidden assumptions requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Testing hidden assumptions”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of testing hidden assumptions?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Distinguishing evidence from rhetoric",
+            "Devlope kapasite pou konprann, itilize epi adapte distinguishing evidence from rhetoric nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Distinguishing evidence from rhetoric mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of distinguishing evidence from rhetoric requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Distinguishing evidence from rhetoric”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of distinguishing evidence from rhetoric?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluating causal claims",
+            "Devlope kapasite pou konprann, itilize epi adapte evaluating causal claims nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Evaluating causal claims mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of evaluating causal claims requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Evaluating causal claims”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of evaluating causal claims?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Building qualified theses",
+            "Devlope kapasite pou konprann, itilize epi adapte building qualified theses nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Building qualified theses mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of building qualified theses requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Building qualified theses”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of building qualified theses?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Responding to strong objections",
+            "Devlope kapasite pou konprann, itilize epi adapte responding to strong objections nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Responding to strong objections mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of responding to strong objections requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Responding to strong objections”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of responding to strong objections?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Research communication",
+        "lessons": [
+          [
+            "Synthesizing scholarly positions",
+            "Devlope kapasite pou konprann, itilize epi adapte synthesizing scholarly positions nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Synthesizing scholarly positions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of synthesizing scholarly positions requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Synthesizing scholarly positions”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of synthesizing scholarly positions?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reporting research methods",
+            "Devlope kapasite pou konprann, itilize epi adapte reporting research methods nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Reporting research methods mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of reporting research methods requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Reporting research methods”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of reporting research methods?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Describing statistical findings carefully",
+            "Devlope kapasite pou konprann, itilize epi adapte describing statistical findings carefully nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Describing statistical findings carefully mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of describing statistical findings carefully requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Describing statistical findings carefully”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of describing statistical findings carefully?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Discussing limitations and uncertainty",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing limitations and uncertainty nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Discussing limitations and uncertainty mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of discussing limitations and uncertainty requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Discussing limitations and uncertainty”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of discussing limitations and uncertainty?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing an abstract",
+            "Devlope kapasite pou konprann, itilize epi adapte writing an abstract nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Writing an abstract mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of writing an abstract requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Writing an abstract”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of writing an abstract?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Leadership and influence",
+        "lessons": [
+          [
+            "Communicating strategic vision",
+            "Devlope kapasite pou konprann, itilize epi adapte communicating strategic vision nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Communicating strategic vision mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of communicating strategic vision requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Communicating strategic vision”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of communicating strategic vision?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Framing organizational change",
+            "Devlope kapasite pou konprann, itilize epi adapte framing organizational change nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Framing organizational change mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of framing organizational change requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Framing organizational change”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of framing organizational change?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Influencing without authority",
+            "Devlope kapasite pou konprann, itilize epi adapte influencing without authority nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Influencing without authority mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of influencing without authority requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Influencing without authority”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of influencing without authority?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Delivering difficult feedback",
+            "Devlope kapasite pou konprann, itilize epi adapte delivering difficult feedback nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Delivering difficult feedback mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of delivering difficult feedback requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Delivering difficult feedback”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of delivering difficult feedback?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Building consensus",
+            "Devlope kapasite pou konprann, itilize epi adapte building consensus nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Building consensus mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of building consensus requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Building consensus”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of building consensus?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Diplomacy and negotiation",
+        "lessons": [
+          [
+            "Managing high-stakes disagreement",
+            "Devlope kapasite pou konprann, itilize epi adapte managing high-stakes disagreement nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Managing high-stakes disagreement mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of managing high-stakes disagreement requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Managing high-stakes disagreement”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of managing high-stakes disagreement?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Making calibrated concessions",
+            "Devlope kapasite pou konprann, itilize epi adapte making calibrated concessions nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Making calibrated concessions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of making calibrated concessions requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Making calibrated concessions”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of making calibrated concessions?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Communicating non-negotiables",
+            "Devlope kapasite pou konprann, itilize epi adapte communicating non-negotiables nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Communicating non-negotiables mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of communicating non-negotiables requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Communicating non-negotiables”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of communicating non-negotiables?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reframing a deadlock",
+            "Devlope kapasite pou konprann, itilize epi adapte reframing a deadlock nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Reframing a deadlock mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of reframing a deadlock requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Reframing a deadlock”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of reframing a deadlock?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Drafting precise agreements",
+            "Devlope kapasite pou konprann, itilize epi adapte drafting precise agreements nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Drafting precise agreements mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of drafting precise agreements requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Drafting precise agreements”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of drafting precise agreements?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Professional writing mastery",
+        "lessons": [
+          [
+            "Writing a policy brief",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a policy brief nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Writing a policy brief mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of writing a policy brief requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Writing a policy brief”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of writing a policy brief?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Preparing a board-level summary",
+            "Devlope kapasite pou konprann, itilize epi adapte preparing a board-level summary nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Preparing a board-level summary mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of preparing a board-level summary requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Preparing a board-level summary”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of preparing a board-level summary?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Drafting a formal proposal",
+            "Devlope kapasite pou konprann, itilize epi adapte drafting a formal proposal nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Drafting a formal proposal mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of drafting a formal proposal requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Drafting a formal proposal”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of drafting a formal proposal?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Writing a risk assessment",
+            "Devlope kapasite pou konprann, itilize epi adapte writing a risk assessment nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Writing a risk assessment mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of writing a risk assessment requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Writing a risk assessment”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of writing a risk assessment?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Editing for executive clarity",
+            "Devlope kapasite pou konprann, itilize epi adapte editing for executive clarity nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Editing for executive clarity mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of editing for executive clarity requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Editing for executive clarity”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of editing for executive clarity?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Public speaking excellence",
+        "lessons": [
+          [
+            "Designing a memorable opening",
+            "Devlope kapasite pou konprann, itilize epi adapte designing a memorable opening nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Designing a memorable opening mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of designing a memorable opening requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Designing a memorable opening”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of designing a memorable opening?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Using evidence in a speech",
+            "Devlope kapasite pou konprann, itilize epi adapte using evidence in a speech nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Using evidence in a speech mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of using evidence in a speech requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Using evidence in a speech”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of using evidence in a speech?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Controlling pace and emphasis",
+            "Devlope kapasite pou konprann, itilize epi adapte controlling pace and emphasis nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Controlling pace and emphasis mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of controlling pace and emphasis requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Controlling pace and emphasis”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of controlling pace and emphasis?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Handling hostile questions",
+            "Devlope kapasite pou konprann, itilize epi adapte handling hostile questions nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Handling hostile questions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of handling hostile questions requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Handling hostile questions”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of handling hostile questions?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Delivering an effective closing",
+            "Devlope kapasite pou konprann, itilize epi adapte delivering an effective closing nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Delivering an effective closing mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of delivering an effective closing requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Delivering an effective closing”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of delivering an effective closing?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Advanced listening and inference",
+        "lessons": [
+          [
+            "Interpreting implied criticism",
+            "Devlope kapasite pou konprann, itilize epi adapte interpreting implied criticism nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Interpreting implied criticism mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of interpreting implied criticism requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Interpreting implied criticism”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of interpreting implied criticism?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Detecting shifts in stance",
+            "Devlope kapasite pou konprann, itilize epi adapte detecting shifts in stance nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Detecting shifts in stance mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of detecting shifts in stance requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Detecting shifts in stance”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of detecting shifts in stance?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Following dense specialist speech",
+            "Devlope kapasite pou konprann, itilize epi adapte following dense specialist speech nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Following dense specialist speech mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of following dense specialist speech requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Following dense specialist speech”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of following dense specialist speech?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Separating certainty from speculation",
+            "Devlope kapasite pou konprann, itilize epi adapte separating certainty from speculation nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Separating certainty from speculation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of separating certainty from speculation requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Separating certainty from speculation”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of separating certainty from speculation?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Synthesizing competing speakers",
+            "Devlope kapasite pou konprann, itilize epi adapte synthesizing competing speakers nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Synthesizing competing speakers mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of synthesizing competing speakers requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Synthesizing competing speakers”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of synthesizing competing speakers?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Literature and cultural analysis",
+        "lessons": [
+          [
+            "Analyzing narrative perspective",
+            "Devlope kapasite pou konprann, itilize epi adapte analyzing narrative perspective nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Analyzing narrative perspective mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of analyzing narrative perspective requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Analyzing narrative perspective”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of analyzing narrative perspective?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Interpreting symbolism",
+            "Devlope kapasite pou konprann, itilize epi adapte interpreting symbolism nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Interpreting symbolism mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of interpreting symbolism requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Interpreting symbolism”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of interpreting symbolism?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Understanding satire",
+            "Devlope kapasite pou konprann, itilize epi adapte understanding satire nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Understanding satire mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of understanding satire requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Understanding satire”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of understanding satire?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Analyzing tone and subtext",
+            "Devlope kapasite pou konprann, itilize epi adapte analyzing tone and subtext nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Analyzing tone and subtext mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of analyzing tone and subtext requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Analyzing tone and subtext”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of analyzing tone and subtext?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Comparing cultural interpretations",
+            "Devlope kapasite pou konprann, itilize epi adapte comparing cultural interpretations nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Comparing cultural interpretations mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of comparing cultural interpretations requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Comparing cultural interpretations”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of comparing cultural interpretations?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Ethics and complex issues",
+        "lessons": [
+          [
+            "Framing an ethical dilemma",
+            "Devlope kapasite pou konprann, itilize epi adapte framing an ethical dilemma nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Framing an ethical dilemma mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of framing an ethical dilemma requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Framing an ethical dilemma”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of framing an ethical dilemma?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Balancing rights and responsibilities",
+            "Devlope kapasite pou konprann, itilize epi adapte balancing rights and responsibilities nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Balancing rights and responsibilities mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of balancing rights and responsibilities requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Balancing rights and responsibilities”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of balancing rights and responsibilities?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Discussing uncertainty ethically",
+            "Devlope kapasite pou konprann, itilize epi adapte discussing uncertainty ethically nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Discussing uncertainty ethically mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of discussing uncertainty ethically requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Discussing uncertainty ethically”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of discussing uncertainty ethically?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Exploring unintended consequences",
+            "Devlope kapasite pou konprann, itilize epi adapte exploring unintended consequences nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Exploring unintended consequences mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of exploring unintended consequences requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Exploring unintended consequences”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of exploring unintended consequences?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Reaching a defensible position",
+            "Devlope kapasite pou konprann, itilize epi adapte reaching a defensible position nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Reaching a defensible position mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of reaching a defensible position requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Reaching a defensible position”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of reaching a defensible position?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Advanced idiomatic command",
+        "lessons": [
+          [
+            "Subtle idioms and register",
+            "Devlope kapasite pou konprann, itilize epi adapte subtle idioms and register nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Subtle idioms and register mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of subtle idioms and register requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Subtle idioms and register”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of subtle idioms and register?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Metaphorical framing",
+            "Devlope kapasite pou konprann, itilize epi adapte metaphorical framing nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Metaphorical framing mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of metaphorical framing requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Metaphorical framing”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of metaphorical framing?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Nuanced fixed expressions",
+            "Devlope kapasite pou konprann, itilize epi adapte nuanced fixed expressions nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Nuanced fixed expressions mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of nuanced fixed expressions requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Nuanced fixed expressions”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of nuanced fixed expressions?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Humor and wordplay",
+            "Devlope kapasite pou konprann, itilize epi adapte humor and wordplay nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Humor and wordplay mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of humor and wordplay requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Humor and wordplay”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of humor and wordplay?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Avoiding forced idiomatic language",
+            "Devlope kapasite pou konprann, itilize epi adapte avoiding forced idiomatic language nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Avoiding forced idiomatic language mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of avoiding forced idiomatic language requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Avoiding forced idiomatic language”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of avoiding forced idiomatic language?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Editing and style control",
+        "lessons": [
+          [
+            "Removing redundancy",
+            "Devlope kapasite pou konprann, itilize epi adapte removing redundancy nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Removing redundancy mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of removing redundancy requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Removing redundancy”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of removing redundancy?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Improving information flow",
+            "Devlope kapasite pou konprann, itilize epi adapte improving information flow nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Improving information flow mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of improving information flow requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Improving information flow”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of improving information flow?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Maintaining parallel structure",
+            "Devlope kapasite pou konprann, itilize epi adapte maintaining parallel structure nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Maintaining parallel structure mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of maintaining parallel structure requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Maintaining parallel structure”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of maintaining parallel structure?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Resolving referential ambiguity",
+            "Devlope kapasite pou konprann, itilize epi adapte resolving referential ambiguity nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Resolving referential ambiguity mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of resolving referential ambiguity requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Resolving referential ambiguity”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of resolving referential ambiguity?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Editing for a consistent voice",
+            "Devlope kapasite pou konprann, itilize epi adapte editing for a consistent voice nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Editing for a consistent voice mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of editing for a consistent voice requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Editing for a consistent voice”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of editing for a consistent voice?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Cross-cultural communication",
+        "lessons": [
+          [
+            "Managing indirect communication",
+            "Devlope kapasite pou konprann, itilize epi adapte managing indirect communication nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Managing indirect communication mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of managing indirect communication requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Managing indirect communication”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of managing indirect communication?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Recognizing pragmatic differences",
+            "Devlope kapasite pou konprann, itilize epi adapte recognizing pragmatic differences nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Recognizing pragmatic differences mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of recognizing pragmatic differences requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Recognizing pragmatic differences”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of recognizing pragmatic differences?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Repairing cross-cultural misunderstandings",
+            "Devlope kapasite pou konprann, itilize epi adapte repairing cross-cultural misunderstandings nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Repairing cross-cultural misunderstandings mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of repairing cross-cultural misunderstandings requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Repairing cross-cultural misunderstandings”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of repairing cross-cultural misunderstandings?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Adapting persuasive strategies",
+            "Devlope kapasite pou konprann, itilize epi adapte adapting persuasive strategies nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Adapting persuasive strategies mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of adapting persuasive strategies requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Adapting persuasive strategies”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of adapting persuasive strategies?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Communicating across power differences",
+            "Devlope kapasite pou konprann, itilize epi adapte communicating across power differences nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Communicating across power differences mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of communicating across power differences requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Communicating across power differences”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of communicating across power differences?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Strategic communication",
+        "lessons": [
+          [
+            "Crisis communication principles",
+            "Devlope kapasite pou konprann, itilize epi adapte crisis communication principles nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Crisis communication principles mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of crisis communication principles requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Crisis communication principles”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of crisis communication principles?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Communicating uncertainty transparently",
+            "Devlope kapasite pou konprann, itilize epi adapte communicating uncertainty transparently nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Communicating uncertainty transparently mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of communicating uncertainty transparently requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Communicating uncertainty transparently”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of communicating uncertainty transparently?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Tailoring messages to stakeholders",
+            "Devlope kapasite pou konprann, itilize epi adapte tailoring messages to stakeholders nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Tailoring messages to stakeholders mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of tailoring messages to stakeholders requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Tailoring messages to stakeholders”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of tailoring messages to stakeholders?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Defending a recommendation",
+            "Devlope kapasite pou konprann, itilize epi adapte defending a recommendation nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Defending a recommendation mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of defending a recommendation requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Defending a recommendation”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of defending a recommendation?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Evaluating communication impact",
+            "Devlope kapasite pou konprann, itilize epi adapte evaluating communication impact nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Evaluating communication impact mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of evaluating communication impact requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Evaluating communication impact”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of evaluating communication impact?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Advanced mastery and assessment",
+        "lessons": [
+          [
+            "Integrated grammar mastery",
+            "Devlope kapasite pou konprann, itilize epi adapte integrated grammar mastery nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Integrated grammar mastery mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of integrated grammar mastery requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Integrated grammar mastery”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of integrated grammar mastery?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Advanced vocabulary mastery",
+            "Devlope kapasite pou konprann, itilize epi adapte advanced vocabulary mastery nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Advanced vocabulary mastery mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of advanced vocabulary mastery requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Advanced vocabulary mastery”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of advanced vocabulary mastery?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Critical reading mastery",
+            "Devlope kapasite pou konprann, itilize epi adapte critical reading mastery nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Critical reading mastery mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of critical reading mastery requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Critical reading mastery”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of critical reading mastery?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "Professional speaking mastery",
+            "Devlope kapasite pou konprann, itilize epi adapte professional speaking mastery nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. Professional speaking mastery mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of professional speaking mastery requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “Professional speaking mastery”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of professional speaking mastery?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
+              ],
+              0
+            ]
+          ],
+          [
+            "C1–C2 capstone communication",
+            "Devlope kapasite pou konprann, itilize epi adapte c1–c2 capstone communication nan kominikasyon reyèl.",
+            "Nan nivo sa a, analize efè chwa langaj yo, jistifye entèpretasyon ou, epi kominike avèk presizyon nan sitiyasyon konplèks. C1–C2 capstone communication mande pou w remake kontèks la, konprann objektif mesaj la, epi chwazi mo oswa estrikti ki bay sans ou vle a. Pa aprann yon règ poukont li: gade kijan li fonksyone nan fraz, konvèsasyon, ak ekriti. Konpare egzanp yo, remake diferans yo, epi verifye si chwa langaj la adapte ak moun k ap koute a.",
+            "A rigorous discussion of c1–c2 capstone communication requires precise definitions. · The available evidence supports a qualified conclusion. · This interpretation remains defensible, provided its limitations are acknowledged.",
+            "Ekri oswa anrejistre yon analiz sou “C1–C2 capstone communication”. Defini tèm kle yo, soutni entèpretasyon ou ak prèv oswa egzanp, epi idantifye omwen yon limit oswa kont-agiman.",
+            [
+              "Which approach demonstrates mastery of c1–c2 capstone communication?",
+              [
+                "Define terms, evaluate evidence, and qualify conclusions",
+                "Rely on unsupported certainty",
+                "Use complexity without a clear purpose"
               ],
               0
             ]
