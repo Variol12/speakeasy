@@ -2674,7 +2674,7 @@ window.SPEAKEASY_CURRICULUM = [
         ]
       },
       {
-        "title": "Professional mastery",
+        "title": "Metriz pwofesyonèl",
         "lessons": [
           [
             "Leadership communication",
