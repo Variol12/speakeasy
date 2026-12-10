@@ -1,4 +1,4 @@
-/* SpeakEasy Practice track — sequential, level-based activities. */
+/* SpeakEasy monthly Practice: 90 activities per level, with a three-pass daily limit. */
 const PRACTICE_BANK = {
  starter: [
   ["Greetings","Everyday English","Choose the best reply: “Good morning!”",["Good morning!","Good night!","Goodbye!"],0,"“Good morning” se yon fason pou salye yon moun nan maten."],
@@ -61,26 +61,84 @@ const PRACTICE_BANK = {
   ["Complex conditionals","Grammar","If the team had acted sooner, it ___ the issue.",["would have prevented","will prevent","prevents"],0,"Third conditional: If + past perfect, would have + past participle."]
  ]
 };
+const PRACTICE_MONTH = '2026-12';
+const PRACTICE_DAILY_LIMIT = 3;
+const PRACTICE_VARIANTS = [
+ 'At home','At school','With a friend','At work','While shopping','On a trip','At a restaurant','On the phone','In the community'
+];
 let practiceActivityIndex = 0;
 let practiceFeedback = null;
 function practiceDoneIds(){return store.get('practiceCompleted',[])}
-function practiceActivities(){return PRACTICE_BANK[selected]||PRACTICE_BANK.starter}
-function practiceHubPage(){
- const list=practiceActivities(),done=practiceDoneIds(),next=list.findIndex((x,i)=>!done.includes(selected+'-'+i)),level=(CUR.find(x=>x.id===selected)||CUR[0]).name;
- const visible=Math.max(1,next<0?list.length:next+1);
- return '<div class="practiceHub-screen">'+pageHead('PRATIK ANGLE','Sant pratik mwen','Fè aktivite yo youn apre lòt. Pase chak egzèsis pou debloke pwochen an.')+
- '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(selected+'-'+i)).length+'/'+list.length+' aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(done.filter(x=>x.startsWith(selected+'-')).length/list.length*100)+'%"></i></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px">'+list.slice(0,visible).map((a,i)=>{const ok=done.includes(selected+'-'+i);return '<button class="activity practice-activity-card '+(ok?'is-complete':i===next?'is-next':'is-locked')+'" style="text-align:left;border:1px solid var(--line);border-radius:14px;padding:15px;cursor:'+(ok||i===next?'pointer':'not-allowed')+'" '+(ok||i===next?'onclick="openPracticeActivity('+i+')"':'disabled')+'><div class="acticon">'+(ok?'✓':i===next?'▶':'🔒')+'</div><div style="flex:1"><b>'+seEscape(a[0])+'</b><small>'+seEscape(a[1])+' · '+(ok?'Fini':i===next?'Aktivite aktyèl':'Fè aktivite anvan an')+'</small></div></button>'}).join('')+'</div>'+(next<0?'<div class="notice good" style="margin-top:16px">Bravo! Ou fini tout aktivite pratik ki disponib pou nivo sa a.</div>':'')+'</section></div>';
+function practiceDailyLog(){return store.get('practiceDailyLog',{})}
+function practiceToday(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function practiceMonthId(){return PRACTICE_MONTH}
+function practiceActivities(){
+ const seeds=PRACTICE_BANK[selected]||PRACTICE_BANK.starter;
+ const activities=[];
+ for(let round=0;round<9;round++){
+  seeds.forEach((seed,index)=>{
+   const [title,category,question,options,correct,explanation]=seed;
+   const setting=PRACTICE_VARIANTS[round];
+   activities.push([
+    title+' · '+setting,
+    category,
+    round===0?question:'['+setting+'] '+question,
+    options,
+    correct,
+    explanation
+   ]);
+  });
+ }
+ return activities;
 }
-function openPracticeActivity(index){const list=practiceActivities(),done=practiceDoneIds(),next=list.findIndex((x,i)=>!done.includes(selected+'-'+i));if(index>next){toast('Pase aktivite anvan an pou debloke sa a.');return}practiceActivityIndex=index;practiceFeedback=null;showPage('practiceActivity');window.scrollTo({top:0,behavior:'instant'})}
+function practiceActivityId(index){return practiceMonthId()+'-'+selected+'-'+index}
+function practiceTodayIds(){const log=practiceDailyLog();const row=log[practiceToday()];return Array.isArray(row)?row:[]}
+function practiceDailyCount(){return practiceTodayIds().length}
+function practiceAtDailyLimit(){return practiceDailyCount()>=PRACTICE_DAILY_LIMIT}
+function practiceDailyMessage(){
+ return '<div class="notice good practice-daily-limit" style="margin-top:16px"><b>Bravo! 🎉</b><p><strong>English:</strong> You have completed your 3 activities for today! Great job. Come back tomorrow for 3 new activities.</p><p><strong>Kreyòl:</strong> Ou fini 3 aktivite ou yo pou jodi a! Bèl travay. Tounen demen pou 3 nouvo aktivite.</p></div>';
+}
+function practiceHubPage(){
+ const list=practiceActivities(),done=practiceDoneIds(),today=practiceDailyCount();
+ const next=list.findIndex((x,i)=>!done.includes(practiceActivityId(i)));
+ const level=(CUR.find(x=>x.id===selected)||CUR[0]).name;
+ const visible=Math.max(1,next<0?list.length:next+1);
+ const reachedDaily=today>=PRACTICE_DAILY_LIMIT;
+ return '<div class="practiceHub-screen">'+pageHead('PRATIK ANGLE','Sant pratik mwen','Fè jiska 3 aktivite chak jou. Pase chak egzèsis pou debloke pwochen an.')+
+ '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(practiceActivityId(i))).length+'/90 aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(list.filter((x,i)=>done.includes(practiceActivityId(i))).length/90*100)+'%"></i></div><div class="practice-daily-progress"><b>Aktivite jodi a: '+today+'/3</b><span>'+(reachedDaily?'Limit jodi a rive.':'Ou ka fè '+(3-today)+' lòt aktivite jodi a.')+'</span></div>'+
+ (reachedDaily?practiceDailyMessage():'')+
+ '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px">'+list.slice(0,visible).map((a,i)=>{const ok=done.includes(practiceActivityId(i)),isNext=i===next,canOpen=ok||(isNext&&!reachedDaily);return '<button class="activity practice-activity-card '+(ok?'is-complete':isNext?'is-next':'is-locked')+'" style="text-align:left;border:1px solid var(--line);border-radius:14px;padding:15px;cursor:'+(canOpen?'pointer':'not-allowed')+'" '+(canOpen?'onclick="openPracticeActivity('+i+')"':'disabled')+'><div class="acticon">'+(ok?'✓':isNext?'▶':'🔒')+'</div><div style="flex:1"><b>'+seEscape(a[0])+'</b><small>'+seEscape(a[1])+' · '+(ok?'Fini':isNext?(reachedDaily?'Tounen demen':'Aktivite aktyèl'):'Fè aktivite anvan an')+'</small></div></button>'}).join('')+'</div>'+(next<0?'<div class="notice good" style="margin-top:16px">Bravo! Ou fini tout 90 aktivite mwa sa a pou nivo sa a.</div>':'')+'</section></div>';
+}
+function openPracticeActivity(index){
+ const list=practiceActivities(),done=practiceDoneIds(),next=list.findIndex((x,i)=>!done.includes(practiceActivityId(i)));
+ if(index>next){toast('Pase aktivite anvan an pou debloke sa a.');return}
+ if(index===next&&practiceAtDailyLimit()){showPage('practiceHub');toast('You have reached today’s 3-activity limit. Come back tomorrow.');return}
+ practiceActivityIndex=index;practiceFeedback=null;showPage('practiceActivity');window.scrollTo({top:0,behavior:'instant'});
+}
 function practiceActivityPage(){
- const a=practiceActivities()[practiceActivityIndex];if(!a)return practiceHubPage();const done=practiceDoneIds(),id=selected+'-'+practiceActivityIndex,passed=done.includes(id);
- return '<div class="practiceActivity-screen">'+pageHead('AKTIVITE '+(practiceActivityIndex+1)+' SOU '+practiceActivities().length,a[0],a[1]+' · Li kesyon an epi chwazi pi bon repons lan.')+
- '<section class="panel" style="max-width:780px"><div class="eyebrow">KESYON AN ANGLÈ</div><h2 style="line-height:1.5">'+seEscape(a[2])+'</h2><div class="grid" style="gap:10px;margin:20px 0">'+a[3].map((option,i)=>'<label class="activity practice-option" style="display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:'+(passed?'default':'pointer')+'"><input type="radio" name="practiceAnswer" value="'+i+'" '+(passed?'disabled':'')+'><span>'+seEscape(option)+'</span></label>').join('')+'</div><div id="practiceFeedback">'+(practiceFeedback?'<div class="notice '+(practiceFeedback.ok?'good':'bad')+'"><b>'+(practiceFeedback.ok?'Bon repons!':'Eseye ankò.')+'</b><p>'+seEscape(practiceFeedback.message)+'</p></div>':'')+'</div>'+(passed?'<div class="notice good">✓ Aktivite sa a deja fini.</div>':'<button class="btn" onclick="checkPracticeAnswer()">Verifye repons mwen</button>')+'<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn secondary" onclick="showPage(\'practiceHub\')">Retounen nan aktivite yo</button>'+(practiceFeedback?.ok?'<button class="btn" onclick="goToNextPractice()">Pwochen aktivite →</button>':'')+'</div></section>';
+ const a=practiceActivities()[practiceActivityIndex];if(!a)return practiceHubPage();
+ const done=practiceDoneIds(),id=practiceActivityId(practiceActivityIndex),passed=done.includes(id);
+ return '<div class="practiceActivity-screen">'+pageHead('AKTIVITE '+(practiceActivityIndex+1)+' SOU 90',a[0],a[1]+' · Li kesyon an epi chwazi pi bon repons lan.')+
+ '<section class="panel" style="max-width:780px"><div class="eyebrow">KESYON AN ANGLÈ</div><h2 style="line-height:1.5">'+seEscape(a[2])+'</h2><div class="grid" style="gap:10px;margin:20px 0">'+a[3].map((option,i)=>'<label class="activity practice-option" style="display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:'+(passed?'default':'pointer')+'"><input type="radio" name="practiceAnswer" value="'+i+'" '+(passed?'disabled':'')+'><span>'+seEscape(option)+'</span></label>').join('')+'</div><div id="practiceFeedback">'+(practiceFeedback?'<div class="notice '+(practiceFeedback.ok?'good':'bad')+'"><b>'+(practiceFeedback.ok?'Bon repons!':'Eseye ankò.')+'</b><p>'+seEscape(practiceFeedback.message)+'</p></div>':'')+'</div>'+(passed?'<div class="notice good">✓ Aktivite sa a deja fini.</div>':'<button class="btn" onclick="checkPracticeAnswer()">Verifye repons mwen</button>')+'<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn secondary" onclick="showPage(\'practiceHub\')">Retounen nan aktivite yo</button>'+(practiceFeedback?.ok?'<button class="btn" onclick="goToNextPractice()">Pwochen aktivite →</button>':'')+'</div></section></div>';
 }
 function checkPracticeAnswer(){
- const a=practiceActivities()[practiceActivityIndex],chosen=document.querySelector('input[name="practiceAnswer"]:checked');if(!chosen){toast('Chwazi yon repons anvan.');return}
- const ok=Number(chosen.value)===a[4];practiceFeedback={ok,message:ok?a[5]:'Bon repons lan se “'+a[3][a[4]]+'”. '+a[5]};
- if(ok){const done=practiceDoneIds(),id=selected+'-'+practiceActivityIndex;if(!done.includes(id)){done.push(id);store.set('practiceCompleted',done);logLearningEvent('practice',a[0])}}
+ const a=practiceActivities()[practiceActivityIndex],chosen=document.querySelector('input[name="practiceAnswer"]:checked');
+ if(!chosen){toast('Chwazi yon repons anvan.');return}
+ const done=practiceDoneIds(),id=practiceActivityId(practiceActivityIndex);
+ if(done.includes(id)){practiceFeedback={ok:true,message:'Ou te deja fini aktivite sa a.'};render();return}
+ if(practiceAtDailyLimit()){practiceFeedback={ok:false,message:'You have reached today’s 3-activity limit. Come back tomorrow. Ou rive nan limit 3 aktivite pou jodi a. Tounen demen.'};render();return}
+ const ok=Number(chosen.value)===a[4];
+ practiceFeedback={ok,message:ok?a[5]:'Bon repons lan se “'+a[3][a[4]]+'”. '+a[5]};
+ if(ok){
+  done.push(id);store.set('practiceCompleted',done);
+  const log=practiceDailyLog(),today=practiceToday(),todayIds=Array.isArray(log[today])?log[today]:[];
+  if(!todayIds.includes(id))todayIds.push(id);
+  log[today]=todayIds;store.set('practiceDailyLog',log);
+  logLearningEvent('practice',a[0]);
+ }
  render();
 }
-function goToNextPractice(){const list=practiceActivities();if(practiceActivityIndex<list.length-1){openPracticeActivity(practiceActivityIndex+1)}else{showPage('practiceHub')}}
+function goToNextPractice(){
+ if(practiceAtDailyLimit()){showPage('practiceHub');return}
+ const list=practiceActivities();if(practiceActivityIndex<list.length-1){openPracticeActivity(practiceActivityIndex+1)}else{showPage('practiceHub')}
+}
