@@ -587,13 +587,15 @@ function hydrateStudentState(){completed=store.get('completed',[]);selected=stor
 function hasLevelSelection(){return !!user?.admin||localStorage.getItem(studentStorageKey('selectedLevel'))!==null}
 function ensureProgramStart(){let started=store.get('programStartDate',null);if(!started){started=new Date().toISOString();store.set('programStartDate',started)}return started}
 function programCycleKey(){
- const raw=store.get('programStartDate',null)||ensureProgramStart();
+ const raw=String(store.get('programStartDate',null)||ensureProgramStart());
+ const match=raw.match(/^(\\d{4})-(\\d{2})-(\\d{2})/);
+ if(match)return 'cycle-'+match[1]+match[2]+match[3];
  const d=new Date(raw);
  if(Number.isNaN(d.getTime()))return 'cycle-'+new Date().toISOString().slice(0,10).replace(/-/g,'');
- return 'cycle-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+ return 'cycle-'+d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,'0')+String(d.getUTCDate()).padStart(2,'0');
 }
-function carryForwardPackArray(key,oldPrefix,separator){
- const current=programCycleKey(),items=store.get(key,[]);
+function carryForwardPackArray(key,oldPrefix,separator,newBase){
+ const current=newBase||programCycleKey(),items=store.get(key,[]);
  if(!Array.isArray(items))return [];
  const old=oldPrefix+separator,newPrefix=current+separator;
  let changed=false;
