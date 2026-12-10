@@ -390,7 +390,21 @@ body.dark-theme .tutor-chat{background:#0b1425;border-color:#293650}
 body.dark-theme .tutor-bubble{background:#111c32;color:#edf2ff;border-color:#293650}
 @media(max-width:680px){.tutor-panel{padding:15px}.tutor-toolbar{grid-template-columns:1fr;gap:13px}.tutor-chat{height:48vh;min-height:250px;padding:12px}.tutor-message{max-width:94%}.tutor-compose{gap:7px}.tutor-send{min-width:78px;padding:0 10px}.tutor-intro small{max-width:220px}.tutor-status{font-size:9px}}
 
-</style></head>
+</style>
+<style>
+/* Student leaderboard preview */
+.leaderboard-summary{display:flex;align-items:center;gap:16px;max-width:850px}
+.leaderboard-medal,.leaderboard-lock{width:58px;height:58px;display:grid;place-items:center;border-radius:17px;background:var(--pale);font-size:29px;flex-shrink:0}
+.leaderboard-summary h2,.leaderboard-empty h2{font:800 19px "Plus Jakarta Sans";margin:0 0 5px}
+.leaderboard-summary .subtext{margin:0}
+.leaderboard-points{margin-left:auto;font:800 27px "Plus Jakarta Sans";color:var(--blue);white-space:nowrap}
+.leaderboard-points small{font:700 12px "DM Sans",sans-serif}
+.leaderboard-empty{text-align:center;max-width:850px;padding:30px}
+.leaderboard-lock{margin:0 auto 14px}
+.leaderboard-empty p{max-width:580px;margin:0 auto 18px;color:var(--muted);font-size:13px;line-height:1.7}
+@media(max-width:650px){.leaderboard-summary{gap:11px;padding:16px}.leaderboard-medal{width:48px;height:48px}.leaderboard-summary h2{font-size:16px}.leaderboard-points{font-size:22px}.leaderboard-empty{padding:24px 18px}}
+</style>
+</head>
 <body>
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
@@ -611,7 +625,7 @@ const SPEAKEASY_CATEGORIES={
  ]},
  community:{title:'Kominote ak sipò',description:'Zouti sa yo prevwa pou ede elèv yo aprann ansanm epi jwenn sipò.',items:[
   ['Asistan entèlijan anglè','Poze kesyon, pratike konvèsasyon epi jwenn koreksyon.','🤖','aiTutor'],
-  ['Klasman elèv yo','Dekouvri pwogrè ak reyalizasyon lòt elèv yo.','🥇',null],
+  ['Klasman elèv yo','Gade pwen ou; klasman tout elèv yo ap vini.','🥇','leaderboard'],
   ['Kontakte pwofesè mwen','Ekri kesyon ou pou pwofesè a epi kenbe mesaj ou yo.','👩‍🏫','teacherContact']
  ]}
 };
@@ -661,6 +675,22 @@ function teacherContactPage(){
 }
 function saveTeacherMessage(){const field=$('teacherMessageText');const message=field?.value.trim();if(!message){toast('Ekri mesaj ou anvan ou sove li.');return}if(message.length>2000){toast('Mesaj la twò long. Kenbe li anba 2,000 karaktè.');return}const messages=store.get('teacherMessages',[]);messages.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),topic:$('teacherTopic').value,message,createdAt:new Date().toISOString()});store.set('teacherMessages',messages);toast('Mesaj la sove sou aparèy sa a.');render()}
 function deleteTeacherMessage(id){const messages=store.get('teacherMessages',[]).filter(m=>m.id!==id);store.set('teacherMessages',messages);toast('Mesaj la efase.');render()}
+
+/* Student leaderboard preview: personal points are real local data; shared rankings wait for the backend. */
+function leaderboardPage(){
+ const words=store.get('knownVocabulary',[]);
+ const daily=store.get('dailyPracticeDone',false);
+ const points=completed.length*10+(Array.isArray(words)?words.length:0)*2+(daily?5:0);
+ const rows=[
+  ['Leson fini',completed.length,'10 pwen chak'],
+  ['Mo metrize',Array.isArray(words)?words.length:0,'2 pwen chak'],
+  ['Pratik chak jou',daily?1:0,'5 pwen lè li fini']
+ ];
+ return pageHead('KOMINOTE AK SIPÒ','Klasman elèv yo','Swiv pwen ou epi dekouvri kijan klasman kominote a pral fonksyone.')
+ +'<section class="panel leaderboard-summary"><div class="leaderboard-medal">🏅</div><div><div class="eyebrow">PWOgre pèsonèl OU</div><h2>'+tutorEscape(user?.name||'Elèv')+'</h2><p class="subtext">Pwen ou sou aparèy sa a</p></div><strong class="leaderboard-points">'+points+' <small>pwen</small></strong></section>'
+ +'<section class="panel" style="margin-top:16px"><div class="panelhead"><h2>Kijan ou ranmase pwen</h2></div>'+rows.map(r=>'<div class="activity"><div class="acticon">✦</div><div style="flex:1"><b>'+r[0]+'</b><small>'+r[1]+' · '+r[2]+'</small></div></div>').join('')+'</section>'
+ +'<section class="panel leaderboard-empty" style="margin-top:16px"><div class="leaderboard-lock">🌐</div><h2>Klasman kominote a poko aktive</h2><p>Sa ou wè la a se pwen pèsonèl ou sèlman. Pou montre vrè klasman tout elèv yo, nou dwe konekte yon bazdone ak sistèm kont sou sèvè a. Nou poko mete okenn fo non oswa fo rezilta nan klasman an.</p><span class="pill">Ap tann koneksyon backend</span></section>';
+}
 function aiTutorPage(){
  const levelNames={starter:'Starter',beginner:'Beginner',intermediate:'Intermediate',upperIntermediate:'Upper-intermediate',advanced:'Advanced'};
  const welcome='Bonjou! Mwen se pwofesè anglè entèlijan SpeakEasy. 😊\n\nOu ka poze m kesyon an kreyòl oswa an anglè. M ap ede w konprann, pratike, epi amelyore etap pa etap. Ki sa ou ta renmen aprann jodi a?';
@@ -694,7 +724,7 @@ async function sendTutorMessage(){
  finally{tutorBusy=false;render();const chat=$('tutorChat');if(chat)chat.scrollTop=chat.scrollHeight}
 }
 
-function render(){if(!user){openAuth('login');return}applyTheme();syncUser();let content=({dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();$('streak').textContent='0'}
+function render(){if(!user){openAuth('login');return}applyTheme();syncUser();let content=({dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();$('streak').textContent='0'}
 function syncUser(){$('topAvatar').textContent=initials(user?.name);$('adminNav').classList.toggle('hidden',!user?.admin)}
 function openAuth(mode){authMode=mode;$('authOverlay').classList.remove('hidden');$('authBox').innerHTML='<div class="brand" style="padding:0 0 22px"><img class="brand-logo auth-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div><h2>'+(mode==='login'?'Byenvini ankò':'Kreye kont elèv ou')+'</h2><p>'+(mode==='login'?'Konekte pou kontinye aprann anglè.':'Antre nan SpeakEasy epi aprann nan ritm pa w.')+'</p>'+(mode==='register'?'<div class="field"><label>NON OU</label><input id="authName" placeholder="Non ou"></div>':'')+'<div class="field"><label>ADRÈS IMÈL</label><input id="authEmail" type="email" placeholder="you@example.com"></div><div class="field"><label>MODPAS</label><input id="authPassword" type="password" placeholder="Omwen 8 karaktè"></div><button class="btn" style="width:100%;margin-top:8px" onclick="submitAuth()">'+(mode==='login'?'Konekte →':'Kreye kont →')+'</button><div class="authswitch">'+(mode==='login'?'Ou nouvo nan SpeakEasy?':'Ou deja gen yon kont?')+' <button onclick="openAuth(\''+(mode==='login'?'register':'login')+'\')">'+(mode==='login'?'Kreye yon kont':'Konekte')+'</button></div><div class="adminbanner" style="margin-top:18px;margin-bottom:0"><b>Vèsyon demonstrasyon</b><br>Kont ak pwogrè yo estoke nan navigatè sa a sèlman. Pa sèvi ak yon modpas ou itilize sou lòt sèvis.</div><div class="authswitch"><button onclick="closeAuth()">Fèmen</button></div>'}
 function closeAuth(){$('authOverlay').classList.add('hidden')}
