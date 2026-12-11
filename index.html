@@ -546,6 +546,23 @@ body.dark-theme .voicePractice-entry small{color:#c1cbe0!important}
 body.dark-theme .voicePractice-screen .btn.secondary{background:#202f52!important;color:#edf2ff!important;border-color:#455678!important}
 @media(max-width:650px){.voicePractice-card{padding:15px}.voicePractice-phrase{padding:18px 13px}.voicePractice-actions{display:grid;grid-template-columns:1fr}.voicePractice-actions .btn{width:100%}.voicePractice-entry{align-items:stretch}.voicePractice-entry .btn{width:100%}}
 
+
+/* SpeakEasy mobile app navigation — layered onto the stable site */
+.mobile-bottom-nav{display:none}
+@media(max-width:650px){
+ .mobile-bottom-nav{position:fixed;z-index:35;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--paper,#fff);border-top:1px solid var(--line,#e8ebf3);box-shadow:0 -8px 28px rgba(22,34,67,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+ .mobile-tab{min-width:0;min-height:48px;border:0;border-radius:13px;background:transparent;color:var(--muted,#7b859d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:700;line-height:1.1;padding:5px 2px}
+ .mobile-tab-icon{font-size:21px;line-height:1.15;font-weight:700}
+ .mobile-tab.active{background:var(--pale,#eef0ff);color:var(--blue,#5265e8)}
+ .mobile-tab:focus-visible{outline:2px solid var(--blue,#5265e8);outline-offset:2px}
+ .content{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+ body.mobile-nav-hidden .mobile-bottom-nav{display:none}
+}
+@media(min-width:651px){.mobile-bottom-nav{display:none!important}}
+body.dark-theme .mobile-bottom-nav{background:#111c32;border-color:#344563}
+body.dark-theme .mobile-tab{color:#a6b3ca}
+body.dark-theme .mobile-tab.active{background:#1b2e52;color:#a9bcff}
+@media(prefers-reduced-motion:reduce){.mobile-tab{transition:none}}
 </style>
 </head>
 <body>
@@ -565,7 +582,15 @@ body.dark-theme .voicePractice-screen .btn.secondary{background:#202f52!importan
 <main class="main">
 <div class="topbar"><button class="mobilemenu" type="button" onclick="toggleSidebar()" aria-label="Open navigation menu" title="Menu">☰</button><button class="homebtn" onclick="showPage('dashboard')" aria-label="Back to dashboard">⌂</button><div class="crumb">SpeakEasy <span style="color:#b5bdcc">/</span> <b id="crumb">Dashboard</b></div><div class="topright"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Aktive tèm nwa" title="Aktive tèm nwa">☾</button><button class="avatar profile-trigger" id="topAvatar" onclick="openAdminFromProfile()" aria-label="Louvri tablodbò administratè" title="Administratè">S</button></div></div>
 <div class="content" id="view"></div>
-</main></div>
+</main>
+<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main navigation">
+ <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Home"><span class="mobile-tab-icon" aria-hidden="true">⌂</span><span>Home</span></button>
+ <button type="button" class="mobile-tab" data-tab="courses" onclick="showPage('courses')" aria-label="Learn"><span class="mobile-tab-icon" aria-hidden="true">▤</span><span>Learn</span></button>
+ <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="showPage('practiceHub')" aria-label="Practice"><span class="mobile-tab-icon" aria-hidden="true">✦</span><span>Practice</span></button>
+ <button type="button" class="mobile-tab" data-tab="progress" onclick="showPage('progress')" aria-label="Progress"><span class="mobile-tab-icon" aria-hidden="true">◔</span><span>Progress</span></button>
+ <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Profile"><span class="mobile-tab-icon" aria-hidden="true">◎</span><span>Profile</span></button>
+</nav>
+</div>
 <div class="overlay hidden" id="authOverlay"><div class="authbox" id="authBox"></div></div>
 <div class="toast hidden" id="toast"></div>
 <script src="curriculum.js"></script>
@@ -644,6 +669,8 @@ function levelAssessmentPage(){if(levelAssessmentResult){const {score,passed}=le
 function getLesson(id){return lessons.concat(custom).find(x=>x.id===id)}
 function showPage(p,trackHistory=true){if(isAdminUser()){p="admin";}else if(p==="admin"){p="dashboard";}if(trackHistory&&p!==page)pageHistory.push(page);if(p!=="vocabularyTest"&&typeof stopVocabularyTestTimer==="function")stopVocabularyTestTimer();page=p;$('crumb').textContent=({levelAssessment:'Level assessment',dashboard:'Akèy',courses:'Chemen aprantisaj',lessons:'Leson mwen',progress:'Pwogrè mwen',profile:'Pwofil mwen',admin:'Zòn administratè',lesson:'Leson',speakingPractice:'Pratik pale anglè',vocabulary:'Vokabilè anglè',listeningPractice:'Konpreyansyon oral',grammarTraining:'Atelye gramè',readingPractice:'Pratik lekti anglè',writingPractice:'Pratik ekri anglè',practiceHub:'Sant pratik',practiceActivity:'Aktivite pratik',vocabularyTest:'Tès vokabilè anglè',growth:'Reyalizasyon mwen',pronunciation:'Evalyasyon pwononsyasyon',certificate:'Sètifika mwen',aiTutor:'Pwofesè anglè mwen',category:(SPEAKEASY_CATEGORIES[activeCategory]?.title||'Kategori')})[p]||p;document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('sidebar').classList.remove('open');render()}
 function toggleSidebar(){const sidebar=$('sidebar');if(sidebar)sidebar.classList.toggle('open')}
+function syncMobileNavigation(){const nav=$('mobileBottomNav');if(!nav)return;const admin=isAdminUser(),hidden=admin||['chooseLevel','placement','levelAssessment'].includes(page);document.body.classList.toggle('mobile-nav-hidden',hidden);const practicePages=['practiceHub','speakingPractice','voicePractice','vocabulary','listeningPractice','grammarTraining','readingPractice','writingPractice','dailyPractice','practiceActivity','vocabularyTest','pronunciation','aiTutor'];const learnPages=['courses','lessons','lesson','category'];const active=page==='profile'?'profile':page==='progress'?'progress':practicePages.includes(page)?'practiceHub':learnPages.includes(page)?'courses':'dashboard';nav.querySelectorAll('.mobile-tab').forEach(button=>{const selected=button.dataset.tab===active;button.classList.toggle('active',selected);if(selected)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current')})}
+
 function goBack(){const previous=pageHistory.pop()||'dashboard';showPage(previous,false)}
 
 const PLACEMENT_QUESTIONS=[["Choose the correct greeting for 8 a.m.",["Good night","Good morning","Good evening"],1],["Complete the sentence: My name ___ Maria.",["am","is","are"],1],["What is the plural of “child”?",["childs","children","childes"],1],["Choose the correct sentence.",["She go to school every day.","She goes to school every day.","She going to school every day."],1],["Complete: We have lived here ___ 2020.",["for","since","during"],1],["Choose the best question.",["Where you work?","Where do you work?","Where are work?"],1],["If it rains tomorrow, we ___ at home.",["stay","stayed","will stay"],2],["Which word is closest in meaning to “reliable”?",["Dependable","Expensive","Unusual"],0],["Choose the correct sentence.",["I have seen him yesterday.","I saw him yesterday.","I have saw him yesterday."],1],["She suggested ___ earlier.",["to leave","leaving","leave"],1],["The report, ___ was published yesterday, contains new data.",["who","where","which"],2],["If I had known about the meeting, I ___ attended.",["would have","will have","would"],0],["Choose the most natural formal expression.",["Send me the details now.","I would appreciate it if you could send the details.","You must send details."],1],["The proposal was rejected, ___ its strong financial case.",["although","despite","because"],1],["Had they informed us earlier, we ___ the necessary arrangements.",["made","would make","could have made"],2]];
@@ -1292,7 +1319,7 @@ async function sendTutorMessage(){
  finally{tutorBusy=false;render();const chat=$('tutorChat');if(chat)chat.scrollTop=chat.scrollHeight}
 }
 
-function render(){if(!user){openAuth('login');return}if(isAdminUser()){page='admin';pageHistory=[]}else if(!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({levelAssessment:levelAssessmentPage,dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,practiceHub:practiceHubPage,practiceActivity:practiceActivityPage,voicePractice:voicePracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content()}
+function render(){if(!user){openAuth('login');return}if(isAdminUser()){page='admin';pageHistory=[]}else if(!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({levelAssessment:levelAssessmentPage,dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,practiceHub:practiceHubPage,practiceActivity:practiceActivityPage,voicePractice:voicePracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();syncMobileNavigation()}
 function isAdminUser(){return !!user&&String(user.email||'').trim().toLowerCase()==='khabylame752@gmail.com'}
 function openAdminFromProfile(){showPage(isAdminUser()?"admin":"profile")}
 function syncUser(){const isAdmin=isAdminUser(),photo=!isAdmin?store.get('profilePicture',''):'';const avatar=$('topAvatar');avatar.textContent=photo?'':initials(user?.name);avatar.style.backgroundImage=photo?'url("'+photo+'")':'';avatar.style.backgroundSize='cover';avatar.style.backgroundPosition='center';avatar.classList.remove('hidden');avatar.setAttribute('aria-label',isAdmin?"Open admin dashboard":"Open my profile");avatar.setAttribute('title',isAdmin?"Administrator":"My profile");$('profileNav').classList.toggle('hidden',isAdmin);$('adminNav').classList.toggle('hidden',!isAdmin)}
