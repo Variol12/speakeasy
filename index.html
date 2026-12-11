@@ -552,7 +552,11 @@ body.dark-theme .voicePractice-screen .btn.secondary{background:#202f52!importan
 @media(max-width:650px){
  .mobile-bottom-nav{position:fixed;z-index:35;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--paper,#fff);border-top:1px solid var(--line,#e8ebf3);box-shadow:0 -8px 28px rgba(22,34,67,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
  .mobile-tab{min-width:0;min-height:48px;border:0;border-radius:13px;background:transparent;color:var(--muted,#7b859d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:700;line-height:1.1;padding:5px 2px}
- .mobile-tab-icon{font-size:21px;line-height:1.15;font-weight:700}
+ .mobile-tab-icon{width:22px;height:22px;display:flex;align-items:center;justify-content:center;line-height:1}
+ .mobile-tab-icon svg{width:21px;height:21px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ .mobile-tab{transition:background .18s ease,color .18s ease,transform .18s ease}
+ .mobile-tab.active .mobile-tab-icon svg{stroke-width:2.1}
+ .mobile-tab:active{transform:scale(.96)}
  .mobile-tab.active{background:var(--pale,#eef0ff);color:var(--blue,#5265e8)}
  .mobile-tab:focus-visible{outline:2px solid var(--blue,#5265e8);outline-offset:2px}
  .content{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
@@ -584,11 +588,11 @@ body.dark-theme .mobile-tab.active{background:#1b2e52;color:#a9bcff}
 <div class="content" id="view"></div>
 </main>
 <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main navigation">
- <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Home"><span class="mobile-tab-icon" aria-hidden="true">⌂</span><span>Home</span></button>
- <button type="button" class="mobile-tab" data-tab="courses" onclick="openCategory('learn')" aria-label="Learn"><span class="mobile-tab-icon" aria-hidden="true">▤</span><span>Learn</span></button>
- <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="openCategory('practice')" aria-label="Practice"><span class="mobile-tab-icon" aria-hidden="true">✦</span><span>Practice</span></button>
- <button type="button" class="mobile-tab" data-tab="progress" onclick="openCategory('progress')" aria-label="Progress"><span class="mobile-tab-icon" aria-hidden="true">◔</span><span>Progress</span></button>
- <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Profile"><span class="mobile-tab-icon" aria-hidden="true">◎</span><span>Profile</span></button>
+ <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Home"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg></span><span>Home</span></button>
+ <button type="button" class="mobile-tab" data-tab="courses" onclick="openCategory('learn')" aria-label="Learn"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/><path d="M8 7h8M8 11h8"/></svg></span><span>Learn</span></button>
+ <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="openCategory('practice')" aria-label="Practice"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3"/><path d="M12 18v3"/><path d="m4.2 4.2 2.1 2.1"/><path d="m17.7 17.7 2.1 2.1"/><path d="M3 12h3"/><path d="M18 12h3"/><path d="m4.2 19.8 2.1-2.1"/><path d="m17.7 6.3 2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>Practice</span></button>
+ <button type="button" class="mobile-tab" data-tab="progress" onclick="openCategory('progress')" aria-label="Progress"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Progress</span></button>
+ <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Profile"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Profile</span></button>
 </nav>
 </div>
 <div class="overlay hidden" id="authOverlay"><div class="authbox" id="authBox"></div></div>
