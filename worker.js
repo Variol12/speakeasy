@@ -196,7 +196,7 @@ async function handleTranzakWebhook(request, env) {
 
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat" && path !== "/api/speakeasy/updates") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
@@ -217,6 +217,38 @@ async function handleAccountApi(request, env, url) {
     if (message.length > 1000) return json({ error: "Messages must be 1,000 characters or fewer." }, 400);
     const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message) VALUES (?, ?)").bind(student.id, message).run();
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
+  }
+
+
+  if (path === "/api/speakeasy/updates") {
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Please sign in to view SpeakEasy Updates." }, 401);
+    const adminEmail = typeof env.ADMIN_EMAIL === "string" ? env.ADMIN_EMAIL.trim().toLowerCase() : "";
+    const isAdmin = !!adminEmail && student.email.toLowerCase() === adminEmail;
+    if (request.method === "GET") {
+      const rows = await env.DB.prepare("SELECT id, title, message, category, created_at FROM speakeasy_updates ORDER BY id DESC LIMIT 100").all();
+      return json({ updates: (rows.results || []).map(row => ({ id: row.id, title: row.title, message: row.message, category: row.category, createdAt: row.created_at })) });
+    }
+    if (!isAdmin) return json({ error: "Only the SpeakEasy administrator can manage official updates." }, 403);
+    if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
+    if (!allowRequest("updates:" + ip)) return json({ error: "Please wait a moment before trying again." }, 429);
+    let body; try { body = await request.json(); } catch { return json({ error: "Invalid request format." }, 400); }
+    if (request.method === "POST") {
+      const title = typeof body?.title === "string" ? body.title.trim().slice(0, 100) : "";
+      const message = typeof body?.message === "string" ? body.message.trim().slice(0, 3000) : "";
+      const category = ["announcement", "congratulations", "app_update"].includes(body?.category) ? body.category : "announcement";
+      if (title.length < 3 || !message) return json({ error: "Add a title and a message before publishing." }, 400);
+      const result = await env.DB.prepare("INSERT INTO speakeasy_updates (title, message, category, created_by) VALUES (?, ?, ?, ?)").bind(title, message, category, student.id).run();
+      return json({ success: true, id: result.meta?.last_row_id || null }, 201);
+    }
+    if (request.method === "DELETE") {
+      const id = Number(body?.id);
+      if (!Number.isSafeInteger(id) || id < 1) return json({ error: "Invalid update ID." }, 400);
+      const result = await env.DB.prepare("DELETE FROM speakeasy_updates WHERE id = ?").bind(id).run();
+      if (!result.meta?.changes) return json({ error: "That update could not be found." }, 404);
+      return json({ success: true });
+    }
+    return json({ error: "Method not allowed." }, 405);
   }
 
   if (path === "/api/student/subscription" && request.method === "GET") {
