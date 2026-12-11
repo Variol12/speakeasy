@@ -677,6 +677,39 @@ body.dark-theme .home-level-panel .home-progress-track{background:#263650}
  .home-level-panel .btn{width:100%}
 }
 
+
+/* SpeakEasy 2.0 — learning, progress and profile surfaces */
+.learn-level-card,.progress-hero{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:23px 25px;border-radius:22px;background:linear-gradient(120deg,#17264c,#354c9d 72%,#5365df);color:#fff;margin:0 0 24px;box-shadow:0 18px 42px #25315b1a}
+.learn-kicker{font-size:10px;font-weight:800;letter-spacing:.14em;opacity:.75}
+.learn-level-card h2,.progress-hero h2{font:800 25px "Plus Jakarta Sans";margin:8px 0 5px}
+.learn-level-card p,.progress-hero p{font-size:12px;opacity:.8;margin:0;line-height:1.5}
+.learn-level-ring{width:78px;height:78px;border-radius:50%;border:5px solid #ffffff55;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}
+.learn-level-ring strong{font:800 19px "Plus Jakarta Sans"}.learn-level-ring small{font-size:9px;opacity:.8}
+.learn-section-heading{display:flex;align-items:end;justify-content:space-between;margin:24px 0 13px}
+.learn-section-heading h2{font:800 17px "Plus Jakarta Sans";margin:0 0 4px}.learn-section-heading p{font-size:11px;color:var(--muted);margin:0}
+.learn-continue-card{width:100%;display:flex;align-items:center;gap:15px;text-align:left;border:1px solid #dfe4ff;border-radius:17px;padding:17px;background:linear-gradient(110deg,#f0f2ff,#fff);color:var(--ink)}
+.learn-continue-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--blue);color:white;font-size:17px;flex-shrink:0}
+.learn-continue-card span:nth-child(2){display:grid;gap:5px}.learn-continue-card small{font-size:9px;letter-spacing:.12em;color:var(--blue);font-weight:800}.learn-continue-card b{font-size:14px}.learn-continue-card em{font-size:11px;color:var(--blue);font-style:normal;font-weight:800}
+.learn-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.learn-tool-card{position:relative;min-width:0;min-height:155px;padding:17px;border:1px solid var(--line);border-radius:17px;background:var(--paper);color:var(--ink);text-align:left;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.learn-tool-card:hover{border-color:#cbd2ff;transform:translateY(-1px)}
+.learn-tool-icon{width:37px;height:37px;border-radius:12px;background:var(--pale);display:grid;place-items:center;font-size:19px}
+.learn-tool-card b{font-size:13px}.learn-tool-card p{font-size:10px;line-height:1.5;color:var(--muted);margin:0;padding-right:10px}.learn-tool-arrow{position:absolute;right:15px;bottom:14px;color:var(--blue);font-size:17px}
+.progress-hero{margin-bottom:16px}.progress-hero-number{font:800 44px "Plus Jakarta Sans";white-space:nowrap}.progress-hero-number small{font-size:18px}
+.progress-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.progress-stat{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:var(--shadow);display:grid;gap:7px}
+.progress-stat span{font-size:19px}.progress-stat strong{font:800 26px "Plus Jakarta Sans"}.progress-stat small{font-size:10px;color:var(--muted)}
+.progress-level-panel,.progress-recent-panel{margin-bottom:16px}
+.profile-identity-card{display:flex;align-items:center;gap:17px;padding:21px;border-radius:20px;background:linear-gradient(120deg,#edf0ff,#fff);border:1px solid #dfe4ff;margin-bottom:16px}
+.profile-photo{width:78px;height:78px;object-fit:cover;border-radius:24px;border:3px solid #fff;box-shadow:0 5px 18px #27345b18;flex-shrink:0}
+.profile-photo-initials{display:grid;place-items:center;background:#dfe4ff;color:#4054ce;font-size:24px;font-weight:800}
+.profile-identity-copy h2{font:800 20px "Plus Jakarta Sans";margin:0 0 5px}.profile-identity-copy p{font-size:12px;color:var(--muted);margin:0 0 9px;overflow-wrap:anywhere}
+.profile-panel{max-width:760px;margin-bottom:16px}.profile-level-row{display:flex;justify-content:space-between;gap:12px;margin:5px 0 12px}.profile-level-row b,.profile-level-row small{display:block}.profile-level-row small{font-size:11px;color:var(--muted);margin-top:4px}
+.profile-signout{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:22px;padding-top:18px}.profile-signout p{font-size:11px;color:var(--muted);margin:5px 0 0}
+.dark .learn-continue-card{background:#202b49;border-color:#344267;color:#f5f7ff}.dark .profile-identity-card{background:#202b49;border-color:#344267}.dark .learn-tool-card{background:var(--paper)}
+@media(max-width:760px){.learn-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.learn-tool-card{min-height:150px;padding:15px}.learn-tool-card b{font-size:13px}.learn-tool-card p{font-size:11px}.learn-level-card,.progress-hero{padding:20px;border-radius:18px}.learn-level-card h2,.progress-hero h2{font-size:22px}.progress-stat-grid{gap:9px}.progress-stat{padding:13px}.progress-stat strong{font-size:23px}.progress-stat small{font-size:10px}.profile-identity-card{padding:17px}.profile-photo{width:68px;height:68px;border-radius:21px}.profile-signout{align-items:flex-start;flex-direction:column}}
+@media(max-width:380px){.learn-tools-grid{gap:9px}.learn-tool-card{padding:13px;min-height:145px}.learn-tool-card p{font-size:10px}}
+
 </style>
 <style>
 /* Student leaderboard preview */
@@ -1295,9 +1328,23 @@ function openCategoryFeature(target){if(target==='dailyPractice'){}else if(targe
 function categoryPage(){const c=SPEAKEASY_CATEGORIES[activeCategory]||SPEAKEASY_CATEGORIES.learn;return '<div class="category-page category-page-'+activeCategory+'">'+pageHead('KATEGORI APRANTISAJ',c.title,c.description)+'<div class="category-page-grid">'+c.items.map(item=>item[3]?'<button class="category-feature" onclick="openCategoryFeature(\''+item[3]+'\')"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-arrow">→</span></button>':'<div class="category-feature upcoming"><span class="feature-icon">'+item[2]+'</span><span class="feature-copy"><b>'+item[0]+'</b><small>'+item[1]+'</small></span><span class="feature-status">Ap vini</span></div>').join('')+'</div></div>'}
 function courses(){
  const level=CUR.find(x=>x.id===selected)||CUR[0];
- const finished=levelLessons(level.id).filter(x=>isLessonPassed(x.id)).length;
- return pageHead('CHEMEN APRANTISAJ','Nivo anglè mwen','Kontinye aprann nan nivo ou ye kounye a.')+
- '<div class="grid coursegrid"><article class="coursecard"><span class="band">'+level.band+'</span><h3>'+level.name+'</h3><p>Kontinye ak leson ki disponib pou ou. Pwochen etap yo ap parèt sèlman lè ou pare pou yo.</p><div class="activity"><div class="acticon">✓</div><div><b>'+finished+' leson fini</b><small>Bon travay! Kontinye konsa.</small></div></div><button class="btn" onclick="activeLevel=\''+level.id+'\';showPage(\'lessons\')">Kontinye aprann →</button></article></div>';
+ const lessons=levelLessons(level.id),finished=lessons.filter(x=>isLessonPassed(x.id)).length;
+ const next=lessons.find(x=>isLessonUnlocked(x.id)&&!isLessonPassed(x.id));
+ const pct=lessons.length?Math.round(finished/lessons.length*100):0;
+ const cards=[
+  ['📘','Pratik lekti anglè','Li tèks, konprann lide yo, epi reponn kesyon.','readingPractice'],
+  ['🎧','Konpreyansyon oral','Koute dyalòg epi teste sa ou konprann.','listeningPractice'],
+  ['✍️','Ekri anglè','Amelyore ekriti ou etap pa etap.','writingPractice'],
+  ['🗣️','Pratike Anglè','Pratike pale, pwononsyasyon ak vokabilè.','practiceHub'],
+  ['🧠','Tès et Evalyasyon','Teste konesans ou epi mezire pwogrè ou.','vocabularyTest'],
+  ['📚','Chemen leson yo','Kontinye aprann selon nivo aktyèl ou.','lessons']
+ ];
+ return pageHead('LEARN','Chemen aprantisaj ou','Tout zouti pou aprann anglè, òganize nan yon sèl espas.')
+ +'<section class="learn-level-card"><div><span class="learn-kicker">NIVO AKTYÈL OU</span><h2>'+tutorEscape(level.name)+'</h2><p>'+finished+' leson fini · Kontinye nan ritm pa w.</p></div><div class="learn-level-ring"><strong>'+pct+'%</strong><small>pwogrè</small></div></section>'
+ +'<div class="learn-section-heading"><div><h2>Kontinye aprann</h2><p>'+ (next?'Pwochen leson ou pare lè ou menm ou pare.':'Ou fin pase tout leson ki disponib nan nivo sa a.')+'</p></div></div>'
+ +(next?'<button class="learn-continue-card" onclick="openLesson(\''+next.id+'\')"><span class="learn-continue-icon">▶</span><span><small>POU KONTINYE</small><b>'+tutorEscape(next.title)+'</b><em>Ouvri leson an →</em></span></button>':'')
+ +'<div class="learn-section-heading"><div><h2>Zòn aprantisaj yo</h2><p>Chwazi sa ou vle pratike jodi a.</p></div></div>'
+ +'<div class="learn-tools-grid">'+cards.map(c=>'<button class="learn-tool-card" onclick="showPage(\''+c[3]+'\')"><span class="learn-tool-icon">'+c[0]+'</span><b>'+c[1]+'</b><p>'+c[2]+'</p><span class="learn-tool-arrow">→</span></button>').join('')+'</div>';
 }
 function lessonsPage(){
  const level=CUR.find(x=>x.id===selected)||CUR[0];
@@ -1380,19 +1427,24 @@ function progressPage(){
  ensureProgramStart();
  const finished=levelLessons(selected).filter(x=>isLessonPassed(x.id)).length;
  const recent=completed.slice(-5).reverse().map(id=>getLesson(id)).filter(Boolean);
- return pageHead('REYIS OU YO','Pwogrè ou','Swiv rezilta ou, objektif ou ak etap ou deja reyalize.')
- +'<div class="grid stats"><div class="stat"><div class="stathead">Leson fini</div><strong>'+completed.length+'</strong><small>Leson ou deja pase</small></div><div class="stat"><div class="stathead">Leson fini nan nivo sa a</div><strong>'+finished+'</strong><small>Kontinye fè bon travay</small></div><div class="stat"><div class="stathead">Tès ou pase</div><strong>'+Object.values(store.get('scores',{})||{}).filter(Boolean).length+'</strong><small>Quiz ou reyisi</small></div></div>'
+ const scores=Object.values(store.get('scores',{})||{}).filter(Boolean).length;
+ const level=CUR.find(x=>x.id===selected)||CUR[0];
+ const total=levelLessons(selected).length,pct=total?Math.round(finished/total*100):0;
+ return pageHead('YOUR JOURNEY','Pwogrè ou','Gade sa ou deja reyalize epi kontinye avanse chak jou.')
+ +'<section class="progress-hero"><div><span class="learn-kicker">NIVO AKTYÈL</span><h2>'+tutorEscape(level.name)+'</h2><p>Chak leson ou fini se yon lòt etap nan vwayaj ou.</p></div><div class="progress-hero-number">'+pct+'<small>%</small></div></section>'
+ +'<div class="progress-stat-grid"><article class="progress-stat"><span>📘</span><strong>'+completed.length+'</strong><small>Leson fini</small></article><article class="progress-stat"><span>🎯</span><strong>'+finished+'</strong><small>Nan nivo aktyèl la</small></article><article class="progress-stat"><span>🏅</span><strong>'+scores+'</strong><small>Tès ou pase</small></article></div>'
+ +'<section class="panel progress-level-panel"><div class="panelhead"><h2>Pwogrè nan nivo aktyèl la</h2><b>'+pct+'%</b></div><div class="progressline"><i style="width:'+pct+'%"></i></div><div class="progressmeta"><span>'+finished+' leson fini</span><span>'+total+' leson nan nivo a</span></div></section>'
  +engagementProgressSections()
- +'<section class="panel"><div class="panelhead"><h2>Leson ou deja fini</h2></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon">✓</div><div><b>'+tutorEscape(l.title)+'</b><small>'+tutorEscape(l.levelName)+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la.</div>')+'</section>'
- +'<section class="panel" style="margin-top:17px"><div class="panelhead"><h2>Kont elèv ou</h2></div><div class="activity"><div class="acticon">👤</div><div><b>'+tutorEscape(user?.name||'Elèv')+'</b><small>'+tutorEscape(user?.email||'')+'</small></div></div><p class="subtext" style="margin:10px 0 0">Pwogrè ou yo senkronize ak kont elèv ou.</p></section>';
+ +'<section class="panel progress-recent-panel"><div class="panelhead"><h2>Dènye leson ou fini</h2><button class="mutelink" onclick="showPage(\'lessons\')">Wè leson yo →</button></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon">✓</div><div><b>'+tutorEscape(l.title)+'</b><small>'+tutorEscape(l.levelName)+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la pandan w ap aprann.</div>')+'</section>';
 }
 function profilePage(){
  const currentLevelId=store.get('selectedLevel',selected||'starter'),level=CUR.find(l=>l.id===currentLevelId)||CUR[0],total=levelLessons(currentLevelId).length,done=levelLessons(currentLevelId).filter(x=>isLessonPassed(x.id)).length,pct=total?Math.round(done/total*100):0,photo=store.get('profilePicture','');
- const picture=photo?'<img src="'+photo+'" alt="Profile picture" style="width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #e7eaff">':'<div class="avatar" style="width:88px;height:88px;font-size:27px">'+initials(user?.name)+'</div>';
- return pageHead('YOUR ACCOUNT','My profile','Manage your personal information, learning progress and account security.')
- +'<section class="panel" style="max-width:760px;margin-bottom:18px"><div style="display:flex;align-items:center;gap:17px;flex-wrap:wrap;margin-bottom:22px">'+picture+'<div style="flex:1;min-width:180px"><h2 style="margin:0 0 5px;font:800 20px Plus Jakarta Sans">'+tutorEscape(user?.name||'Student')+'</h2><div class="subtext" style="margin:0">'+tutorEscape(user?.email||'')+'</div><span class="pill" style="margin-top:9px;display:inline-block">Student account</span></div></div><div class="field"><label>PROFILE PICTURE</label><input id="profilePhotoInput" type="file" accept="image/*" onchange="handleProfilePhoto(this)"><small class="subtext">Choose a photo from your device. It will be resized before saving.</small></div><div class="field"><label>FULL NAME</label><input id="profileName" maxlength="80" value="'+tutorEscape(user?.name||'')+'" autocomplete="name"></div><div class="field"><label>EMAIL ADDRESS</label><input value="'+tutorEscape(user?.email||'')+'" disabled></div><button class="btn" onclick="saveProfile()">Save profile</button></section>'
- +'<section class="panel" style="max-width:760px;margin-bottom:18px"><div class="panelhead"><h2>Your learning progress</h2><span class="pill">'+pct+'%</span></div><div style="display:flex;justify-content:space-between;gap:12px;margin-bottom:9px"><b>'+tutorEscape(level?.name||'Starter')+'</b><span class="subtext" style="margin:0">'+done+' of '+total+' lessons completed</span></div><div class="progressline"><i style="width:'+pct+'%"></i></div><p class="subtext" style="margin:12px 0 0">Your current English level is updated from your learning path.</p></section>'
- +'<section class="panel" style="max-width:760px"><div class="panelhead"><h2>Account settings</h2></div><h3 style="font-size:14px">Change password</h3><div class="field"><label>CURRENT PASSWORD</label><input id="currentPassword" type="password" autocomplete="current-password"></div><div class="field"><label>NEW PASSWORD</label><input id="newPassword" type="password" minlength="10" maxlength="128" autocomplete="new-password" placeholder="At least 10 characters"></div><div class="field"><label>CONFIRM NEW PASSWORD</label><input id="confirmPassword" type="password" minlength="10" maxlength="128" autocomplete="new-password"></div><button class="btn secondary" onclick="changeAccountPassword()">Update password</button><div style="border-top:1px solid var(--line);margin-top:22px;padding-top:18px"><b>Sign out</b><p class="subtext">Sign out of your SpeakEasy account on this device.</p><button class="btn secondary" onclick="logout()">Sign out</button></div></section>';
+ const picture=photo?'<img src="'+photo+'" alt="Profile picture" class="profile-photo">':'<div class="profile-photo profile-photo-initials">'+initials(user?.name)+'</div>';
+ return pageHead('ACCOUNT','My profile','Manage your personal details and account preferences.')
+ +'<section class="profile-identity-card">'+picture+'<div class="profile-identity-copy"><h2>'+tutorEscape(user?.name||'Student')+'</h2><p>'+tutorEscape(user?.email||'')+'</p><span class="pill">Student account</span></div></section>'
+ +'<section class="panel profile-panel"><div class="panelhead"><h2>Personal information</h2></div><div class="field"><label>PROFILE PICTURE</label><input id="profilePhotoInput" type="file" accept="image/*" onchange="handleProfilePhoto(this)"><small class="subtext">Choose a photo from your device.</small></div><div class="field"><label>FULL NAME</label><input id="profileName" maxlength="80" value="'+tutorEscape(user?.name||'')+'" autocomplete="name"></div><div class="field"><label>EMAIL ADDRESS</label><input value="'+tutorEscape(user?.email||'')+'" disabled></div><button class="btn" onclick="saveProfile()">Save profile</button></section>'
+ +'<section class="panel profile-panel"><div class="panelhead"><h2>Learning level</h2><span class="pill">'+pct+'%</span></div><div class="profile-level-row"><div><b>'+tutorEscape(level?.name||'Starter')+'</b><small>'+done+' of '+total+' lessons completed</small></div></div><div class="progressline"><i style="width:'+pct+'%"></i></div><p class="subtext" style="margin:12px 0 0">Your current level follows your learning path automatically.</p></section>'
+ +'<section class="panel profile-panel"><div class="panelhead"><h2>Account security</h2></div><div class="field"><label>CURRENT PASSWORD</label><input id="currentPassword" type="password" autocomplete="current-password"></div><div class="field"><label>NEW PASSWORD</label><input id="newPassword" type="password" minlength="10" maxlength="128" autocomplete="new-password" placeholder="At least 10 characters"></div><div class="field"><label>CONFIRM NEW PASSWORD</label><input id="confirmPassword" type="password" minlength="10" maxlength="128" autocomplete="new-password"></div><button class="btn secondary" onclick="changeAccountPassword()">Update password</button><div class="profile-signout"><div><b>Sign out</b><p>Sign out of your SpeakEasy account on this device.</p></div><button class="btn secondary" onclick="logout()">Sign out</button></div></section>';
 }
 let pendingProfilePicture=null;
 async function handleProfilePhoto(input){
