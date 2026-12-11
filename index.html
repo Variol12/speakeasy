@@ -668,7 +668,7 @@ function getLesson(id){return lessons.concat(custom).find(x=>x.id===id)}
 function showPage(p,trackHistory=true){if(isAdminUser()){p="admin";}else if(p==="admin"){p="dashboard";}if(trackHistory&&p!==page)pageHistory.push(page);if(p!=="vocabularyTest"&&typeof stopVocabularyTestTimer==="function")stopVocabularyTestTimer();page=p;$('crumb').textContent=({levelAssessment:'Level assessment',dashboard:'Akèy',courses:'Chemen aprantisaj',lessons:'Leson mwen',progress:'Pwogrè mwen',profile:'Pwofil mwen',admin:'Zòn administratè',lesson:'Leson',speakingPractice:'Pratik pale anglè',vocabulary:'Vokabilè anglè',listeningPractice:'Konpreyansyon oral',grammarTraining:'Atelye gramè',readingPractice:'Pratik lekti anglè',writingPractice:'Pratik ekri anglè',practiceHub:'Sant pratik',practiceActivity:'Aktivite pratik',vocabularyTest:'Tès vokabilè anglè',growth:'Reyalizasyon mwen',pronunciation:'Evalyasyon pwononsyasyon',certificate:'Sètifika mwen',aiTutor:'Pwofesè anglè mwen',category:(SPEAKEASY_CATEGORIES[activeCategory]?.title||'Kategori')})[p]||p;document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('sidebar').classList.remove('open');render()}
 function syncMobileNavigation(){
  const nav=$('mobileBottomNav');if(!nav)return;
- const hidden=!!user?.admin||['chooseLevel','placement','levelAssessment'].includes(page);
+ const hidden=isAdminUser()||['chooseLevel','placement','levelAssessment'].includes(page);
  document.body.classList.toggle('mobile-nav-hidden',hidden);
  const practicePages=['practiceHub','practiceActivity','dailyPractice','speakingPractice','vocabulary','listeningPractice','grammarTraining','readingPractice','writingPractice','voicePractice','vocabularyTest','pronunciation'];
  let active=page;
