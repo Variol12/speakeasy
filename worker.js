@@ -232,7 +232,7 @@ async function handleAccountApi(request, env, url) {
       }
       if (!isTranzakAmount500(providerResponse.amount) || providerResponse.currency !== "HTG") return json({ error: "Montan oswa lajan Tranzak retounen an pa koresponn." }, 502);
       await env.DB.prepare("INSERT INTO payments (id, student_id, reference, transaction_id, amount, currency, payment_method, status, payment_url) VALUES (?, ?, ?, ?, 500, 'HTG', ?, 'processing', ?)").bind(crypto.randomUUID(), student.id, reference, providerResponse.transaction_id, method, providerResponse.payment_url).run();
-      return json({ success: true, paymentUrl: providerResponse.payment_url, transactionId: providerResponse.transaction_id, reference });
+      return json({ success: true, paymentUrl: providerResponse.payment_url, transactionId: providerResponse.transaction_id, reference, testMode: providerResponse.test_mode === true || providerResponse.simulated === true, simulated: providerResponse.simulated === true, status: providerResponse.status || "processing" });
     } catch (error) {
       console.error("SpeakEasy Tranzak payment creation failed:", error?.message || String(error));
       return json({ error: "Nou pa t kapab konekte ak Tranzak. Eseye ankò." }, 502);
@@ -243,20 +243,36 @@ async function handleAccountApi(request, env, url) {
     const student = await getSessionStudent(request, env);
     if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
     if (typeof env.TRANZAK_API_KEY !== "string" || !env.TRANZAK_API_KEY.trim()) return json({ error: "Tranzak poko konfigire sou sèvè SpeakEasy la." }, 503);
-    const pending = await env.DB.prepare("SELECT transaction_id FROM payments WHERE student_id = ? AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
+    const pending = await env.DB.prepare("SELECT transaction_id, payment_method FROM payments WHERE student_id = ? AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
     if (pending) {
       try {
-        const response = await fetch("https://api.tranzak.co/api/gateway/v1/payments/" + encodeURIComponent(pending.transaction_id), { headers: { "X-Api-Key": env.TRANZAK_API_KEY.trim() } });
-        const result = await response.json();
-        const data = result?.data || result;
+        const apiHeaders = { "X-Api-Key": env.TRANZAK_API_KEY.trim(), "Accept": "application/json" };
+        const paymentEndpoint = "https://api.tranzak.co/api/gateway/v1/payments/" + encodeURIComponent(pending.transaction_id);
+        let response = await fetch(paymentEndpoint, { headers: apiHeaders });
+        let result = await response.json();
+        let data = result?.data || result;
+        // Tranzak's MonCash sandbox payment_url is intentionally non-functional.
+        // The documented sandbox flow completes MonCash through POST /payments/{id}/verify.
+        if (response.ok && (data?.status === "pending" || data?.status === "processing")) {
+          const verifyResponse = await fetch(paymentEndpoint + "/verify", { method: "POST", headers: apiHeaders });
+          const verifyResult = await verifyResponse.json();
+          const verifiedData = verifyResult?.data || verifyResult;
+          if (verifyResponse.ok && verifiedData && typeof verifiedData.status === "string") {
+            data = verifiedData;
+            response = verifyResponse;
+          } else {
+            console.warn("Tranzak payment verification did not complete:", { status: verifyResponse.status, error: verifyResult?.error || "verification_unavailable" });
+          }
+        }
         if (response.ok && data?.status === "completed") await grantTranzakPayment(env, data);
-        else if (response.ok && data?.status === "failed") await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND status IN ('pending','processing')").bind(pending.transaction_id).run();
+        else if (data?.status === "failed") await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND status IN ('pending','processing')").bind(pending.transaction_id).run();
       } catch (error) { console.warn("SpeakEasy Tranzak status refresh failed:", error?.message || String(error)); }
     }
     const row = await env.DB.prepare("SELECT status, starts_at, expires_at FROM subscriptions WHERE student_id = ? LIMIT 1").bind(student.id).first();
+    const latestPayment = await env.DB.prepare("SELECT status FROM payments WHERE student_id = ? ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
     const now = Math.floor(Date.now() / 1000);
     const active = !!row && row.status === "active" && row.expires_at > now;
-    return json({ active, status: active ? "active" : row ? "expired" : "free", startsAt: row?.starts_at || null, expiresAt: row?.expires_at || null });
+    return json({ active, status: active ? "active" : row ? "expired" : "free", paymentStatus: latestPayment?.status || "none", startsAt: row?.starts_at || null, expiresAt: row?.expires_at || null });
   }
 
   if (path === "/api/auth/google/config" && request.method === "GET") return json({clientId:typeof env.GOOGLE_CLIENT_ID==="string"?env.GOOGLE_CLIENT_ID.trim():""});
