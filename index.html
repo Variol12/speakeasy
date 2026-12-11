@@ -588,6 +588,44 @@ body.dark-theme .mobile-tab{color:#a6b3ca}
 body.dark-theme .mobile-tab.active{background:#1b2e52;color:#a9bcff}
 @media(prefers-reduced-motion:reduce){.mobile-tab{transition:none}}
 </style>
+
+<style>
+/* Compact, consistent spacing across SpeakEasy */
+.content{padding:18px 22px 34px}
+.greeting{margin-bottom:14px;gap:12px}
+.greeting h1{margin-bottom:4px}
+.panel{padding:15px}
+.panelhead{margin-bottom:10px}
+.grid{gap:12px}
+.subtext{margin-bottom:14px}
+.leveltabs{margin-bottom:12px;gap:7px}
+.unit{margin:8px 0}
+.unithead{padding:11px 13px}
+.dashboard-brand{margin:0 auto 4px}
+.dashboard-brand img{width:min(58vw,190px);max-height:92px}
+.dashboard-shortcuts{margin:0 0 12px;gap:10px}
+.dashboard-shortcut{min-height:78px;padding:11px 13px;gap:10px}
+.dashboard-shortcut .category-icon{width:42px;height:42px;flex:0 0 42px}
+.dashboard-shortcut .category-copy small{display:none}
+.dashboard-content-grid{gap:12px}
+.dashboard-panel .panelhead{margin-bottom:9px}
+.dashboard-panel .continue{padding:14px;gap:10px}
+.dashboard-panel .continue h3{margin:4px 0 7px}
+.dashboard-panel .continue p{margin-bottom:9px;line-height:1.45}
+.dashboard-panel .activity{padding:8px 0}
+@media(max-width:650px){
+ .content{padding:12px 12px 88px}
+ .greeting{margin-bottom:11px}
+ .dashboard-brand{margin-bottom:2px}
+ .dashboard-brand img{width:min(48vw,150px);max-height:72px}
+ .dashboard-shortcuts{gap:8px;margin-bottom:10px}
+ .dashboard-shortcut{min-height:68px;padding:9px}
+ .dashboard-shortcut .category-icon{width:36px;height:36px;flex-basis:36px}
+ .dashboard-content-grid{gap:10px}
+ .panel{padding:12px}
+ .panelhead{margin-bottom:8px}
+}
+</style>
 </head>
 <body>
 <div class="app" id="app">
@@ -992,7 +1030,7 @@ function dashboard(){
  return '<div class="dashboard-brand"><img src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div>'
  +pageHead('ESPAS APRANTISAJ OU','Byenvini ankò, '+name+' 👋','Chak leson ap ede w pale anglè avèk plis konfyans.',(next?'<button class="btn dashboard-head-action" onclick="openLesson(\''+next.id+'\')">Kontinye aprann →</button>':'<span class="pill">Tout nivo yo fini</span>'))
  +'<div class="category-grid dashboard-shortcuts"><button class="category-card dashboard-shortcut" onclick="openCategory(\'tests\')"><span class="category-icon">'+testIcon+'</span><span class="category-copy"><b>Tès ak evalyasyon</b><small>Teste nivo, vokabilè ak pwononsyasyon</small></span><span class="category-arrow">→</span></button><button class="category-card category-community dashboard-shortcut" onclick="openCategory(\'community\')"><span class="category-icon">'+communityIcon+'</span><span class="category-copy"><b>Kominote ak sipò</b><small>Pwofesè, klasman ak asistan anglè</small></span><span class="category-arrow">→</span></button></div>'
- +'<div class="dashboard-goal-wrap">'+engagementDashboardCard()+'</div>'
+
  +((isLevelComplete(level.id)&&!levelAssessments()[level.id]?.passed)?'<section class="panel assessment-invite"><h2>You completed all lessons in '+level.name+'!</h2><p>Pass the final assessment with at least 8/10 to unlock your next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take level assessment →</button></section>':'')
  +'<div class="grid dashgrid dashboard-content-grid"><section class="panel dashboard-panel dashboard-continue-panel"><div class="panelhead"><div><div class="eyebrow">PWOCHEN ETAP OU</div><h2>Kontinye kote ou te kanpe a</h2></div><button class="mutelink" onclick="showPage(\'courses\')">Chemen aprantisaj →</button></div>'+continueCard+'</section><section class="panel dashboard-panel dashboard-recent-panel"><div class="panelhead"><div><div class="eyebrow">AKTIVITE OU</div><h2>Leson ou fè dènyèman</h2></div><button class="mutelink" onclick="showPage(\'progress\')">Gade pwogrè mwen</button></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6" fill="none" stroke="#16a34a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>'+l.title+'</b><small>'+l.levelName+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la. Kòmanse premye leson ou jodi a!</div>')+'</section></div>';
 }
