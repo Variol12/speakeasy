@@ -166,15 +166,13 @@ async function grantTranzakPayment(env, data) {
   if (!["moncash", "natcash"].includes(method)) return false;
   const now = Math.floor(Date.now() / 1000);
   const nowIso = new Date().toISOString();
-  const payment = await env.DB.prepare("SELECT student_id, amount, currency, payment_method FROM payments WHERE transaction_id = ? AND reference = ? LIMIT 1").bind(data.transaction_id, data.reference).first();
+  const payment = await env.DB.prepare("SELECT amount, currency, payment_method FROM payments WHERE transaction_id = ? AND reference = ? LIMIT 1").bind(data.transaction_id, data.reference).first();
   if (!payment || payment.amount !== 500 || payment.currency !== "HTG" || payment.payment_method !== method) return false;
-  const updated = await env.DB.prepare("UPDATE payments SET status = 'completed', paid_at = ?, subscription_granted_at = ?, updated_at = datetime('now') WHERE transaction_id = ? AND reference = ? AND status IN ('pending','processing')").bind(nowIso, nowIso, data.transaction_id, data.reference).run();
-  if (!updated.meta || updated.meta.changes !== 1) return true;
-  const existing = await env.DB.prepare("SELECT starts_at, expires_at FROM subscriptions WHERE student_id = ?").bind(payment.student_id).first();
-  const start = existing && existing.expires_at > now ? existing.starts_at : now;
-  const base = existing && existing.expires_at > now ? existing.expires_at : now;
-  await env.DB.prepare("INSERT INTO subscriptions (student_id, status, starts_at, expires_at, updated_at) VALUES (?, 'active', ?, ?, datetime('now')) ON CONFLICT(student_id) DO UPDATE SET status = 'active', starts_at = excluded.starts_at, expires_at = excluded.expires_at, updated_at = datetime('now')").bind(payment.student_id, start, base + 30 * 86400).run();
-  return true;
+  const results = await env.DB.batch([
+    env.DB.prepare("UPDATE payments SET status = 'completed', paid_at = ?, subscription_granted_at = ?, updated_at = datetime('now') WHERE transaction_id = ? AND reference = ? AND status IN ('pending','processing') AND subscription_granted_at IS NULL").bind(nowIso, nowIso, data.transaction_id, data.reference),
+    env.DB.prepare("INSERT INTO subscriptions (student_id, status, starts_at, expires_at, updated_at) SELECT student_id, 'active', CASE WHEN COALESCE((SELECT expires_at FROM subscriptions WHERE student_id = payments.student_id), 0) > ? THEN (SELECT starts_at FROM subscriptions WHERE student_id = payments.student_id) ELSE ? END, CASE WHEN COALESCE((SELECT expires_at FROM subscriptions WHERE student_id = payments.student_id), 0) > ? THEN (SELECT expires_at FROM subscriptions WHERE student_id = payments.student_id) + 2592000 ELSE ? + 2592000 END, datetime('now') FROM payments WHERE transaction_id = ? AND reference = ? AND subscription_granted_at = ? AND changes() = 1 ON CONFLICT(student_id) DO UPDATE SET status = 'active', starts_at = excluded.starts_at, expires_at = excluded.expires_at, updated_at = datetime('now')").bind(now, now, now, now, data.transaction_id, data.reference, nowIso)
+  ]);
+  return !!results?.[0]?.meta && results[0].meta.changes === 1;
 }
 async function handleTranzakWebhook(request, env) {
   if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
