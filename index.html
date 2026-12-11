@@ -333,6 +333,12 @@ body.dark-theme .category-feature .feature-copy small {
 }
 
 
+
+/* Professional outline icons for the Learn category */
+.category-page-learn .feature-icon{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border-radius:17px;background:var(--pale);color:var(--blue);}
+.category-page-learn .feature-icon svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+body.dark-theme .category-page-learn .feature-icon{background:#202d50;color:#dbe5ff;}
+
 /* Lesson page color consistency and clear back navigation */
 .simple-lesson .lesson-back{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:40px;padding:0 15px;margin:0 0 18px;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:800;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease,transform .15s ease}
 .simple-lesson .lesson-back span{font-size:20px;line-height:1;color:var(--blue)}
@@ -975,10 +981,10 @@ function dashboard(){
 }
 const SPEAKEASY_CATEGORIES={
  learn:{title:'Aprann anglè',description:'Chwazi yon zouti pou aprann nouvo mo, règ ak leson anglè.',items:[
-  ['Chemen aprantisaj','Swiv senk nivo yo depi debaz rive avanse.','🛤️','courses'],
-  ['Tout leson yo','Jwenn tout leson ki disponib nan pwogram nan.','📖','lessons'],
-  ['Atelye gramè','Aprann règ gramè epi fè egzèsis.','📘','grammarTraining'],
-  ['Vokabilè anglè','Aprann nouvo mo ak kat memwa.','🗂️','vocabulary']
+  ['Chemen aprantisaj','Swiv senk nivo yo depi debaz rive avanse.','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M4 5l5 4 5-3 6 4"/><circle cx="4" cy="5" r="1.5"/><circle cx="9" cy="9" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="20" cy="10" r="1.5"/></svg>','courses'],
+  ['Tout leson yo','Jwenn tout leson ki disponib nan pwogram nan.','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C9.5 4.5 6 4.5 3 5.5v13c3-1 6.5-1 9 1 2.5-2 6-2 9-1v-13c-3-1-6.5-1-9 1Z"/><path d="M12 6.5v13M6.5 9H8m-1.5 3H9m6-3h2m-2 3h2.5"/></svg>','lessons'],
+  ['Atelye gramè','Aprann règ gramè epi fè egzèsis.','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h10l4 4V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M14 3.5V8h5M8 12h8M8 16h5"/><path d="m15 17 1.5 1.5L20 15"/></svg>','grammarTraining'],
+  ['Vokabilè anglè','Aprann nouvo mo ak kat memwa.','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h6l2 2H20v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M4 7.5v-2a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v2"/><path d="M8 13h8m-8 3h5"/></svg>','vocabulary']
  ]},
  practice:{title:'Pratike anglè',description:'Mete sa ou aprann yo an pratik atravè aktivite chak jou.',items:[
   ['Sant pratik','Fè egzèsis anglè etap pa etap.','🧩','practiceHub'],
