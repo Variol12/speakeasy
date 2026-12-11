@@ -196,10 +196,28 @@ async function handleTranzakWebhook(request, env) {
 
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
+
+  if (path === "/api/community/chat" && (request.method === "GET" || request.method === "POST")) {
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Please sign in to join the student community." }, 401);
+    if (request.method === "GET") {
+      const rows = await env.DB.prepare("SELECT m.id, m.student_id, s.name, s.selected_level, m.message, m.created_at FROM community_messages m JOIN students s ON s.id = m.student_id ORDER BY m.id DESC LIMIT 80").all();
+      const messages = (rows.results || []).reverse().map(row => ({ id: row.id, studentId: row.student_id, name: row.name, level: row.selected_level || "starter", message: row.message, createdAt: row.created_at }));
+      return json({ messages });
+    }
+    if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
+    if (!allowRequest("community:" + ip)) return json({ error: "You're sending messages too quickly. Please wait a moment." }, 429);
+    let body; try { body = await request.json(); } catch { return json({ error: "Invalid message format." }, 400); }
+    const message = typeof body?.message === "string" ? body.message.trim() : "";
+    if (!message) return json({ error: "Write a message before sending." }, 400);
+    if (message.length > 1000) return json({ error: "Messages must be 1,000 characters or fewer." }, 400);
+    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message) VALUES (?, ?)").bind(student.id, message).run();
+    return json({ success: true, id: result.meta?.last_row_id || null }, 201);
+  }
 
   if (path === "/api/student/subscription" && request.method === "GET") {
     const student = await getSessionStudent(request, env);
@@ -570,9 +588,9 @@ export default {
       if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
       try {
         await env.DB.prepare("SELECT 1 AS ok").first();
-        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions')").all();
+        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions','community_messages')").all();
         const found = new Set((tables.results || []).map(row => row.name));
-        const missing = ["students", "sessions", "student_data", "payments", "subscriptions"].filter(name => !found.has(name));
+        const missing = ["students", "sessions", "student_data", "payments", "subscriptions", "community_messages"].filter(name => !found.has(name));
         if (missing.length) return json({ status: "error", build: BUILD_VERSION, database: "connected", missingTables: missing }, 503);
         await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students LIMIT 0").all();
         await env.DB.prepare("SELECT id, student_id, token_hash, expires_at FROM sessions LIMIT 0").all();
