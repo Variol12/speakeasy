@@ -258,7 +258,7 @@ async function handleAccountApi(request, env, url) {
           const verifyResult = await verifyResponse.json();
           const verifiedData = verifyResult?.data || verifyResult;
           if (verifyResponse.ok && verifiedData && typeof verifiedData.status === "string") {
-            data = verifiedData;
+            data = { ...data, ...verifiedData };
             response = verifyResponse;
           } else {
             console.warn("Tranzak payment verification did not complete:", { status: verifyResponse.status, error: verifyResult?.error || "verification_unavailable" });
