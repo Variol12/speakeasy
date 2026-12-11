@@ -6,7 +6,7 @@ const SESSION_DAYS = 30;
 // Cloudflare Workers WebCrypto currently caps PBKDF2 at 100,000 iterations.
 const PASSWORD_ITERATIONS = 100000;
 const SESSION_COOKIE = "se_session";
-const BUILD_VERSION = "5717803";
+const BUILD_VERSION = "5717804";
 const ADMIN_DASHBOARD_PATCH = "function adminPage(){\n if(!isAdminUser())return pageHead('ADMINISTRASYON','Zòn administratè','Ou bezwen otorizasyon administratè pou antre.')+'<section class=\"panel\"><p class=\"subtext\">Kont sa a pa gen dwa administratè.</p></section>';\n if(!adminDataCache){if(!adminLoading)loadAdminData();return pageHead('JERE PLATFÒM NAN','Tablodbò administratè','Ap chaje done elèv yo...')+'<section class=\"panel\"><p class=\"subtext\">Tanpri tann pandan n ap jwenn enfòmasyon yo.</p></section>'}\n const students=adminDataCache.students||[],totals=adminDataCache.totals||{},levels=totals.levels||[];\n const names={starter:'Starter',beginner:'Beginner',intermediate:'Intermediate',upper:'Upper-intermediate',advanced:'Advanced',unselected:'Pa chwazi'};\n const n=v=>Number(v||0);\n const stat=(label,value,note,icon)=>'<div class=\"stat admin-stat\"><div class=\"admin-stat-top\"><span>'+icon+'</span><span class=\"stathead\">'+label+'</span></div><strong>'+n(value).toLocaleString()+'</strong><small>'+note+'</small></div>';\n const levelRows=levels.map(x=>{const count=n(x.count),pct=students.length?Math.round(count/students.length*100):0;return '<div class=\"admin-level-row\"><div><b>'+tutorEscape(names[x.level]||x.level)+'</b><span>'+count+' elèv · '+pct+'%</span></div><div class=\"admin-level-track\"><i style=\"width:'+pct+'%\"></i></div></div>'}).join('');\n const cards=students.map(s=>{\n  const p=s.practice||{},completedIds=Array.isArray(s.completedLessonIds)?s.completedLessonIds:[],lessonProgress=CUR.map(level=>{const items=levelLessons(level.id),done=items.filter(item=>completedIds.includes(item.id)).length,pct=items.length?Math.round(done/items.length*100):0;return '<div class=\"admin-student-level\"><div><b>'+tutorEscape(level.name)+'</b><span>'+done+' / '+items.length+' lessons</span></div><div class=\"admin-level-track\"><i style=\"width:'+pct+'%\"></i></div></div>'}).join(''),programDates='<div class=\"admin-program-meta\"><span>Program started: <b>'+tutorEscape((s.programStartDate||'').slice(0,10)||'Not recorded')+'</b></span><span>Program completed: <b>'+tutorEscape((s.programCompletedAt||'').slice(0,10)||'Not completed')+'</b></span></div>',status=s.activeRecently?'<span class=\"admin-status recent\">Dènye mizajou nan 7 jou</span>':s.lastProgressUpdate?'<span class=\"admin-status quiet\">Pa gen mizajou resan</span>':'<span class=\"admin-status quiet\">Poko gen pwogrè sove</span>';\n  const history=(s.assessmentHistory||[]).map(a=>'<div class=\"admin-history-row\"><div><b>'+tutorEscape(a.type)+'</b><small>'+tutorEscape(a.level||'')+' · '+tutorEscape(a.date||'Dat pa disponib')+'</small></div><strong>'+(a.score===null?'—':a.score+(a.total===null?'':' / '+a.total))+'</strong></div>').join('');\n  const practiceRows=[['Listening',p.listening],['Reading',p.reading],['Writing',p.writing],['Speaking',p.speaking],['Grammar',p.grammar],['Other practice',p.otherPractice],['Daily practice',p.dailyPractice],['Pronunciation',p.pronunciation]];\n  return '<details class=\"admin-student-card\"><summary><div class=\"admin-student-main\"><div class=\"admin-student-avatar\">'+tutorEscape(initials(s.name||'Student'))+'</div><div class=\"admin-student-identity\"><b>'+tutorEscape(s.name||'Student')+'</b><small>'+tutorEscape(s.email||'')+'</small><div class=\"admin-student-meta\"><span>'+(names[s.level]||'Pa chwazi')+'</span><span>'+n(s.completed)+' lessons</span></div></div><div class=\"admin-student-right\">'+status+'<small>Enskri: '+tutorEscape((s.createdAt||'').slice(0,10)||'—')+'</small></div></div><span class=\"admin-expand\">View details⌄</span></summary><div class=\"admin-student-details\"><div class=\"admin-detail-grid\"><div><small>Lessons completed</small><b>'+n(s.completed)+'</b></div><div><small>Lesson quizzes passed</small><b>'+n(s.lessonQuizzesPassed)+'</b></div><div><small>Practice activities</small><b>'+n(s.practiceActivities)+'</b></div><div><small>Days with recorded practice</small><b>'+n(s.learningDays)+'</b></div><div><small>Vocabulary tests</small><b>'+n(s.vocabularyTests)+'</b></div><div><small>Level assessments</small><b>'+n(s.levelAssessments)+'</b></div><div><small>Levels passed</small><b>'+n(s.passedLevels)+'</b></div><div><small>Total learning actions</small><b>'+n(s.learningActions)+'</b></div></div><h3>Progress by English level</h3><div class=\"admin-student-level-list\">'+(lessonProgress||'<p class=\"admin-muted\">Curriculum level data is unavailable.</p>')+'</div>'+programDates+'<h3>Practice breakdown</h3><div class=\"admin-practice-grid\">'+practiceRows.map(([label,value])=>'<div><span>'+label+'</span><b>'+n(value)+'</b></div>').join('')+'</div><h3>Recent test results</h3>'+(history||'<p class=\"admin-muted\">No saved test results yet.</p>')+'<div class=\"admin-last-update\">Last saved progress: <b>'+tutorEscape(s.lastProgressUpdate||'No progress update recorded')+'</b></div></div></details>';\n }).join('');\n return pageHead('JERE PLATFÒM NAN','Admin Dashboard','Monitor student registration, learning progress, and engagement.','<button class=\"btn secondary\" onclick=\"adminDataCache=null;loadAdminData()\">Refresh dashboard ↻</button>')\n +'<div class=\"grid stats adminstats admin-overview\">'+stat('Registered students',totals.students,'All student accounts','👥')+stat('Updated in last 7 days',totals.activeRecently,'Based on saved learning progress','🟢')+stat('No recent progress',totals.noRecentProgress,'No progress update in 7+ days or none saved','⏳')+stat('Lessons completed',totals.completedLessons,'Across all student accounts','📘')+stat('Practice activities',totals.practiceActivities,'Listening, reading, writing, speaking and more','🎯')+stat('Lesson quizzes passed',totals.lessonQuizzesPassed,'Recorded successful lesson quizzes','✓')+'</div>'\n +'<div class=\"admin-overview-grid\"><section class=\"panel admin-panel\"><div class=\"panelhead\"><h2>Student levels</h2><span class=\"admin-muted\">'+students.length+' students</span></div>'+(levelRows||'<p class=\"admin-muted\">No level data yet.</p>')+'</section><section class=\"panel admin-panel\"><div class=\"panelhead\"><h2>Platform engagement</h2></div><div class=\"admin-engagement-row\"><span>Total recorded learning actions</span><b>'+n(totals.learningActions).toLocaleString()+'</b></div><div class=\"admin-engagement-row\"><span>Practice activities completed</span><b>'+n(totals.practiceActivities).toLocaleString()+'</b></div><div class=\"admin-engagement-row\"><span>Successful lesson quizzes</span><b>'+n(totals.lessonQuizzesPassed).toLocaleString()+'</b></div><p class=\"admin-muted\">Counts are calculated from the learning data students have synced to their accounts.</p></section></div>'\n +'<section class=\"panel admin-students-panel\"><div class=\"panelhead\"><div><h2>All students</h2><p class=\"admin-muted\">Open a student to see their individual progress and test history.</p></div><span class=\"pill\">'+students.length+' accounts</span></div><div class=\"field\"><label>SEARCH STUDENTS</label><input id=\"adminStudentSearch\" placeholder=\"Search by name or email...\" oninput=\"filterAdminStudents()\"></div><div id=\"adminStudentRows\" class=\"admin-student-list\">'+(cards||'<p class=\"admin-muted\">No student accounts to display yet.</p>')+'</div></section>'\n +'<p class=\"admin-data-note\">Privacy and accuracy: “Updated in last 7 days” is based on the last saved learning-data update, not a verified sign-in timestamp. Quiz scores appear only where the student activity has saved a score.</p>'\n +'<section class=\"panel\" style=\"margin-top:24px;text-align:center\"><button class=\"btn secondary\" style=\"width:100%;max-width:320px\" onclick=\"logout()\">Sign out</button></section>';\n}\nfunction filterAdminStudents(){const q=($('adminStudentSearch')?.value||'').trim().toLowerCase();document.querySelectorAll('#adminStudentRows .admin-student-card').forEach(card=>card.style.display=card.textContent.toLowerCase().includes(q)?'':'none')}\n\n";
 const ADMIN_DASHBOARD_CSS = ".adminstats{grid-template-columns:repeat(3,1fr)}.admin-overview{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.admin-stat-top{display:flex;align-items:center;gap:9px}.admin-stat-top>span:first-child{font-size:18px}.admin-overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.admin-panel{min-width:0}.admin-level-row{margin:15px 0}.admin-level-row>div:first-child{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin-bottom:8px}.admin-level-row>div:first-child span,.admin-muted{font-size:11px;color:var(--muted)}.admin-level-track{height:8px;border-radius:20px;background:var(--pale);overflow:hidden}.admin-level-track i{height:100%;display:block;background:var(--blue);border-radius:20px}.admin-engagement-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.admin-engagement-row b{font-size:16px}.admin-students-panel{margin-top:18px}.admin-student-list{display:grid;gap:10px}.admin-student-card{border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden}.admin-student-card summary{list-style:none;cursor:pointer;padding:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.admin-student-card summary::-webkit-details-marker{display:none}.admin-student-main{display:flex;align-items:center;gap:11px;flex:1;min-width:230px}.admin-student-avatar{width:40px;height:40px;border-radius:13px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-weight:800;flex-shrink:0}.admin-student-identity{min-width:0}.admin-student-identity>b{display:block;font-size:13px}.admin-student-identity>small{display:block;font-size:11px;color:var(--muted);overflow-wrap:anywhere}.admin-student-meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px;font-size:10px;color:var(--muted)}.admin-student-right{margin-left:auto;display:flex;align-items:flex-end;flex-direction:column;gap:6px}.admin-student-right>small{font-size:10px;color:var(--muted)}.admin-status{font-size:10px;font-weight:800;padding:5px 8px;border-radius:20px}.admin-status.recent{color:#16835e;background:#e6f7ef}.admin-status.quiet{color:#8a641e;background:#fff4dd}.admin-expand{font-size:10px;color:var(--blue);font-weight:800;white-space:nowrap}.admin-student-details{padding:15px;border-top:1px solid var(--line);background:var(--bg)}.admin-detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.admin-detail-grid>div{padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}.admin-detail-grid small{display:block;font-size:10px;color:var(--muted);line-height:1.4}.admin-detail-grid b{display:block;font-size:18px;margin-top:4px}.admin-student-details h3{font-size:12px;margin:18px 0 9px}.admin-practice-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.admin-practice-grid>div{display:flex;justify-content:space-between;gap:6px;padding:10px;border-radius:9px;background:var(--paper);border:1px solid var(--line);font-size:10px}.admin-history-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.admin-history-row b{display:block;font-size:11px}.admin-history-row small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.admin-history-row>strong{font-size:13px}.admin-last-update{font-size:10px;color:var(--muted);margin-top:16px}.admin-data-note{font-size:10px;color:var(--muted);line-height:1.6;margin:12px 2px}.admin-student-level-list{display:grid;gap:12px}.admin-student-level>div:first-child{display:flex;justify-content:space-between;gap:10px;margin-bottom:6px;font-size:10px}.admin-student-level>div:first-child span{color:var(--muted)}.admin-program-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:10px;color:var(--muted)}.admin-program-meta b{color:var(--ink)}@media(max-width:760px){.admin-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-overview-grid{grid-template-columns:1fr}.admin-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-student-right{align-items:flex-start;margin-left:51px}.admin-student-card summary{align-items:flex-start}.admin-expand{margin-left:auto}}";
 
@@ -150,11 +150,116 @@ async function verifyGoogleIdToken(token,clientId){
  const k=await crypto.subtle.importKey("jwk",j,{name:"RSASSA-PKCS1-v1_5",hash:"SHA-256"},false,["verify"]);if(!await crypto.subtle.verify("RSASSA-PKCS1-v1_5",k,base64UrlBytes(p[2]),new TextEncoder().encode(p[0]+"."+p[1])))throw new Error("Google signature invalid");
  return{sub:c.sub,email:c.email.trim().toLowerCase(),name:typeof c.name==="string"?c.name.trim().slice(0,80):""};
 }
+
+function isTranzakAmount500(value) {
+  return typeof value === "number" ? value === 500 : typeof value === "string" && /^500(?:\.0{1,2})?$/.test(value.trim());
+}
+async function tranzakWebhookSignature(secret, rawBody) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const signature = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(rawBody));
+  return bytesToHex(new Uint8Array(signature));
+}
+async function grantTranzakPayment(env, data) {
+  if (!data || typeof data.transaction_id !== "string" || typeof data.reference !== "string") return false;
+  if (data.status !== "completed" || !isTranzakAmount500(data.amount) || data.currency !== "HTG") return false;
+  const method = String(data.payment_method || "").toLowerCase();
+  if (!["moncash", "natcash"].includes(method)) return false;
+  const now = Math.floor(Date.now() / 1000);
+  const nowIso = new Date().toISOString();
+  const payment = await env.DB.prepare("SELECT student_id, amount, currency, payment_method FROM payments WHERE transaction_id = ? AND reference = ? LIMIT 1").bind(data.transaction_id, data.reference).first();
+  if (!payment || payment.amount !== 500 || payment.currency !== "HTG" || payment.payment_method !== method) return false;
+  const updated = await env.DB.prepare("UPDATE payments SET status = 'completed', paid_at = ?, subscription_granted_at = ?, updated_at = datetime('now') WHERE transaction_id = ? AND reference = ? AND status IN ('pending','processing')").bind(nowIso, nowIso, data.transaction_id, data.reference).run();
+  if (!updated.meta || updated.meta.changes !== 1) return true;
+  const existing = await env.DB.prepare("SELECT starts_at, expires_at FROM subscriptions WHERE student_id = ?").bind(payment.student_id).first();
+  const start = existing && existing.expires_at > now ? existing.starts_at : now;
+  const base = existing && existing.expires_at > now ? existing.expires_at : now;
+  await env.DB.prepare("INSERT INTO subscriptions (student_id, status, starts_at, expires_at, updated_at) VALUES (?, 'active', ?, ?, datetime('now')) ON CONFLICT(student_id) DO UPDATE SET status = 'active', starts_at = excluded.starts_at, expires_at = excluded.expires_at, updated_at = datetime('now')").bind(payment.student_id, start, base + 30 * 86400).run();
+  return true;
+}
+async function handleTranzakWebhook(request, env) {
+  if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  if (!env.DB || typeof env.TRANZAK_WEBHOOK_SECRET !== "string" || !env.TRANZAK_WEBHOOK_SECRET) return json({ error: "Webhook is not configured" }, 503);
+  const rawBody = await request.text();
+  if (rawBody.length > 32000) return json({ error: "Payload too large" }, 413);
+  const signature = request.headers.get("X-Tranzak-Signature") || "";
+  const expected = await tranzakWebhookSignature(env.TRANZAK_WEBHOOK_SECRET, rawBody);
+  if (!constantTimeEqual(signature.toLowerCase(), expected)) return json({ error: "Invalid signature" }, 403);
+  let event;
+  try { event = JSON.parse(rawBody); } catch { return json({ error: "Invalid JSON" }, 400); }
+  const eventName = request.headers.get("X-Tranzak-Event") || event.event;
+  const data = event.data;
+  if (!data || typeof data !== "object") return json({ received: true, ignored: true });
+  if (eventName === "payment.success" && event.event === "payment.success") await grantTranzakPayment(env, data);
+  else if (eventName === "payment.failed" && event.event === "payment.failed" && typeof data.transaction_id === "string") {
+    await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND reference = ? AND status IN ('pending','processing')").bind(data.transaction_id, String(data.reference || "")).run();
+  }
+  return json({ received: true });
+}
+
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+
+
+  if (path === "/api/student/subscription" && request.method === "GET") {
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
+    const row = await env.DB.prepare("SELECT status, starts_at, expires_at FROM subscriptions WHERE student_id = ? LIMIT 1").bind(student.id).first();
+    const now = Math.floor(Date.now() / 1000);
+    const active = !!row && row.status === "active" && row.expires_at > now;
+    return json({ active, status: active ? "active" : row ? "expired" : "free", startsAt: row?.starts_at || null, expiresAt: row?.expires_at || null, price: 500, currency: "HTG", durationDays: 30 });
+  }
+  if (path === "/api/payments/tranzak/create" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    if (!allowRequest("payment:" + ip)) return json({ error: "Twòp tantativ peman. Tann yon minit epi eseye ankò." }, 429);
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
+    if (typeof env.TRANZAK_API_KEY !== "string" || !env.TRANZAK_API_KEY.trim()) return json({ error: "Tranzak poko konfigire sou sèvè SpeakEasy la." }, 503);
+    let body; try { body = await request.json(); } catch { return json({ error: "Fòma demann lan pa valab." }, 400); }
+    const method = body?.method === "natcash" ? "natcash" : body?.method === "moncash" ? "moncash" : "";
+    if (!method) return json({ error: "Chwazi MonCash oswa NatCash." }, 400);
+    const reference = "SE-" + student.id.slice(0, 8) + "-" + Date.now() + "-" + randomHex(4);
+    try {
+      const response = await fetch("https://api.tranzak.co/api/gateway/v1/payments", {
+        method: "POST",
+        headers: { "X-Api-Key": env.TRANZAK_API_KEY.trim(), "Content-Type": "application/json" },
+        body: JSON.stringify({ amount: 500, currency: "HTG", payment_method: method, customer_name: student.name, customer_email: student.email, reference, description: "SpeakEasy monthly English learning subscription" })
+      });
+      const providerResponse = await response.json();
+      if (!response.ok || providerResponse?.success === false || typeof providerResponse?.transaction_id !== "string" || typeof providerResponse?.payment_url !== "string" || !providerResponse.payment_url.startsWith("https://")) {
+        console.error("Tranzak payment creation rejected:", { status: response.status, error: providerResponse?.error || "invalid_response" });
+        return json({ error: providerResponse?.message || "Tranzak pa t kapab kreye peman an. Eseye ankò." }, 502);
+      }
+      if (!isTranzakAmount500(providerResponse.amount) || providerResponse.currency !== "HTG") return json({ error: "Montan oswa lajan Tranzak retounen an pa koresponn." }, 502);
+      await env.DB.prepare("INSERT INTO payments (id, student_id, reference, transaction_id, amount, currency, payment_method, status, payment_url) VALUES (?, ?, ?, ?, 500, 'HTG', ?, 'processing', ?)").bind(crypto.randomUUID(), student.id, reference, providerResponse.transaction_id, method, providerResponse.payment_url).run();
+      return json({ success: true, paymentUrl: providerResponse.payment_url, transactionId: providerResponse.transaction_id, reference });
+    } catch (error) {
+      console.error("SpeakEasy Tranzak payment creation failed:", error?.message || String(error));
+      return json({ error: "Nou pa t kapab konekte ak Tranzak. Eseye ankò." }, 502);
+    }
+  }
+  if (path === "/api/payments/tranzak/refresh" && request.method === "POST") {
+    if (!validOrigin(request, url)) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+    const student = await getSessionStudent(request, env);
+    if (!student) return json({ error: "Ou dwe konekte ankò." }, 401);
+    if (typeof env.TRANZAK_API_KEY !== "string" || !env.TRANZAK_API_KEY.trim()) return json({ error: "Tranzak poko konfigire sou sèvè SpeakEasy la." }, 503);
+    const pending = await env.DB.prepare("SELECT transaction_id FROM payments WHERE student_id = ? AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
+    if (pending) {
+      try {
+        const response = await fetch("https://api.tranzak.co/api/gateway/v1/payments/" + encodeURIComponent(pending.transaction_id), { headers: { "X-Api-Key": env.TRANZAK_API_KEY.trim() } });
+        const result = await response.json();
+        const data = result?.data || result;
+        if (response.ok && data?.status === "completed") await grantTranzakPayment(env, data);
+        else if (response.ok && data?.status === "failed") await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND status IN ('pending','processing')").bind(pending.transaction_id).run();
+      } catch (error) { console.warn("SpeakEasy Tranzak status refresh failed:", error?.message || String(error)); }
+    }
+    const row = await env.DB.prepare("SELECT status, starts_at, expires_at FROM subscriptions WHERE student_id = ? LIMIT 1").bind(student.id).first();
+    const now = Math.floor(Date.now() / 1000);
+    const active = !!row && row.status === "active" && row.expires_at > now;
+    return json({ active, status: active ? "active" : row ? "expired" : "free", startsAt: row?.starts_at || null, expiresAt: row?.expires_at || null });
+  }
 
   if (path === "/api/auth/google/config" && request.method === "GET") return json({clientId:typeof env.GOOGLE_CLIENT_ID==="string"?env.GOOGLE_CLIENT_ID.trim():""});
   if (path === "/api/auth/google" && request.method === "POST") {
@@ -411,13 +516,17 @@ async function handleAccountApi(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/payments/tranzak/webhook") {
+      try { return await handleTranzakWebhook(request, env); }
+      catch (error) { console.error("SpeakEasy Tranzak webhook processing failed:", error?.message || String(error)); return json({ error: "Webhook processing failed" }, 503); }
+    }
     if (url.pathname === "/api/health" && request.method === "GET") {
       if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
       try {
         await env.DB.prepare("SELECT 1 AS ok").first();
-        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data')").all();
+        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions')").all();
         const found = new Set((tables.results || []).map(row => row.name));
-        const missing = ["students", "sessions", "student_data"].filter(name => !found.has(name));
+        const missing = ["students", "sessions", "student_data", "payments", "subscriptions"].filter(name => !found.has(name));
         if (missing.length) return json({ status: "error", build: BUILD_VERSION, database: "connected", missingTables: missing }, 503);
         await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students LIMIT 0").all();
         await env.DB.prepare("SELECT id, student_id, token_hash, expires_at FROM sessions LIMIT 0").all();
