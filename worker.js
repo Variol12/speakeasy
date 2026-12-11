@@ -503,6 +503,13 @@ export default {
       }
       console.error("SpeakEasy admin dashboard patch could not find the expected page markers.");
     }
+    if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/index.html") && (assetResponse.headers.get("content-type") || "").includes("text/html")) {
+      const headers = new Headers(assetResponse.headers);
+      headers.delete("content-length"); headers.delete("content-encoding"); headers.delete("etag");
+      headers.set("cache-control", "no-store, no-cache, must-revalidate");
+      headers.set("pragma", "no-cache");
+      return new Response(assetResponse.body, { status: assetResponse.status, statusText: assetResponse.statusText, headers });
+    }
     return assetResponse;
   }
 };
