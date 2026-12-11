@@ -346,6 +346,13 @@ body.dark-theme .category-page-learn .feature-icon{background:#26334f;}
 .category-page-practice .feature-icon svg{width:38px;height:38px;display:block;overflow:visible;}
 body.dark-theme .category-page-practice .feature-icon{background:#263b35;}
 
+
+
+/* Colorful descriptive illustrations for the Progress category */
+.category-page-progress .feature-icon{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border-radius:17px;background:rgba(255,255,255,.84);}
+.category-page-progress .feature-icon svg{width:38px;height:38px;display:block;overflow:visible;}
+body.dark-theme .category-page-progress .feature-icon{background:#443725;}
+
 /* Lesson page color consistency and clear back navigation */
 .simple-lesson .lesson-back{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:40px;padding:0 15px;margin:0 0 18px;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:800;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease,transform .15s ease}
 .simple-lesson .lesson-back span{font-size:20px;line-height:1;color:var(--blue)}
@@ -1006,9 +1013,9 @@ const SPEAKEASY_CATEGORIES={
   ['Evalyasyon pwononsyasyon','Pratike pwononsyasyon epi resevwa yon estimasyon.','🗣️','pronunciation']
  ]},
  progress:{title:'Pwogrè mwen',description:'Gade rezilta ou, objektif ou ak sa ou deja reyalize.',items:[
-  ['Pwogrè aprantisaj mwen','Gade leson ou fini ak pwogrè pa nivo.','📈','progress'],
-  ['Reyalizasyon mwen','Badj, objektif chak jou, rapò ak diksyonè pèsonèl.','🏆','growth'],
-  ['Sètifika mwen','Gade si ou kalifye pou sètifika SpeakEasy la.','🎓','certificate']
+  ['Pwogrè aprantisaj mwen','Gade leson ou fini ak pwogrè pa nivo.','<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39V9m0 30h35" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="m12 31 9-9 7 4 12-14" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="31" r="3" fill="#38bdf8"/><circle cx="21" cy="22" r="3" fill="#22c55e"/><circle cx="28" cy="26" r="3" fill="#f59e0b"/><circle cx="40" cy="12" r="3" fill="#8b5cf6"/></svg>','progress'],
+  ['Reyalizasyon mwen','Badj, objektif chak jou, rapò ak diksyonè pèsonèl.','<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 7h18v9a9 9 0 0 1-18 0Z" fill="#fde68a" stroke="#d97706" stroke-width="2.5"/><path d="M15 11H8v5a9 9 0 0 0 9 9m16-14h7v5a9 9 0 0 1-9 9" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/><path d="M24 25v9m-8 7h16m-13-7h10l3 7H16Z" fill="#fbbf24" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round"/></svg>','growth'],
+  ['Sètifika mwen','Gade si ou kalifye pou sètifika SpeakEasy la.','<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h21l8 8v25H10a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 6v9h9" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/><path d="M14 19h17m-17 5h17" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/><circle cx="25" cy="33" r="5" fill="#fde68a" stroke="#d97706" stroke-width="2"/><path d="m22 37-1 6 4-2 4 2-1-6" fill="#f59e0b" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/></svg>','certificate']
  ]},
  community:{title:'Kominote ak sipò',description:'Zouti sa yo prevwa pou ede elèv yo aprann ansanm epi jwenn sipò.',items:[
   ['Asistan entèlijan anglè','Poze kesyon, pratike konvèsasyon epi jwenn koreksyon.','🤖','aiTutor'],
