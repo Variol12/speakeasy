@@ -602,6 +602,81 @@ body.dark-theme .homebtn{background:#17243b!important;color:var(--ink)!important
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
 
+
+/* SpeakEasy 2.0 — student home dashboard */
+.dashboard-brand{justify-content:flex-start;margin:0 0 16px}
+.dashboard-brand img{width:154px;max-height:62px;object-position:left center}
+.home-hero{position:relative;display:flex;align-items:stretch;justify-content:space-between;gap:22px;overflow:hidden;padding:clamp(23px,3vw,34px);margin:0 0 19px;border:1px solid #dce6ff;border-radius:24px;background:linear-gradient(118deg,#142b59 0%,#244b9c 55%,#3563f6 100%);color:#fff;box-shadow:0 18px 42px rgba(36,78,160,.17)}
+.home-hero:after{content:"";position:absolute;width:290px;height:290px;right:8%;top:-185px;border:1px solid rgba(255,255,255,.14);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025);pointer-events:none}
+.home-hero-copy{position:relative;z-index:1;max-width:720px;flex:1;min-width:0}
+.home-hero-topline{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px}
+.home-hero-kicker{font-size:10px;font-weight:800;letter-spacing:.15em;color:#c8d8ff}
+.home-level-chip{font-size:11px;font-weight:700;padding:7px 11px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
+.home-hero h2{font:800 clamp(23px,3vw,32px) "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;line-height:1.2;margin:0 0 9px;color:#fff}
+.home-hero p{font-size:13px;line-height:1.65;color:#e0e9ff;max-width:640px;margin:0 0 18px}
+.home-hero-button{background:#fff!important;color:#2148a7!important;box-shadow:none!important}
+.home-hero-button:hover{background:#edf3ff!important;color:#183c90!important}
+.home-complete-label{display:inline-flex;padding:12px 15px;border-radius:12px;background:rgba(255,255,255,.15);font-size:12px;font-weight:800}
+.home-level-progress{margin-top:22px;max-width:520px}
+.home-level-progress>div:first-child{display:flex;justify-content:space-between;gap:10px;color:#d8e4ff;font-size:11px;margin-bottom:8px}
+.home-level-progress b{color:#fff}
+.home-progress-track{height:8px;border-radius:99px;background:rgba(255,255,255,.2);overflow:hidden}
+.home-progress-track i{display:block;height:100%;border-radius:99px;background:#73e0bd}
+.home-hero-art{position:relative;z-index:1;display:flex;flex:0 0 150px;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:rgba(255,255,255,.85)}
+.home-hero-art>span{font-size:76px;line-height:1;text-shadow:0 8px 24px rgba(0,0,0,.15)}
+.home-hero-art small{font-size:9px;line-height:1.55;letter-spacing:.22em;font-weight:800;text-align:center;color:#d9e5ff}
+.home-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.home-shortcut{display:flex;align-items:center;gap:12px;min-width:0;min-height:88px;padding:15px;border:1px solid var(--line);border-radius:17px;background:var(--paper);color:var(--ink);text-align:left;box-shadow:var(--shadow);transition:transform .16s ease,border-color .16s ease}
+.home-shortcut:hover{transform:translateY(-2px);border-color:#c5d4ff}
+.home-shortcut-icon{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:13px;background:var(--pale);font-size:21px}
+.home-shortcut>span:nth-child(2){display:flex;flex-direction:column;gap:4px;min-width:0}
+.home-shortcut b{font-size:12px;line-height:1.3}
+.home-shortcut small{font-size:10px;color:var(--muted);line-height:1.35}
+.home-shortcut-arrow{margin-left:auto;color:var(--blue);font-size:17px}
+.home-bottom-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:17px}
+.home-recent-panel,.home-level-panel{min-width:0}
+.home-recent-row{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line)}
+.home-recent-row:last-child{border-bottom:0}
+.home-recent-check{display:grid;place-items:center;width:31px;height:31px;border-radius:10px;background:#e7f8f1;color:#17845e;font-weight:900;flex:0 0 31px}
+.home-recent-copy{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.home-recent-copy b{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.home-recent-copy small,.home-recent-status{font-size:10px;color:var(--muted)}
+.home-recent-status{font-weight:800;color:#19855f}
+.home-empty{padding:20px 0;color:var(--muted);font-size:12px;line-height:1.6}
+.home-level-panel h2{font:800 20px "Plus Jakarta Sans";margin:5px 0 8px}
+.home-level-panel p{font-size:12px;line-height:1.6;color:var(--muted)}
+.home-level-stat{display:flex;align-items:baseline;gap:8px;margin:18px 0 9px}
+.home-level-stat strong{font:800 28px "Plus Jakarta Sans";color:var(--blue)}
+.home-level-stat span{font-size:11px;color:var(--muted)}
+.home-level-panel .home-progress-track{background:#e9eef7;margin-bottom:16px}
+.home-level-panel .home-progress-track i{background:linear-gradient(90deg,#31b78b,#61d6ad)}
+.home-level-panel .btn{width:100%}
+body.dark-theme .home-shortcut{background:var(--paper);color:var(--ink);border-color:var(--line)}
+body.dark-theme .home-shortcut b,body.dark-theme .home-level-panel h2{color:var(--ink)}
+body.dark-theme .home-shortcut small,body.dark-theme .home-level-panel p{color:var(--muted)}
+body.dark-theme .home-recent-row{border-color:var(--line)}
+body.dark-theme .home-recent-copy b{color:var(--ink)}
+body.dark-theme .home-recent-check{background:#173d35;color:#baf1d9}
+body.dark-theme .home-level-panel .home-progress-track{background:#263650}
+@media(max-width:950px){.home-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+ .dashboard-brand{margin:0 0 13px}.dashboard-brand img{width:132px;max-height:50px}
+ .home-hero{padding:20px;border-radius:20px;gap:8px}
+ .home-hero-art{flex-basis:58px;align-self:center}
+ .home-hero-art>span{font-size:44px}.home-hero-art small{font-size:7px}
+ .home-hero h2{font-size:23px}
+ .home-hero p{font-size:12px}
+ .home-hero-topline{gap:7px;margin-bottom:12px}
+ .home-level-chip{font-size:10px}
+ .home-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .home-shortcut{min-height:88px;padding:11px;gap:9px;border-radius:15px}
+ .home-shortcut-icon{width:37px;height:37px;flex-basis:37px;font-size:18px}
+ .home-shortcut b{font-size:11px}.home-shortcut small{font-size:9px}
+ .home-shortcut-arrow{font-size:14px}
+ .home-bottom-grid{grid-template-columns:1fr;gap:12px}
+ .home-level-panel .btn{width:100%}
+}
+
 </style>
 <style>
 /* Student leaderboard preview */
@@ -1075,18 +1150,30 @@ function vocabularyTestPage(){const history=store.get("vocabTestHistory",[]),bes
 function pageHead(kicker,title,desc,action){return '<div class="greeting"><div><div class="eyebrow">'+kicker+'</div><h1>'+title+'</h1><p>'+desc+'</p></div>'+(action||'')+'</div>'}
 function dashboard(){
  ensureProgramStart();
- let name=user?.name?.split(' ')[0]||'Elèv';
+ const name=user?.name?.split(' ')[0]||'Elèv';
  const level=CUR.find(x=>x.id===selected)||CUR[0];
- const next=levelLessons(level.id).find(l=>!isLessonPassed(l.id))||null;
- const recent=completed.slice(-4).reverse().map(id=>getLesson(id)).filter(Boolean);
+ const levelItems=levelLessons(level.id),levelDone=levelItems.filter(l=>isLessonPassed(l.id)).length;
+ const levelPct=levelItems.length?Math.round(levelDone/levelItems.length*100):0;
+ const next=levelItems.find(l=>!isLessonPassed(l.id))||null;
+ const recent=completed.slice(-3).reverse().map(id=>getLesson(id)).filter(Boolean);
  const assessmentPassed=!!levelAssessments()[level.id]?.passed;
- const continueCard=next?'<div class="continue"><div><small>LESON AKTÈL · '+level.name.toUpperCase()+'</small><h3>'+next.title+'</h3><p>'+(KREYOL_EXPLANATIONS[next.title]||'Aprann nouvo mo ak estrikti anglè nan leson sa a.')+'</p><button class="btn" onclick="openLesson(\''+next.id+'\')">Kòmanse leson →</button></div><div class="continueicon">✦</div></div>':(!assessmentPassed?'<div class="continue"><div><small>LEVEL COMPLETE</small><h3>Ready for your level assessment.</h3><p>Pass the final assessment with at least 8/10 to unlock the next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take assessment →</button></div><div class="continueicon">🎯</div></div>':'<div class="continue"><div><small>PROGRAM COMPLETE</small><h3>Congratulations! You completed all five levels.</h3><p>Your Advanced level assessment is passed.</p></div><div class="continueicon">🏆</div></div>');
+ const heroAction=next
+  ?'<button class="btn home-hero-button" onclick="openLesson(\\''+next.id+'\\')">Kontinye leson an <span aria-hidden="true">→</span></button>'
+  :(!assessmentPassed
+   ?'<button class="btn home-hero-button" onclick="startLevelAssessment(\\''+level.id+'\\')">Fè tès nivo a <span aria-hidden="true">→</span></button>'
+   :'<span class="home-complete-label">✓ Tout nivo yo fini</span>');
+ const heroTitle=next?next.title:(!assessmentPassed?'Ou pare pou tès nivo a!':'Ou fini tout nivo SpeakEasy yo!');
+ const heroDescription=next
+  ?(KREYOL_EXPLANATIONS[next.title]||'Kontinye aprann nouvo mo ak estrikti anglè.')
+  :(!assessmentPassed?'Ou fini tout leson nan nivo sa a. Pase tès la pou debloke pwochen nivo a.':'Felisitasyon! Ou fini tout senk nivo yo.');
+ const recentHtml=recent.length?recent.map(l=>'<div class="home-recent-row"><span class="home-recent-check">✓</span><span class="home-recent-copy"><b>'+l.title+'</b><small>'+l.levelName+'</small></span><span class="home-recent-status">Fini</span></div>').join(''):'<div class="home-empty">Leson ou fini yo ap parèt isit la. Kòmanse premye leson ou pou konstwi pwogrè ou.</div>';
  return '<div class="dashboard-brand"><img src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div>'
- +pageHead('ESPAS APRANTISAJ OU','Byenvini ankò, '+name+' 👋','Chak leson ap ede w pale anglè avèk plis konfyans.',(next?'<button class="btn" onclick="openLesson(\''+next.id+'\')">Kontinye aprann →</button>':'<span class="pill">Tout nivo yo fini</span>'))
- +'<div class="category-grid"><button class="category-card" onclick="openCategory(\'learn\')"><span class="category-icon">📚</span><span class="category-copy"><b>Aprann anglè</b><small>Leson, gramè, vokabilè ak chemen aprantisaj</small></span><span class="category-arrow">→</span></button><button class="category-card" onclick="openCategory(\'practice\')"><span class="category-icon">💬</span><span class="category-copy"><b>Pratike anglè</b><small>Pale, koute, li, ekri ak pratik chak jou</small></span><span class="category-arrow">→</span></button><button class="category-card" onclick="openCategory(\'tests\')"><span class="category-icon">🎯</span><span class="category-copy"><b>Tès ak evalyasyon</b><small>Teste nivo, vokabilè ak pwononsyasyon</small></span><span class="category-arrow">→</span></button><button class="category-card" onclick="openCategory(\'progress\')"><span class="category-icon">🏆</span><span class="category-copy"><b>Pwogrè mwen</b><small>Swiv rezilta ak sa ou deja reyalize</small></span><span class="category-arrow">→</span></button><button class="category-card category-community" onclick="openCategory(\'community\')"><span class="category-icon">🤝</span><span class="category-copy"><b>Kominote ak sipò</b><small>Pwofesè, klasman ak asistan anglè</small></span><span class="category-arrow">→</span></button></div>'
+ +pageHead('ESPAS APRANTISAJ OU','Byenvini, '+name+' 👋','Ann kontinye avanse. Chak ti etap konte.')
+ +'<section class="home-hero"><div class="home-hero-copy"><div class="home-hero-topline"><span class="home-hero-kicker">KONTINYE APRANN</span><span class="home-level-chip">Nivo aktyèl · '+level.name+'</span></div><h2>'+heroTitle+'</h2><p>'+heroDescription+'</p>'+heroAction+'<div class="home-level-progress"><div><span>Pwogrè nan nivo sa a</span><b>'+levelDone+' / '+levelItems.length+' leson</b></div><div class="home-progress-track"><i style="width:'+levelPct+'%"></i></div></div></div><div class="home-hero-art" aria-hidden="true"><span>✦</span><small>LEARN<br>GROW<br>SPEAK</small></div></section>'
+ +'<section class="home-shortcuts" aria-label="Raccourcis aprantisaj"><button class="home-shortcut" onclick="openCategory(\\'learn\\')"><span class="home-shortcut-icon">📚</span><span><b>Aprann anglè</b><small>Leson ak vokabilè</small></span><span class="home-shortcut-arrow">→</span></button><button class="home-shortcut" onclick="openCategory(\\'practice\\')"><span class="home-shortcut-icon">🎙️</span><span><b>Pratike anglè</b><small>Pale, koute, li, ekri</small></span><span class="home-shortcut-arrow">→</span></button><button class="home-shortcut" onclick="openCategory(\\'tests\\')"><span class="home-shortcut-icon">🎯</span><span><b>Tès ak evalyasyon</b><small>Verifye konpetans ou</small></span><span class="home-shortcut-arrow">→</span></button><button class="home-shortcut" onclick="openCategory(\\'progress\\')"><span class="home-shortcut-icon">📈</span><span><b>Pwogrè mwen</b><small>Swiv rezilta ou</small></span><span class="home-shortcut-arrow">→</span></button></section>'
  +engagementDashboardCard()
- +((isLevelComplete(level.id)&&!levelAssessments()[level.id]?.passed)?'<section class="panel assessment-invite"><h2>You completed all lessons in '+level.name+'!</h2><p>Pass the final assessment with at least 8/10 to unlock your next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take level assessment →</button></section>':'')
- +'<div class="grid dashgrid"><section class="panel"><div class="panelhead"><h2>Kontinye kote ou te kanpe a</h2><button class="mutelink" onclick="showPage(\'courses\')">Chemen aprantisaj →</button></div>'+continueCard+'</section><section class="panel"><div class="panelhead"><h2>Leson ou fè dènyèman</h2><button class="mutelink" onclick="showPage(\'progress\')">Gade pwogrè mwen</button></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon">✓</div><div><b>'+l.title+'</b><small>'+l.levelName+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la. Kòmanse premye leson ou jodi a!</div>')+'</section></div>';
+ +((isLevelComplete(level.id)&&!assessmentPassed)?'<section class="panel assessment-invite"><h2>Ou fini tout leson '+level.name+' yo!</h2><p>Pase tès final la avèk omwen 8/10 pou debloke pwochen nivo a.</p><button class="btn" onclick="startLevelAssessment(\\''+level.id+'\\')">Fè tès nivo a →</button></section>':'')
+ +'<div class="home-bottom-grid"><section class="panel home-recent-panel"><div class="panelhead"><div><div class="eyebrow">DÈNYE AKTIVITE</div><h2>Leson ou fini dènyèman</h2></div><button class="mutelink" onclick="showPage(\\'progress\\')">Gade tout →</button></div>'+recentHtml+'</section><section class="panel home-level-panel"><div class="eyebrow">NIVO OU KOUNYE A</div><h2>'+level.name+'</h2><p>Kontinye pratike nan nivo ou ye a. Leson kap vini yo ap debloke apre ou fin pase egzèsis yo.</p><div class="home-level-stat"><strong>'+levelDone+'</strong><span>sou '+levelItems.length+' leson fini</span></div><div class="home-progress-track"><i style="width:'+levelPct+'%"></i></div><button class="btn secondary" onclick="showPage(\\'courses\\')">Louvri chemen aprantisaj la</button></section></div>';
 }
 const SPEAKEASY_CATEGORIES={
  learn:{title:'Aprann anglè',description:'Chwazi yon zouti pou aprann nouvo mo, règ ak leson anglè.',items:[
