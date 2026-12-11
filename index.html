@@ -985,13 +985,16 @@ function dashboard(){
  const next=levelLessons(level.id).find(l=>!isLessonPassed(l.id))||null;
  const recent=completed.slice(-4).reverse().map(id=>getLesson(id)).filter(Boolean);
  const assessmentPassed=!!levelAssessments()[level.id]?.passed;
- const continueCard=next?'<div class="continue"><div><small>LESON AKTÈL · '+level.name.toUpperCase()+'</small><h3>'+next.title+'</h3><p>'+(KREYOL_EXPLANATIONS[next.title]||'Aprann nouvo mo ak estrikti anglè nan leson sa a.')+'</p><button class="btn" onclick="openLesson(\''+next.id+'\')">Kòmanse leson →</button></div><div class="continueicon">✦</div></div>':(!assessmentPassed?'<div class="continue"><div><small>LEVEL COMPLETE</small><h3>Ready for your level assessment.</h3><p>Pass the final assessment with at least 8/10 to unlock the next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take assessment →</button></div><div class="continueicon">🎯</div></div>':'<div class="continue"><div><small>PROGRAM COMPLETE</small><h3>Congratulations! You completed all five levels.</h3><p>Your Advanced level assessment is passed.</p></div><div class="continueicon">🏆</div></div>');
+ const continueIcon='<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M9 39 22 25l9 8 16-20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m36 13 11 0-1 11" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="39" r="4" fill="#34d399"/><circle cx="22" cy="25" r="4" fill="#7dd3fc"/></svg>';
+ const continueCard=next?'<div class="continue"><div><small>LESON AKTÈL · '+level.name.toUpperCase()+'</small><h3>'+next.title+'</h3><p>'+(KREYOL_EXPLANATIONS[next.title]||'Aprann nouvo mo ak estrikti anglè nan leson sa a.')+'</p><button class="btn" onclick="openLesson(\''+next.id+'\')">Kòmanse leson →</button></div><div class="continueicon">'+continueIcon+'</div></div>':(!assessmentPassed?'<div class="continue"><div><small>LEVEL COMPLETE</small><h3>Ready for your level assessment.</h3><p>Pass the final assessment with at least 8/10 to unlock the next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take assessment →</button></div><div class="continueicon"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="19" fill="#fde68a"/><path d="m18 28 7 7 14-16" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>':'<div class="continue"><div><small>PROGRAM COMPLETE</small><h3>Congratulations! You completed all five levels.</h3><p>Your Advanced level assessment is passed.</p></div><div class="continueicon">🏆</div></div>');
+ const testIcon='<svg viewBox="0 0 56 56" aria-hidden="true"><rect x="10" y="8" width="36" height="40" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="m19 21 4 4 7-8m-11 17 4 4 7-8" fill="none" stroke="#16a34a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 22h5m-5 13h5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/></svg>';
+ const communityIcon='<svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="21" cy="20" r="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/><circle cx="38" cy="23" r="6" fill="#fde68a" stroke="#d97706" stroke-width="2.5"/><path d="M7 45c1-9 6-14 14-14s13 5 14 14" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/><path d="M34 34c7-3 13 2 15 10" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/></svg>';
  return '<div class="dashboard-brand"><img src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div>'
- +pageHead('ESPAS APRANTISAJ OU','Byenvini ankò, '+name+' 👋','Chak leson ap ede w pale anglè avèk plis konfyans.',(next?'<button class="btn" onclick="openLesson(\''+next.id+'\')">Kontinye aprann →</button>':'<span class="pill">Tout nivo yo fini</span>'))
- +'<div class="category-grid"><button class="category-card" onclick="openCategory(\'tests\')"><span class="category-icon">🎯</span><span class="category-copy"><b>Tès ak evalyasyon</b><small>Teste nivo, vokabilè ak pwononsyasyon</small></span><span class="category-arrow">→</span></button><button class="category-card category-community" onclick="openCategory(\'community\')"><span class="category-icon">🤝</span><span class="category-copy"><b>Kominote ak sipò</b><small>Pwofesè, klasman ak asistan anglè</small></span><span class="category-arrow">→</span></button></div>'
- +engagementDashboardCard()
+ +pageHead('ESPAS APRANTISAJ OU','Byenvini ankò, '+name+' 👋','Chak leson ap ede w pale anglè avèk plis konfyans.',(next?'<button class="btn dashboard-head-action" onclick="openLesson(\''+next.id+'\')">Kontinye aprann →</button>':'<span class="pill">Tout nivo yo fini</span>'))
+ +'<div class="category-grid dashboard-shortcuts"><button class="category-card dashboard-shortcut" onclick="openCategory(\'tests\')"><span class="category-icon">'+testIcon+'</span><span class="category-copy"><b>Tès ak evalyasyon</b><small>Teste nivo, vokabilè ak pwononsyasyon</small></span><span class="category-arrow">→</span></button><button class="category-card category-community dashboard-shortcut" onclick="openCategory(\'community\')"><span class="category-icon">'+communityIcon+'</span><span class="category-copy"><b>Kominote ak sipò</b><small>Pwofesè, klasman ak asistan anglè</small></span><span class="category-arrow">→</span></button></div>'
+ +'<div class="dashboard-goal-wrap">'+engagementDashboardCard()+'</div>'
  +((isLevelComplete(level.id)&&!levelAssessments()[level.id]?.passed)?'<section class="panel assessment-invite"><h2>You completed all lessons in '+level.name+'!</h2><p>Pass the final assessment with at least 8/10 to unlock your next level.</p><button class="btn" onclick="startLevelAssessment(\''+level.id+'\')">Take level assessment →</button></section>':'')
- +'<div class="grid dashgrid"><section class="panel"><div class="panelhead"><h2>Kontinye kote ou te kanpe a</h2><button class="mutelink" onclick="showPage(\'courses\')">Chemen aprantisaj →</button></div>'+continueCard+'</section><section class="panel"><div class="panelhead"><h2>Leson ou fè dènyèman</h2><button class="mutelink" onclick="showPage(\'progress\')">Gade pwogrè mwen</button></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon">✓</div><div><b>'+l.title+'</b><small>'+l.levelName+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la. Kòmanse premye leson ou jodi a!</div>')+'</section></div>';
+ +'<div class="grid dashgrid dashboard-content-grid"><section class="panel dashboard-panel dashboard-continue-panel"><div class="panelhead"><div><div class="eyebrow">PWOCHEN ETAP OU</div><h2>Kontinye kote ou te kanpe a</h2></div><button class="mutelink" onclick="showPage(\'courses\')">Chemen aprantisaj →</button></div>'+continueCard+'</section><section class="panel dashboard-panel dashboard-recent-panel"><div class="panelhead"><div><div class="eyebrow">AKTIVITE OU</div><h2>Leson ou fè dènyèman</h2></div><button class="mutelink" onclick="showPage(\'progress\')">Gade pwogrè mwen</button></div>'+(recent.length?recent.map(l=>'<div class="activity"><div class="acticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6" fill="none" stroke="#16a34a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>'+l.title+'</b><small>'+l.levelName+'</small></div><span class="right">Fini</span></div>').join(''):'<div class="empty">Leson ou fini yo ap parèt isit la. Kòmanse premye leson ou jodi a!</div>')+'</section></div>';
 }
 const SPEAKEASY_CATEGORIES={
  learn:{title:'Aprann anglè',description:'Chwazi yon zouti pou aprann nouvo mo, règ ak leson anglè.',items:[
@@ -1418,3 +1421,67 @@ async function bootstrapAccountSession(){
 }
 bootstrapAccountSession();
 </script></body></html>
+
+/* Dashboard refresh: colorful icons, clearer hierarchy, and balanced cards */
+.dashboard-brand{margin-bottom:8px}
+.dashboard-brand img{width:min(70vw,245px);max-height:125px}
+.greeting{align-items:center;gap:18px;margin:8px 0 22px;padding:22px 24px;border:1px solid rgba(210,220,245,.75);border-radius:22px;background:linear-gradient(120deg,rgba(255,255,255,.96),rgba(239,243,255,.92));box-shadow:0 16px 38px rgba(28,47,100,.08)}
+.greeting .eyebrow{color:#5265e8;letter-spacing:.13em;font-size:10px;font-weight:800}
+.greeting h1{font:800 clamp(22px,3vw,30px) "Plus Jakarta Sans";letter-spacing:-.8px;margin:7px 0}
+.greeting p{font-size:13px;line-height:1.6;color:#69758f;margin:0}
+.dashboard-head-action{white-space:nowrap;min-height:44px;padding:13px 18px;border-radius:13px}
+.dashboard-shortcuts{gap:15px;margin-bottom:17px}
+.dashboard-shortcut{min-height:108px;padding:17px 48px 17px 17px;border-radius:19px;background:rgba(255,255,255,.94);box-shadow:0 12px 28px rgba(31,49,95,.07)}
+.dashboard-shortcut .category-icon{width:58px;height:58px;flex-basis:58px;background:#f3f6ff;border:1px solid #e5eaff;border-radius:17px}
+.dashboard-shortcut .category-icon svg{width:48px;height:48px;display:block}
+.dashboard-shortcut .category-copy b{font:800 15px "Plus Jakarta Sans";letter-spacing:-.2px}
+.dashboard-shortcut .category-copy small{font-size:12px;line-height:1.5}
+.dashboard-shortcut .category-arrow{font-size:23px}
+.dashboard-goal-wrap{margin-bottom:17px}
+.engagement-daily{border-radius:20px;border:1px solid rgba(216,225,246,.9);box-shadow:0 12px 30px rgba(31,49,95,.06);padding:20px 22px}
+.engagement-goal-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#fff1d6;font-size:0}
+.engagement-goal-icon:before{content:"";width:36px;height:36px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='17' fill='%23fde68a' stroke='%23d97706' stroke-width='3'/%3E%3Ccircle cx='24' cy='24' r='9' fill='%23fff' stroke='%232563eb' stroke-width='3'/%3E%3Ccircle cx='24' cy='24' r='3' fill='%2316a34a'/%3E%3Cpath d='m27 21 12-12' stroke='%23d97706' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.dashboard-content-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:17px;align-items:stretch}
+.dashboard-panel{border-radius:20px;padding:21px;box-shadow:0 12px 30px rgba(31,49,95,.06)}
+.dashboard-panel .panelhead{align-items:flex-end;margin-bottom:16px}
+.dashboard-panel .panelhead h2{font-size:16px;margin-top:5px}
+.dashboard-panel .panelhead .eyebrow{font-size:9px;letter-spacing:.12em;color:#7d8aa8;font-weight:800}
+.dashboard-panel .mutelink{white-space:nowrap}
+.continue{min-height:200px;padding:23px;border-radius:18px;background:linear-gradient(130deg,#4057d8 0%,#6578ed 58%,#8292f5 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);overflow:hidden}
+.continue h3{font-size:19px;line-height:1.35}
+.continue p{font-size:12px;line-height:1.6;max-width:520px}
+.continue .btn{border-radius:12px;padding:12px 16px}
+.continueicon{width:64px;height:64px;display:grid;place-items:center;flex:0 0 64px;border-radius:20px;background:rgba(255,255,255,.16);font-size:0}
+.continueicon svg{width:58px;height:58px}
+.activity{gap:12px;padding:13px 0}
+.activity .acticon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:#e8f8f0}
+.activity .acticon svg{width:22px;height:22px}
+.activity b{font-size:12px;line-height:1.4}
+.activity small{font-size:10px;margin-top:3px;display:block}
+body.dark-theme .greeting{background:linear-gradient(120deg,rgba(20,31,54,.97),rgba(25,38,68,.95));border-color:#344563}
+body.dark-theme .greeting p{color:#b9c5dc}
+body.dark-theme .dashboard-shortcut{background:#14213a;border-color:#344563}
+body.dark-theme .dashboard-shortcut .category-icon{background:#1d2d4b;border-color:#344563}
+body.dark-theme .dashboard-panel,body.dark-theme .engagement-daily{background:#14213a;border-color:#344563}
+body.dark-theme .dashboard-panel .panelhead h2,body.dark-theme .engagement-daily h2{color:#edf2ff}
+body.dark-theme .dashboard-panel .panelhead .eyebrow{color:#aab6cf}
+@media(max-width:760px){
+ .greeting{display:block;padding:19px 18px;margin:7px 0 17px;border-radius:19px}
+ .greeting h1{font-size:23px;line-height:1.25}
+ .greeting p{font-size:12px}
+ .dashboard-head-action{margin-top:15px;width:100%;justify-content:center}
+ .dashboard-shortcuts{grid-template-columns:1fr;gap:10px}
+ .dashboard-shortcut{min-height:91px;padding:13px 43px 13px 13px;border-radius:16px}
+ .dashboard-shortcut .category-icon{width:52px;height:52px;flex-basis:52px}
+ .dashboard-shortcut .category-icon svg{width:44px;height:44px}
+ .dashboard-shortcut .category-copy b{font-size:14px}
+ .dashboard-shortcut .category-copy small{font-size:11px}
+ .engagement-daily{padding:17px;border-radius:17px}
+ .dashboard-content-grid{grid-template-columns:1fr;gap:12px}
+ .dashboard-panel{padding:17px;border-radius:17px}
+ .dashboard-panel .panelhead{align-items:flex-start;flex-wrap:wrap;gap:8px}
+ .continue{min-height:175px;padding:18px;gap:10px}
+ .continue h3{font-size:17px}
+ .continueicon{width:49px;height:49px;flex-basis:49px;border-radius:15px}
+ .continueicon svg{width:45px;height:45px}
+}
