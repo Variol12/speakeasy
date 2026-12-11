@@ -1312,6 +1312,14 @@ async function selectFreeTrialPayment(method){
  try{
   const response=await fetch('/api/payments/tranzak/create',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({method})});
   const result=await response.json();if(!response.ok||!result.paymentUrl)throw new Error(result.error||'Unable to start payment.');
+  // MonCash test payments are simulated by Tranzak; its sandbox payment_url is intentionally inert.
+  if(method==='moncash'&&result.testMode){
+   const verify=await fetch('/api/payments/tranzak/refresh',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:'{}'});
+   const state=await verify.json();if(!verify.ok)throw new Error(state.error||'Could not verify the sandbox payment.');
+   if(state.active){const overlay=document.getElementById('freeTrialPaymentOverlay');if(overlay)overlay.remove();toast('Sandbox payment confirmed. Your 30-day subscription is active.');render();return;}
+   toast('MonCash sandbox payment was created. Confirmation is still pending; tap “I have paid — check status” to verify again.');
+   buttons.forEach(button=>button.disabled=false);return;
+  }
   window.location.assign(result.paymentUrl);
  }catch(error){toast(error.message||'Payment could not be started.');buttons.forEach(button=>button.disabled=false)}
 }
