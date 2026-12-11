@@ -691,7 +691,7 @@ export default {
       }
     }
     if (request.method === "GET" && url.pathname === "/admin/") return Response.redirect(new URL("/admin", url), 308);
-    if (request.method === "GET" && ["/", "/index.html", "/admin"].includes(url.pathname)) {
+    if (request.method === "GET" && ["/", "/index.html"].includes(url.pathname)) {
       return new Response(SPEAKEASY_INDEX_HTML, { headers: {
         "content-type": "text/html; charset=utf-8",
         "cache-control": "no-store, no-cache, must-revalidate",
