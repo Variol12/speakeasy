@@ -610,6 +610,22 @@ async function handleAccountApi(request, env, url) {
   return json({ error: "Wout sa a pa disponib." }, 404);
 }
 
+function withPwaMarkup(html) {
+  let page = html;
+  const headMarkup = [
+    '<link rel="manifest" href="/manifest.webmanifest">',
+    '<link rel="apple-touch-icon" href="/icons/icon.svg">',
+    '<meta name="apple-mobile-web-app-capable" content="yes">',
+    '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
+    '<meta name="apple-mobile-web-app-title" content="SpeakEasy">',
+    '<meta name="mobile-web-app-capable" content="yes">'
+  ].join("");
+  if (!page.includes('rel="manifest"')) page = page.replace("</head>", headMarkup + "</head>");
+  const registration = '<script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(error => console.warn("SpeakEasy app setup unavailable:", error))); }</script>';
+  if (!page.includes('navigator.serviceWorker.register("/sw.js"')) page = page.replace("</body>", registration + "</body>");
+  return page;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -692,7 +708,7 @@ export default {
     }
     if (request.method === "GET" && url.pathname === "/admin/") return Response.redirect(new URL("/admin", url), 308);
     if (request.method === "GET" && ["/", "/index.html", "/admin"].includes(url.pathname)) {
-      return new Response(SPEAKEASY_INDEX_HTML, { headers: {
+      return new Response(withPwaMarkup(SPEAKEASY_INDEX_HTML), { headers: {
         "content-type": "text/html; charset=utf-8",
         "cache-control": "no-store, no-cache, must-revalidate",
         "pragma": "no-cache"
