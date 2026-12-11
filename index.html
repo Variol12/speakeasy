@@ -547,6 +547,21 @@ body.dark-theme .voicePractice-screen .btn.secondary{background:#202f52!importan
 @media(max-width:650px){.voicePractice-card{padding:15px}.voicePractice-phrase{padding:18px 13px}.voicePractice-actions{display:grid;grid-template-columns:1fr}.voicePractice-actions .btn{width:100%}.voicePractice-entry{align-items:stretch}.voicePractice-entry .btn{width:100%}}
 
 </style>
+<style>
+/* SpeakEasy 2.0 — mobile navigation foundation */
+.mobile-bottom-nav{display:none}
+@media(max-width:650px){
+ .mobile-bottom-nav{position:fixed;z-index:35;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -8px 28px rgba(22,34,67,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+ .mobile-tab{min-width:0;min-height:48px;border:0;border-radius:13px;background:transparent;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:700;line-height:1.1;padding:5px 2px;transition:background .18s ease,color .18s ease}
+ .mobile-tab-icon{font-size:21px;line-height:1.15;font-weight:700}
+ .mobile-tab.active{background:var(--pale);color:var(--blue)}
+ .mobile-tab:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+ .content{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+ body.mobile-nav-hidden .mobile-bottom-nav{display:none}
+}
+@media(min-width:651px){.mobile-bottom-nav{display:none!important}}
+@media(prefers-reduced-motion:reduce){.mobile-tab{transition:none}}
+</style>
 </head>
 <body>
 <div class="app" id="app">
@@ -565,7 +580,15 @@ body.dark-theme .voicePractice-screen .btn.secondary{background:#202f52!importan
 <main class="main">
 <div class="topbar"><button class="mobilemenu" type="button" onclick="toggleSidebar()" aria-label="Open navigation menu" title="Menu">☰</button><button class="homebtn" onclick="showPage('dashboard')" aria-label="Back to dashboard">⌂</button><div class="crumb">SpeakEasy <span style="color:#b5bdcc">/</span> <b id="crumb">Dashboard</b></div><div class="topright"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Aktive tèm nwa" title="Aktive tèm nwa">☾</button><button class="avatar profile-trigger" id="topAvatar" onclick="openAdminFromProfile()" aria-label="Louvri tablodbò administratè" title="Administratè">S</button></div></div>
 <div class="content" id="view"></div>
-</main></div>
+</main>
+<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main navigation">
+ <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Home"><span class="mobile-tab-icon" aria-hidden="true">⌂</span><span>Home</span></button>
+ <button type="button" class="mobile-tab" data-tab="courses" onclick="showPage('courses')" aria-label="Learn"><span class="mobile-tab-icon" aria-hidden="true">▤</span><span>Learn</span></button>
+ <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="showPage('practiceHub')" aria-label="Practice"><span class="mobile-tab-icon" aria-hidden="true">✦</span><span>Practice</span></button>
+ <button type="button" class="mobile-tab" data-tab="progress" onclick="showPage('progress')" aria-label="Progress"><span class="mobile-tab-icon" aria-hidden="true">◔</span><span>Progress</span></button>
+ <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Profile"><span class="mobile-tab-icon" aria-hidden="true">◎</span><span>Profile</span></button>
+</nav>
+</div>
 <div class="overlay hidden" id="authOverlay"><div class="authbox" id="authBox"></div></div>
 <div class="toast hidden" id="toast"></div>
 <script src="curriculum.js"></script>
@@ -643,6 +666,20 @@ function finishLevelAssessment(){const score=levelAssessmentAnswers.reduce((n,a,
 function levelAssessmentPage(){if(levelAssessmentResult){const {score,passed}=levelAssessmentResult,next=CUR[CUR.findIndex(x=>x.id===levelAssessmentLevel)+1];return '<section class="panel level-assessment"><div class="eyebrow">LEVEL ASSESSMENT · '+levelAssessmentLevel.toUpperCase()+'</div><h1>'+(passed?'Level assessment passed!':'Keep learning and try again')+'</h1><div class="assessment-score">'+score+'/10</div><p>'+(passed?(next?'You passed. '+next.name+' is now unlocked.':'You passed the Advanced assessment. You completed all five levels!'):'You need at least 8 correct answers out of 10. Review your lessons and try again.')+'</p><button class="btn" onclick="'+(passed?'showPage(\'dashboard\')':'startLevelAssessment(\''+levelAssessmentLevel+'\')')+'">'+(passed?'Continue learning':'Retake assessment')+' →</button></section>'}if(!levelAssessmentItems.length)return '<section class="panel"><p>No assessment is active.</p><button class="btn" onclick="showPage(\'dashboard\')">Back to dashboard</button></section>';const q=levelAssessmentItems[levelAssessmentIndex];return '<section class="panel level-assessment"><div class="eyebrow">FINAL LEVEL ASSESSMENT</div><h1>'+CUR.find(x=>x.id===levelAssessmentLevel)?.name+' · Question '+(levelAssessmentIndex+1)+' of 10</h1><div class="progressline"><i style="width:'+((levelAssessmentIndex+1)*10)+'%"></i></div><p class="assessment-origin">From lesson: '+q.lesson+'</p><h2>'+q.question+'</h2><div class="assessment-options">'+q.options.map((v,i)=>'<button class="assessment-option '+(levelAssessmentAnswers[levelAssessmentIndex]===i?'selected':'')+'" onclick="answerLevelAssessment('+i+')">'+v+'</button>').join('')+'</div><button class="btn" onclick="nextLevelAssessment()">'+(levelAssessmentIndex===9?'Finish assessment':'Next question →')+'</button></section>'}
 function getLesson(id){return lessons.concat(custom).find(x=>x.id===id)}
 function showPage(p,trackHistory=true){if(isAdminUser()){p="admin";}else if(p==="admin"){p="dashboard";}if(trackHistory&&p!==page)pageHistory.push(page);if(p!=="vocabularyTest"&&typeof stopVocabularyTestTimer==="function")stopVocabularyTestTimer();page=p;$('crumb').textContent=({levelAssessment:'Level assessment',dashboard:'Akèy',courses:'Chemen aprantisaj',lessons:'Leson mwen',progress:'Pwogrè mwen',profile:'Pwofil mwen',admin:'Zòn administratè',lesson:'Leson',speakingPractice:'Pratik pale anglè',vocabulary:'Vokabilè anglè',listeningPractice:'Konpreyansyon oral',grammarTraining:'Atelye gramè',readingPractice:'Pratik lekti anglè',writingPractice:'Pratik ekri anglè',practiceHub:'Sant pratik',practiceActivity:'Aktivite pratik',vocabularyTest:'Tès vokabilè anglè',growth:'Reyalizasyon mwen',pronunciation:'Evalyasyon pwononsyasyon',certificate:'Sètifika mwen',aiTutor:'Pwofesè anglè mwen',category:(SPEAKEASY_CATEGORIES[activeCategory]?.title||'Kategori')})[p]||p;document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('sidebar').classList.remove('open');render()}
+function syncMobileNavigation(){
+ const nav=$('mobileBottomNav');if(!nav)return;
+ const hidden=!!user?.admin||['chooseLevel','placement','levelAssessment'].includes(page);
+ document.body.classList.toggle('mobile-nav-hidden',hidden);
+ const practicePages=['practiceHub','practiceActivity','dailyPractice','speakingPractice','vocabulary','listeningPractice','grammarTraining','readingPractice','writingPractice','voicePractice','vocabularyTest','pronunciation'];
+ let active=page;
+ if(['lessons','lesson','chooseLevel','placement','levelAssessment'].includes(page))active='courses';
+ if(practicePages.includes(page))active='practiceHub';
+ nav.querySelectorAll('.mobile-tab').forEach(tab=>{
+  const selected=tab.dataset.tab===active;
+  tab.classList.toggle('active',selected);
+  if(selected)tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current');
+ });
+}
 function toggleSidebar(){const sidebar=$('sidebar');if(sidebar)sidebar.classList.toggle('open')}
 function goBack(){const previous=pageHistory.pop()||'dashboard';showPage(previous,false)}
 
@@ -1292,7 +1329,7 @@ async function sendTutorMessage(){
  finally{tutorBusy=false;render();const chat=$('tutorChat');if(chat)chat.scrollTop=chat.scrollHeight}
 }
 
-function render(){if(!user){openAuth('login');return}if(isAdminUser()){page='admin';pageHistory=[]}else if(!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({levelAssessment:levelAssessmentPage,dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,practiceHub:practiceHubPage,practiceActivity:practiceActivityPage,voicePractice:voicePracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content()}
+function render(){if(!user){openAuth('login');return}if(isAdminUser()){page='admin';pageHistory=[]}else if(!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({levelAssessment:levelAssessmentPage,dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,practiceHub:practiceHubPage,practiceActivity:practiceActivityPage,voicePractice:voicePracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();syncMobileNavigation()}
 function isAdminUser(){return !!user&&String(user.email||'').trim().toLowerCase()==='khabylame752@gmail.com'}
 function openAdminFromProfile(){showPage(isAdminUser()?"admin":"profile")}
 function syncUser(){const isAdmin=isAdminUser(),photo=!isAdmin?store.get('profilePicture',''):'';const avatar=$('topAvatar');avatar.textContent=photo?'':initials(user?.name);avatar.style.backgroundImage=photo?'url("'+photo+'")':'';avatar.style.backgroundSize='cover';avatar.style.backgroundPosition='center';avatar.classList.remove('hidden');avatar.setAttribute('aria-label',isAdmin?"Open admin dashboard":"Open my profile");avatar.setAttribute('title',isAdmin?"Administrator":"My profile");$('profileNav').classList.toggle('hidden',isAdmin);$('adminNav').classList.toggle('hidden',!isAdmin)}
