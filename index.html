@@ -1577,6 +1577,22 @@ async function sendTutorMessage(){
  finally{tutorBusy=false;render();const chat=$('tutorChat');if(chat)chat.scrollTop=chat.scrollHeight}
 }
 
+
+function practiceHubPage(){
+ const cards=[
+  ['🗣️','Pale anglè','Koute fraz yo, anrejistre vwa ou, epi pratike pale.','speakingPractice'],
+  ['🎙️','Pratik vwa','Travay sou pwononsyasyon ak konfyans ou.','voicePractice'],
+  ['🧩','Vokabilè','Aprann nouvo mo epi revize sa ou metrize deja.','vocabulary'],
+  ['📖','Gramè','Konprann règ gramè yo ak egzanp.','grammarTraining'],
+  ['⚡','Pratik chak jou','Fè ti aktivite chak jou pou kenbe ritm ou.','dailyPractice'],
+  ['🤖','AI English Tutor','Poze kesyon epi jwenn èd selon nivo ou.','aiTutor'],
+  ['🔊','Pwononsyasyon','Travay sou son ak fason ou pwononse mo yo.','pronunciation']
+ ];
+ return pageHead('PRACTICE','Pratike anglè','Fè anglè vin yon abitid avèk aktivite ki ede w pale, koute, li ak ekri.')
+ +'<section class="learn-level-card"><div><span class="learn-kicker">NIVO OU</span><h2>'+tutorEscape((CUR.find(l=>l.id===currentStudentLearningLevel())||CUR[0]).name)+'</h2><p>Aktivite yo adapte ak nivo aprantisaj ou.</p></div><div class="learn-level-ring"><strong>GO</strong><small>practice</small></div></section>'
+ +'<div class="learn-tools-grid">'+cards.map(c=>'<button class="learn-tool-card" onclick="showPage(\''+c[3]+'\')"><span class="learn-tool-icon">'+c[0]+'</span><b>'+c[1]+'</b><p>'+c[2]+'</p><span class="learn-tool-arrow">→</span></button>').join('')+'</div>';
+}
+
 function render(){if(!user){openAuth('login');return}if(isAdminUser()){page='admin';pageHistory=[]}else if(!hasLevelSelection()&&page!=='chooseLevel'&&page!=='placement'){page='chooseLevel';pageHistory=[]}applyTheme();syncUser();let content=({levelAssessment:levelAssessmentPage,dashboard, courses,lessons:lessonsPage,progress:progressPage,profile:profilePage,admin:adminPage,lesson:lessonView,chooseLevel:chooseLevelPage,placement:placementPage,dailyPractice:dailyPracticePage,speakingPractice:speakingPracticePage,vocabulary:vocabularyBuilderPage,listeningPractice:listeningPracticePage,grammarTraining:grammarTrainingPage,readingPractice:readingPracticePage,writingPractice:writingPracticePage,practiceHub:practiceHubPage,practiceActivity:practiceActivityPage,voicePractice:voicePracticePage,vocabularyTest:vocabularyTestPage,growth:featureCenterPage,pronunciation:pronunciationPage,certificate:certificatePage,aiTutor:aiTutorPage,teacherContact:teacherContactPage,leaderboard:leaderboardPage,category:categoryPage})[page]||dashboard;let back=page!=='dashboard'?'<div class="global-back-wrap"><button class="global-back-button" type="button" onclick="goBack()" aria-label="Retounen nan paj anvan an"><span class="global-back-arrow" aria-hidden="true">←</span><span>Retounen</span></button></div>':'';$('view').innerHTML=back+content();syncMobileNavigation()}
 function isAdminUser(){return !!user&&String(user.email||'').trim().toLowerCase()==='khabylame752@gmail.com'}
 function openAdminFromProfile(){showPage(isAdminUser()?"admin":"profile")}
