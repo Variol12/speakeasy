@@ -2168,6 +2168,7 @@ async function bootstrapAccountSession(){
   user=result.student;store.set('user',user);migrateLegacyStudentData(user.email);hydrateStudentState();accountSessionReady=true;
   if(isAdminUser())page='admin';else if(!hasLevelSelection())page='chooseLevel';
   render();
+  if(!isAdminUser())setTimeout(showPushSetupPrompt,1000);
   try{await syncStudentData('pull');hydrateStudentState();await refreshSubscription(true);render();if(!user?.admin&&freeTrialLessonsCompleted()>=3&&!hasActiveSubscription())showFreeTrialPaymentModal()}
   catch(syncError){console.warn('SpeakEasy session restored, but progress sync failed:',syncError?.message);toast('Kont ou konekte, men senkronizasyon an pa disponib kounye a.')}
  }catch(error){accountSessionReady=false;user=null;store.set('user',null);openAuth('login')}
