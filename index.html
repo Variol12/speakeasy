@@ -274,6 +274,20 @@ button.category-feature:hover{transform:translateY(-3px);box-shadow:0 13px 27px 
 .category-page-progress .category-feature .feature-icon{background:#ffe8c7}
 .category-page-community .category-feature{background:#eff2f7;border-color:#dce2eb}
 .category-page-community .category-feature .feature-icon{background:#dfe6f0}
+
+/* Match the Nivo anglè mwen and Leson mwen cards to the Community card style */
+.coursegrid .coursecard,.lessonlist .lessonrow{
+ background:#eff2f7!important;
+ border:1px solid #dce2eb!important;
+ border-radius:19px!important;
+ box-shadow:0 8px 22px rgba(15,30,70,.08)!important;
+}
+.lessonlist .lessonrow:hover{background:#e8edf4!important;border-color:#cbd5e1!important}
+body.dark-theme .coursegrid .coursecard,body.dark-theme .lessonlist .lessonrow{
+ background:#15233a!important;border-color:#30415f!important;color:#e7edff!important;
+}
+body.dark-theme .lessonlist .lessonrow:hover{background:#1b2d48!important}
+
 @media(max-width:650px){
  .category-grid{grid-template-columns:1fr;gap:13px;margin:6px 0 22px}
  .category-card{min-height:158px;padding:20px;border-radius:20px;gap:12px}
