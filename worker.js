@@ -815,9 +815,9 @@ export default {
       if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
       try {
         await env.DB.prepare("SELECT 1 AS ok").first();
-        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions','community_messages','speakeasy_updates','push_subscriptions')").all();
+        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions','community_messages','speakeasy_updates','push_subscriptions','push_config')").all();
         const found = new Set((tables.results || []).map(row => row.name));
-        const missing = ["students", "sessions", "student_data", "payments", "subscriptions", "community_messages", "speakeasy_updates", "push_subscriptions"].filter(name => !found.has(name));
+        const missing = ["students", "sessions", "student_data", "payments", "subscriptions", "community_messages", "speakeasy_updates", "push_subscriptions", "push_config"].filter(name => !found.has(name));
         if (missing.length) return json({ status: "error", build: BUILD_VERSION, database: "connected", missingTables: missing }, 503);
         await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students LIMIT 0").all();
         await env.DB.prepare("SELECT id, student_id, token_hash, expires_at FROM sessions LIMIT 0").all();
