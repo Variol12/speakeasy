@@ -177,26 +177,6 @@ body.dark-theme .reading-hero{background:linear-gradient(120deg,#202b43,#1a2233)
 .vtest-hero{background:linear-gradient(120deg,#eef0ff,#f8f9ff);border:1px solid #e1e5ff;border-radius:20px;padding:22px;margin-bottom:18px}.vtest-hero h1{margin:7px 0;font:800 25px "Plus Jakarta Sans"}.vtest-hero p{color:var(--muted);line-height:1.6;margin:7px 0}.vtest-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:18px 0}.vtest-level{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;text-align:left;color:var(--ink)}.vtest-level:hover{border-color:var(--blue);box-shadow:var(--shadow)}.vtest-level b{display:block;font-size:15px;margin:8px 0}.vtest-level small{color:var(--muted);line-height:1.5}.vtest-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0;box-shadow:var(--shadow)}.vtest-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:15px}.vtest-track{height:7px;background:#edf0f7;border-radius:20px;overflow:hidden;margin-bottom:22px}.vtest-track i{display:block;height:100%;background:var(--blue);border-radius:20px}.vtest-question{font:700 20px "Plus Jakarta Sans";line-height:1.45;margin:12px 0 20px}.vtest-options{display:grid;gap:10px}.vtest-option{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px;text-align:left;color:var(--ink);font-weight:600}.vtest-option:hover{border-color:var(--blue);background:#f8f8ff}.vtest-option.selected{border-color:var(--blue);background:#eef0ff}.vtest-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px}.vtest-result{text-align:center;padding:24px}.vtest-score{font:800 42px "Plus Jakarta Sans";color:var(--blue);margin:12px}.vtest-history{display:grid;gap:9px;margin-top:14px}.vtest-history-row{display:flex;justify-content:space-between;gap:10px;background:#f7f8fc;padding:12px;border-radius:11px;font-size:13px}@media(max-width:650px){.vtest-levels{grid-template-columns:1fr}.vtest-card{padding:16px}.vtest-question{font-size:18px}}
 
 
-/* Theme consistency fix: keep both modes readable on every screen. */
-html,body{color-scheme:light}
-body.dark-theme{color-scheme:dark;--bg:#080f20;--paper:#111c32;--ink:#edf2ff;--muted:#b8c4dc;--line:#344563;--pale:#202f52;background:#080f20!important;color:#edf2ff!important}
-body.dark-theme::after{background:rgba(1,5,18,.58)!important}
-body.dark-theme .sidebar,body.dark-theme .topbar,body.dark-theme .panel,body.dark-theme .stat,body.dark-theme .coursecard,body.dark-theme .lessonrow,body.dark-theme .unit,body.dark-theme .lessonblock,body.dark-theme .authbox,body.dark-theme .sidebottom,body.dark-theme .quickcard,body.dark-theme .homebtn{background:rgba(13,23,42,.94)!important;color:#edf2ff!important;border-color:#344563!important}
-body.dark-theme .lesson-practice .lesson-example-item,body.dark-theme .lesson-english .lesson-example-item{background:#172541!important;border-color:#344563!important}
-body.dark-theme .lesson-example-en,body.dark-theme .lesson-example-ht,body.dark-theme .lesson-example-ht strong,body.dark-theme .lesson-practice-list .lesson-example-copy{color:#edf2ff!important}
-body.dark-theme .lesson-practice-list .lesson-word-speaker,body.dark-theme .lesson-word-speaker{background:#26385d!important;color:#fff!important;border-color:#5265a8!important}
-body.dark-theme .lesson-practice .lesson-section-label,body.dark-theme .lesson-main .lesson-section-label{color:#b8c7ff!important}
-body.dark-theme .lesson-practice-text,body.dark-theme .lesson-explanation{color:#d0daec!important}
-body.dark-theme .field input,body.dark-theme .field select,body.dark-theme .field textarea,body.dark-theme input,body.dark-theme select,body.dark-theme textarea{background:#14213a!important;color:#edf2ff!important;border-color:#344563!important}
-body.dark-theme .navbtn{color:#c1cce0!important}
-body.dark-theme .navbtn.active,body.dark-theme .navbtn:hover{background:#202f52!important;color:#dbe5ff!important}
-body.dark-theme .mobile-bottom-nav{background:rgba(13,23,42,.97)!important;border-color:#344563!important}
-body.dark-theme .mobile-tab{color:#b8c4dc!important}
-body.dark-theme .mobile-tab.active{color:#b8c7ff!important}
-body:not(.dark-theme) .lesson-practice-list .lesson-example-item{background:#fff!important;color:#263451!important;border-color:#e1e7f2!important}
-body:not(.dark-theme) .lesson-practice-list .lesson-example-en{color:#263451!important}
-body:not(.dark-theme) .lesson-practice-list .lesson-example-ht{color:#536078!important}
-
 /* User-selectable dark theme */
 .theme-toggle{width:36px;height:36px;flex:0 0 36px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.82);color:#394bd0;font-size:19px;display:grid;place-items:center;cursor:pointer}
 .theme-toggle:hover{border-color:var(--blue);transform:translateY(-1px)}
@@ -1113,6 +1093,27 @@ body.dark-theme .messenger-chat-back:hover{background:#203b2d}
 .simple-lesson .lesson-english{font-size:15px;line-height:1.8}
 .simple-lesson .lesson-section-label{margin-top:16px}
 .simple-lesson .lessonhero p{font-size:14px;line-height:1.55}
+/* Theme consistency fix: keep both modes readable on every screen. */
+html,body{color-scheme:light}
+body.dark-theme{color-scheme:dark;--bg:#080f20;--paper:#111c32;--ink:#edf2ff;--muted:#b8c4dc;--line:#344563;--pale:#202f52;background:#080f20!important;color:#edf2ff!important}
+body.dark-theme::after{background:rgba(1,5,18,.58)!important}
+body.dark-theme .sidebar,body.dark-theme .topbar,body.dark-theme .panel,body.dark-theme .stat,body.dark-theme .coursecard,body.dark-theme .lessonrow,body.dark-theme .unit,body.dark-theme .lessonblock,body.dark-theme .authbox,body.dark-theme .sidebottom,body.dark-theme .quickcard,body.dark-theme .homebtn{background:rgba(13,23,42,.94)!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .lesson-practice .lesson-example-item,body.dark-theme .lesson-english .lesson-example-item{background:#172541!important;border-color:#344563!important}
+body.dark-theme .lesson-example-en,body.dark-theme .lesson-example-ht,body.dark-theme .lesson-example-ht strong,body.dark-theme .lesson-practice-list .lesson-example-copy{color:#edf2ff!important}
+body.dark-theme .lesson-practice-list .lesson-word-speaker,body.dark-theme .lesson-word-speaker{background:#26385d!important;color:#fff!important;border-color:#5265a8!important}
+body.dark-theme .lesson-practice .lesson-section-label,body.dark-theme .lesson-main .lesson-section-label{color:#b8c7ff!important}
+body.dark-theme .lesson-practice-text,body.dark-theme .lesson-explanation{color:#d0daec!important}
+body.dark-theme .field input,body.dark-theme .field select,body.dark-theme .field textarea,body.dark-theme input,body.dark-theme select,body.dark-theme textarea{background:#14213a!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .navbtn{color:#c1cce0!important}
+body.dark-theme .navbtn.active,body.dark-theme .navbtn:hover{background:#202f52!important;color:#dbe5ff!important}
+body.dark-theme .mobile-bottom-nav{background:rgba(13,23,42,.97)!important;border-color:#344563!important}
+body.dark-theme .mobile-tab{color:#b8c4dc!important}
+body.dark-theme .mobile-tab.active{color:#b8c7ff!important}
+body:not(.dark-theme) .lesson-practice-list .lesson-example-item{background:#fff!important;color:#263451!important;border-color:#e1e7f2!important}
+body:not(.dark-theme) .lesson-practice-list .lesson-example-en{color:#263451!important}
+body:not(.dark-theme) .lesson-practice-list .lesson-example-ht{color:#536078!important}
+
+
 </style></head>
 <body>
 <div class="app" id="app">
