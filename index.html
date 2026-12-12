@@ -1737,26 +1737,101 @@ function lessonImage(l){
  return 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=82';
 }
 function speakLessonPart(part){
-  if(part!=='examples'&&part!=='practice')return;
-  if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){alert('Audio playback is unavailable in this browser.');return}
-  const l=getLesson(activeLesson);if(!l)return;
-  const source=part==='examples'?l.examples:shortLessonText(l.practice,'Practice the examples aloud.');
-  const holder=document.createElement('div');holder.innerHTML=String(source||'');
-  const text=(holder.textContent||holder.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\s+/g,' ').trim();
-  if(!text)return;
-  const synth=window.speechSynthesis;synth.cancel();
-  const voices=synth.getVoices?synth.getVoices():[];
-  const english=voices.filter(v=>/^en(-|_)/i.test(v.lang||'')&&!/compact|espeak|robot/i.test(v.name||''));
-  const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english|enhanced|premium/i;
-  const selectedVoice=english.find(v=>/^en[-_]us$/i.test(v.lang)&&preferred.test(v.name))
-   ||english.find(v=>/^en[-_]us$/i.test(v.lang))
-   ||english.find(v=>/^en[-_]gb$/i.test(v.lang))
-   ||english[0];
-  const utterance=new SpeechSynthesisUtterance(text);
-  utterance.lang='en-US';utterance.rate=0.88;utterance.pitch=1;utterance.volume=1;
-  if(selectedVoice)utterance.voice=selectedVoice;
-  utterance.onerror=()=>toast('Odyo a pa t kapab jwe. Eseye ankò oswa verifye son aparèy ou.');
-  synth.speak(utterance);
+ if(part==='creole')return;
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){alert('Audio playback is unavailable in this browser.');return}
+ const l=getLesson(activeLesson);if(!l)return;
+ let source='',lang='en-US';
+ if(part==='creole'){source=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain);lang='ht-HT'}
+ else if(part==='examples')source=l.examples;
+ else if(part==='practice')source=shortLessonText(l.practice,'Practice the examples aloud.');
+ const holder=document.createElement('div');holder.innerHTML=String(source||'');
+ const text=(holder.textContent||holder.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\\s+/g,' ').trim();
+ if(!text)return;
+ const synth=window.speechSynthesis;synth.cancel();
+ const voices=synth.getVoices?synth.getVoices():[];
+ const english=voices.filter(v=>/^en(-|_)/i.test(v.lang||'')&&!/compact|espeak|robot/i.test(v.name||''));
+ const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english|enhanced|premium/i;
+ const selectedVoice=english.find(v=>/^en[-_]us$/i.test(v.lang)&&preferred.test(v.name))
+  ||english.find(v=>/^en[-_]us$/i.test(v.lang))
+  ||english.find(v=>/^en[-_]gb$/i.test(v.lang))
+  ||english[0];
+ const utterance=new SpeechSynthesisUtterance(text);
+ utterance.lang=lang;utterance.rate=part==='creole'?0.94:0.88;utterance.pitch=1;utterance.volume=1;
+ if(part!=='creole'&&selectedVoice)utterance.voice=selectedVoice;
+ utterance.onerror=()=>toast('Odyo a pa t kapab jwe. Eseye ankò oswa verifye son aparèy ou.');
+ synth.speak(utterance);
+}
+function getSpeakEasyEnglishVoice(){
+ const synth=window.speechSynthesis,voices=synth.getVoices?synth.getVoices():[];
+ const english=voices.filter(v=>/^en(-|_)/i.test(v.lang||'')&&!/compact|espeak|robot/i.test(v.name||''));
+ const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english|enhanced|premium/i;
+ return english.find(v=>/^en[-_]us$/i.test(v.lang)&&preferred.test(v.name))
+  ||english.find(v=>/^en[-_]us$/i.test(v.lang)&&v.localService)
+  ||english.find(v=>/^en[-_]us$/i.test(v.lang))
+  ||english.find(v=>/^en[-_]gb$/i.test(v.lang))||english[0]||null;
+}
+function playSpeakEasyEnglish(text,rate){
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){toast('Audio playback is unavailable in this browser.');return}
+ const synth=window.speechSynthesis;synth.cancel();
+ const utterance=new SpeechSynthesisUtterance(String(text||'').trim());
+ utterance.lang='en-US';utterance.rate=rate||0.82;utterance.pitch=1;utterance.volume=1;
+ const voice=getSpeakEasyEnglishVoice();if(voice)utterance.voice=voice;
+ utterance.onerror=()=>toast('Odyo a pa kapab jwe. Verifye son aparèy ou.');
+ synth.speak(utterance);
+}
+function speakLessonText(raw){
+ const holder=document.createElement('div');holder.innerHTML=String(raw||'');
+ const text=(holder.textContent||holder.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\s+/g,' ').trim();
+ if(text)playSpeakEasyEnglish(text,0.86);
+}
+function speakAlphabetLetter(letter){
+ const clean=String(letter||'').trim().toUpperCase();
+ if(!/^[A-Z]$/.test(clean)||!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function')return;
+ const names={A:'ay',B:'bee',C:'see',D:'dee',E:'ee',F:'ef',G:'gee',H:'aitch',I:'eye',J:'jay',K:'kay',L:'el',M:'em',N:'en',O:'oh',P:'pee',Q:'cue',R:'ar',S:'ess',T:'tee',U:'you',V:'vee',W:'double you',X:'ex',Y:'why',Z:'zee'};
+ const synth=window.speechSynthesis;
+ synth.cancel();
+ const utterance=new SpeechSynthesisUtterance(names[clean]);
+ utterance.lang='en-US';utterance.rate=0.68;utterance.pitch=1;utterance.volume=1;
+ const voice=getSpeakEasyEnglishVoice();if(voice)utterance.voice=voice;
+ utterance.onerror=()=>toast('Odyo lèt la pa kapab jwe. Verifye son aparèy ou.');
+ window.setTimeout(()=>{if(!synth.speaking)synth.speak(utterance)},80);
+}
+function stopLessonVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel()}
+
+const SPEAKEASY_CREOLE_WORDS={book:"liv",notebook:"kaye",pen:"plim",pencil:"kreyon",eraser:"gom",ruler:"règ",desk:"biwo",chair:"chèz",board:"tablo",backpack:"sakado",bag:"sak",teacher:"pwofesè",student:"elèv",classroom:"sal klas",school:"lekòl",textbook:"liv lekòl",paper:"papye",computer:"òdinatè",phone:"telefòn",table:"tab",door:"pòt",window:"fenèt",cup:"tas",water:"dlo",keys:"kle",shoe:"soulye",shoes:"soulye",apple:"pòm",orange:"zoranj",banana:"fig",rice:"diri",bread:"pen",milk:"lèt",food:"manje",tea:"te",coffee:"kafe",mother:"manman",father:"papa",sister:"sè",brother:"frè",parents:"paran",grandmother:"grann",grandfather:"granpapa",aunt:"matant",uncle:"tonton",cousin:"kouzen / kouzin",family:"fanmi",house:"kay",home:"lakay",bed:"kabann",bedroom:"chanm",kitchen:"kwizin",bathroom:"twalèt",dog:"chen",cat:"chat",bird:"zwazo",fish:"pwason",car:"machin",bus:"bis",market:"mache",doctor:"doktè",nurse:"enfimyè",shirt:"chemiz",dress:"rad",red:"wouj",blue:"ble",green:"vèt",yellow:"jòn",black:"nwa",white:"blan",purple:"vyolèt",pink:"woz",brown:"mawon",gray:"gri",monday:"lendi",tuesday:"madi",wednesday:"mèkredi",thursday:"jedi",friday:"vandredi",saturday:"samdi",sunday:"dimanch",january:"janvye",february:"fevriye",march:"mas",april:"avril",may:"me",june:"jen",july:"jiyè",august:"out",september:"septanm",october:"oktòb",november:"novanm",december:"desanm",one:"youn",two:"de",three:"twa",four:"kat",five:"senk",six:"sis",seven:"sèt",eight:"uit",nine:"nèf",ten:"dis",hello:"bonjou",goodbye:"orevwa",please:"tanpri",thank:"mèsi",morning:"maten",afternoon:"apremidi",evening:"aswè",today:"jodi a",tomorrow:"demen",friend:"zanmi",people:"moun",child:"timoun",happy:"kontan",sad:"tris",tired:"fatige",ready:"pare",big:"gwo",small:"piti",old:"vye",new:"nouvo",hot:"cho",cold:"frèt",write:"ekri",read:"li",listen:"koute",speak:"pale",learn:"aprann",study:"etidye",practice:"pratike",work:"travay",eat:"manje",drink:"bwè",go:"ale",come:"vini",have:"gen",need:"bezwen",want:"vle",help:"ede",give:"bay",take:"pran",ask:"mande",answer:"reponn",explain:"eksplike",understand:"konprann",time:"tan",day:"jou",week:"semèn",year:"ane",name:"non",number:"nimewo",english:"anglè",haiti:"Ayiti",country:"peyi",city:"vil",weather:"tan an",rain:"lapli",sun:"solèy",money:"lajan",price:"pri",customer:"kliyan",team:"ekip",job:"travay",question:"kesyon",example:"egzanp",word:"mo",sentence:"fraz",idea:"lide",important:"enpòtan",clear:"klè",useful:"itil",more:"plis",many:"anpil",my:"mwen",your:"ou",i:"mwen",you:"ou",he:"li",she:"li",we:"nou",they:"yo",is:"se",are:"se",the:"la",a:"yon",an:"yon",and:"ak",to:"pou",for:"pou",with:"avèk",in:"nan",on:"sou",not:"pa",yes:"wi",no:"non",what:"kisa",where:"ki kote",when:"kilè",how:"kijan",good:"bon",fine:"anfòm"};
+const SPEAKEASY_CREOLE_PHRASES={"this is a book":"Sa a se yon liv","that is a desk":"Sa se yon biwo","these are pencils":"Sa yo se kreyon","i have an eraser":"Mwen gen yon gom","this is a cup":"Sa a se yon tas","that is a door":"Sa se yon pòt","these are keys":"Sa yo se kle","those are shoes":"Sa yo se soulye","this is my phone":"Sa a se telefòn mwen","these are my books":"Sa yo se liv mwen yo","i am fine, thank you":"Mwen anfòm, mèsi","i am doing well":"Mwen santi m byen","good morning":"Bonjou","good afternoon":"Bon apremidi","good evening":"Bonswa","good night":"Bòn nuit","how are you":"Kijan ou ye","what is your name":"Kijan ou rele","i am from haiti":"Mwen soti Ayiti","i am a student":"Mwen se yon elèv","i am learning english":"M ap aprann anglè","nice to meet you":"Mwen kontan rankontre w","see you later":"N a wè pita","thank you":"Mèsi","thanks a lot":"Mèsi anpil","you're welcome":"Pa dekwa","excuse me":"Eskize m","i'm sorry":"Mwen regrèt sa","no, thank you":"Non, mèsi","i have one book":"Mwen gen yon liv","i have two books":"Mwen gen de liv","she has three pens":"Li gen twa plim","there are four chairs":"Gen kat chèz","we have five students":"Nou gen senk elèv","he is six years old":"Li gen sis an","i see seven birds":"Mwen wè sèt zwazo","there are eight apples":"Gen uit pòm","i have nine pencils":"Mwen gen nèf kreyon","open your textbook":"Louvri liv lekòl ou","listen carefully":"Koute byen","write your name":"Ekri non ou","work in pairs":"Travay an pè","raise your hand":"Leve men ou","today is monday":"Jodi a se lendi","tomorrow is tuesday":"Demen se madi","yesterday was sunday":"Yè se te dimanch","i am ready":"Mwen pare","she is happy":"Li kontan","they are students":"Yo se elèv","we are friends":"Nou se zanmi","he is not tired":"Li pa fatige","are you okay":"Èske ou anfòm","you are my friend":"Ou se zanmi mwen","he is my brother":"Li se frè mwen","she is a teacher":"Li se yon pwofesè","we are ready":"Nou pare","they are happy":"Yo kontan","could you help me with this":"Èske ou ka ede m ak sa","i would like to practice":"Mwen ta renmen pratike","let me try again":"Kite m eseye ankò"};
+const SPEAKEASY_CREOLE_TOPICS={"classroom routines":"abitid nan sal klas la","personal belongings":"afè pèsonèl","people at home":"moun lakay","food and drinks":"manje ak bwason","clothes and colors":"rad ak koulè","places in town":"kote nan vil la","daily actions":"aktivite chak jou","time and dates":"lè ak dat","weather words":"mo sou tan an","animals around us":"bèt ki bò kote nou","simple feelings":"santiman senp","at the market":"nan mache a","transport basics":"baz transpò","body and health words":"mo sou kò ak sante","home and rooms":"kay ak chanm","school subjects":"matyè lekòl","sports and games":"espò ak jwèt","common signs":"siy komen","simple directions":"direksyon senp","weekend activities":"aktivite wikenn","daily schedules":"orè chak jou","shopping conversations":"konvèsasyon sou acha","describing people":"dekri moun","describing places":"dekri kote","food preferences":"preferans manje","travel plans":"plan vwayaj","past weekend events":"sa ki te pase wikenn pase","making invitations":"fè envitasyon","giving directions":"bay direksyon","work responsibilities":"responsablite travay","household tasks":"travay nan kay","health appointments":"randevou sante","phone conversations":"konvèsasyon nan telefòn","public services":"sèvis piblik","comparing products":"konpare pwodwi","hobbies and interests":"pastan ak enterè","weather forecasts":"previzyon tan an","school experiences":"eksperyans lekòl","plans and arrangements":"plan ak aranjman","solving everyday problems":"rezoud pwoblèm chak jou","workplace communication":"kominikasyon nan travay","customer service":"sèvis kliyan","personal experiences":"eksperyans pèsonèl","news and media":"nouvèl ak medya","learning strategies":"estrateji aprantisaj","community issues":"pwoblèm kominote","travel disruptions":"pwoblèm pandan vwayaj","health and lifestyle":"sante ak fason viv","technology habits":"abitid teknoloji","education choices":"chwa edikasyon","money decisions":"desizyon sou lajan","team collaboration":"kolaborasyon ekip","giving feedback":"bay opinyon","cultural differences":"diferans kiltirèl","environmental habits":"abitid anviwònman","explaining processes":"eksplike pwosesis","making recommendations":"fè rekòmandasyon","managing conflict":"jere konfli","career development":"devlopman karyè","social responsibility":"responsablite sosyal","negotiating expectations":"negosye atant","presenting evidence":"prezante prèv","managing projects":"jere pwojè","evaluating proposals":"evalye pwopozisyon","professional networking":"rezo pwofesyonèl","interpreting statistics":"entèprete estatistik","handling complaints":"jere plent","leading discussions":"dirije diskisyon","explaining policy":"eksplike règleman","risk and uncertainty":"risk ak ensètitid","persuasive communication":"kominikasyon konvenkan","cross-cultural teamwork":"travay ann ekip ant kilti","strategic planning":"planifikasyon estratejik","ethical dilemmas":"dilèm etik","academic arguments":"agiman akademik","media literacy":"alfabetizasyon medya","public speaking":"pale an piblik","change management":"jesyon chanjman","complex instructions":"enstriksyon konplèks","reflective practice":"pratik refleksyon","nuanced argumentation":"agimantasyon nuanse","rhetorical strategies":"estrateji retorik","evidence evaluation":"evalyasyon prèv","institutional communication":"kominikasyon enstitisyonèl","policy analysis":"analiz politik","research methodology":"metodoloji rechèch","causal reasoning":"rezònman koz-ak-efè","negotiation dynamics":"dinamik negosyasyon","literary interpretation":"entèpretasyon literè","discourse analysis":"analiz diskou","strategic leadership":"lidèchip estratejik","ethical frameworks":"kad etik","scientific uncertainty":"ensètitid syantifik","global development":"devlopman mondyal","legal reasoning basics":"baz rezònman legal","economic commentary":"kòmantè ekonomik","public consultation":"konsiltasyon piblik","crisis communication":"kominikasyon kriz","interdisciplinary synthesis":"sentèz pluridisiplinè","professional diplomacy":"diplomasi pwofesyonèl"};
+function lessonExampleIcon(v,t){const s=(String(v||"")+" "+String(t||"")).toLowerCase();const r=[[/book|notebook|textbook|worksheet|read|write/,"📚"],[/pencil|pen|eraser|ruler|school|classroom|teacher|student/,"✏️"],[/desk|chair|board|table/,"🪑"],[/backpack|bag/,"🎒"],[/phone|computer|technology/,"📱"],[/food|rice|bread|apple|orange|banana|water|tea|coffee/,"🍎"],[/mother|father|sister|brother|family|aunt|uncle|cousin/,"👨‍👩‍👧"],[/house|home|room|bed|kitchen|bathroom|door|window/,"🏠"],[/car|bus|travel|trip|transport/,"🚌"],[/doctor|health|hospital|nurse/,"🩺"],[/money|price|bank|buy|sell|market/,"💰"],[/weather|rain|sun|wind/,"🌤️"],[/animal|dog|cat|bird|fish/,"🐾"],[/color|red|blue|green|yellow|black|white|pink|purple/,"🎨"],[/day|week|month|year|time|date|monday|tuesday|wednesday|thursday|friday|saturday|sunday/,"📅"],[/greet|hello|good morning|goodbye|conversation|introduc/,"💬"],[/sport|game|exercise/,"⚽"],[/work|job|career|office|customer|meeting|project/,"💼"],[/question|answer|ask|explain|discussion|argument|evidence/,"💡"]];for(const p of r)if(p[0].test(s))return p[1];return "🔹";}
+function lessonExampleParts(raw){let src=String(raw||"").replace(/\b(?:Sentences|Examples|Example|Dialogue|Request|Apology|Practice|Vowels|Consonants)\s*:/gi,"").replace(/\bDialogue\s+[A-Z]\s*:/g,"");let out=[];for(let p of src.split(/\s*·\s*|\s*•\s*|\r?\n+/)){p=p.trim().replace(/^[,;:\s]+|[,;:\s]+$/g,"");if(!p)continue;for(const s of p.split(/(?<=[.!?])\s+(?=[A-Z0-9"'])/)){if(s.trim())out.push(s.trim());}}return out;}
+function lessonExampleMeaning(v,t){const c=String(v||"").trim().replace(/[.!?]+$/,""),k=c.toLowerCase().replace(/[’]/g,"'");if(SPEAKEASY_CREOLE_PHRASES[k])return SPEAKEASY_CREOLE_PHRASES[k];const w=k.replace(/^(a|an|the)\s+/,"");if(SPEAKEASY_CREOLE_WORDS[w])return SPEAKEASY_CREOLE_WORDS[w];const topic=(String(t||"").split(/\s+[—–-]\s+/).pop()||t||"").toLowerCase(),ht=SPEAKEASY_CREOLE_TOPICS[topic]||topic;let m=c.match(/^I can discuss (.+) clearly\.?$/i);if(m)return "Mwen kapab pale sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+" aklè.";m=c.match(/^Let me give you an example related to (.+)\.?$/i);if(m)return "Kite m ba ou yon egzanp ki gen rapò ak "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+".";m=c.match(/^Could you tell me more about (.+)\??$/i);if(m)return "Èske ou ka di m plis sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+"?";m=c.match(/^I would like to learn more about (.+)\.?$/i);if(m)return "Mwen ta renmen aprann plis sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+".";return "Fraz pou pratike sou "+ht+".";}
+function escapeLessonText(v){return String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+function renderLessonExampleList(raw,title){if(String(title||'').trim().toLowerCase()==='the english alphabet'){const letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');return '<ul class="lesson-example-list alphabet-letter-list">'+letters.map(letter=>'<li class="lesson-example-item alphabet-letter-item"><div class="lesson-example-copy"><span class="lesson-example-en">'+letter+'</span></div><button type="button" class="lesson-word-speaker alphabet-letter-speaker" data-letter="'+letter+'" onclick="speakAlphabetLetter(this.dataset.letter)" aria-label="Pronounce letter '+letter+'" title="Pronounce '+letter+'">🔊</button></li>').join('')+'</ul>';} const items=lessonExampleParts(raw);if(!items.length)return '<p>Gade egzanp yo epi pratike yo.</p>';return '<ul class="lesson-example-list">'+items.map(item=>'<li class="lesson-example-item"><span class="lesson-example-icon" aria-hidden="true">'+lessonExampleIcon(item,title)+'</span><div class="lesson-example-copy"><span class="lesson-example-en">'+escapeLessonText(item)+'</span><span class="lesson-example-ht"><strong>Kreyòl:</strong> '+escapeLessonText(lessonExampleMeaning(item,title))+'</span></div><button type="button" class="lesson-word-speaker" data-text="'+escapeLessonText(item)+'" onclick="speakLessonText(this.dataset.text)" aria-label="Listen to '+escapeLessonText(item)+'" title="Listen">🔊</button></li>').join('')+'</ul>';}
+
+function lessonView(){
+ let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';
+ let q=l.quiz,explanation=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain),image=lessonImage(l);
+ return '<div class="lessonview simple-lesson"><div class="lessonhero"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1><p>'+explanation+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">GADE EPI APRANN</div><img class="lesson-visual" src="'+image+'" alt="Imaj pou leson '+l.title+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+renderLessonExampleList(l.examples,l.title)+'</div><div class="lesson-section-label creole-label">ESPLIKASYON KOUT AN KREYÒL</div><p class="lesson-explanation">'+explanation+'</p>'+(String(l.title||'').trim().toLowerCase()==='the english alphabet'?'':'<div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)">▶ Koute anglè a</button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div>')+'</section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK</div><h2>Eseye poukont ou</h2><p class="lesson-practice-text">'+shortLessonText(l.practice,'Pratike egzanp yo awotvwa.')+'</p>'+(String(l.title||'').trim().toLowerCase()==='the english alphabet'?'':'<button class="voicebtn" onclick="speakLessonPart(&quot;practice&quot;)">▶ Koute pratik la</button>')+'</section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">TI TÈS</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\''+l.id+'\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'
+}
+function checkAnswer(id,correct){
+ let chosen=document.querySelector('input[name=answer]:checked');
+ if(!chosen){toast('Chwazi yon repons anvan.');return}
+ let good=Number(chosen.value)===correct;
+ $('quizResult').innerHTML='<div class="notice '+(good?'good':'bad')+'">'+(good?'Correct! Great work. Leson sa a make kòm fini.':'Se pa sa. Revize eksplikasyon an epi eseye ankò.')+'</div>';
+ if(good){
+  let scores=store.get('scores',{});
+  scores[id]=true;
+  store.set('scores',scores);
+  completeLesson(id,false);
+  let status=document.getElementById('lessonCompletionStatus');
+  if(status){
+   const current=getLesson(id);
+   const finishedLevel=current?.level||selected;
+   const ordered=levelLessons(finishedLevel);
+   const currentIndex=ordered.findIndex(item=>item.id===id);
+   const next=ordered.slice(currentIndex+1).find(item=>!isLessonPassed(item.id))||(selected!==finishedLevel?levelLessons(selected).find(item=>!isLessonPassed(item.id)):null);
+   status.classList.add('is-done');
+   status.innerHTML='<div>✓ Leson fini · Ou pase tès la avèk siksè!</div>'+(next?'<div style="margin-top:12px"><b>Pwochen leson ou disponib kounye a:</b><p style="margin:6px 0 10px">'+next.title+'</p><button class="btn" type="button" onclick="openLesson(\''+next.id+'\')">Kòmanse pwochen leson →</button></div>':'<div style="margin-top:8px">Ou fini tout leson ki disponib nan nivo sa a. Bravo!</div>');
+  }
  }
 }
 
