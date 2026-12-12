@@ -825,6 +825,7 @@ async function handleAccountApi(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/index.html")) return new Response(SPEAKEASY_INDEX_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate", "pragma": "no-cache", "x-speakeasy-page-source": "worker-embedded-fallback" } });
     if (request.method === "GET" && url.pathname === "/api/community/open") return new Response(SPEAKEASY_INDEX_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate", "pragma": "no-cache" } });
     if (url.pathname === "/api/payments/tranzak/webhook") {
       try { return await handleTranzakWebhook(request, env); }
