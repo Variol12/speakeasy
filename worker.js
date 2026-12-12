@@ -1,3 +1,4 @@
+// Push notification delivery events: teacher messages, community posts, announcements, and payment updates.
 const MODEL = "@cf/meta/llama-3.2-3b-instruct";
 const RATE_WINDOW_MS = 60_000;
 const RATE_LIMIT = 12;
