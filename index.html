@@ -942,6 +942,55 @@ body.dark-theme .payment-gate-dialog{background:#111c32;color:#edf2ff;border-col
 body.dark-theme .payment-gate-close{background:#172541;color:#edf2ff;border-color:#344563}
 @media(max-width:650px){.payment-gate-overlay{padding:12px;align-items:center}.payment-gate-dialog{width:100%;max-width:500px;max-height:88dvh;padding:16px 12px 12px;border-radius:20px}.payment-gate-brand{margin-bottom:6px}.payment-gate-logo{width:160px;height:42px}.payment-gate-close{top:10px;right:10px;width:33px;height:33px}.payment-gate-message{margin-bottom:9px;padding:0 8px}.payment-gate-message h2{font-size:20px}.payment-gate-message p{font-size:11px;line-height:1.45}.payment-gate-dialog .subscription-heading h1{font-size:20px}.payment-gate-dialog .subscription-plans{grid-template-columns:1fr 1fr;gap:8px}.payment-gate-dialog .subscription-plan{padding:10px 9px}.payment-gate-dialog .subscription-plan-title{font-size:13px}.payment-gate-dialog .subscription-price{font-size:21px}.payment-gate-dialog .subscription-duration{font-size:10px}.payment-gate-dialog .subscription-pay-button{min-height:40px;padding:6px 7px;font-size:10px}.payment-gate-dialog .subscription-pay-button img{width:25px!important;height:25px!important}.payment-gate-secure{font-size:9px;gap:5px}}
 @media(max-width:650px){.payment-gate-overlay{padding:8px}.payment-gate-dialog{max-height:94vh;padding:52px 12px 14px;border-radius:18px}.payment-gate-dialog .subscription-plans{grid-template-columns:1fr}.payment-gate-dialog .subscription-plan{padding:13px}}
+
+/* Approved payment modal design — final override so earlier legacy rules cannot replace it */
+.payment-gate-dialog{width:min(100%,760px)!important;max-height:min(92dvh,820px)!important;overflow-y:auto!important;padding:28px 30px 22px!important;border-radius:24px!important;box-shadow:0 28px 90px rgba(13,25,55,.28)!important}
+.payment-gate-message{max-width:650px!important;margin:0 auto 20px!important;text-align:center!important}
+.payment-gate-message h2{font:800 clamp(23px,4vw,32px) "Plus Jakarta Sans",sans-serif!important;letter-spacing:-1px!important;margin:8px 0!important}
+.payment-gate-message p{font-size:13px!important;line-height:1.7!important;color:#68758d!important;margin:0 auto!important;max-width:590px!important}
+.payment-gate-dialog .subscription-page{max-width:100%!important}
+.payment-gate-dialog .subscription-heading{margin:0 0 14px!important;text-align:center!important}
+.payment-gate-dialog .subscription-heading .eyebrow{display:none!important}
+.payment-gate-dialog .subscription-heading h1{font-size:23px!important;letter-spacing:-.7px!important;margin:0!important}
+.payment-gate-dialog .subscription-heading p{font-size:12px!important;margin-top:4px!important}
+.payment-gate-dialog .subscription-current{background:#f1f5ff!important;border-color:#e0e8ff!important;border-radius:13px!important;padding:11px 14px!important;margin-bottom:13px!important}
+.payment-gate-dialog .subscription-plans{gap:12px!important}
+.payment-gate-dialog .subscription-plan{border-radius:16px!important;padding:16px!important;background:#fff!important;box-shadow:0 7px 22px rgba(22,39,76,.055)!important}
+.payment-gate-dialog .subscription-plan.featured{border:1.5px solid #5269e8!important;background:linear-gradient(155deg,#fff 70%,#f2f5ff)!important}
+.payment-gate-dialog .subscription-price{font-size:27px!important;color:#172b58!important}
+.payment-gate-dialog .subscription-payment-label{margin:13px 0 7px!important;letter-spacing:.5px!important;text-transform:uppercase!important}
+.payment-gate-dialog .subscription-pay-button{min-height:46px!important;border-radius:11px!important;padding:8px 12px!important;font-size:12px!important}
+.payment-gate-dialog .subscription-pay-button img{width:32px!important;height:32px!important;border-radius:8px!important;object-fit:contain!important;background:#fff!important}
+.payment-gate-dialog .subscription-note{font-size:10px!important;line-height:1.55!important;text-align:center!important;max-width:620px!important;margin:13px auto 0!important;color:#748099!important}
+.payment-gate-secure{display:flex!important;justify-content:space-between!important;gap:10px!important;flex-wrap:wrap!important;border-top:1px solid #e9edf5!important;margin-top:14px!important;padding-top:11px!important;color:#71809b!important;font-size:10px!important;font-weight:700!important}
+.payment-gate-secure span:first-child{color:#26815a!important}
+body.dark-theme .payment-gate-dialog{background:linear-gradient(145deg,#111c32,#172541)!important;color:#edf2ff!important;border-color:#344563!important}
+body.dark-theme .payment-gate-message p,body.dark-theme .payment-gate-secure{color:#aab6cf!important}
+body.dark-theme .payment-gate-dialog .subscription-current{background:#1a2a48!important;border-color:#344563!important}
+body.dark-theme .payment-gate-dialog .subscription-plan{background:#111c32!important;border-color:#344563!important}
+body.dark-theme .payment-gate-dialog .subscription-plan.featured{background:linear-gradient(155deg,#172541,#1c2c4b)!important}
+body.dark-theme .payment-gate-dialog .subscription-price{color:#edf2ff!important}
+body.dark-theme .payment-gate-secure{border-color:#344563!important}
+@media(max-width:650px){
+ .payment-gate-overlay{padding:7px!important;align-items:flex-end!important}
+ .payment-gate-dialog{width:100%!important;max-height:96dvh!important;padding:18px 13px 13px!important;border-radius:23px 23px 14px 14px!important}
+ .payment-gate-brand{margin-bottom:14px!important}
+ .payment-gate-close{top:17px!important;right:14px!important;width:35px!important;height:35px!important}
+ .payment-gate-message{margin-bottom:16px!important}
+ .payment-gate-message h2{font-size:23px!important}
+ .payment-gate-message p{font-size:12px!important}
+ .payment-gate-dialog .subscription-heading h1{font-size:21px!important}
+ .payment-gate-dialog .subscription-plans{grid-template-columns:1fr 1fr!important;gap:9px!important}
+ .payment-gate-dialog .subscription-plan{padding:12px 10px!important}
+ .payment-gate-dialog .subscription-plan-title{font-size:14px!important}
+ .payment-gate-dialog .subscription-price{font-size:22px!important}
+ .payment-gate-dialog .subscription-duration{font-size:10px!important}
+ .payment-gate-dialog .subscription-pay-button{padding:7px 8px!important;font-size:11px!important;min-height:43px!important}
+ .payment-gate-dialog .subscription-pay-button img{width:27px!important;height:27px!important}
+ .payment-gate-dialog .subscription-note{font-size:9px!important;margin-top:10px!important}
+ .payment-gate-secure{font-size:9px!important;gap:5px!important}
+}
+
 </style>
 
 </head>
