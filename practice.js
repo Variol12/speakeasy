@@ -114,40 +114,6 @@ function voicePracticeId(i){return 'voice-'+practiceMonthId()+'-'+selected+'-'+i
 function voicePracticeDone(){return carryForwardPackArray('voicePracticeCompleted','voice-'+PRACTICE_MONTH,'-','voice-'+practiceMonthId())}
 function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
 function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0)index=89;else if(index>next){toast('Complete the previous speaking activity first.');return}if(index===next&&practiceAtDailyLimit()){showPage('practiceHub');toast('You have reached today’s 3-activity limit for this level.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
-function voicePracticeSpeak(){
- const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;
- if(!phrase)return;
- const synth=window.speechSynthesis;
- if(!synth||typeof window.SpeechSynthesisUtterance!=='function'){
-  voicePracticeStatus='Audio playback is not available in this browser. Please try Safari or Chrome with sound enabled.';
-  render();return;
- }
- try{
-  if(synth.speaking||synth.pending)synth.cancel();
-  const utterance=new SpeechSynthesisUtterance(phrase);
-  utterance.lang='en-US';
-  utterance.rate=selected==='starter'?.82:selected==='beginner'?.88:.94;
-  utterance.pitch=1;
-  const voices=synth.getVoices?synth.getVoices():[];
-  const englishVoice=voices.find(v=>/^en(-|_)?US$/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang));
-  if(englishVoice)utterance.voice=englishVoice;
-  utterance.onstart=()=>{voicePracticeStatus='Playing the English example…';render()};
-  utterance.onend=()=>{voicePracticeStatus='Example finished. Tap the microphone and repeat the phrase.';render()};
-  utterance.onerror=(event)=>{
-   voicePracticeStatus=event.error==='not-allowed'
-    ?'Your browser blocked audio playback. Check silent mode, sound settings, and browser permissions.'
-    :'The audio could not play. Check that your device is not muted, then tap Listen again.';
-   render();
-  };
-  voicePracticeStatus='Starting audio…';
-  /* Speak directly inside the button click so mobile browsers retain the user gesture. */
-  synth.resume();
-  synth.speak(utterance);
- }catch(error){
-  voicePracticeStatus='Audio playback could not start. Check your device sound and try again.';
-  render();
- }
-}
 function voicePracticeNormalize(v){return String(v||'').toLowerCase().replace(/[^a-z0-9\s']/g,' ').replace(/\s+/g,' ').trim()}
 function voicePracticeDistance(a,b){const row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const old=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old}}return row[b.length]}
 function voicePracticeSimilarity(target,spoken){const a=voicePracticeNormalize(target).split(' ').filter(Boolean),b=voicePracticeNormalize(spoken).split(' ').filter(Boolean);if(!a.length||!b.length)return 0;return Math.max(0,1-voicePracticeDistance(a,b)/Math.max(a.length,b.length))}
@@ -183,7 +149,7 @@ function voicePracticePage(){
  return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
  '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>'+completed+'/90 completed</span></div><div class="progressline"><i style="width:'+(completed/90*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+practiceDailyCount()+'/3 activities for this level</b><span>'+(limited?'Daily limit reached.':'Regular and voice Practice share this daily limit.')+'</span></div>'+(limited?practiceDailyMessage():'')+
  (next<0?'<div class="notice good">Excellent work! You completed all 90 voice activities for this level.</div>':
- '<div class="voicePractice-card"><div class="eyebrow">ACTIVITY '+(voicePracticeIndex+1)+' OF 90</div><h2>Listen to the phrase</h2><p class="voicePractice-instruction">First, play the example. Then tap the microphone and repeat the exact English phrase.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record & check</button></div>'+
+ '<div class="voicePractice-card"><div class="eyebrow">ACTIVITY '+(voicePracticeIndex+1)+' OF 90</div><h2>Speak this phrase</h2><p class="voicePractice-instruction">Read the English phrase, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record & check</button></div>'+
  (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
  (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
  (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
