@@ -982,7 +982,55 @@ body.dark-theme .payment-gate-dialog .subscription-pay-button{background:#222!im
 .payment-gate-dialog .subscription-note{font-size:8px!important;margin-top:7px!important}
 .payment-gate-secure{font-size:8px!important;margin-top:7px!important;padding-top:6px!important}
 }
-</style></head>
+</style>
+<style>
+/* SpeakEasy compact subscription chooser: centered, mobile-first, safe override */
+.payment-gate-overlay{padding:12px!important;align-items:center!important}
+.payment-gate-dialog{position:relative!important;width:min(570px,calc(100vw - 24px))!important;max-height:92dvh!important;overflow-y:auto!important;overscroll-behavior:contain!important;padding:16px 18px 13px!important;border-radius:20px!important}
+.payment-gate-brand{margin:0 0 5px!important}
+.payment-gate-logo{width:min(280px,82%)!important;height:88px!important;max-height:18dvh!important;object-fit:contain!important}
+.payment-gate-close{top:10px!important;right:10px!important;width:34px!important;height:34px!important}
+.payment-gate-message{margin:0 auto 10px!important;padding:0 22px!important}
+.payment-gate-message h2{font-size:clamp(17px,3vw,21px)!important;line-height:1.2!important;margin:0 0 5px!important;color:var(--ink,#17213b)!important}
+.payment-gate-message p{font-size:11px!important;line-height:1.45!important;max-width:470px!important;color:var(--muted,#68738b)!important}
+.payment-gate-dialog .subscription-heading{margin:0 0 9px!important;text-align:center!important}
+.payment-gate-dialog .subscription-heading h1{font-size:19px!important;margin:0!important}
+.payment-gate-dialog .subscription-plans{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+.payment-gate-dialog .subscription-plan{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;min-width:0!important;padding:10px 11px!important;border-radius:13px!important}
+.payment-gate-dialog .subscription-best{font-size:8px!important;padding:3px 7px!important;margin:0 0 5px!important}
+.payment-gate-dialog .subscription-plan-title{font-size:13px!important;line-height:1.2!important}
+.payment-gate-dialog .subscription-price{font-size:21px!important;line-height:1.15!important;margin:4px 0 1px!important}
+.payment-gate-dialog .subscription-duration{font-size:9px!important}
+.payment-gate-dialog .subscription-payment-label{font-size:8px!important;margin:7px 0 4px!important}
+.payment-gate-dialog .subscription-pay-button{min-height:32px!important;padding:4px 7px!important;margin:0 0 4px!important;border-radius:8px!important;font-size:10px!important}
+.payment-gate-dialog .subscription-pay-button img{width:21px!important;height:21px!important}
+.payment-gate-dialog .subscription-note{font-size:9px!important;line-height:1.35!important;margin:7px auto 0!important}
+.payment-gate-secure{font-size:8px!important;margin-top:7px!important;padding-top:6px!important}
+body.dark-theme .payment-gate-message h2{color:#fff!important}
+@media(max-width:600px){
+ .payment-gate-overlay{padding:9px!important}
+ .payment-gate-dialog{width:min(520px,calc(100vw - 18px))!important;max-height:92dvh!important;padding:12px 10px 10px!important;border-radius:17px!important}
+ .payment-gate-brand{margin-bottom:2px!important}
+ .payment-gate-logo{width:min(250px,80%)!important;height:76px!important;max-height:15dvh!important}
+ .payment-gate-message{margin-bottom:8px!important;padding:0 17px!important}
+ .payment-gate-message h2{font-size:17px!important}
+ .payment-gate-message p{font-size:10px!important;line-height:1.35!important}
+ .payment-gate-dialog .subscription-heading{margin-bottom:7px!important}
+ .payment-gate-dialog .subscription-heading h1{font-size:18px!important}
+ .payment-gate-dialog .subscription-plans{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ .payment-gate-dialog .subscription-plan{padding:8px 8px!important;border-radius:11px!important}
+ .payment-gate-dialog .subscription-plan-title{font-size:12px!important}
+ .payment-gate-dialog .subscription-price{font-size:18px!important}
+ .payment-gate-dialog .subscription-duration{font-size:8px!important}
+ .payment-gate-dialog .subscription-payment-label{margin:6px 0 3px!important;font-size:7px!important}
+ .payment-gate-dialog .subscription-pay-button{min-height:29px!important;padding:3px 5px!important;font-size:9px!important;margin-bottom:3px!important}
+ .payment-gate-dialog .subscription-pay-button img{width:18px!important;height:18px!important}
+ .payment-gate-dialog .subscription-note{font-size:8px!important;margin-top:5px!important}
+ .payment-gate-secure{font-size:7px!important;margin-top:5px!important;padding-top:5px!important}
+}
+@media(max-height:620px){.payment-gate-dialog{max-height:94dvh!important}.payment-gate-logo{height:60px!important}.payment-gate-message{margin-bottom:5px!important}.payment-gate-dialog .subscription-plan{padding:7px!important}}
+</style>
+</head>
 <body>
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
@@ -1100,7 +1148,7 @@ function showPaymentGateModal(){
  const overlay=document.createElement('div');
  overlay.id='paymentGateOverlay';
  overlay.className='payment-gate-overlay';
- overlay.innerHTML='<div class="payment-gate-dialog" role="dialog" aria-modal="true" aria-labelledby="paymentGateTitle"><div class="payment-gate-brand"><img class="payment-gate-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div><button class="payment-gate-close" type="button" onclick="closePaymentGateModal()" aria-label="Fèmen">×</button><div class="payment-gate-message"><p id="paymentGateTitle">Yon plan pèmèt ou jwenn aksè ak tout leson, pratik ak tès yo, epi kontinye pwogrè w san limit.</p></div>'+planMarkup+'<div class="payment-gate-secure"><span>✓ Peman verifye an sekirite</span><span>MonCash · NatCash</span></div></div>';
+ overlay.innerHTML='<div class="payment-gate-dialog" role="dialog" aria-modal="true" aria-labelledby="paymentGateTitle"><div class="payment-gate-brand"><img class="payment-gate-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></div><button class="payment-gate-close" type="button" onclick="closePaymentGateModal()" aria-label="Fèmen">×</button><div class="payment-gate-message"><h2 id="paymentGateTitle">Kontinye vwayaj ou nan aprantisaj anglè!</h2><p>Yon plan ba ou aksè ak tout leson, pratik, tès ak zouti SpeakEasy yo. Li pèmèt ou kontinye aprann epi suiv pwogrè ou san limit.</p></div>'+planMarkup+'<div class="payment-gate-secure"><span>✓ Peman verifye an sekirite</span><span>MonCash · NatCash</span></div></div>';
  overlay.addEventListener('click',event=>{if(event.target===overlay)closePaymentGateModal()});
  document.body.appendChild(overlay);
 }
