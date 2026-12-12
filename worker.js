@@ -259,6 +259,27 @@ async function handleAccountApi(request, env, url) {
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
+  if (path === "/api/push/public-key" && request.method === "GET") return json({ publicKey: VAPID_PUBLIC_KEY });
+  if (path === "/api/push/subscribe" && request.method === "POST") {
+    if (!validOrigin(request,url)) return json({error:"Demann sa a pa soti nan SpeakEasy la."},403);
+    if (!allowRequest("push-subscribe:"+ip)) return json({error:"Twòp tantativ. Eseye ankò pita."},429);
+    const student=await getSessionStudent(request,env); if(!student)return json({error:"Tanpri konekte ankò."},401);
+    let body;try{body=await request.json()}catch{return json({error:"Done notifikasyon yo pa valab."},400)}
+    const endpoint=typeof body?.endpoint==="string"?body.endpoint:"",p256dh=typeof body?.keys?.p256dh==="string"?body.keys.p256dh:"",auth=typeof body?.keys?.auth==="string"?body.keys.auth:"";
+    let endpointUrl;try{endpointUrl=new URL(endpoint)}catch{return json({error:"Adrès notifikasyon an pa valab."},400)}
+    const allowed=endpointUrl.protocol==="https:"&&PUSH_ALLOWED_HOSTS.some(h=>endpointUrl.hostname===h||endpointUrl.hostname.endsWith("."+h));
+    if(!allowed||endpoint.length>2048||p256dh.length>200||auth.length>100)return json({error:"Sèvis notifikasyon sa a pa sipòte."},400);
+    await env.DB.prepare("INSERT INTO push_subscriptions (endpoint,student_id,p256dh,auth,expiration_time,updated_at) VALUES (?,?,?,?,?,datetime('now')) ON CONFLICT(endpoint) DO UPDATE SET student_id=excluded.student_id,p256dh=excluded.p256dh,auth=excluded.auth,expiration_time=excluded.expiration_time,updated_at=datetime('now')").bind(endpoint,student.id,p256dh,auth,Number.isFinite(body.expirationTime)?body.expirationTime:null).run();
+    return json({success:true});
+  }
+  if (path === "/api/push/unsubscribe" && request.method === "POST") {
+    if (!validOrigin(request,url)) return json({error:"Demann sa a pa soti nan SpeakEasy la."},403);
+    const student=await getSessionStudent(request,env);if(!student)return json({error:"Tanpri konekte ankò."},401);
+    let body;try{body=await request.json()}catch{return json({error:"Demann lan pa valab."},400)}
+    if(typeof body?.endpoint!=="string"||body.endpoint.length>2048)return json({error:"Abònman an pa valab."},400);
+    await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint=? AND student_id=?").bind(body.endpoint,student.id).run();
+    return json({success:true});
+  }
 
   if (path === "/api/teacher/messages" && ["GET", "POST"].includes(request.method)) {
     const student = await getSessionStudent(request, env);
@@ -288,6 +309,8 @@ async function handleAccountApi(request, env, url) {
       if (!reply || reply.length > 2000) return json({ error: "Repons lan dwe genyen ant 1 ak 2,000 karaktè." }, 400);
       const result = await env.DB.prepare("UPDATE teacher_messages SET reply = ?, replied_at = datetime('now'), reply_seen_at = NULL WHERE id = ?").bind(reply, Number(body.id)).run();
       if (!result.meta?.changes) return json({ error: "Mesaj elèv sa a pa jwenn." }, 404);
+      const target=await env.DB.prepare("SELECT student_id FROM teacher_messages WHERE id=?").bind(Number(body.id)).first();
+      if(target?.student_id)await sendPushToStudent(env,target.student_id,{title:"Nouvo repons pwofesè",body:"Ou resevwa yon repons nan SpeakEasy.",url:"/",tag:"teacher-reply-"+body.id});
       return json({ success: true });
     }
     if (body?.action === "mark_all_read") {
@@ -377,6 +400,7 @@ async function handleAccountApi(request, env, url) {
       if (!parent) return json({ error: "The message you are replying to no longer exists." }, 404);
     }
     const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data, reply_to_id) VALUES (?, ?, ?, ?)").bind(student.id, message || (mediaData ? " " : ""), mediaData || null, replyToId).run();
+    if(replyToId!==null){const parent=await env.DB.prepare("SELECT student_id FROM community_messages WHERE id=?").bind(replyToId).first();if(parent?.student_id&&parent.student_id!==student.id)await sendPushToStudent(env,parent.student_id,{title:"Nouvo repons nan kominote a",body:"Yon elèv reponn mesaj ou nan SpeakEasy.",url:"/",tag:"community-reply-"+replyToId})}
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
   }
 
@@ -400,6 +424,7 @@ async function handleAccountApi(request, env, url) {
       const category = ["announcement", "congratulations", "app_update", "translation"].includes(body?.category) ? body.category : "announcement";
       if (title.length < 3 || !message) return json({ error: "Add a title and a message before publishing." }, 400);
       const result = await env.DB.prepare("INSERT INTO speakeasy_updates (title, message, category, created_by) VALUES (?, ?, ?, ?)").bind(title, message, category, student.id).run();
+      await sendPushToAll(env,{title:"Nouvo anons SpeakEasy",body:title,url:"/",tag:"speakeasy-update-"+(result.meta?.last_row_id||"new")});
       return json({ success: true, id: result.meta?.last_row_id || null }, 201);
     }
     if (request.method === "DELETE") {
