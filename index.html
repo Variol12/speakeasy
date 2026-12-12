@@ -1096,7 +1096,7 @@ function isPaidFeaturePage(target){
 function showPaymentGateModal(){
  if(isAdminUser()||hasActiveSubscription())return;
  if(document.getElementById('paymentGateOverlay'))return;
- const planMarkup=subscriptionPage().replace(/<button class="back"[^>]*>.*?<\\/button>/,'').replace(/<div class="subscription-current">[\\s\\S]*?<\\/div>/,'').replace(/<p>Chwazi dire aksè ki pi bon pou ou\\.<\\/p>/,'');
+ const planMarkup=subscriptionPage().replace(/<button class="back"[^>]*>[\s\S]*?<\/button>/,'').replace(/<div class="subscription-current">[\s\S]*?<\/div>/,'').replace(/<p>Chwazi dire aksè ki pi bon pou ou\.<\/p>/,'');
  const overlay=document.createElement('div');
  overlay.id='paymentGateOverlay';
  overlay.className='payment-gate-overlay';
