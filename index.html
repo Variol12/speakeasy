@@ -1695,7 +1695,7 @@ function lessonImage(l){
  const source=((l.title||'')+' '+(l.unit||'')+' '+(l.examples||'')).toLowerCase();
  const photos=[
   [/food|drink|restaurant|meal|cook|market|shopping|price|fruit|vegetable/,'photo-1504674900247-0877df9cc836'],
-  [/travel|transport|direction|town|place|airport|hotel|journey|trip/,'photo-148864185...'],
+  [/travel|transport|direction|town|place|airport|hotel|journey|trip/,'photo-1469854523086-cc02fe5d8800'],
   [/family|mother|father|sister|brother|home|house|room|people at home/,'photo-1511895426328-dc8714191300'],
   [/work|office|customer|business|meeting|career|professional|team|negotiat|project/,'photo-1521737711867-e3b97375f902'],
   [/technology|computer|digital|media|internet|phone|science/,'photo-1518770660439-4636190af475'],
@@ -1705,7 +1705,7 @@ function lessonImage(l){
  ];
  let id='photo-1516321318423-f06f85e504b3';
  for(const [pattern,photo] of photos){if(pattern.test(source)){id=photo;break}}
- if(id==='photo-148864185...')id='photo-148864185...';
+ if(id==='photo-1469854523086-cc02fe5d8800')id='photo-1469854523086-cc02fe5d8800';
  return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=1200&q=82';
 }
 function speakLessonPart(part){
