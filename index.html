@@ -2129,12 +2129,12 @@ function openAuth(mode){
  <div class="authswitch">${mode==='login'?'Ou nouvo nan SpeakEasy?':'Ou deja gen yon kont?'} <button onclick="openAuth('${mode==='login'?'register':'login'}')">${mode==='login'?'Kreye yon kont':'Konekte'}</button></div>
  <div class="adminbanner" style="margin-top:18px;margin-bottom:0"><b>Kont sekirize</b><br>Pwogrè ou yo ap senkronize atravè aparèy ou yo lè baz done SpeakEasy la aktive. Itilize yon modpas solid ki pa sèvi sou lòt sèvis.</div>`;
  setupGoogleSignIn();
- }function closeAuth(){$('authOverlay').classList.add('hidden');if(user)setTimeout(()=>{openCommunityMessageFromNotification();if(!user.admin)showPushSetupPrompt()},700)}
+ }function closeAuth(){$('authOverlay').classList.add('hidden');if(user)setTimeout(()=>{openCommunityMessageFromNotification();showPushSetupPrompt()},700)}
 async function hashStudentPassword(password,saltValue){if(!crypto?.subtle)throw new Error('Navigatè sa a pa sipòte pwoteksyon modpas demonstrasyon an.');const salt=saltValue?Uint8Array.from(atob(saltValue),c=>c.charCodeAt(0)):crypto.getRandomValues(new Uint8Array(16));const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:120000,hash:'SHA-256'},key,256);const bytes=Array.from(new Uint8Array(bits),b=>String.fromCharCode(b)).join('');return{salt:btoa(String.fromCharCode(...salt)),hash:btoa(bytes)}}
 function pushBase64UrlToBytes(value){const s=String(value||'').replace(/-/g,'+').replace(/_/g,'/');const b=atob(s+'='.repeat((4-s.length%4)%4));return Uint8Array.from(b,c=>c.charCodeAt(0))}
-async function registerPushSubscription(){if(!user||user.admin||!('serviceWorker'in navigator)||!('PushManager'in window)||!('Notification'in window)||Notification.permission!=='granted')return false;try{const reg=await navigator.serviceWorker.register('/service-worker.js',{scope:'/'});await navigator.serviceWorker.ready;const cr=await fetch('/api/push/public-key',{cache:'no-store'}),cfg=await cr.json();if(!cr.ok||!cfg.publicKey)throw new Error('Kle notifikasyon an pa disponib.');let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:pushBase64UrlToBytes(cfg.publicKey)});const r=await fetch('/api/push/subscribe',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(sub.toJSON())}),d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Nou pa kapab anrejistre telefòn sa a.');return true}catch(e){console.warn('SpeakEasy push setup failed:',e?.message||String(e));return false}}
+async function registerPushSubscription(){if(!user||!('serviceWorker'in navigator)||!('PushManager'in window)||!('Notification'in window)||Notification.permission!=='granted')return false;try{const reg=await navigator.serviceWorker.register('/service-worker.js',{scope:'/'});await navigator.serviceWorker.ready;const cr=await fetch('/api/push/public-key',{cache:'no-store'}),cfg=await cr.json();if(!cr.ok||!cfg.publicKey)throw new Error('Kle notifikasyon an pa disponib.');let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:pushBase64UrlToBytes(cfg.publicKey)});const r=await fetch('/api/push/subscribe',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(sub.toJSON())}),d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Nou pa kapab anrejistre telefòn sa a.');return true}catch(e){console.warn('SpeakEasy push setup failed:',e?.message||String(e));return false}}
 function showPushSetupPrompt(){
- if(!user||user.admin||!('serviceWorker'in navigator)||!('PushManager'in window))return;
+ if(!user||!('serviceWorker'in navigator)||!('PushManager'in window))return;
  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
  const standalone=!!navigator.standalone||window.matchMedia('(display-mode: standalone)').matches;
  const needsInstall=ios&&!standalone;
@@ -2199,7 +2199,7 @@ async function bootstrapAccountSession(){
   if(isAdminUser())page='admin';else if(!hasLevelSelection())page='chooseLevel';
   render();
   openCommunityMessageFromNotification();
-  if(!isAdminUser())setTimeout(showPushSetupPrompt,1000);
+  setTimeout(showPushSetupPrompt,1000);
   try{await syncStudentData('pull');hydrateStudentState();await refreshSubscription(true);render();if(!user?.admin&&freeTrialLessonsCompleted()>=3&&!hasActiveSubscription())showFreeTrialPaymentModal()}
   catch(syncError){console.warn('SpeakEasy session restored, but progress sync failed:',syncError?.message);toast('Kont ou konekte, men senkronizasyon an pa disponib kounye a.')}
  }catch(error){accountSessionReady=false;user=null;store.set('user',null);openAuth('login')}
