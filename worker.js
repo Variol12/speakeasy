@@ -726,7 +726,16 @@ export default {
       const nextFunction = page.indexOf("function addLesson()", adminStart);
       if (adminStart >= 0 && nextFunction > adminStart) {
         page = page.slice(0, adminStart) + ADMIN_DASHBOARD_PATCH + page.slice(nextFunction);
-        page = page.replace("</head>", "<style>" + ADMIN_DASHBOARD_CSS + "</style></head>");
+        page = page.replace("</head>", "<style>" + ADMIN_DASHBOARD_CSS + "
+/* Make the dashboard plan card icon and label easier to see */
+.dashboard-plan-card{gap:13px!important;padding:14px 16px!important;min-height:112px!important}
+.dashboard-plan-icon{width:52px!important;height:52px!important;flex:0 0 52px!important;font-size:30px!important;border-radius:15px!important}
+.dashboard-plan-copy{gap:6px!important}
+.dashboard-plan-copy b{font-size:16px!important;line-height:1.25!important}
+.dashboard-plan-copy small{font-size:12px!important;line-height:1.4!important}
+.dashboard-plan-arrow{font-size:22px!important}
+@media(max-width:650px){.dashboard-plan-card{gap:12px!important;padding:13px!important;min-height:108px!important}.dashboard-plan-icon{width:50px!important;height:50px!important;flex-basis:50px!important;font-size:29px!important}.dashboard-plan-copy b{font-size:15px!important}.dashboard-plan-copy small{font-size:11px!important}}
+</style></head>");
         const headers = new Headers(assetResponse.headers);
         headers.delete("content-length"); headers.delete("content-encoding"); headers.delete("etag");
         headers.set("cache-control", "no-store");
