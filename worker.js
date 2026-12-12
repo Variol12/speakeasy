@@ -401,7 +401,7 @@ async function handleAccountApi(request, env, url) {
       if (!parent) return json({ error: "The message you are replying to no longer exists." }, 404);
     }
     const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data, reply_to_id) VALUES (?, ?, ?, ?)").bind(student.id, message || (mediaData ? " " : ""), mediaData || null, replyToId).run();
-    const newMessageId = result.meta?.last_row_id || null; if(newMessageId) await sendPushToEveryoneExcept(env,student.id,{title:"Nouvo mesaj nan kominote SpeakEasy",body:"Yon elèv pataje yon nouvo mesaj. Peze pou wè li.",url:"/?open=community&messageId="+newMessageId,tag:"community-message-"+newMessageId});
+    const newMessageId = result.meta?.last_row_id || null; if(newMessageId) await sendPushToEveryoneExcept(env,student.id,{title:"Nouvo mesaj nan kominote SpeakEasy",body:"Yon elèv pataje yon nouvo mesaj. Peze pou wè li.",url:"/api/community/open?open=community&messageId="+newMessageId,tag:"community-message-"+newMessageId});
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
   }
 
@@ -807,6 +807,7 @@ async function handleAccountApi(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (request.method === "GET" && url.pathname === "/api/community/open") return new Response(SPEAKEASY_INDEX_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate", "pragma": "no-cache" } });
     if (url.pathname === "/api/payments/tranzak/webhook") {
       try { return await handleTranzakWebhook(request, env); }
       catch (error) { console.error("SpeakEasy Tranzak webhook processing failed:", error?.message || String(error)); return json({ error: "Webhook processing failed" }, 503); }
