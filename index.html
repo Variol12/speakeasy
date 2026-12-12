@@ -1849,9 +1849,17 @@ function lessonPracticeEnglish(l){
  return "Practise "+title+" in English. Complete the task below, use the lesson examples as a guide, and say your answers aloud.";
 }
 function lessonPracticeCreole(l){
- const raw=String(l?.practice||"").trim();
- if(!raw)return "Pratike konpetans prensipal leson sa a: "+String(l?.title||"leson an")+". Sèvi ak egzanp yo pou kreye pwòp repons pa ou.";
- if(/^(?:Point to|Say |Choose |Complete |Describe |Write |Practice |Practise |Count |Name |Introduce |Compare |Ask |Answer )/i.test(raw))return "Pratike leson "+String(l?.title||"sa a")+" an anglè. Swiv aktivite ki anba a epi sèvi ak egzanp leson an pou ede w.";
+ const raw=String(l?.practice||"").trim(),title=String(l?.title||"leson sa a");
+ if(!raw)return "Pratike konpetans prensipal leson sa a: "+title+". Sèvi ak egzanp yo pou kreye pwòp repons pa ou.";
+ const exact={
+  "Hello and goodbye":"Chwazi yon salitasyon pou yon moun ou rankontre a 9è nan maten.",
+  "Common classroom objects":"Montre senk objè epi di non chak objè an anglè.",
+  "Colors":"Dekri koulè twa objè ki toupre ou.",
+  "Days of the week":"Di ki jou jodi a ye ak ki jou apre demen ap ye.",
+  "Family words":"Prezante de moun nan fanmi ou avèk ekspresyon “This is my…”."
+ };
+ if(exact[title])return exact[title];
+ if(/^(?:Point to|Say |Choose |Complete |Describe |Write |Practice |Practise |Count |Name |Introduce |Compare |Ask |Answer )/i.test(raw))return "Pratike leson "+title+" an anglè. Swiv aktivite ki anba a epi sèvi ak egzanp leson an pou ede w.";
  return raw;
 }
 function speakLessonPractice(button){const text=button?.parentElement?.querySelector('.lesson-practice-en')?.textContent||'';if(text)playSpeakEasyEnglish(text,0.86);}
