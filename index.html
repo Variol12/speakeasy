@@ -1094,6 +1094,9 @@ body.dark-theme .messenger-chat-back:hover{background:#203b2d}
 .lesson-hero-icon{flex-basis:58px;width:58px;height:58px;border-radius:15px}
 .lesson-row-copy{display:grid;gap:4px;min-width:0;flex:1}
 .lesson-row-copy b{overflow-wrap:anywhere}
+.lessonlist .lessonrow{align-items:center;gap:14px}
+.lessonlist .lesson-row-copy b{font-size:20px!important;line-height:1.3!important;font-weight:850!important;letter-spacing:-.25px}
+@media(max-width:650px){.lessonlist .lessonrow{padding:18px 16px;min-height:82px;gap:10px}.lessonlist .lesson-row-copy b{font-size:18px!important;line-height:1.35!important}.lessonlist .lessonrow .state{font-size:11px;flex-shrink:0}}
 .lesson-hero-heading{display:flex;align-items:center;gap:14px}
 .lesson-hero-title{min-width:0}
 .lessonhero h1{overflow-wrap:anywhere}
@@ -1727,8 +1730,7 @@ function lessonsPage(){
  const visible=levelLessons(level.id).filter(x=>isLessonPassed(x.id)||isLessonUnlocked(x.id));
  const rows=visible.map(item=>{
   const done=isLessonPassed(item.id);
-  const icon=lessonTopicIcon(item);
-  return '<button class="lessonrow '+(done?'lesson-completed':'lesson-current')+'" onclick="openLesson(\''+item.id+'\')"><span class="feature-icon lesson-topic-icon" aria-hidden="true">'+icon+'</span><span class="lesson-row-copy"><b>'+item.title+'</b><small>'+(done?'Leson fini':'Leson aktyèl ou · Kòmanse lè ou pare')+'</small></span><span class="state">'+(done?'✓ Fini':'Kòmanse →')+'</span></button>';
+  return '<button class="lessonrow '+(done?'lesson-completed':'lesson-current')+'" onclick="openLesson(\''+item.id+'\')"><span class="lesson-row-copy"><b>'+item.title+'</b><small>'+(done?'Leson fini':'Leson aktyèl ou · Kòmanse lè ou pare')+'</small></span><span class="state">'+(done?'✓ Fini':'Kòmanse →')+'</span></button>';
  }).join('');
  return pageHead('APRANN ANGLÈ','Leson mwen','Men leson ou kapab etidye kounye a. Lòt leson yo ap parèt youn apre lòt, lè ou fin pase chak tès.')+
  '<section class="unit"><div class="lessonlist">'+(rows||'<div class="empty">Pa gen leson ki disponib pou kounye a.</div>')+'</div></section>';
