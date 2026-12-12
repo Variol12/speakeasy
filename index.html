@@ -1811,11 +1811,11 @@ function speakLessonText(raw){
 function speakAlphabetLetter(letter){
  const clean=String(letter||'').trim().toUpperCase();
  if(!/^[A-Z]$/.test(clean)||!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function')return;
- const names={A:'ay',B:'bee',C:'see',D:'dee',E:'ee',F:'ef',G:'gee',H:'aitch',I:'eye',J:'jay',K:'kay',L:'el',M:'em',N:'en',O:'oh',P:'pee',Q:'cue',R:'ar',S:'ess',T:'tee',U:'you',V:'vee',W:'double you',X:'ex',Y:'why',Z:'zee'};
+ const names={A:'A',B:'bee',C:'see',D:'dee',E:'ee',F:'ef',G:'gee',H:'aitch',I:'eye',J:'jay',K:'kay',L:'el',M:'em',N:'en',O:'oh',P:'pee',Q:'cue',R:'ar',S:'ess',T:'tee',U:'you',V:'vee',W:'double you',X:'ex',Y:'why',Z:'zee'};
  const synth=window.speechSynthesis;
  synth.cancel();
  const utterance=new SpeechSynthesisUtterance(names[clean]);
- utterance.lang='en-US';utterance.rate=0.68;utterance.pitch=1;utterance.volume=1;
+ utterance.lang='en-US';utterance.rate=clean==='A'?0.82:0.72;utterance.pitch=1;utterance.volume=1;
  const voice=getSpeakEasyEnglishVoice();if(voice)utterance.voice=voice;
  utterance.onerror=()=>toast('Odyo lèt la pa kapab jwe. Verifye son aparèy ou.');
  window.setTimeout(()=>{if(!synth.speaking)synth.speak(utterance)},80);
