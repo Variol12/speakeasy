@@ -1701,21 +1701,35 @@ function shortLessonText(value,fallback='') {
  return first;
 }
 function lessonImage(l){
- const source=((l.title||'')+' '+(l.unit||'')+' '+(l.examples||'')).toLowerCase();
+ const source=((l.title||'')+' '+(l.unit||'')+' '+(l.examples||'')+' '+(l.explain||'')).toLowerCase();
  const photos=[
-  [/food|drink|restaurant|meal|cook|market|shopping|price|fruit|vegetable/,'photo-1504674900247-0877df9cc836'],
-  [/travel|transport|direction|town|place|airport|hotel|journey|trip/,'photo-1469854523086-cc02fe5d8800'],
-  [/family|mother|father|sister|brother|home|house|room|people at home/,'photo-1511895426328-dc8714191300'],
-  [/work|office|customer|business|meeting|career|professional|team|negotiat|project/,'photo-1521737711867-e3b97375f902'],
-  [/technology|computer|digital|media|internet|phone|science/,'photo-1518770660439-4636190af475'],
-  [/sport|game|exercise|fitness|body|health|doctor|hospital/,'photo-1461896836934-ffe607ba8211'],
-  [/book|read|writing|alphabet|letter|school|class|lesson|study|education|vocabulary|grammar/,'photo-1503676260728-1c00da094a0b'],
-  [/weather|environment|nature|animal|plant|climate/,'photo-1470071459604-3b5ec3a7fe05']
+  [/alphabet|letter|phonics|vowel|consonant|pronunciation|syllable|spelling/,'photo-1456513080510-7bf3a84b82f8'],
+  [/food|drink|restaurant|meal|cook|market|shopping|price|fruit|vegetable|recipe|grocery/,'photo-1504674900247-0877df9cc836'],
+  [/travel|transport|direction|town|place|airport|hotel|journey|trip|station|commut/,'photo-1469854523086-cc02fe5d8800'],
+  [/family|mother|father|sister|brother|home|house|room|household|belonging/,'photo-1511895426328-dc8714191300'],
+  [/work|office|customer|business|meeting|career|professional|team|negotiat|project|leadership|workplace|network/,'photo-1521737711867-e3b97375f902'],
+  [/technology|computer|digital|media|internet|phone|science|software|online|artificial intelligence/,'photo-1518770660439-4636190af475'],
+  [/sport|game|exercise|fitness|body|health|doctor|hospital|appointment|lifestyle/,'photo-1461896836934-ffe607ba8211'],
+  [/book|read|writing|school|class|lesson|study|education|vocabulary|grammar|academic|research|learning/,'photo-1503676260728-1c00da094a0b'],
+  [/weather|environment|nature|animal|plant|climate|sustainab|global development/,'photo-1470071459604-3b5ec3a7fe05'],
+  [/clothes|fashion|outfit|style|wearing/,'photo-1483985988355-763728e1935b'],
+  [/time|date|calendar|schedule|routine|weekend|daily action/,'photo-1506784983877-45594efa4cbe'],
+  [/feel|emotion|mood|personality|describe people|friendship|relationship/,'photo-1529156069898-49953e39b3ac'],
+  [/money|finance|budget|bank|economic|investment|cost|payment/,'photo-1554224155-6726b3ff858f'],
+  [/communication|conversation|greeting|introduc|question|answer|polite|expression|language|speaking|listening/,'photo-1516321318423-f06f85e504b3'],
+  [/news|journalism|headline|current event|media literacy|public consultation/,'photo-1508095834648-9f9b6f5f4b9c'],
+  [/law|legal|policy|government|institution|civic|public service|social responsibility/,'photo-1529107386315-e1a2ed48a620'],
+  [/environmental|recycling|pollution|energy|conservation/,'photo-1473341304170-971dccb5ac1e'],
+  [/art|music|culture|literature|literary|creative|rhetoric/,'photo-1513364776144-60967b0f800f'],
+  [/presentation|public speaking|speech|debate|argument|persuasive|rhetorical|discussion/,'photo-1475721027785-f74eccf877e2'],
+  [/conflict|complaint|problem|solution|risk|crisis|uncertainty/,'photo-1521737711867-e3b97375f902'],
+  [/statistics|data|evidence|chart|analysis|research method|causal reasoning/,'photo-1551288049-bebda4e38f71'],
+  [/sign|rule|instruction|safety|warning/,'photo-1504215680853-026ed2a45def'],
+  [/animal|pet|wildlife/,'photo-1474511320723-9a56873867b5'],
+  [/garden|plant|flower|farm|agriculture/,'photo-1497250681960-ef046c08a56e']
  ];
- let id='photo-1516321318423-f06f85e504b3';
- for(const [pattern,photo] of photos){if(pattern.test(source)){id=photo;break}}
- if(id==='photo-1469854523086-cc02fe5d8800')id='photo-1469854523086-cc02fe5d8800';
- return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=1200&q=82';
+ for(const [pattern,photo] of photos){if(pattern.test(source))return 'https://images.unsplash.com/'+photo+'?auto=format&fit=crop&w=1200&q=82'}
+ return 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=82';
 }
 function speakLessonPart(part){
  if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){alert('Audio playback is unavailable in this browser.');return}
