@@ -1071,7 +1071,14 @@ body.dark-theme .messenger-chat-back:hover{background:#203b2d}
 }
 
 </style>
-</head>
+<style>
+.lesson-visual{display:block;width:100%;height:clamp(180px,38vw,330px);object-fit:cover;border-radius:15px;margin:8px 0 18px;background:#eef2fb}
+.simple-lesson .lesson-main{padding:clamp(16px,3vw,24px)}
+.simple-lesson .lesson-explanation{font-size:14px!important;line-height:1.55!important;max-width:68ch}
+.simple-lesson .lesson-english{font-size:15px;line-height:1.8}
+.simple-lesson .lesson-section-label{margin-top:16px}
+.simple-lesson .lessonhero p{font-size:14px;line-height:1.55}
+</style></head>
 <body>
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
@@ -1677,8 +1684,56 @@ function lessonsPage(){
  '<section class="unit"><div class="lessonlist">'+(rows||'<div class="empty">Pa gen leson ki disponib pou kounye a.</div>')+'</div></section>';
 }
 function openLesson(id){if(!isAdminUser()&&!isLessonPassed(id)&&freeTrialLessonsCompleted()>=3&&!hasActiveSubscription()){showPaymentGateModal();return}if(!isLessonUnlocked(id)){toast('Fini leson anvan an epi pase tès la pou kontinye.');return}activeLesson=id;page='lesson';$('crumb').textContent='Leson';render();window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;const view=$('view');if(view)view.scrollTop=0;const main=document.querySelector('main');if(main)main.scrollTop=0;requestAnimationFrame(()=>{window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;if(view)view.scrollTop=0;if(main)main.scrollTop=0})}
-function speakLessonPart(part){if(!('speechSynthesis'in window)){alert('Audio playback is unavailable in this browser.');return}let l=getLesson(activeLesson);if(!l)return;let text='',lang='en-US';if(part==='creole'){text=KREYOL_EXPLANATIONS[l.title]||l.explain;lang='ht-HT'}else if(part==='examples'){text=l.examples;lang='en-US'}else if(part==='practice'){text=l.practice;lang='en-US'}let box=document.createElement('div');box.innerHTML=text;text=box.textContent||box.innerText||'';if(part==='examples'){text=text.replace(/[·•‧∙]/g,', ').replace(/[—–]/g,', ').replace(/\\s*\\.\\s*/g,', ').replace(/\\s*,\\s*/g,', ').replace(/,{2,}/g,',').replace(/^,|,$/g,'').trim()}let voices=window.speechSynthesis.getVoices();let voice=voices.find(v=>v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.lang.toLowerCase().startsWith(lang.split('-')[0]));if(part==='creole'&&!voice){alert('Pa gen vwa Kreyòl ayisyen sou aparèy sa a. Vwa Kreyòl depann de navigatè ak aparèy ou.');return}window.speechSynthesis.cancel();let utterance=new SpeechSynthesisUtterance(text);utterance.lang=lang;utterance.rate=0.88;if(voice)utterance.voice=voice;window.speechSynthesis.speak(utterance)}
-function stopLessonVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel()}function lessonView(){let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';let q=l.quiz;return '<div class="lessonview simple-lesson"><div class="lessonhero"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1><p>'+(KREYOL_EXPLANATIONS[l.title]||'Nan leson sa a, w ap aprann itilize mo ak estrikti anglè ki prezante anba a.')+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">OBJEKTIF LESON AN</div><p class="lesson-objective">'+(KREYOL_EXPLANATIONS[l.title]||'Nan leson sa a, w ap aprann itilize mo ak estrikti anglè ki prezante anba a.')+'</p><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+l.examples+'</div><div class="lesson-section-label creole-label">ESPLIKASYON AN KREYÒL</div><p class="lesson-explanation">'+(KREYOL_EXPLANATIONS[l.title]||l.explain)+'</p><div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><path d="M4 10v4h4l5 4V6l-5 4H4Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9a5 5 0 0 1 0 6m2-8a8 8 0 0 1 0 10" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg> Koute anglè a</button><button class="voicebtn" onclick="speakLessonPart(&quot;creole&quot;)"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><path d="M4 10v4h4l5 4V6l-5 4H4Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9a5 5 0 0 1 0 6m2-8a8 8 0 0 1 0 10" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg> Koute eksplikasyon an</button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div></section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK GIDE</div><h2>Pratike sa ou aprann</h2><p class="lesson-practice-text">'+l.practice+'</p><button class="voicebtn" onclick="speakLessonPart(&quot;practice&quot;)"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><path d="M4 10v4h4l5 4V6l-5 4H4Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9a5 5 0 0 1 0 6m2-8a8 8 0 0 1 0 10" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg> Koute egzèsis la</button></section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">ANN PRATIKE</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\''+l.id+'\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'}
+function shortLessonText(value,fallback='') {
+ let box=document.createElement('div');box.innerHTML=String(value||fallback||'');let raw=(box.textContent||box.innerText||'').replace(/\\s+/g,' ').trim();
+ if(!raw)return 'Gade egzanp yo epi pratike yo.';
+ let first=raw.split(/(?<=[.!?])\\s+/)[0]||raw;
+ if(first.length>175){first=first.slice(0,172).replace(/\\s+\\S*$/,'')+'…'}
+ return first;
+}
+function lessonImage(l){
+ const source=((l.title||'')+' '+(l.unit||'')+' '+(l.examples||'')).toLowerCase();
+ const photos=[
+  [/food|drink|restaurant|meal|cook|market|shopping|price|fruit|vegetable/,'photo-1504674900247-0877df9cc836'],
+  [/travel|transport|direction|town|place|airport|hotel|journey|trip/,'photo-148864185...'],
+  [/family|mother|father|sister|brother|home|house|room|people at home/,'photo-1511895426328-dc8714191300'],
+  [/work|office|customer|business|meeting|career|professional|team|negotiat|project/,'photo-1521737711867-e3b97375f902'],
+  [/technology|computer|digital|media|internet|phone|science/,'photo-1518770660439-4636190af475'],
+  [/sport|game|exercise|fitness|body|health|doctor|hospital/,'photo-1461896836934-ffe607ba8211'],
+  [/book|read|writing|alphabet|letter|school|class|lesson|study|education|vocabulary|grammar/,'photo-1503676260728-1c00da094a0b'],
+  [/weather|environment|nature|animal|plant|climate/,'photo-1470071459604-3b5ec3a7fe05']
+ ];
+ let id='photo-1516321318423-f06f85e504b3';
+ for(const [pattern,photo] of photos){if(pattern.test(source)){id=photo;break}}
+ if(id==='photo-148864185...')id='photo-148864185...';
+ return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=1200&q=82';
+}
+function speakLessonPart(part){
+ if(!('speechSynthesis'in window)){alert('Audio playback is unavailable in this browser.');return}
+ let l=getLesson(activeLesson);if(!l)return;
+ let text='',lang='en-US';
+ if(part==='creole'){text=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain);lang='ht-HT'}
+ else if(part==='examples'){text=l.examples;lang='en-US'}
+ else if(part==='practice'){text=l.practice;lang='en-US'}
+ let box=document.createElement('div');box.innerHTML=String(text||'');text=(box.textContent||box.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\\s+/g,' ').trim();
+ if(!text)return;
+ window.speechSynthesis.cancel();
+ let voices=window.speechSynthesis.getVoices();
+ const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english/i;
+ let voice=voices.find(v=>v.lang&&v.lang.toLowerCase()==='en-us'&&preferred.test(v.name))
+  ||voices.find(v=>v.lang&&v.lang.toLowerCase()==='en-us'&&!/compact|espeak/i.test(v.name))
+  ||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('en-us'))
+  ||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('en'));
+ if(part==='creole'&&!voice){alert('Pa gen vwa Kreyòl ayisyen sou aparèy sa a.');return}
+ let utterance=new SpeechSynthesisUtterance(text);utterance.lang=lang;utterance.rate=part==='creole'?0.94:0.92;utterance.pitch=1;utterance.volume=1;if(part!=='creole'&&voice)utterance.voice=voice;
+ window.speechSynthesis.speak(utterance);
+}
+function stopLessonVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel()}
+function lessonView(){
+ let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';
+ let q=l.quiz,explanation=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain),image=lessonImage(l);
+ return '<div class="lessonview simple-lesson"><div class="lessonhero"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1><p>'+explanation+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">GADE EPI APRANN</div><img class="lesson-visual" src="'+image+'" alt="Imaj pou leson '+l.title+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+l.examples+'</div><div class="lesson-section-label creole-label">ESPLIKASYON KOUT AN KREYÒL</div><p class="lesson-explanation">'+explanation+'</p><div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)">▶ Koute anglè a</button><button class="voicebtn" onclick="speakLessonPart(&quot;creole&quot;)">▶ Koute eksplikasyon an</button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div></section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK</div><h2>Eseye poukont ou</h2><p class="lesson-practice-text">'+shortLessonText(l.practice,'Pratike egzanp yo awotvwa.')+'</p><button class="voicebtn" onclick="speakLessonPart(&quot;practice&quot;)">▶ Koute pratik la</button></section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">TI TÈS</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\\''+l.id+'\\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'
+}
 function checkAnswer(id,correct){
  let chosen=document.querySelector('input[name=answer]:checked');
  if(!chosen){toast('Chwazi yon repons anvan.');return}
