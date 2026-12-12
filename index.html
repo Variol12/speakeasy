@@ -1088,10 +1088,10 @@ body.dark-theme .messenger-chat-back:hover{background:#203b2d}
 }
 
 
-/* Lesson icons match the illustrated SpeakEasy category-icon system */
-.lesson-topic-icon,.lesson-hero-icon{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:13px;background:var(--pale);font-size:21px;box-shadow:none;border:0}
-.lesson-topic-icon svg,.lesson-hero-icon svg{display:block;width:100%;height:100%;padding:5px}
-.lesson-hero-icon{flex-basis:58px;width:58px;height:58px;border-radius:17px}
+/* Clean rounded squares with topic-specific blue outline icons */
+.lesson-topic-icon,.lesson-hero-icon{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:12px;background:var(--pale);box-shadow:none;border:1px solid rgba(37,99,235,.10)}
+.lesson-topic-icon svg,.lesson-hero-icon svg{display:block;width:100%;height:100%;padding:8px;stroke:#2563eb}
+.lesson-hero-icon{flex-basis:58px;width:58px;height:58px;border-radius:15px}
 .lesson-row-copy{display:grid;gap:4px;min-width:0;flex:1}
 .lesson-row-copy b{overflow-wrap:anywhere}
 .lesson-hero-heading{display:flex;align-items:center;gap:14px}
@@ -1735,26 +1735,27 @@ function lessonsPage(){
 }
 function lessonTopicIcon(l){
  const t=(String(l?.title||'')+' '+String(l?.unit||'')+' '+String(l?.examples||'')).toLowerCase();
+ const blue='#2563eb';
  const icons=[
-  [/alphabet|letter|phonics|vowel|consonant|pronunciation|syllable|spelling/,'<path d="M8 9h32M8 24h32M8 39h32" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/><path d="m12 16 4-7 4 7m-8 0h8M27 31l4-7 4 7m-8 0h8" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'],
-  [/greet|hello|good morning|goodbye|introduc|conversation|communication|speaking|listening/,'<path d="M7 10a5 5 0 0 1 5-5h17a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H19l-8 7v-7a5 5 0 0 1-4-5Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 14h11m-11 5h7" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/family|mother|father|sister|brother|parent|relative/,'<circle cx="17" cy="15" r="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><circle cx="32" cy="17" r="5" fill="#fde68a" stroke="#f59e0b" stroke-width="2.5"/><path d="M6 39c0-8 4-12 11-12s11 4 11 12M25 30c7-3 14 1 16 9" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/food|drink|restaurant|meal|cook|market|shopping|fruit|vegetable/,'<path d="M24 17c-11-9-21 2-14 14 5 9 11 10 14 4 3 6 9 5 14-4 7-12-3-23-14-14Z" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/><path d="M24 16c-1-7 4-11 11-10-1 6-5 10-11 10Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/>'],
-  [/travel|transport|direction|airport|hotel|journey|trip|station/,'<path d="m24 5 5 15 13 8-2 4-14-4-2 10-4-2-1-10-13-5 1-4 13 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>'],
-  [/work|office|customer|business|meeting|career|professional|team|job/,'<rect x="7" y="15" width="34" height="25" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M17 15v-5h14v5M7 25h34m-20 0v5h6v-5" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linejoin="round"/>'],
-  [/technology|computer|digital|internet|phone|software|online/,'<rect x="5" y="7" width="38" height="27" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M17 41h14m-7-7v7M13 15h22m-22 6h14" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/sport|game|exercise|fitness|health|doctor|hospital/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/><path d="M12 24h8l4-8 5 16 4-8h7" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'],
-  [/book|read|writing|school|class|study|education|vocabulary|grammar/,'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 13v28M9 19c4-1 7 0 10 2m-10 5c4-1 7 0 10 2m10-7h8m-8 6h8" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/weather|environment|nature|animal|plant|climate/,'<path d="M39 8C22 7 9 14 9 27c0 9 8 14 17 10C37 31 39 8 39 8Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/><path d="M8 41c8-12 15-17 26-25" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/clothes|fashion|outfit|style|wearing/,'<path d="m15 8 9-4 9 4 10 8-7 9-5-4v19H9V21l-5 4-7-9Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>'],
-  [/time|date|calendar|schedule|routine|weekend|daily/,'<rect x="7" y="9" width="34" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M7 18h34M16 5v8m16-8v8m-16 13h4m7 0h4m-15 7h4m7 0h4" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/feel|emotion|mood|personality|friendship|relationship/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>'],
-  [/money|finance|budget|bank|economic|cost|payment/,'<rect x="5" y="11" width="38" height="27" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M5 19h38m-29 12h10" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="29" r="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>'],
-  [/news|journalism|headline|current event/,'<rect x="7" y="6" width="34" height="36" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M13 13h22v10H13zm0 16h8m-8 6h8m13-6h2m-2 6h2" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
-  [/law|legal|policy|government|institution|civic/,'<path d="M24 5 6 13h36L24 5Z" fill="#fde68a" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round"/><path d="M9 17v18m10-18v18m10-18v18m10-18v18M5 39h38" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>']
+  [/alphabet|letter|phonics|vowel|consonant|pronunciation|syllable|spelling/,'<path d="M8 17h32M8 31h32M12 25l5-16 5 16m-8-5h6M27 25l5-16 5 16m-8-5h6" />'],
+  [/greet|hello|good morning|goodbye|introduc|conversation|communication|speaking|listening/,'<path d="M8 10a5 5 0 0 1 5-5h22a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H22l-10 8v-8a5 5 0 0 1-4-5Z"/><path d="M16 15h16M16 22h11"/>'],
+  [/family|mother|father|sister|brother|parent|relative/,'<circle cx="17" cy="15" r="6"/><circle cx="32" cy="17" r="5"/><path d="M5 40c0-9 4-14 12-14s12 5 12 14m-3-8c2-4 5-6 9-6 6 0 9 5 9 14"/>'],
+  [/food|drink|restaurant|meal|cook|market|shopping|fruit|vegetable/,'<path d="M24 17c-8-8-18-2-17 8 1 9 8 16 14 13l3-3 3 3c6 3 13-4 14-13 1-10-9-16-17-8Z"/><path d="M24 16c-1-7 4-11 11-10-1 6-5 10-11 10Zm0 2v17"/>'],
+  [/travel|transport|direction|airport|hotel|journey|trip|station/,'<path d="m24 5 5 15 13 8-2 4-14-4-2 10-4-2-1-10-13-5 1-4 13 2Z"/>'],
+  [/work|office|customer|business|meeting|career|professional|team|job/,'<rect x="6" y="15" width="36" height="26" rx="4"/><path d="M16 15v-5h16v5M6 25h36m-21 0v5h6v-5"/>'],
+  [/technology|computer|digital|internet|phone|software|online/,'<rect x="5" y="6" width="38" height="28" rx="4"/><path d="M17 42h14m-7-8v8M13 14h22m-22 7h15"/><circle cx="35" cy="27" r="1"/>'],
+  [/sport|game|exercise|fitness|health|doctor|hospital/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z"/><path d="M11 24h8l4-8 5 16 5-8h4"/>'],
+  [/book|read|writing|school|class|study|education|vocabulary|grammar/,'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z"/><path d="M24 13v28M10 19c4-1 7 0 10 2m-10 5c4-1 7 0 10 2m8-7h9m-9 6h9"/>'],
+  [/weather|environment|nature|animal|plant|climate/,'<path d="M40 7C22 7 9 14 9 27c0 9 8 14 17 10C37 31 40 7 40 7Z"/><path d="M8 41c8-12 15-17 27-26"/>'],
+  [/clothes|fashion|outfit|style|wearing/,'<path d="m15 8 9-4 9 4 10 8-7 9-5-4v19H9V21l-5 4-7-9Z"/><path d="m15 8 4 8h10l4-8"/>'],
+  [/time|date|calendar|schedule|routine|weekend|daily/,'<rect x="6" y="9" width="36" height="33" rx="5"/><path d="M6 18h36M15 5v8m18-8v8m-19 13h5m7 0h5m-17 7h5m7 0h5"/>'],
+  [/feel|emotion|mood|personality|friendship|relationship/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z"/><path d="M17 21h.1m14 0h.1M17 28c4 5 10 5 14 0"/>'],
+  [/money|finance|budget|bank|economic|cost|payment/,'<rect x="5" y="10" width="38" height="28" rx="5"/><path d="M5 18h38m-29 13h10"/><circle cx="34" cy="29" r="4"/>'],
+  [/news|journalism|headline|current event/,'<rect x="7" y="5" width="34" height="38" rx="3"/><path d="M13 12h22v11H13zm0 17h9m-9 7h9m7-7h7m-7 7h7"/>'],
+  [/law|legal|policy|government|institution|civic/,'<path d="m24 5-18 8h36L24 5ZM9 17v18m10-18v18m10-18v18m10-18v18M5 40h38"/>']
  ];
- const svg=icons.find(([pattern])=>pattern.test(t))?.[1]||'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 13v28" stroke="#38bdf8" stroke-width="2.5"/>';
- return '<svg viewBox="0 0 48 48" aria-hidden="true">'+svg+'</svg>';
+ const drawing=icons.find(([pattern])=>pattern.test(t))?.[1]||'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z"/><path d="M24 13v28"/>';
+ return '<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="'+blue+'" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'+drawing+'</svg>';
 }
 function openLesson(id){if(!isAdminUser()&&!isLessonPassed(id)&&freeTrialLessonsCompleted()>=3&&!hasActiveSubscription()){showPaymentGateModal();return}if(!isLessonUnlocked(id)){toast('Fini leson anvan an epi pase tès la pou kontinye.');return}activeLesson=id;page='lesson';$('crumb').textContent='Leson';render();window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;const view=$('view');if(view)view.scrollTop=0;const main=document.querySelector('main');if(main)main.scrollTop=0;requestAnimationFrame(()=>{window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;if(view)view.scrollTop=0;if(main)main.scrollTop=0})}
 function shortLessonText(value,fallback='') {
