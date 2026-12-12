@@ -237,18 +237,27 @@ async function handleAccountApi(request, env, url) {
   if (path === "/api/community/chat" && (request.method === "GET" || request.method === "POST")) {
     const student = await getSessionStudent(request, env);
     if (!student) return json({ error: "Please sign in to join the student community." }, 401);
+    const messageColumns = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
+    if (!(messageColumns.results || []).some(column => column.name === "media_data")) {
+      try { await env.DB.prepare("ALTER TABLE community_messages ADD COLUMN media_data TEXT").run(); } catch (error) {
+        const refreshed = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
+        if (!(refreshed.results || []).some(column => column.name === "media_data")) throw error;
+      }
+    }
     if (request.method === "GET") {
-      const rows = await env.DB.prepare("SELECT m.id, m.student_id, s.name, s.selected_level, m.message, m.created_at FROM community_messages m JOIN students s ON s.id = m.student_id ORDER BY m.id DESC LIMIT 80").all();
-      const messages = (rows.results || []).reverse().map(row => ({ id: row.id, studentId: row.student_id, name: row.name, level: row.selected_level || "starter", message: row.message, createdAt: row.created_at }));
+      const rows = await env.DB.prepare("SELECT m.id, m.student_id, s.name, s.selected_level, m.message, m.media_data, m.created_at FROM community_messages m JOIN students s ON s.id = m.student_id ORDER BY m.id DESC LIMIT 80").all();
+      const messages = (rows.results || []).reverse().map(row => ({ id: row.id, studentId: row.student_id, name: row.name, level: row.selected_level || "starter", message: row.message, mediaData: row.media_data || "", createdAt: row.created_at }));
       return json({ messages });
     }
     if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
     if (!allowRequest("community:" + ip)) return json({ error: "You're sending messages too quickly. Please wait a moment." }, 429);
     let body; try { body = await request.json(); } catch { return json({ error: "Invalid message format." }, 400); }
     const message = typeof body?.message === "string" ? body.message.trim() : "";
-    if (!message) return json({ error: "Write a message before sending." }, 400);
+    const mediaData = typeof body?.mediaData === "string" ? body.mediaData : "";
+    if (!message && !mediaData) return json({ error: "Write a message or choose a photo first." }, 400);
     if (message.length > 1000) return json({ error: "Messages must be 1,000 characters or fewer." }, 400);
-    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message) VALUES (?, ?)").bind(student.id, message).run();
+    if (mediaData && (mediaData.length > 600000 || !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(mediaData))) return json({ error: "This photo is not supported or is too large. Please choose another photo." }, 400);
+    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data) VALUES (?, ?, ?)").bind(student.id, message, mediaData || null).run();
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
   }
 
