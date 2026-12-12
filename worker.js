@@ -257,7 +257,7 @@ async function handleAccountApi(request, env, url) {
     if (!message && !mediaData) return json({ error: "Write a message or choose a photo first." }, 400);
     if (message.length > 1000) return json({ error: "Messages must be 1,000 characters or fewer." }, 400);
     if (mediaData && (mediaData.length > 110000 || !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(mediaData))) return json({ error: "This photo is not supported or is too large. Please choose another photo." }, 400);
-    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data) VALUES (?, ?, ?)").bind(student.id, message, mediaData || null).run();
+    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data) VALUES (?, ?, ?)").bind(student.id, message || (mediaData ? " " : ""), mediaData || null).run();
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
   }
 
