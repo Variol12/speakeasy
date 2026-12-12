@@ -11,10 +11,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "The English alphabet",
-            "Aprann 26 lèt alfabè anglè a, non chak lèt, senk vwayèl yo, epi kèk mo egzanp.",
-            "Alfabè anglè a gen 26 lèt, soti nan A rive nan Z. Senk vwayèl yo se A, E, I, O, U; tout lòt yo se konsòn. Non yon lèt pa toujou menm ak son li fè nan yon mo. Aprann non lèt la epi pratike son li nan diferan mo. Nan anglè ameriken yo rele Z la zee; nan anglè britanik yo rele l zed.",
-            "A, ay, apple. B, bee, book. C, see, cat. D, dee, dog. E, ee, egg. F, ef, fish. G, jee, goat. H, aitch, hat. I, eye, ice. J, jay, juice. K, kay, kite. L, el, lion. M, em, moon. N, en, nose. O, oh, orange. P, pee, pen. Q, cue, queen. R, ar, rabbit. S, ess, sun. T, tee, table. U, you, umbrella. V, vee, van. W, double-you, water. X, ex, box. Y, why, yellow. Z, zee or zed, zebra. Vowels: A, E, I, O, U. Consonants: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z. Practice spelling: CAT = C-A-T; BOOK = B-O-O-K; FISH = F-I-S-H. Notice that a letter can sound different in different words: A in apple and A in name.",
-            "Repete alfabè a soti nan A rive nan Z san w pa gade. Apre sa, di non chak lèt ansanm ak mo egzanp li. Eple prenon ou lèt pa lèt. Pou fini, site senk vwayèl yo.",
+            "Gade epi repete 26 lèt alfabè anglè a.",
+            "Alfabè anglè a gen 26 lèt. Li kòmanse ak A epi li fini ak Z.",
+            "A · B · C · D · E · F · G · H · I · J · K · L · M · N · O · P · Q · R · S · T · U · V · W · X · Y · Z",
+            "Repete 26 lèt yo soti nan A rive nan Z.",
             [
               "How many letters are in the English alphabet?",
               [
