@@ -207,9 +207,55 @@ function redactCommunityText(value) {
   return text;
 }
 
+
+const VAPID_PUBLIC_KEY = "BALYp5T7ZC8IdloT2APF7Pt4NmXwK7wU1ywiHq7MNj1ztqtqNxrABTLdSRha9zk41OJ6G5x1rEMhKbzmnB-Ya24";
+const PUSH_ALLOWED_HOSTS = ["fcm.googleapis.com","push.services.mozilla.com","updates.push.services.mozilla.com","web.push.apple.com"];
+const pushEncoder = new TextEncoder();
+function pushB64UrlToBytes(value){const s=String(value||"").replaceAll("-","+").replaceAll("_","/");const b=atob(s+"=".repeat((4-s.length%4)%4));return Uint8Array.from(b,c=>c.charCodeAt(0))}
+function pushBytesToB64Url(value){let b="";for(const x of new Uint8Array(value))b+=String.fromCharCode(x);return btoa(b).replaceAll("=","").replaceAll("+","-").replaceAll("/","_")}
+function pushConcatBytes(...parts){const out=new Uint8Array(parts.reduce((n,p)=>n+p.length,0));let at=0;for(const p of parts){out.set(p,at);at+=p.length}return out}
+async function pushHmac(keyBytes,data){const key=await crypto.subtle.importKey("raw",keyBytes,{name:"HMAC",hash:"SHA-256"},false,["sign"]);return new Uint8Array(await crypto.subtle.sign("HMAC",key,data))}
+async function pushHkdfExtract(salt,ikm){return pushHmac(salt,ikm)}
+async function pushHkdfExpand(prk,info,length){let previous=new Uint8Array(0),parts=[],total=0;for(let i=1;total<length;i++){previous=await pushHmac(prk,pushConcatBytes(previous,info,new Uint8Array([i])));parts.push(previous);total+=previous.length}return pushConcatBytes(...parts).slice(0,length)}
+async function sendWebPush(env,sub,payload){
+ try{
+  if(!env.VAPID_PRIVATE_JWK||!sub.endpoint||!sub.p256dh||!sub.auth)return false;
+  const endpoint=new URL(sub.endpoint);
+  if(endpoint.protocol!=="https:"||!PUSH_ALLOWED_HOSTS.some(h=>endpoint.hostname===h||endpoint.hostname.endsWith("."+h)))return false;
+  const jwk=JSON.parse(env.VAPID_PRIVATE_JWK);
+  const signingKey=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
+  const head=pushBytesToB64Url(pushEncoder.encode(JSON.stringify({typ:"JWT",alg:"ES256"})));
+  const claim=pushBytesToB64Url(pushEncoder.encode(JSON.stringify({aud:endpoint.origin,exp:Math.floor(Date.now()/1000)+43200,sub:env.ADMIN_EMAIL?"mailto:"+env.ADMIN_EMAIL:"https://speakeasy.smg81506.workers.dev/"})));
+  const input=head+"."+claim;
+  const sig=await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},signingKey,pushEncoder.encode(input));
+  const jwt=input+"."+pushBytesToB64Url(sig);
+  const uaPub=pushB64UrlToBytes(sub.p256dh),auth=pushB64UrlToBytes(sub.auth);
+  if(uaPub.length!==65||auth.length<16)return false;
+  const receiver=await crypto.subtle.importKey("raw",uaPub,{name:"ECDH",namedCurve:"P-256"},false,[]);
+  const sender=await crypto.subtle.generateKey({name:"ECDH",namedCurve:"P-256"},true,["deriveBits"]);
+  const asPub=new Uint8Array(await crypto.subtle.exportKey("raw",sender.publicKey));
+  const shared=new Uint8Array(await crypto.subtle.deriveBits({name:"ECDH",public:receiver},sender.privateKey,256));
+  const authPrk=await pushHkdfExtract(auth,shared);
+  const ikm=await pushHkdfExpand(authPrk,pushConcatBytes(pushEncoder.encode("WebPush: info"),new Uint8Array([0]),uaPub,asPub),32);
+  const salt=crypto.getRandomValues(new Uint8Array(16));
+  const prk=await pushHkdfExtract(salt,ikm);
+  const cek=await pushHkdfExpand(prk,pushConcatBytes(pushEncoder.encode("Content-Encoding: aes128gcm"),new Uint8Array([0])),16);
+  const nonce=await pushHkdfExpand(prk,pushConcatBytes(pushEncoder.encode("Content-Encoding: nonce"),new Uint8Array([0])),12);
+  const aes=await crypto.subtle.importKey("raw",cek,{name:"AES-GCM"},false,["encrypt"]);
+  const plain=pushConcatBytes(pushEncoder.encode(JSON.stringify(payload)),new Uint8Array([2]));
+  const encrypted=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv:nonce,tagLength:128},aes,plain));
+  const body=pushConcatBytes(salt,new Uint8Array([0,0,16,0,asPub.length]),asPub,encrypted);
+  const response=await fetch(endpoint.toString(),{method:"POST",headers:{"Authorization":"vapid t="+jwt+", k="+VAPID_PUBLIC_KEY,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream","TTL":"86400","Urgency":"normal"},body});
+  if(response.status===404||response.status===410){await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint = ?").bind(sub.endpoint).run();return false}
+  return response.ok;
+ }catch(error){console.warn("SpeakEasy Web Push failed:",error?.message||String(error));return false}
+}
+async function sendPushToStudent(env,id,payload){try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions WHERE student_id = ?").bind(id).all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Student push failed:",e?.message||String(e))}}
+async function sendPushToAll(env,payload){try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions LIMIT 1000").all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Broadcast push failed:",e?.message||String(e))}}
+
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat" && path !== "/api/teacher/messages" && path !== "/api/community/profiles" && path !== "/api/speakeasy/updates") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat" && path !== "/api/teacher/messages" && path !== "/api/community/profiles" && path !== "/api/speakeasy/updates" && path !== "/api/push/public-key" && path !== "/api/push/subscribe" && path !== "/api/push/unsubscribe") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
