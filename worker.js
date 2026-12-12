@@ -234,30 +234,49 @@ async function handleAccountApi(request, env, url) {
     return json({ success: true, profile: { name, description, avatar } });
   }
 
-  if (path === "/api/community/chat" && (request.method === "GET" || request.method === "POST")) {
+  if (path === "/api/community/chat" && ["GET", "POST", "DELETE"].includes(request.method)) {
     const student = await getSessionStudent(request, env);
     if (!student) return json({ error: "Please sign in to join the student community." }, 401);
-    const messageColumns = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
-    if (!(messageColumns.results || []).some(column => column.name === "media_data")) {
-      try { await env.DB.prepare("ALTER TABLE community_messages ADD COLUMN media_data TEXT").run(); } catch (error) {
-        const refreshed = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
-        if (!(refreshed.results || []).some(column => column.name === "media_data")) throw error;
+    const ensureColumn = async (column, definition) => {
+      const columns = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
+      if (!(columns.results || []).some(item => item.name === column)) {
+        try { await env.DB.prepare("ALTER TABLE community_messages ADD COLUMN " + column + " " + definition).run(); }
+        catch (error) {
+          const refreshed = await env.DB.prepare("PRAGMA table_info(community_messages)").all();
+          if (!(refreshed.results || []).some(item => item.name === column)) throw error;
+        }
       }
-    }
+    };
+    await ensureColumn("media_data", "TEXT");
+    await ensureColumn("reply_to_id", "INTEGER");
+    await ensureColumn("deleted_at", "TEXT");
     if (request.method === "GET") {
-      const rows = await env.DB.prepare("SELECT m.id, m.student_id, s.name, s.selected_level, m.message, m.media_data, m.created_at FROM community_messages m JOIN students s ON s.id = m.student_id ORDER BY m.id DESC LIMIT 80").all();
-      const messages = (rows.results || []).reverse().map(row => ({ id: row.id, studentId: row.student_id, name: row.name, level: row.selected_level || "starter", message: row.message, mediaData: row.media_data || "", createdAt: row.created_at }));
+      const rows = await env.DB.prepare("SELECT m.id, m.student_id, s.name, s.selected_level, m.message, m.media_data, m.created_at, m.reply_to_id, m.deleted_at, p.message AS parent_message, p.media_data AS parent_media_data, p.deleted_at AS parent_deleted_at, ps.name AS parent_name FROM community_messages m JOIN students s ON s.id = m.student_id LEFT JOIN community_messages p ON p.id = m.reply_to_id LEFT JOIN students ps ON ps.id = p.student_id ORDER BY m.id DESC LIMIT 80").all();
+      const messages = (rows.results || []).reverse().map(row => ({ id: row.id, studentId: row.student_id, name: row.name, level: row.selected_level || "starter", message: row.message, mediaData: row.deleted_at ? "" : (row.media_data || ""), deletedAt: row.deleted_at || "", createdAt: row.created_at, replyTo: row.reply_to_id ? { id: row.reply_to_id, name: row.parent_name || "Student", message: row.parent_message || "", mediaData: row.parent_media_data || "", deletedAt: row.parent_deleted_at || "" } : null }));
       return json({ messages });
     }
     if (!validOrigin(request, url)) return json({ error: "This request did not come from SpeakEasy." }, 403);
     if (!allowRequest("community:" + ip)) return json({ error: "You're sending messages too quickly. Please wait a moment." }, 429);
     let body; try { body = await request.json(); } catch { return json({ error: "Invalid message format." }, 400); }
+    if (request.method === "DELETE") {
+      const messageId = Number(body?.messageId);
+      if (!Number.isInteger(messageId) || messageId < 1) return json({ error: "Invalid message." }, 400);
+      const result = await env.DB.prepare("UPDATE community_messages SET deleted_at = datetime('now'), message = 'Message deleted', media_data = NULL WHERE id = ? AND student_id = ? AND deleted_at IS NULL").bind(messageId, student.id).run();
+      if (!result.meta?.changes) return json({ error: "You can only delete your own messages." }, 403);
+      return json({ success: true });
+    }
     const message = typeof body?.message === "string" ? body.message.trim() : "";
     const mediaData = typeof body?.mediaData === "string" ? body.mediaData : "";
+    const replyToId = body?.replyToId == null ? null : Number(body.replyToId);
     if (!message && !mediaData) return json({ error: "Write a message or choose a photo first." }, 400);
     if (message.length > 1000) return json({ error: "Messages must be 1,000 characters or fewer." }, 400);
     if (mediaData && (mediaData.length > 110000 || !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(mediaData))) return json({ error: "This photo is not supported or is too large. Please choose another photo." }, 400);
-    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data) VALUES (?, ?, ?)").bind(student.id, message || (mediaData ? " " : ""), mediaData || null).run();
+    if (replyToId !== null) {
+      if (!Number.isInteger(replyToId) || replyToId < 1) return json({ error: "Invalid reply target." }, 400);
+      const parent = await env.DB.prepare("SELECT id FROM community_messages WHERE id = ?").bind(replyToId).first();
+      if (!parent) return json({ error: "The message you are replying to no longer exists." }, 404);
+    }
+    const result = await env.DB.prepare("INSERT INTO community_messages (student_id, message, media_data, reply_to_id) VALUES (?, ?, ?, ?)").bind(student.id, message || (mediaData ? " " : ""), mediaData || null, replyToId).run();
     return json({ success: true, id: result.meta?.last_row_id || null }, 201);
   }
 
