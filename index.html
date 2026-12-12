@@ -1697,7 +1697,7 @@ function shortLessonText(value,fallback='') {
  let box=document.createElement('div');box.innerHTML=String(value||fallback||'');let raw=(box.textContent||box.innerText||'').replace(/\\s+/g,' ').trim();
  if(!raw)return 'Gade egzanp yo epi pratike yo.';
  let first=raw.split(/(?<=[.!?])\\s+/)[0]||raw;
- if(first.length>175){first=first.slice(0,172).replace(/\\s+\\S*$/,'')+'…'}
+ if(first.length>130){first=first.slice(0,127).replace(/\\s+\\S*$/,'')+'…'}
  return first;
 }
 function lessonImage(l){
@@ -1718,24 +1718,28 @@ function lessonImage(l){
  return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=1200&q=82';
 }
 function speakLessonPart(part){
- if(!('speechSynthesis'in window)){alert('Audio playback is unavailable in this browser.');return}
- let l=getLesson(activeLesson);if(!l)return;
- let text='',lang='en-US';
- if(part==='creole'){text=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain);lang='ht-HT'}
- else if(part==='examples'){text=l.examples;lang='en-US'}
- else if(part==='practice'){text=l.practice;lang='en-US'}
- let box=document.createElement('div');box.innerHTML=String(text||'');text=(box.textContent||box.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\\s+/g,' ').trim();
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){alert('Audio playback is unavailable in this browser.');return}
+ const l=getLesson(activeLesson);if(!l)return;
+ let source='',lang='en-US';
+ if(part==='creole'){source=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain);lang='ht-HT'}
+ else if(part==='examples')source=l.examples;
+ else if(part==='practice')source=shortLessonText(l.practice,'Practice the examples aloud.');
+ const holder=document.createElement('div');holder.innerHTML=String(source||'');
+ const text=(holder.textContent||holder.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\\s+/g,' ').trim();
  if(!text)return;
- window.speechSynthesis.cancel();
- let voices=window.speechSynthesis.getVoices();
- const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english/i;
- let voice=voices.find(v=>v.lang&&v.lang.toLowerCase()==='en-us'&&preferred.test(v.name))
-  ||voices.find(v=>v.lang&&v.lang.toLowerCase()==='en-us'&&!/compact|espeak/i.test(v.name))
-  ||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('en-us'))
-  ||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('en'));
- if(part==='creole'&&!voice){alert('Pa gen vwa Kreyòl ayisyen sou aparèy sa a.');return}
- let utterance=new SpeechSynthesisUtterance(text);utterance.lang=lang;utterance.rate=part==='creole'?0.94:0.92;utterance.pitch=1;utterance.volume=1;if(part!=='creole'&&voice)utterance.voice=voice;
- window.speechSynthesis.speak(utterance);
+ const synth=window.speechSynthesis;synth.cancel();
+ const voices=synth.getVoices?synth.getVoices():[];
+ const english=voices.filter(v=>/^en(-|_)/i.test(v.lang||'')&&!/compact|espeak|robot/i.test(v.name||''));
+ const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english|enhanced|premium/i;
+ const selectedVoice=english.find(v=>/^en[-_]us$/i.test(v.lang)&&preferred.test(v.name))
+  ||english.find(v=>/^en[-_]us$/i.test(v.lang))
+  ||english.find(v=>/^en[-_]gb$/i.test(v.lang))
+  ||english[0];
+ const utterance=new SpeechSynthesisUtterance(text);
+ utterance.lang=lang;utterance.rate=part==='creole'?0.94:0.88;utterance.pitch=1;utterance.volume=1;
+ if(part!=='creole'&&selectedVoice)utterance.voice=selectedVoice;
+ utterance.onerror=()=>toast('Odyo a pa t kapab jwe. Eseye ankò oswa verifye son aparèy ou.');
+ synth.speak(utterance);
 }
 function stopLessonVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel()}
 
