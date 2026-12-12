@@ -661,6 +661,10 @@ body.dark-theme .payment-gate-secure{border-color:#333}
 .lesson-example-en{font-size:14px;line-height:1.45;font-weight:750;color:#253252;overflow-wrap:anywhere}
 .lesson-example-ht{font-size:12px;line-height:1.5;color:#68738b;overflow-wrap:anywhere}
 .lesson-example-ht strong{color:#3d5798;font-weight:750}
+.lesson-word-speaker{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #dbe4fa;border-radius:10px;background:#f2f5ff;color:#294a9b;font-size:16px;cursor:pointer;touch-action:manipulation}
+.lesson-word-speaker:active{transform:scale(.94);background:#e4ebff}
+.lesson-word-speaker:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+body.dark-theme .lesson-word-speaker{background:#293653;border-color:#46577b;color:#dce7ff}
 </style>
 <style>
 /* Student leaderboard preview */
@@ -1755,6 +1759,25 @@ function speakLessonPart(part){
  utterance.onerror=()=>toast('Odyo a pa t kapab jwe. Eseye ankò oswa verifye son aparèy ou.');
  synth.speak(utterance);
 }
+function speakLessonText(raw){
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){alert('Audio playback is unavailable in this browser.');return}
+ const holder=document.createElement('div');holder.innerHTML=String(raw||'');
+ const text=(holder.textContent||holder.innerText||'').replace(/[·•‧∙]/g,'. ').replace(/[—–]/g,', ').replace(/\\s+/g,' ').trim();
+ if(!text)return;
+ const synth=window.speechSynthesis;synth.cancel();
+ const voices=synth.getVoices?synth.getVoices():[];
+ const english=voices.filter(v=>/^en(-|_)/i.test(v.lang||'')&&!/compact|espeak|robot/i.test(v.name||''));
+ const preferred=/samantha|ava|allison|jenny|aria|guy|daniel|alex|google us english|enhanced|premium/i;
+ const selectedVoice=english.find(v=>/^en[-_]us$/i.test(v.lang)&&preferred.test(v.name))
+  ||english.find(v=>/^en[-_]us$/i.test(v.lang))
+  ||english.find(v=>/^en[-_]gb$/i.test(v.lang))
+  ||english[0];
+ const utterance=new SpeechSynthesisUtterance(text);
+ utterance.lang='en-US';utterance.rate=0.86;utterance.pitch=1;utterance.volume=1;
+ if(selectedVoice)utterance.voice=selectedVoice;
+ utterance.onerror=()=>toast('Odyo a pa t kapab jwe. Eseye ankò oswa verifye son aparèy ou.');
+ synth.speak(utterance);
+}
 function stopLessonVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel()}
 
 const SPEAKEASY_CREOLE_WORDS={book:"liv",notebook:"kaye",pen:"plim",pencil:"kreyon",eraser:"gom",ruler:"règ",desk:"biwo",chair:"chèz",board:"tablo",backpack:"sakado",bag:"sak",teacher:"pwofesè",student:"elèv",classroom:"sal klas",school:"lekòl",textbook:"liv lekòl",paper:"papye",computer:"òdinatè",phone:"telefòn",table:"tab",door:"pòt",window:"fenèt",cup:"tas",water:"dlo",keys:"kle",shoe:"soulye",shoes:"soulye",apple:"pòm",orange:"zoranj",banana:"fig",rice:"diri",bread:"pen",milk:"lèt",food:"manje",tea:"te",coffee:"kafe",mother:"manman",father:"papa",sister:"sè",brother:"frè",parents:"paran",grandmother:"grann",grandfather:"granpapa",aunt:"matant",uncle:"tonton",cousin:"kouzen / kouzin",family:"fanmi",house:"kay",home:"lakay",bed:"kabann",bedroom:"chanm",kitchen:"kwizin",bathroom:"twalèt",dog:"chen",cat:"chat",bird:"zwazo",fish:"pwason",car:"machin",bus:"bis",market:"mache",doctor:"doktè",nurse:"enfimyè",shirt:"chemiz",dress:"rad",red:"wouj",blue:"ble",green:"vèt",yellow:"jòn",black:"nwa",white:"blan",purple:"vyolèt",pink:"woz",brown:"mawon",gray:"gri",monday:"lendi",tuesday:"madi",wednesday:"mèkredi",thursday:"jedi",friday:"vandredi",saturday:"samdi",sunday:"dimanch",january:"janvye",february:"fevriye",march:"mas",april:"avril",may:"me",june:"jen",july:"jiyè",august:"out",september:"septanm",october:"oktòb",november:"novanm",december:"desanm",one:"youn",two:"de",three:"twa",four:"kat",five:"senk",six:"sis",seven:"sèt",eight:"uit",nine:"nèf",ten:"dis",hello:"bonjou",goodbye:"orevwa",please:"tanpri",thank:"mèsi",morning:"maten",afternoon:"apremidi",evening:"aswè",today:"jodi a",tomorrow:"demen",friend:"zanmi",people:"moun",child:"timoun",happy:"kontan",sad:"tris",tired:"fatige",ready:"pare",big:"gwo",small:"piti",old:"vye",new:"nouvo",hot:"cho",cold:"frèt",write:"ekri",read:"li",listen:"koute",speak:"pale",learn:"aprann",study:"etidye",practice:"pratike",work:"travay",eat:"manje",drink:"bwè",go:"ale",come:"vini",have:"gen",need:"bezwen",want:"vle",help:"ede",give:"bay",take:"pran",ask:"mande",answer:"reponn",explain:"eksplike",understand:"konprann",time:"tan",day:"jou",week:"semèn",year:"ane",name:"non",number:"nimewo",english:"anglè",haiti:"Ayiti",country:"peyi",city:"vil",weather:"tan an",rain:"lapli",sun:"solèy",money:"lajan",price:"pri",customer:"kliyan",team:"ekip",job:"travay",question:"kesyon",example:"egzanp",word:"mo",sentence:"fraz",idea:"lide",important:"enpòtan",clear:"klè",useful:"itil",more:"plis",many:"anpil",my:"mwen",your:"ou",i:"mwen",you:"ou",he:"li",she:"li",we:"nou",they:"yo",is:"se",are:"se",the:"la",a:"yon",an:"yon",and:"ak",to:"pou",for:"pou",with:"avèk",in:"nan",on:"sou",not:"pa",yes:"wi",no:"non",what:"kisa",where:"ki kote",when:"kilè",how:"kijan",good:"bon",fine:"anfòm"};
@@ -1764,7 +1787,7 @@ function lessonExampleIcon(v,t){const s=(String(v||"")+" "+String(t||"")).toLowe
 function lessonExampleParts(raw){let src=String(raw||"").replace(/\b(?:Sentences|Examples|Example|Dialogue|Request|Apology|Practice|Vowels|Consonants)\s*:/gi,"").replace(/\bDialogue\s+[A-Z]\s*:/g,"");let out=[];for(let p of src.split(/\s*·\s*|\s*•\s*|\r?\n+/)){p=p.trim().replace(/^[,;:\s]+|[,;:\s]+$/g,"");if(!p)continue;for(const s of p.split(/(?<=[.!?])\s+(?=[A-Z0-9"'])/)){if(s.trim())out.push(s.trim());}}return out;}
 function lessonExampleMeaning(v,t){const c=String(v||"").trim().replace(/[.!?]+$/,""),k=c.toLowerCase().replace(/[’]/g,"'");if(SPEAKEASY_CREOLE_PHRASES[k])return SPEAKEASY_CREOLE_PHRASES[k];const w=k.replace(/^(a|an|the)\s+/,"");if(SPEAKEASY_CREOLE_WORDS[w])return SPEAKEASY_CREOLE_WORDS[w];const topic=(String(t||"").split(/\s+[—–-]\s+/).pop()||t||"").toLowerCase(),ht=SPEAKEASY_CREOLE_TOPICS[topic]||topic;let m=c.match(/^I can discuss (.+) clearly\.?$/i);if(m)return "Mwen kapab pale sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+" aklè.";m=c.match(/^Let me give you an example related to (.+)\.?$/i);if(m)return "Kite m ba ou yon egzanp ki gen rapò ak "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+".";m=c.match(/^Could you tell me more about (.+)\??$/i);if(m)return "Èske ou ka di m plis sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+"?";m=c.match(/^I would like to learn more about (.+)\.?$/i);if(m)return "Mwen ta renmen aprann plis sou "+(SPEAKEASY_CREOLE_TOPICS[m[1].toLowerCase()]||m[1])+".";return "Fraz pou pratike sou "+ht+".";}
 function escapeLessonText(v){return String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
-function renderLessonExampleList(raw,title){const items=lessonExampleParts(raw);if(!items.length)return '<p>Gade egzanp yo epi pratike yo.</p>';return '<ul class="lesson-example-list">'+items.map(item=>'<li class="lesson-example-item"><span class="lesson-example-icon" aria-hidden="true">'+lessonExampleIcon(item,title)+'</span><div class="lesson-example-copy"><span class="lesson-example-en">'+escapeLessonText(item)+'</span><span class="lesson-example-ht"><strong>Kreyòl:</strong> '+escapeLessonText(lessonExampleMeaning(item,title))+'</span></div></li>').join('')+'</ul>';}
+function renderLessonExampleList(raw,title){const items=lessonExampleParts(raw);if(!items.length)return '<p>Gade egzanp yo epi pratike yo.</p>';return '<ul class="lesson-example-list">'+items.map(item=>'<li class="lesson-example-item"><span class="lesson-example-icon" aria-hidden="true">'+lessonExampleIcon(item,title)+'</span><div class="lesson-example-copy"><span class="lesson-example-en">'+escapeLessonText(item)+'</span><span class="lesson-example-ht"><strong>Kreyòl:</strong> '+escapeLessonText(lessonExampleMeaning(item,title))+'</span></div><button type="button" class="lesson-word-speaker" data-text="'+escapeLessonText(item)+'" onclick="speakLessonText(this.dataset.text)" aria-label="Listen to '+escapeLessonText(item)+'" title="Listen">🔊</button></li>').join('')+'</ul>';}
 
 function lessonView(){
  let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';
