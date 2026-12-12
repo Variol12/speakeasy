@@ -208,7 +208,6 @@ function redactCommunityText(value) {
 }
 
 
-const VAPID_PUBLIC_KEY = "BALYp5T7ZC8IdloT2APF7Pt4NmXwK7wU1ywiHq7MNj1ztqtqNxrABTLdSRha9zk41OJ6G5x1rEMhKbzmnB-Ya24";
 const PUSH_ALLOWED_HOSTS = ["fcm.googleapis.com","push.services.mozilla.com","updates.push.services.mozilla.com","web.push.apple.com"];
 const pushEncoder = new TextEncoder();
 function pushB64UrlToBytes(value){const s=String(value||"").replaceAll("-","+").replaceAll("_","/");const b=atob(s+"=".repeat((4-s.length%4)%4));return Uint8Array.from(b,c=>c.charCodeAt(0))}
@@ -217,12 +216,13 @@ function pushConcatBytes(...parts){const out=new Uint8Array(parts.reduce((n,p)=>
 async function pushHmac(keyBytes,data){const key=await crypto.subtle.importKey("raw",keyBytes,{name:"HMAC",hash:"SHA-256"},false,["sign"]);return new Uint8Array(await crypto.subtle.sign("HMAC",key,data))}
 async function pushHkdfExtract(salt,ikm){return pushHmac(salt,ikm)}
 async function pushHkdfExpand(prk,info,length){let previous=new Uint8Array(0),parts=[],total=0;for(let i=1;total<length;i++){previous=await pushHmac(prk,pushConcatBytes(previous,info,new Uint8Array([i])));parts.push(previous);total+=previous.length}return pushConcatBytes(...parts).slice(0,length)}
+async function getVapidConfig(env){let row=await env.DB.prepare("SELECT public_key,private_jwk FROM push_config WHERE id=1").first();if(row)return row;const pair=await crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign","verify"]);const privateJwk=await crypto.subtle.exportKey("jwk",pair.privateKey);const publicRaw=await crypto.subtle.exportKey("raw",pair.publicKey);await env.DB.prepare("INSERT OR IGNORE INTO push_config (id,public_key,private_jwk) VALUES (1,?,?)").bind(pushBytesToB64Url(publicRaw),JSON.stringify(privateJwk)).run();row=await env.DB.prepare("SELECT public_key,private_jwk FROM push_config WHERE id=1").first();if(!row)throw new Error("VAPID key initialization failed");return row}
 async function sendWebPush(env,sub,payload){
  try{
-  if(!env.VAPID_PRIVATE_JWK||!sub.endpoint||!sub.p256dh||!sub.auth)return false;
+  if(!sub.endpoint||!sub.p256dh||!sub.auth)return false;
   const endpoint=new URL(sub.endpoint);
   if(endpoint.protocol!=="https:"||!PUSH_ALLOWED_HOSTS.some(h=>endpoint.hostname===h||endpoint.hostname.endsWith("."+h)))return false;
-  const jwk=JSON.parse(env.VAPID_PRIVATE_JWK);
+  const vapid=await getVapidConfig(env);const jwk=JSON.parse(vapid.private_jwk);
   const signingKey=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
   const head=pushBytesToB64Url(pushEncoder.encode(JSON.stringify({typ:"JWT",alg:"ES256"})));
   const claim=pushBytesToB64Url(pushEncoder.encode(JSON.stringify({aud:endpoint.origin,exp:Math.floor(Date.now()/1000)+43200,sub:env.ADMIN_EMAIL?"mailto:"+env.ADMIN_EMAIL:"https://speakeasy.smg81506.workers.dev/"})));
@@ -245,7 +245,7 @@ async function sendWebPush(env,sub,payload){
   const plain=pushConcatBytes(pushEncoder.encode(JSON.stringify(payload)),new Uint8Array([2]));
   const encrypted=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv:nonce,tagLength:128},aes,plain));
   const body=pushConcatBytes(salt,new Uint8Array([0,0,16,0,asPub.length]),asPub,encrypted);
-  const response=await fetch(endpoint.toString(),{method:"POST",headers:{"Authorization":"vapid t="+jwt+", k="+VAPID_PUBLIC_KEY,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream","TTL":"86400","Urgency":"normal"},body});
+  const response=await fetch(endpoint.toString(),{method:"POST",headers:{"Authorization":"vapid t="+jwt+", k="+vapid.public_key,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream","TTL":"86400","Urgency":"normal"},body});
   if(response.status===404||response.status===410){await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint = ?").bind(sub.endpoint).run();return false}
   return response.ok;
  }catch(error){console.warn("SpeakEasy Web Push failed:",error?.message||String(error));return false}
@@ -259,7 +259,7 @@ async function handleAccountApi(request, env, url) {
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
 
-  if (path === "/api/push/public-key" && request.method === "GET") return json({ publicKey: VAPID_PUBLIC_KEY });
+  if (path === "/api/push/public-key" && request.method === "GET") { const vapid=await getVapidConfig(env); return json({ publicKey: vapid.public_key }); }
   if (path === "/api/push/subscribe" && request.method === "POST") {
     if (!validOrigin(request,url)) return json({error:"Demann sa a pa soti nan SpeakEasy la."},403);
     if (!allowRequest("push-subscribe:"+ip)) return json({error:"Twòp tantativ. Eseye ankò pita."},429);
