@@ -550,7 +550,10 @@ async function handleAccountApi(request, env, url) {
           }
         }
         if (response.ok && data?.status === "completed") await grantTranzakPayment(env, data);
-        else if (data?.status === "failed") await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND status IN ('pending','processing')").bind(pending.transaction_id).run();
+        else if (data?.status === "failed") {
+          const failed = await env.DB.prepare("UPDATE payments SET status = 'failed', updated_at = datetime('now') WHERE transaction_id = ? AND status IN ('pending','processing')").bind(pending.transaction_id).run();
+          if (failed.meta?.changes) await sendPushToStudent(env, student.id, {title:"Mizajou peman SpeakEasy",body:"Peman ou pa t pase. Verifye metòd peman an epi eseye ankò.",url:"/",tag:"payment-failed-"+pending.transaction_id});
+        }
       } catch (error) { console.warn("SpeakEasy Tranzak status refresh failed:", error?.message || String(error)); }
     }
     const row = await env.DB.prepare("SELECT status, starts_at, expires_at FROM subscriptions WHERE student_id = ? LIMIT 1").bind(student.id).first();
