@@ -630,6 +630,24 @@ body.dark-theme .payment-gate-dialog .subscription-pay-button:hover{background:#
 body.dark-theme .payment-gate-secure{border-color:#333}
 @media(max-width:650px){.payment-gate-overlay{padding:10px;align-items:center}.payment-gate-dialog{width:100%;max-height:90dvh;padding:17px 13px 13px;border-radius:20px}.payment-gate-brand{margin-bottom:5px}.payment-gate-logo{width:min(235px,74%);height:74px}.payment-gate-close{top:12px;right:12px;width:33px;height:33px}.payment-gate-message{margin-bottom:12px}.payment-gate-message p{font-size:11px}.payment-gate-dialog .subscription-heading h1{font-size:20px}.payment-gate-dialog .subscription-plans{grid-template-columns:1fr 1fr;gap:8px}.payment-gate-dialog .subscription-plan{padding:11px 9px}.payment-gate-dialog .subscription-plan-title{font-size:13px}.payment-gate-dialog .subscription-price{font-size:21px}.payment-gate-dialog .subscription-duration{font-size:9px}.payment-gate-dialog .subscription-pay-button{padding:6px 7px;font-size:10px;min-height:39px}.payment-gate-dialog .subscription-pay-button img{width:24px!important;height:24px!important}.payment-gate-secure{font-size:8px;margin-top:10px;padding-top:8px}}
 @media(max-width:380px){.payment-gate-dialog .subscription-plans{grid-template-columns:1fr 1fr}.payment-gate-dialog .subscription-plan{padding:10px 8px}}
+
+/* Payment preview readability: larger plan prices and payment choices */
+.payment-gate-dialog .subscription-price{font-size:25px!important;font-weight:900!important;line-height:1.12!important}
+.payment-gate-dialog .subscription-payment-label{font-size:10px!important;font-weight:800!important;letter-spacing:.6px!important}
+.payment-gate-dialog .subscription-pay-button{min-height:38px!important;padding:5px 8px!important;font-size:11px!important;font-weight:800!important;gap:8px!important}
+.payment-gate-dialog .subscription-pay-button img{width:25px!important;height:25px!important;max-width:25px!important;max-height:25px!important}
+@media(max-width:600px){
+ .payment-gate-dialog .subscription-price{font-size:22px!important}
+ .payment-gate-dialog .subscription-payment-label{font-size:9px!important;margin:7px 0 4px!important}
+ .payment-gate-dialog .subscription-pay-button{min-height:36px!important;padding:4px 6px!important;font-size:10px!important;gap:7px!important}
+ .payment-gate-dialog .subscription-pay-button img{width:23px!important;height:23px!important;max-width:23px!important;max-height:23px!important}
+}
+@media(max-width:380px){
+ .payment-gate-dialog .subscription-price{font-size:20px!important}
+ .payment-gate-dialog .subscription-pay-button{font-size:9px!important;gap:5px!important}
+ .payment-gate-dialog .subscription-pay-button img{width:21px!important;height:21px!important;max-width:21px!important;max-height:21px!important}
+}
+
 </style>
 <style>
 /* Student leaderboard preview */
