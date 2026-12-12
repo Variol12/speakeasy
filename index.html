@@ -1088,16 +1088,16 @@ body.dark-theme .messenger-chat-back:hover{background:#203b2d}
 }
 
 
-/* SpeakEasy lesson identity icons: one topic-matched icon per lesson */
-.lesson-topic-icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#eaf0ff,#dce7ff);color:#3153c9;font-size:23px;box-shadow:inset 0 0 0 1px #cbd8ff}
+/* Lesson icons match the illustrated SpeakEasy category-icon system */
+.lesson-topic-icon,.lesson-hero-icon{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:13px;background:var(--pale);font-size:21px;box-shadow:none;border:0}
+.lesson-topic-icon svg,.lesson-hero-icon svg{display:block;width:100%;height:100%;padding:5px}
+.lesson-hero-icon{flex-basis:58px;width:58px;height:58px;border-radius:17px}
 .lesson-row-copy{display:grid;gap:4px;min-width:0;flex:1}
 .lesson-row-copy b{overflow-wrap:anywhere}
 .lesson-hero-heading{display:flex;align-items:center;gap:14px}
-.lesson-hero-icon{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:18px;background:#ffffff24;border:1px solid #ffffff55;font-size:31px;box-shadow:0 8px 20px #172b7540}
 .lesson-hero-title{min-width:0}
 .lessonhero h1{overflow-wrap:anywhere}
-body.dark-theme .lesson-topic-icon{background:linear-gradient(145deg,#24385f,#1a2a49);color:#dce7ff;box-shadow:inset 0 0 0 1px #405783}
-@media(max-width:650px){.lesson-topic-icon{width:42px;height:42px;flex-basis:42px;font-size:22px}.lesson-hero-icon{width:54px;height:54px;flex-basis:54px;font-size:29px}.lesson-hero-heading{gap:12px}}
+@media(max-width:650px){.lesson-topic-icon{flex-basis:43px;width:43px;height:43px}.lesson-hero-icon{flex-basis:54px;width:54px;height:54px}.lesson-hero-heading{gap:12px}}
 </style>
 <style>
 .lesson-visual{display:block;width:100%;height:clamp(180px,38vw,330px);object-fit:cover;border-radius:15px;margin:8px 0 18px;background:#eef2fb}
@@ -1728,34 +1728,33 @@ function lessonsPage(){
  const rows=visible.map(item=>{
   const done=isLessonPassed(item.id);
   const icon=lessonTopicIcon(item);
-  return '<button class="lessonrow '+(done?'lesson-completed':'lesson-current')+'" onclick="openLesson(\''+item.id+'\')"><span class="lesson-topic-icon" aria-hidden="true">'+icon+'</span><span class="lesson-row-copy"><b>'+item.title+'</b><small>'+(done?'Leson fini':'Leson aktyèl ou · Kòmanse lè ou pare')+'</small></span><span class="state">'+(done?'✓ Fini':'Kòmanse →')+'</span></button>';
+  return '<button class="lessonrow '+(done?'lesson-completed':'lesson-current')+'" onclick="openLesson(\''+item.id+'\')"><span class="feature-icon lesson-topic-icon" aria-hidden="true">'+icon+'</span><span class="lesson-row-copy"><b>'+item.title+'</b><small>'+(done?'Leson fini':'Leson aktyèl ou · Kòmanse lè ou pare')+'</small></span><span class="state">'+(done?'✓ Fini':'Kòmanse →')+'</span></button>';
  }).join('');
  return pageHead('APRANN ANGLÈ','Leson mwen','Men leson ou kapab etidye kounye a. Lòt leson yo ap parèt youn apre lòt, lè ou fin pase chak tès.')+
  '<section class="unit"><div class="lessonlist">'+(rows||'<div class="empty">Pa gen leson ki disponib pou kounye a.</div>')+'</div></section>';
 }
 function lessonTopicIcon(l){
  const t=(String(l?.title||'')+' '+String(l?.unit||'')+' '+String(l?.examples||'')).toLowerCase();
- const topics=[
-  [/alphabet|letter|phonics|vowel|consonant|pronunciation|syllable|spelling/,'🔤'],
-  [/greet|hello|good morning|goodbye|introduc|conversation|communication|speaking|listening/,'💬'],
-  [/family|mother|father|sister|brother|parent|relative/,'👨‍👩‍👧'],
-  [/food|drink|restaurant|meal|cook|market|shopping|fruit|vegetable/,'🍎'],
-  [/travel|transport|direction|airport|hotel|journey|trip|station/,'🧭'],
-  [/work|office|customer|business|meeting|career|professional|team|job/,'💼'],
-  [/technology|computer|digital|internet|phone|software|online/,'💻'],
-  [/sport|game|exercise|fitness|health|doctor|hospital/,'🏃'],
-  [/book|read|writing|school|class|study|education|vocabulary|grammar/,'📖'],
-  [/weather|environment|nature|animal|plant|climate/,'🌿'],
-  [/clothes|fashion|outfit|style|wearing/,'👕'],
-  [/time|date|calendar|schedule|routine|weekend|daily/,'🗓️'],
-  [/feel|emotion|mood|personality|friendship|relationship/,'❤️'],
-  [/money|finance|budget|bank|economic|cost|payment/,'💳'],
-  [/news|journalism|headline|current event/,'📰'],
-  [/law|legal|policy|government|institution|civic/,'⚖️'],
-  [/question|answer|ask|explain|discussion|argument|evidence/,'💡']
+ const icons=[
+  [/alphabet|letter|phonics|vowel|consonant|pronunciation|syllable|spelling/,'<path d="M8 9h32M8 24h32M8 39h32" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/><path d="m12 16 4-7 4 7m-8 0h8M27 31l4-7 4 7m-8 0h8" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'],
+  [/greet|hello|good morning|goodbye|introduc|conversation|communication|speaking|listening/,'<path d="M7 10a5 5 0 0 1 5-5h17a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H19l-8 7v-7a5 5 0 0 1-4-5Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 14h11m-11 5h7" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/family|mother|father|sister|brother|parent|relative/,'<circle cx="17" cy="15" r="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><circle cx="32" cy="17" r="5" fill="#fde68a" stroke="#f59e0b" stroke-width="2.5"/><path d="M6 39c0-8 4-12 11-12s11 4 11 12M25 30c7-3 14 1 16 9" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/food|drink|restaurant|meal|cook|market|shopping|fruit|vegetable/,'<path d="M24 17c-11-9-21 2-14 14 5 9 11 10 14 4 3 6 9 5 14-4 7-12-3-23-14-14Z" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/><path d="M24 16c-1-7 4-11 11-10-1 6-5 10-11 10Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/>'],
+  [/travel|transport|direction|airport|hotel|journey|trip|station/,'<path d="m24 5 5 15 13 8-2 4-14-4-2 10-4-2-1-10-13-5 1-4 13 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>'],
+  [/work|office|customer|business|meeting|career|professional|team|job/,'<rect x="7" y="15" width="34" height="25" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M17 15v-5h14v5M7 25h34m-20 0v5h6v-5" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linejoin="round"/>'],
+  [/technology|computer|digital|internet|phone|software|online/,'<rect x="5" y="7" width="38" height="27" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M17 41h14m-7-7v7M13 15h22m-22 6h14" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/sport|game|exercise|fitness|health|doctor|hospital/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/><path d="M12 24h8l4-8 5 16 4-8h7" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'],
+  [/book|read|writing|school|class|study|education|vocabulary|grammar/,'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 13v28M9 19c4-1 7 0 10 2m-10 5c4-1 7 0 10 2m10-7h8m-8 6h8" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/weather|environment|nature|animal|plant|climate/,'<path d="M39 8C22 7 9 14 9 27c0 9 8 14 17 10C37 31 39 8 39 8Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/><path d="M8 41c8-12 15-17 26-25" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/clothes|fashion|outfit|style|wearing/,'<path d="m15 8 9-4 9 4 10 8-7 9-5-4v19H9V21l-5 4-7-9Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>'],
+  [/time|date|calendar|schedule|routine|weekend|daily/,'<rect x="7" y="9" width="34" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M7 18h34M16 5v8m16-8v8m-16 13h4m7 0h4m-15 7h4m7 0h4" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/feel|emotion|mood|personality|friendship|relationship/,'<path d="M24 41S6 30 6 17c0-10 13-14 18-4 5-10 18-6 18 4 0 13-18 24-18 24Z" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>'],
+  [/money|finance|budget|bank|economic|cost|payment/,'<rect x="5" y="11" width="38" height="27" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M5 19h38m-29 12h10" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="29" r="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>'],
+  [/news|journalism|headline|current event/,'<rect x="7" y="6" width="34" height="36" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M13 13h22v10H13zm0 16h8m-8 6h8m13-6h2m-2 6h2" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>'],
+  [/law|legal|policy|government|institution|civic/,'<path d="M24 5 6 13h36L24 5Z" fill="#fde68a" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round"/><path d="M9 17v18m10-18v18m10-18v18m10-18v18M5 39h38" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>']
  ];
- for(const [pattern,icon] of topics)if(pattern.test(t))return icon;
- return '✦';
+ const svg=icons.find(([pattern])=>pattern.test(t))?.[1]||'<path d="M24 13c-6-5-13-5-19-2v27c7-3 13-2 19 3 6-5 12-6 19-3V11c-6-3-13-3-19 2Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 13v28" stroke="#38bdf8" stroke-width="2.5"/>';
+ return '<svg viewBox="0 0 48 48" aria-hidden="true">'+svg+'</svg>';
 }
 function openLesson(id){if(!isAdminUser()&&!isLessonPassed(id)&&freeTrialLessonsCompleted()>=3&&!hasActiveSubscription()){showPaymentGateModal();return}if(!isLessonUnlocked(id)){toast('Fini leson anvan an epi pase tès la pou kontinye.');return}activeLesson=id;page='lesson';$('crumb').textContent='Leson';render();window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;const view=$('view');if(view)view.scrollTop=0;const main=document.querySelector('main');if(main)main.scrollTop=0;requestAnimationFrame(()=>{window.scrollTo({top:0,left:0,behavior:'instant'});document.documentElement.scrollTop=0;document.body.scrollTop=0;if(view)view.scrollTop=0;if(main)main.scrollTop=0})}
 function shortLessonText(value,fallback='') {
@@ -1908,7 +1907,7 @@ function renderLessonExampleList(raw,title){if(String(title||'').trim().toLowerC
 function lessonView(){
  let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';
  let q=l.quiz,explanation=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain),image=lessonImage(l);
- return '<div class="lessonview simple-lesson"><div class="lessonhero"><div class="lesson-hero-heading"><span class="lesson-hero-icon" aria-hidden="true">'+lessonTopicIcon(l)+'</span><div class="lesson-hero-title"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1></div></div><p>'+explanation+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">GADE EPI APRANN</div><img class="lesson-visual" src="'+image+'" alt="Imaj pou leson '+l.title+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+renderLessonExampleList(l.examples,l.title)+'</div><div class="lesson-section-label creole-label">ESPLIKASYON KOUT AN KREYÒL</div><p class="lesson-explanation">'+explanation+'</p>'+(String(l.title||'').trim().toLowerCase()==='the english alphabet'?'':'<div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)">▶ Koute anglè a</button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div>')+'</section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK</div><h2>Eseye poukont ou</h2>'+renderLessonPractice(l)+''+'</section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">TI TÈS</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\''+l.id+'\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'
+ return '<div class="lessonview simple-lesson"><div class="lessonhero"><div class="lesson-hero-heading"><span class="feature-icon lesson-hero-icon" aria-hidden="true">'+lessonTopicIcon(l)+'</span><div class="lesson-hero-title"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1></div></div><p>'+explanation+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">GADE EPI APRANN</div><img class="lesson-visual" src="'+image+'" alt="Imaj pou leson '+l.title+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+renderLessonExampleList(l.examples,l.title)+'</div><div class="lesson-section-label creole-label">ESPLIKASYON KOUT AN KREYÒL</div><p class="lesson-explanation">'+explanation+'</p>'+(String(l.title||'').trim().toLowerCase()==='the english alphabet'?'':'<div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)">▶ Koute anglè a</button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div>')+'</section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK</div><h2>Eseye poukont ou</h2>'+renderLessonPractice(l)+''+'</section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">TI TÈS</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\''+l.id+'\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'
 }
 function checkAnswer(id,correct){
  let chosen=document.querySelector('input[name=answer]:checked');
