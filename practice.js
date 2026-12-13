@@ -116,10 +116,19 @@ function voicePracticeItems(){const templates=VOICE_TEMPLATES[selected]||VOICE_T
 function voicePracticeId(i){return 'voice-'+selected+'-cycle'+voicePracticeCycle()+'-'+i}
 function voicePracticeDone(){const all=store.get('voicePracticeCompleted',[]);if(!Array.isArray(all))return [];let changed=false;const migrated=all.map(id=>{if(typeof id!=='string')return id;const m=id.match(/^voice-\d{4}-\d{2}-([a-z]+)-(\d+)$/);if(!m)return id;changed=true;return 'voice-'+m[1]+'-cycle1-'+m[2]});const unique=[...new Set(migrated)];if(changed)store.set('voicePracticeCompleted',unique);return unique}
 function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
+function voicePracticeRecord(item){
+ if(!item||voicePracticeAtDailyLimit())return false;
+ const done=voicePracticeDone();if(done.includes(item.id))return false;
+ done.push(item.id);store.set('voicePracticeCompleted',done);
+ const log=practiceDailyLog(),day=practiceToday(),ids=Array.isArray(log[day])?log[day]:[];
+ if(!ids.includes(item.id))ids.push(item.id);log[day]=ids;store.set('practiceDailyLog',log);
+ if(done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length>=VOICE_CYCLE_SIZE){const map=voicePracticeCycleMap();map[selected]={cycle:voicePracticeCycle(),finishedOn:practiceToday()};store.set('voicePracticeCycles',map)}
+ logLearningEvent('practice','Voice: '+item.phrase);return true;
+}
 function voicePracticeDailyCount(){const row=practiceDailyLog()[practiceToday()];return Array.isArray(row)?row.filter(id=>String(id).startsWith('voice-'+selected+'-cycle')).length:0}
 function voicePracticeAtDailyLimit(){return voicePracticeDailyCount()>=VOICE_DAILY_LIMIT}
 function voicePracticeDay(){const done=voicePracticeDone(),count=done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length;return Math.min(30,Math.max(1,Math.ceil(count/4)))}
-function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}if(index>next){toast('Finish the previous speaking activity first.');return}if(index===next&&voicePracticeAtDailyLimit()){showPage('practiceHub');toast('You have completed your 4 speaking activities for today. Come back tomorrow.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
+function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0){voicePracticeIndex=0;showPage('voicePractice');return}if(index>next){toast('Finish the previous speaking activity first.');return}if(index===next&&voicePracticeAtDailyLimit()){showPage('practiceHub');toast('You have completed your 4 speaking activities for today. Come back tomorrow.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
 
 function voicePracticeSpeak(){
   const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;
@@ -161,8 +170,7 @@ function voicePracticeStart(){
    const spoken=alts.sort((a,b)=>voicePracticeSimilarity(target,b)-voicePracticeSimilarity(target,a))[0]||'';
    voicePracticeTranscript=spoken;
    if(voicePracticeSimilarity(target,spoken)>=.78){
-    const item=voicePracticeItems()[voicePracticeIndex],done=voicePracticeDone();
-    if(!done.includes(item.id)){done.push(item.id);store.set('voicePracticeCompleted',done);const log=practiceDailyLog(),day=practiceToday(),ids=Array.isArray(log[day])?log[day]:[];if(!ids.includes(item.id))ids.push(item.id);log[day]=ids;store.set('practiceDailyLog',log);if(done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length>=VOICE_CYCLE_SIZE){const map=voicePracticeCycleMap();map[selected]={cycle:voicePracticeCycle(),finishedOn:practiceToday()};store.set('voicePracticeCycles',map)}logLearningEvent('practice','Voice: '+item.phrase)}
+    const item=voicePracticeItems()[voicePracticeIndex];voicePracticeRecord(item);
     voicePracticeFeedback={ok:true,message:'Great match! SpeakEasy recognized the target phrase.'};
    }else voicePracticeFeedback={ok:false,message:'Almost there. Listen once more and try to say the whole phrase.'};
    voicePracticeStatus='';render();
@@ -172,6 +180,12 @@ function voicePracticeStart(){
   rec.start();
  }catch(e){voicePracticeStatus='Could not start the microphone. Check browser permissions and try again.';render()}
 }
+function voicePracticeMarkDone(){
+ if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
+ const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
+ if(voicePracticeDone().includes(item.id)){voicePracticeFeedback={ok:true,message:'You have already completed this speaking activity.'};render();return}
+ if(voicePracticeRecord(item)){voicePracticeTranscript='';voicePracticeStatus='';voicePracticeFeedback={ok:true,message:'Activity completed. You confirmed that you listened and repeated the English phrase.'};render()}
+}
 function voicePracticeNext(){if(voicePracticeAtDailyLimit()){showPage('practiceHub');return}const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}voicePracticeOpen(next)}
 function voicePracticePage(){
  const items=voicePracticeItems(),done=voicePracticeDone(),next=voicePracticeNextIndex(),cycle=voicePracticeCycle(),completed=done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+cycle+'-')).length,limited=voicePracticeAtDailyLimit(),day=voicePracticeDay();
@@ -180,13 +194,13 @@ function voicePracticePage(){
  return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
  '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>Day '+day+' of 30 · Cycle '+cycle+'</span></div><div class="progressline"><i style="width:'+(completed/VOICE_CYCLE_SIZE*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+voicePracticeDailyCount()+'/4 speaking activities</b><span>'+(limited?'Daily limit reached.':'Complete four speaking activities today to finish today’s target.')+'</span></div>'+(limited?'<div class="notice good"><b>Great work!</b><p>You have completed your 4 speaking activities for today. Continue tomorrow from the same day if you still have activities left.</p></div>':'')+
  (next<0?'<div class="notice good">Excellent work! You completed all 30 days of this speaking cycle. Your next 30-day cycle will begin tomorrow.</div>':
- '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record & check</button></div>'+
+ '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record & check</button><button class="btn secondary" type="button" onclick="voicePracticeMarkDone()" '+(limited||done.includes(current.id)?'disabled':'')+'>✓ I practiced this phrase</button></div>'+
  (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
  (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
  (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
  (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
  (voicePracticeFeedback?.ok?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next voice activity →</button>':'')+
- '<p class="voicePractice-note">Your microphone is used for live speech recognition. SpeakEasy checks the words recognized by your browser; it does not grade your accent or store an audio recording. Speech recognition availability depends on your browser.</p></div>')+
+ '<p class="voicePractice-note">Use microphone checking when your browser supports it. If it does not, listen to the example, repeat the phrase aloud, then tap “I practiced this phrase”. SpeakEasy does not store an audio recording.</p></div>')+
  '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\'practiceHub\')">← Back to Practice</button></div></section></div>';
 }
 
