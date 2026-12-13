@@ -1307,11 +1307,12 @@ function seDistinctChoices(options,correctIndex,pool=[]){
  source.forEach((value,index)=>{
   let candidate=value,key=seAnswerIdentity(candidate);
   if(!key||keys.has(key)){
+   if(index===correctIndex){const existing=out.findIndex(item=>seAnswerIdentity(item)===key);if(existing>=0){newCorrect=existing;return}}
    candidate=fallback.find(item=>{const k=seAnswerIdentity(item);return k&&!keys.has(k)&&k!==correctKey;});
    key=seAnswerIdentity(candidate);
   }
   if(!key||keys.has(key))return;
-  if(index===correctIndex||(!newCorrect&&key===correctKey))newCorrect=out.length;
+  if(index===correctIndex)newCorrect=out.length;
   out.push(candidate);keys.add(key);
  });
  if(!out.length&&originalCorrect!==undefined){out.push(originalCorrect);newCorrect=0}
