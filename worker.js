@@ -338,7 +338,7 @@ async function handlePlatformApi(request, env, url) {
       const reply=body.replyToId===null||body.replyToId===undefined?null:Number(body.replyToId);
       if(reply!==null&&(!Number.isInteger(reply)||reply<1))return json({error:"Repons lan pa valab."},400);
       if(reply!==null){const exists=await env.DB.prepare("SELECT id FROM community_messages WHERE id=? AND deleted_at IS NULL").bind(reply).first();if(!exists)return json({error:"Mesaj w ap reponn lan pa disponib."},404)}
-      const result=await env.DB.prepare("INSERT INTO community_messages (student_id,message,media_data,reply_to_id) VALUES (?,?,?,?)").bind(student.id,message||"",media||null,reply).run();
+      const result=await env.DB.prepare("INSERT INTO community_messages (student_id,message,media_data,reply_to_id) VALUES (?,?,?,?)").bind(student.id,message||"Photo",media||null,reply).run();
       return json({ok:true,id:result.meta?.last_row_id||null},201);
     }
     if(request.method==="DELETE"){
