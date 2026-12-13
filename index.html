@@ -1621,7 +1621,7 @@ function buildReadingExercise(level,scenarioIndex,variant){
  return {id:level.id+"-"+scenarioIndex+"-"+variant,title,level:level.name,passage,questions:[
  ["Which item did "+person+" need?",iq,iq.indexOf(item),"The passage states that "+person+" needed "+item+"."],
  ["Where did the activity take place?",pq,pq.indexOf(place),"The activity took place at "+place+"."],
- ["What was the result of the plan?",rq,rq.indexOf(result),"The passage explains that "+result+"."]]};
+ ["What was the result of the plan?",rq,rq.indexOf(result),"The passage explains that "+result+"."]].map((row,index)=>{const pool=[sc.items,sc.places,sc.results][index]||[];const safe=seDistinctChoices(row[1],row[2],pool);return [row[0],safe.options,safe.correct,row[3]]})};
 }
 const READING_PRACTICE=READING_LEVELS.flatMap(level=>READING_SCENARIOS.slice(0,12).flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildReadingExercise(level,i,v))));
 let readingLevel=selected,readingIndex=0,readingAnswers={},readingSubmitted=false;
@@ -1702,7 +1702,7 @@ const VOCAB_TEST_QUESTIONS=[["beginner","Which word means “rapid”?",["Fast",
 let vocabTestLevel='beginner',vocabTestItems=[],vocabTestIndex=0,vocabTestAnswers=[],vocabTestDeadline=0,vocabTestTimer=null,vocabTestFinished=false;
 
 function stopVocabularyTestTimer(){if(vocabTestTimer){clearInterval(vocabTestTimer);vocabTestTimer=null}}
-function startVocabularyTest(level){stopVocabularyTestTimer();vocabTestLevel=level;vocabTestItems=VOCAB_TEST_QUESTIONS.filter(q=>q[0]===level).sort(()=>Math.random()-.5).slice(0,10);vocabTestIndex=0;vocabTestAnswers=Array(10).fill(null);vocabTestFinished=false;vocabTestDeadline=Date.now()+5*60*1000;vocabTestTimer=setInterval(()=>{const el=$("vtestTimer");if(el){const left=Math.max(0,Math.ceil((vocabTestDeadline-Date.now())/1000));el.textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0")}if(Date.now()>=vocabTestDeadline)finishVocabularyTest()},500);showPage("vocabularyTest")}
+function startVocabularyTest(level){stopVocabularyTestTimer();vocabTestLevel=level;const bank=VOCAB_TEST_QUESTIONS.filter(q=>q[0]===level),pool=bank.flatMap(q=>Array.isArray(q[2])?q[2]:[]);vocabTestItems=bank.map(q=>{const safe=seDistinctChoices(q[2],q[3],pool);return [q[0],q[1],safe.options,safe.correct,...q.slice(4)]}).sort(()=>Math.random()-.5).slice(0,10);vocabTestIndex=0;vocabTestAnswers=Array(10).fill(null);vocabTestFinished=false;vocabTestDeadline=Date.now()+5*60*1000;vocabTestTimer=setInterval(()=>{const el=$("vtestTimer");if(el){const left=Math.max(0,Math.ceil((vocabTestDeadline-Date.now())/1000));el.textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0")}if(Date.now()>=vocabTestDeadline)finishVocabularyTest()},500);showPage("vocabularyTest")}
 function answerVocabularyTest(i){if(vocabTestFinished||vocabTestAnswers[vocabTestIndex]!==null)return;vocabTestAnswers[vocabTestIndex]=i;render()}
 function nextVocabularyTest(){if(vocabTestAnswers[vocabTestIndex]===null){toast("Chwazi yon repons anvan ou kontinye.");return}if(vocabTestIndex<vocabTestItems.length-1){vocabTestIndex++;render()}else finishVocabularyTest()}
 function previousVocabularyTest(){if(vocabTestIndex>0){vocabTestIndex--;render()}}
