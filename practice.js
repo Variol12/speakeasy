@@ -199,7 +199,7 @@ function voicePracticePage(){
  (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
  (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
  (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
- (voicePracticeFeedback?.ok?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next voice activity →</button>':'')+
+ ((voicePracticeFeedback?.ok||done.includes(current.id))?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next practice →</button>':'')+
  '<p class="voicePractice-note">Use microphone checking when your browser supports it. If it does not, listen to the example, repeat the phrase aloud, then tap “I practiced this phrase”. SpeakEasy does not store an audio recording.</p></div>')+
  '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\'practiceHub\')">← Back to Practice</button></div></section></div>';
 }
