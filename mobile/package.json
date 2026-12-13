@@ -1,0 +1,19 @@
+{
+  "name": "speakeasy-ios",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Native iOS shell for SpeakEasy, using the existing Cloudflare learning platform.",
+  "scripts": {
+    "ios:add": "cap add ios",
+    "ios:sync": "cap sync ios",
+    "ios:open": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
