@@ -2525,7 +2525,8 @@ async function syncStudentData(direction='pull'){
  if(direction==='pull'){
   const remote=await accountApi('/api/student/data');
   if(remote.data&&Object.keys(remote.data).length){for(const [key,value] of Object.entries(remote.data)){if(STUDENT_DATA_KEYS.has(key))localStorage.setItem(studentStorageKey(key),JSON.stringify(value))}}
-  else{await accountApi('/api/student/data',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:collectStudentData()})})}
+  // Merge locally stored activity that predates server sync (including game XP) into the shared account record.
+  await accountApi('/api/student/data',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:collectStudentData()})})
  }else{
   await accountApi('/api/student/data',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:collectStudentData()})});
  }
