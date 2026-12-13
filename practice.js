@@ -109,6 +109,7 @@ upper:['Although the schedule changed, we completed the project {context}.','I w
 advanced:['Given the available evidence, we should reconsider our initial assumption {context}.','The findings appear to indicate a significant change in consumer behavior {context}.','I would welcome a more detailed explanation of the proposed methodology {context}.','Notwithstanding the difficulties, the organization maintained its commitments {context}.','It is essential that we distinguish verified facts from reasonable interpretations {context}.','The outcome may depend on factors that have not yet been fully assessed {context}.','A comprehensive review would help us identify the underlying causes {context}.','Were additional resources available, we could expand the project considerably {context}.','The recommendation should be evaluated in light of its broader implications {context}.','I appreciate the opportunity to discuss the matter from a different perspective {context}.']
 };
 let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null,voiceMediaRecorder=null,voiceMediaStream=null,voiceAudioChunks=[],voicePracticeRecording=false,voicePracticeAudioUrl='';
+let voicePracticeRecordingTimer=null;
 let voicePracticeDbPromise=null,voicePracticeCurrentItemId='',voicePracticeEvaluation=null,voicePracticeEvaluating=false;
 function voicePracticeDb(){
  if(!('indexedDB' in window))return Promise.reject(new Error('IndexedDB is not supported on this device.'));
@@ -202,19 +203,21 @@ async function voicePracticeStart(){
   voiceMediaRecorder.onstop=voicePracticeProcessRecording;
   voicePracticeRecording=true;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='Recording… Tap Stop recording when you finish.';render();
   voiceMediaRecorder.start(250);
+  clearTimeout(voicePracticeRecordingTimer);voicePracticeRecordingTimer=setTimeout(()=>{voicePracticeStatus='Limit 45 segonn nan anrejistreman an rive. N ap sove vwa ou.';voicePracticeStop()},45000);
  }catch(error){
   voicePracticeRecording=false;voicePracticeStopTracks();
   voicePracticeStatus=error?.name==='NotAllowedError'?'Microphone access was blocked. Allow microphone access in your browser or iPhone settings.':'SpeakEasy could not access the microphone. Check your connection and microphone permission.';
   render();
  }
 }
-function voicePracticeStopTracks(){if(voiceMediaStream){voiceMediaStream.getTracks().forEach(track=>track.stop());voiceMediaStream=null}}
+function voicePracticeStopTracks(){clearTimeout(voicePracticeRecordingTimer);voicePracticeRecordingTimer=null;if(voiceMediaStream){voiceMediaStream.getTracks().forEach(track=>track.stop());voiceMediaStream=null}}
 function voicePracticeStop(){if(voiceMediaRecorder&&voiceMediaRecorder.state!=='inactive'){voicePracticeStatus='Processing your recording…';voicePracticeRecording=false;voiceMediaRecorder.stop();voicePracticeStopTracks();render()}}
 async function voicePracticeProcessRecording(){
  voicePracticeRecording=false;voicePracticeStopTracks();
  const type=voiceAudioChunks[0]?.type||'audio/webm';
  const blob=new Blob(voiceAudioChunks,{type});voiceAudioChunks=[];
  if(blob.size<1200){voicePracticeStatus='Anrejistreman an twò kout oswa pa gen vwa ladan. Tanpri anrejistre ankò.';render();return}
+ if(blob.size>1100000){voicePracticeStatus='Anrejistreman an twò gwo. Fè yon anrejistreman ki pi kout, jiska 45 segonn.';render();return}
  const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
  try{
   await voicePracticeSaveAudio(item.id,blob);
@@ -233,7 +236,7 @@ async function voicePracticeEvaluate(){
  const item=voicePracticeItems()[voicePracticeIndex];if(!item||voicePracticeEvaluating)return;
  let blob=null;try{blob=await voicePracticeGetAudio(item.id)}catch(e){}
  if(!blob){voicePracticeStatus='Anrejistre repons ou anvan ou mande evalyasyon.';render();return}
- if(blob.size>4*1024*1024){voicePracticeStatus='Dosye odyo a twò gwo. Tanpri fè yon anrejistreman ki pi kout.';render();return}
+ if(blob.size>1100000){voicePracticeStatus='Dosye odyo a twò gwo. Tanpri fè yon anrejistreman ki pi kout, jiska 45 segonn.';render();return}
  voicePracticeEvaluating=true;voicePracticeStatus='AI ap koute anrejistreman ou epi prepare evalyasyon an…';render();
  try{
   const bytes=new Uint8Array(await blob.arrayBuffer());let binary='';for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
