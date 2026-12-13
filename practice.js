@@ -93,7 +93,7 @@ function practiceActivities(){
 }
 function practiceActivityId(index){return practiceMonthId()+'-'+selected+'-'+index}
 function practiceTodayIds(){const log=practiceDailyLog();const row=log[practiceToday()];return Array.isArray(row)?row:[]}
-function practiceDailyCount(){return practiceTodayIds().filter(id=>String(id).includes('-'+selected+'-')).length}
+function practiceDailyCount(){return practiceTodayIds().filter(id=>!String(id).startsWith('voice-')&&String(id).includes('-'+selected+'-')).length}
 function practiceAtDailyLimit(){return practiceDailyCount()>=PRACTICE_DAILY_LIMIT}
 function practiceDailyMessage(){
  return '<div class="notice good practice-daily-limit" style="margin-top:16px"><b>Bravo! 🎉</b><p><strong>English:</strong> You have completed your 3 activities for today! Great job. Come back tomorrow for 3 new activities.</p><p><strong>Kreyòl:</strong> Ou fini 3 aktivite ou yo pou jodi a! Bèl travay. Tounen demen pou 3 nouvo aktivite.</p></div>';
@@ -118,7 +118,7 @@ function voicePracticeDone(){const all=store.get('voicePracticeCompleted',[]);if
 function voicePracticeNextIndex(){const done=voicePracticeDone(),items=voicePracticeItems();return items.findIndex(x=>!done.includes(x.id))}
 function voicePracticeDailyCount(){const row=practiceDailyLog()[practiceToday()];return Array.isArray(row)?row.filter(id=>String(id).startsWith('voice-'+selected+'-cycle')).length:0}
 function voicePracticeAtDailyLimit(){return voicePracticeDailyCount()>=VOICE_DAILY_LIMIT}
-function voicePracticeDay(){const next=voicePracticeNextIndex();return Math.min(30,Math.floor((next<0?VOICE_CYCLE_SIZE:next)/4)+1)}
+function voicePracticeDay(){const done=voicePracticeDone(),count=done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length;return Math.min(30,Math.max(1,Math.ceil(count/4)))}
 function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}if(index>next){toast('Finish the previous speaking activity first.');return}if(index===next&&voicePracticeAtDailyLimit()){showPage('practiceHub');toast('You have completed your 4 speaking activities for today. Come back tomorrow.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
 
 function voicePracticeSpeak(){
