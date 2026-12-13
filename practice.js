@@ -72,6 +72,12 @@ function practiceDoneIds(){return carryForwardPackArray('practiceCompleted',PRAC
 function practiceDailyLog(){return store.get('practiceDailyLog',{})}
 function practiceToday(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function practiceMonthId(){return typeof programCycleKey==='function'?programCycleKey():PRACTICE_MONTH}
+function practiceAnswerKey(value){return String(value??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^\s*(?:(?:in|at|on|to|from)\s+)?(?:(?:the|a|an)\s+)?/,"").replace(/[^a-z0-9]+/g," ").trim()}
+function practiceUniqueOptions(options,correctIndex,pool=[]){
+ const out=[],keys=new Set(),fallback=[...pool,"at the library","on Friday","a different person","read a book","ask for help","prepare a meal","travel by bus","a notebook","borrow a book","feel confident","arrive early","a quiet place","write a message","meet a friend","study English"],source=Array.isArray(options)?options:[],correctKey=practiceAnswerKey(source[correctIndex]);let correct=0;
+ source.forEach((value,index)=>{let candidate=value,key=practiceAnswerKey(value);if(keys.has(key)||!key){if(index===correctIndex){correct=Math.max(0,out.findIndex(x=>practiceAnswerKey(x)===key));return}candidate=fallback.find(x=>{const k=practiceAnswerKey(x);return k&&!keys.has(k)&&k!==correctKey});key=practiceAnswerKey(candidate)}if(!key||keys.has(key))return;if(index===correctIndex)correct=out.length;out.push(candidate);keys.add(key)});
+ return {options:out,correct};
+}
 function practiceActivities(){
  const seeds=PRACTICE_BANK[selected]||PRACTICE_BANK.starter;
  const activities=[];
@@ -79,12 +85,13 @@ function practiceActivities(){
   seeds.forEach((seed,index)=>{
    const [title,category,question,options,correct,explanation]=seed;
    const setting=PRACTICE_VARIANTS[round];
+   const safe=practiceUniqueOptions(options,correct,seeds.flatMap(item=>Array.isArray(item[3])?item[3]:[]));
    activities.push([
     title+' · '+setting,
     category,
     round===0?question:'['+setting+'] '+question,
-    options,
-    correct,
+    safe.options,
+    safe.correct,
     explanation
    ]);
   });
