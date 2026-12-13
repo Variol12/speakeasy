@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   android:
-    name: Build SpeakEasy Android APK
+    name: Build SpeakEasy Android packages
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -51,10 +51,22 @@ jobs:
           chmod +x ./gradlew
           ./gradlew assembleDebug
 
-      - name: Upload Android APK
+      - name: Build release bundle for validation
+        working-directory: mobile/android
+        run: ./gradlew bundleRelease
+
+      - name: Upload Android test APK
         uses: actions/upload-artifact@v4
         with:
           name: speakeasy-android-debug
           path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload unsigned Android App Bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: speakeasy-android-aab-unsigned
+          path: mobile/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 14
