@@ -1297,7 +1297,27 @@ function migrateLegacyStudentData(email){const suffix=encodeURIComponent(email);
 function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2600)}
 function initials(name){return (name||'S').trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase()}
 function progress(){return lessons.length?Math.round(completed.length/lessons.length*100):0}
-function levelLessons(levelId){return lessons.filter(x=>x.level===levelId)}
+function seAnswerIdentity(value){
+ return String(value??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^\s*(?:(?:in|at|on|to|from)\s+)?(?:(?:the|a|an)\s+)?/,"").replace(/[^a-z0-9]+/g," ").trim();
+}
+function seDistinctChoices(options,correctIndex,pool=[]){
+ const source=Array.isArray(options)?options:[],fallback=[...pool,"at the library","on Friday","a different person","read a book","ask for help","prepare a meal","travel by bus","a notebook","borrow a book","feel confident","arrive early","a quiet place","write a message","meet a friend","study English"];
+ const out=[],keys=new Set(),originalCorrect=source[correctIndex],correctKey=seAnswerIdentity(originalCorrect);
+ let newCorrect=0;
+ source.forEach((value,index)=>{
+  let candidate=value,key=seAnswerIdentity(candidate);
+  if(!key||keys.has(key)){
+   candidate=fallback.find(item=>{const k=seAnswerIdentity(item);return k&&!keys.has(k)&&k!==correctKey;});
+   key=seAnswerIdentity(candidate);
+  }
+  if(!key||keys.has(key))return;
+  if(index===correctIndex||(!newCorrect&&key===correctKey))newCorrect=out.length;
+  out.push(candidate);keys.add(key);
+ });
+ if(!out.length&&originalCorrect!==undefined){out.push(originalCorrect);newCorrect=0}
+ return {options:out,correct:newCorrect};
+}
+function levelLessons(levelId){const rows=lessons.filter(x=>x.level===levelId);rows.forEach(item=>{if(Array.isArray(item.quiz)&&Array.isArray(item.quiz[1])){const safe=seDistinctChoices(item.quiz[1],Number(item.quiz[2])||0,rows.flatMap(row=>Array.isArray(row.quiz?.[1])?row.quiz[1]:[]));item.quiz[1]=safe.options;item.quiz[2]=safe.correct;}});return rows}
 function isLessonPassed(id){return completed.includes(id)&&!!store.get('scores',{})[id]}
 function isLevelComplete(levelId){const rows=levelLessons(levelId);return rows.length>0&&rows.every(x=>isLessonPassed(x.id))}
 function levelAssessments(){return store.get('levelAssessments',{})}
@@ -1357,7 +1377,7 @@ function assessmentProgram(){const x=store.get("dailyLevelAssessmentProgram",{})
 function saveAssessmentProgram(x){store.set("dailyLevelAssessmentProgram",x)}
 function aKey(p,i){return p.month+"-"+p.day+"-"+i}
 function aOptions(correct,wrong1,wrong2,seed){
- const clean=v=>String(v??"").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/^[\\s]*(the|a|an)\\s+/,"").replace(/[^a-z0-9]+/g," ").trim();
+ const clean=v=>seAnswerIdentity(v);
  const same=(a,b)=>clean(a)===clean(b);
  const poolFor=value=>{
   const groups=[APLACES,ADAYS,ANAMES,AACTS,["to improve English","to prepare for an exam","to meet a new friend","to learn five new words","to become a better reader"],ASSESSMENT_WORDS.map(x=>x[1])];
@@ -1395,7 +1415,7 @@ function placementPage(){const p=assessmentProgram(),a=p.active,rows=ASSESSMENT_
 function assessmentReturn(){const p=assessmentProgram();p.active=null;saveAssessmentProgram(p);assessmentLastResult=null;showPage("placement")}
 const DAILY_PRACTICE=[{"word":"Confident","pron":"KON-fi-dent","meaning":"Gen konfyans nan tèt ou.","sentence":"I feel confident when I speak English.","translation":"Mwen santi m gen konfyans lè m pale anglè.","question":"What does “confident” mean?","options":["Afraid","Sure of yourself","Very tired"],"correct":1},{"word":"Improve","pron":"im-PROOV","meaning":"Vin pi bon oswa fè yon bagay vin pi bon.","sentence":"I practice every day to improve my English.","translation":"Mwen pratike chak jou pou amelyore anglè mwen.","question":"Choose the correct meaning of “improve”.","options":["To get better","To forget","To stop"],"correct":0},{"word":"Although","pron":"awl-THOH","meaning":"Sèvi ak mo sa a pou montre yon kontrast.","sentence":"Although it was late, she continued studying.","translation":"Menmsi li te ta, li te kontinye etidye.","question":"Which word has a similar meaning to “although”?","options":["Because","Even though","Before"],"correct":1},{"word":"Opportunity","pron":"op-er-TOO-ni-tee","meaning":"Yon chans pou fè yon bagay oswa reyisi.","sentence":"Learning English can create new opportunities.","translation":"Aprann anglè ka kreye nouvo opòtinite.","question":"What is an “opportunity”?","options":["A chance","A problem","A rule"],"correct":0},{"word":"Reliable","pron":"ri-LY-uh-bul","meaning":"Yon moun oswa yon bagay ou ka fè konfyans.","sentence":"She is a reliable person at work.","translation":"Li se yon moun ou ka fè konfyans nan travay.","question":"A reliable person is someone you can…","options":["Avoid","Trust","Ignore"],"correct":1},{"word":"Meanwhile","pron":"MEEN-wайл","meaning":"Sèvi ak mo sa a pou pale de yon lòt aksyon k ap fèt an menm tan.","sentence":"I prepared dinner. Meanwhile, my brother cleaned the kitchen.","translation":"Mwen te prepare dine. Pandan tan sa a, frè m t ap netwaye kwizin nan.","question":"What does “meanwhile” express?","options":["At the same time","Next year","For that reason"],"correct":0},{"word":"Achieve","pron":"uh-CHEEV","meaning":"Reyalize yon objektif apre efò.","sentence":"You can achieve your goals with consistent practice.","translation":"Ou ka reyalize objektif ou yo lè ou pratike regilyèman.","question":"Choose the closest meaning of “achieve”.","options":["To lose","To accomplish","To delay"],"correct":1}];
 function dailyPracticeDay(){const n=new Date();return Math.floor(new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime()/86400000)}
-function dailyPracticeItem(){return DAILY_PRACTICE[((dailyPracticeDay()%DAILY_PRACTICE.length)+DAILY_PRACTICE.length)%DAILY_PRACTICE.length]}
+function dailyPracticeItem(){const item=DAILY_PRACTICE[((dailyPracticeDay()%DAILY_PRACTICE.length)+DAILY_PRACTICE.length)%DAILY_PRACTICE.length];const safe=seDistinctChoices(item.options,item.correct,DAILY_PRACTICE.flatMap(row=>row.options||[]));return {...item,options:safe.options,correct:safe.correct}}
 function speakDailyEnglish(text){if(!("speechSynthesis"in window)){toast("Navigatè sa a pa sipòte lekti vokal.");return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.86;window.speechSynthesis.speak(u)}
 function dailyPracticePage(){
  const d=dailyPracticeItem(),done=store.get("dailyPracticeDone",[]),today=String(dailyPracticeDay()),isDone=done.includes(today);
@@ -1509,7 +1529,8 @@ function buildListeningExercise(level,scenarioIndex,variant){
  const correct=timingQuestion?detail:thing;
  const options=timingQuestion?[correct,sc.details[(variant*7+scenarioIndex+3)%10],sc.details[(variant*7+scenarioIndex+6)%10]]:[correct,other,sc.things[(variant*3+scenarioIndex+7)%10]];
  const rotate=(variant+scenarioIndex)%3;const shuffled=options.map((_,i)=>options[(i+rotate)%3]);
- return {id:level.id+"-"+scenarioIndex+"-"+variant,title,level:level.name,dialogue,question:q,options:shuffled,correct:shuffled.indexOf(correct),explanation:levelIndex>=3?"The speakers specify this timing detail: "+detail+".":"The conversation identifies "+thing+" as the correct detail."};
+ const safe=seDistinctChoices(shuffled,shuffled.indexOf(correct),timingQuestion?sc.details:sc.things);
+ return {id:level.id+"-"+scenarioIndex+"-"+variant,title,level:level.name,dialogue,question:q,options:safe.options,correct:safe.correct,explanation:levelIndex>=3?"The speakers specify this timing detail: "+detail+".":"The conversation identifies "+thing+" as the correct detail."};
 }
 const LISTENING_PRACTICE=LISTENING_LEVELS.flatMap(level=>LISTENING_SCENARIOS.flatMap((sc,i)=>Array.from({length:10},(_,v)=>buildListeningExercise(level,i,v))));
 let listeningLevel=selected, listeningIndex=0,listeningAnswer=null,listeningTranscriptVisible=false;
