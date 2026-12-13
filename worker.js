@@ -41,7 +41,7 @@ async function authPasswordHash(password, saltBytes, iterations=PASSWORD_ITERATI
 }
 async function authVerifyPassword(password, saltValue, expectedHash) {
   const salt = authUnbase64(saltValue);
-  for (const iterations of [PASSWORD_ITERATIONS, 120000]) {
+  for (const iterations of [PASSWORD_ITERATIONS]) {
     const actual = await authPasswordHash(password, salt, iterations);
     if (actual.length === expectedHash.length) {
       let diff = 0;
