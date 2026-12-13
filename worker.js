@@ -102,7 +102,7 @@ async function handleAccountApi(request, env, url) {
   if (path === "/api/auth/logout" && request.method === "POST") {
     const token = authCookieToken(request);
     if (token) await env.DB.prepare("DELETE FROM sessions WHERE token_hash=?").bind(await authSha256(token)).run();
-    return json({ok:true},{status:200, "set-cookie":authSessionCookie("",0)});
+    return json({ok:true},200,{"set-cookie":authSessionCookie("",0)});
   }
   if (path === "/api/auth/register" && request.method === "POST") {
     let body; try { body=await request.json(); } catch { return json({error:"Done enskripsyon yo pa valab."},400); }
@@ -120,7 +120,7 @@ async function handleAccountApi(request, env, url) {
         .bind(id,name,email,passwordHash,authBase64(salt)).run();
       await env.DB.prepare("INSERT INTO student_data (student_id,data_json) VALUES (?, '{}')").bind(id).run();
       const token=await authCreateSession(env,id);
-      return json({student:{id,name,email,selectedLevel:null,admin:email==="khabylame752@gmail.com"}},{status:201,"set-cookie":authSessionCookie(token)});
+      return json({student:{id,name,email,selectedLevel:null,admin:email==="khabylame752@gmail.com"}},201,{"set-cookie":authSessionCookie(token)});
     } catch (error) {
       const message=String(error?.message||"");
       if (/unique|constraint/i.test(message)) return json({error:"Gen yon kont ki deja itilize adrès imèl sa a. Konekte pito."},409);
