@@ -10,13 +10,17 @@ This folder is intentionally separate from the Cloudflare Worker project. It kee
 - Existing learning platform: `https://speakeasy.smg81506.workers.dev/`
 - Targets: Android and iOS
 
-The prototype loads the existing Cloudflare-hosted learning platform inside a Capacitor shell. This preserves the existing student accounts, progress, and backend rather than creating a second database. It is an initial web-powered native shell, not yet a finished store release.
+The prototype loads the existing Cloudflare-hosted learning platform inside a Capacitor shell. This preserves existing student accounts, progress, and backend rather than creating a second database. It is an initial web-powered native shell, not yet a finished store release.
 
 ## Android build
 
-The `SpeakEasy Android build` GitHub Actions workflow runs on pushes to `ios-app-prep` that change `mobile/**` or the Android workflow file. It builds a debug APK and uploads it as the `speakeasy-android-debug` artifact for 14 days.
+The `SpeakEasy Android build` GitHub Actions workflow runs on pushes to `ios-app-prep` that change `mobile/**` or the Android workflow file.
 
-The APK is for testing and is not a signed Google Play release. A Play-ready Android App Bundle (AAB), release signing, device testing, privacy disclosures, store listing, and Google Play developer registration remain outstanding.
+It produces two validation artifacts:
+- `speakeasy-android-debug`: installable debug APK for Android device testing.
+- `speakeasy-android-aab-unsigned`: unsigned release App Bundle to verify the release build compiles.
+
+The unsigned AAB is **not accepted by Google Play**. A Play release still needs a protected upload keystore/signing configuration, a signed AAB, physical-device testing, privacy disclosures, a store listing, and Google Play developer registration.
 
 ## iOS build
 
