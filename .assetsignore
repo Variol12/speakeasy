@@ -4,3 +4,6 @@ wrangler.jsonc
 README.md
 schema.sql
 migrations/
+.git/
+.wrangler/
+*.map
