@@ -1,0 +1,61 @@
+name: SpeakEasy iOS shell build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - ios-app-prep
+    paths:
+      - "mobile/**"
+      - ".github/workflows/ios-build.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  ios-simulator:
+    name: Compile iOS Simulator app
+    runs-on: macos-26
+    defaults:
+      run:
+        working-directory: mobile
+    env:
+      SPEAKEASY_APP_URL: https://speakeasy.smg81506.workers.dev
+    steps:
+      - name: Check out SpeakEasy
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Add iOS platform
+        run: npx cap add ios
+
+      - name: Sync Capacitor project
+        run: npx cap sync ios
+
+      - name: Build unsigned iOS Simulator app
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Upload simulator build
+        uses: actions/upload-artifact@v4
+        with:
+          name: speakeasy-ios-simulator
+          path: mobile/ios/App/build/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+          retention-days: 7
