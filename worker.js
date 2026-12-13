@@ -860,6 +860,80 @@ export default {
       }
       throw error;
     }
+    if (url.pathname === "/api/voice-evaluation") {
+      if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
+      if (request.headers.get("Origin") !== url.origin) return json({ error: "Demann sa a pa soti nan SpeakEasy la." }, 403);
+      if (!env.AI || typeof env.AI.run !== "function") return json({ error: "Sèvis AI a poko aktive sou Cloudflare." }, 503);
+      const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+      if (!allowRequest("voice-evaluation:" + ip)) return json({ error: "Ou voye twòp evalyasyon. Tann yon ti moman epi eseye ankò." }, 429);
+      let rawBody;
+      try { rawBody = await request.text(); } catch { return json({ error: "Nou pa kapab li anrejistreman an." }, 400); }
+      if (rawBody.length > 5_800_000) return json({ error: "Anrejistreman an twò gwo. Fè yon anrejistreman ki pi kout." }, 413);
+      let body;
+      try { body = JSON.parse(rawBody); } catch { return json({ error: "Fòma anrejistreman an pa valab." }, 400); }
+      const audioBase64 = typeof body.audioBase64 === "string" ? body.audioBase64 : "";
+      const expected = typeof body.expected === "string" ? body.expected.trim().slice(0, 500) : "";
+      if (!audioBase64 || !expected) return json({ error: "Nou bezwen anrejistreman an ak fraz pou pratike a." }, 400);
+      if (audioBase64.length > 5_500_000 || !/^[A-Za-z0-9+/=]+$/.test(audioBase64)) return json({ error: "Done odyo yo pa valab oswa yo twò gwo." }, 413);
+      try {
+        const transcription = await env.AI.run("@cf/openai/whisper-large-v3-turbo", {
+          audio: audioBase64,
+          task: "transcribe",
+          language: "en",
+          vad_filter: true
+        });
+        const transcript = String(transcription?.text || transcription?.transcription_info?.text || "").trim().slice(0, 3000);
+        if (!transcript) return json({ error: "AI a pa t rive rekonèt pawòl nan anrejistreman an. Eseye pale pi klè epi anrejistre ankò." }, 422);
+        const words = Array.isArray(transcription?.words) ? transcription.words.slice(0, 180) : [];
+        const segments = Array.isArray(transcription?.segments) ? transcription.segments.slice(0, 60) : [];
+        const timing = words.length ? words.map(w => ({ word: String(w.word || "").slice(0, 40), start: Number(w.start) || 0, end: Number(w.end) || 0 })) : segments.map(s => ({ text: String(s.text || "").slice(0, 120), start: Number(s.start) || 0, end: Number(s.end) || 0 }));
+        const prompt = [
+          "Ou se yon pwofesè anglè ki bay fidbak pou elèv ayisyen. Analize transkripsyon ki soti nan yon anrejistreman odyo reyèl.",
+          "Reponn an KREYÒL AYISYEN sèlman. Pa ekri eksplikasyon an anglè. Retounen yon sèl objè JSON valab, san markdown.",
+          "Fòma obligatwa: {\"overallScore\":0,\"scores\":{\"pronunciation\":0,\"fluency\":0,\"clarity\":0,\"grammar\":0,\"vocabulary\":0},\"strengths\":\"...\",\"improvements\":\"...\",\"recommendation\":\"...\",\"scoringNote\":\"...\"}. Tout nòt yo se nonb antye ant 0 ak 100.",
+          "Fraz sib elèv la te dwe di: " + expected,
+          "Sa modèl rekonesans odyo a tande: " + transcript,
+          "Done tan pawòl yo (si genyen): " + JSON.stringify(timing).slice(0, 6500),
+          "Règ evalyasyon: pwononsyasyon dwe baze sou mo ak son modèl la te kapab rekonèt konpare ak fraz sib la; pa pretann ou mezire aksan oswa fonèm endividyèl si done yo pa bay sa. Fasilite nan pale dwe konsidere ritm ak tan pawòl yo si yo disponib, sinon bay yon estimasyon pridan. Klète vwa dwe baze sou si transkripsyon an byen rekonèt pawòl yo, pa envante volim oswa kalite mikwo. Gramè ak vokabilè dwe evalye nan transkripsyon an. Si fraz la pa konplè oswa pa koresponn ak fraz sib la, eksplike sa avèk respè. Bay konsèy kout, presi, ankourajan. Nan scoringNote, eksplike ke nòt pwononsyasyon an se yon estimasyon ki baze sou rekonesans pawòl, li pa yon tès fonetik pwofesyonèl."
+        ].join("\n");
+        const judged = await env.AI.run(MODEL, {
+          messages: [
+            { role: "system", content: "Ou bay evalyasyon lang nan Kreyòl Ayisyen sèlman. Sòti JSON valab sèlman." },
+            { role: "user", content: prompt }
+          ],
+          max_tokens: 700,
+          temperature: 0.2
+        });
+        let raw = String(judged?.response || judged?.choices?.[0]?.message?.content || judged?.result?.response || "").trim();
+        raw = raw.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "");
+        const first = raw.indexOf("{"), last = raw.lastIndexOf("}");
+        if (first < 0 || last <= first) throw new Error("AI evaluation returned invalid JSON");
+        const evaluation = JSON.parse(raw.slice(first, last + 1));
+        const clamp = value => Math.max(0, Math.min(100, Math.round(Number(value) || 0)));
+        const scores = {
+          pronunciation: clamp(evaluation?.scores?.pronunciation),
+          fluency: clamp(evaluation?.scores?.fluency),
+          clarity: clamp(evaluation?.scores?.clarity),
+          grammar: clamp(evaluation?.scores?.grammar),
+          vocabulary: clamp(evaluation?.scores?.vocabulary)
+        };
+        const overallScore = clamp(evaluation?.overallScore ?? Object.values(scores).reduce((sum, value) => sum + value, 0) / 5);
+        return json({
+          transcript,
+          evaluation: {
+            overallScore,
+            scores,
+            strengths: String(evaluation?.strengths || "Ou fè yon bon efò. Kontinye pratike.").slice(0, 900),
+            improvements: String(evaluation?.improvements || "Kontinye travay sou pwononsyasyon ak fraz konplè.").slice(0, 900),
+            recommendation: String(evaluation?.recommendation || "Koute modèl la epi repete fraz la ankò.").slice(0, 900),
+            scoringNote: String(evaluation?.scoringNote || "Nòt yo se estimasyon ki baze sou sa modèl odyo a rekonèt.").slice(0, 500)
+          }
+        });
+      } catch (error) {
+        console.error("SpeakEasy voice evaluation failed:", error?.message || String(error));
+        return json({ error: "Evalyasyon vwa a pa t fini. Tanpri eseye ankò nan kèk moman." }, 502);
+      }
+    }
     if (url.pathname === "/api/tutor") {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       const origin = request.headers.get("Origin");
@@ -917,7 +991,6 @@ export default {
 
     if (request.method === "GET" && url.pathname === "/curriculum-month-01.js") return new Response(SPEAKEASY_MONTH_JS, { headers: { "content-type": "application/javascript; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate" } });
     if (request.method === "GET" && url.pathname === "/features.js") return new Response(SPEAKEASY_FEATURES_JS, { headers: { "content-type": "application/javascript; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate" } });
-    if (request.method === "GET" && url.pathname === "/practice.js") return new Response(SPEAKEASY_PRACTICE_JS, { headers: { "content-type": "application/javascript; charset=utf-8", "cache-control": "no-store, no-cache, must-revalidate" } });
     if (request.method === "GET" && url.pathname === "/curriculum.js") {
       return new Response(SPEAKEASY_CURRICULUM_JS, { headers: {
         "content-type": "application/javascript; charset=utf-8",
