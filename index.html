@@ -1150,29 +1150,29 @@ body:not(.dark-theme) .lesson-practice-list .lesson-example-ht{color:#536078!imp
 <div class="app" id="app">
 <aside class="sidebar" id="sidebar">
 <a class="brand" href="#" onclick="showPage('dashboard');return false"><img class="brand-logo" src="assets/speakeasy-logo-black-blue.svg" alt="SpeakEasy"></a>
-<div class="navlabel">LEARNING</div>
+<div class="navlabel">APRANN</div>
 <button class="navbtn" data-page="playLearn" onclick="showPage('playLearn')"><span class="ico">✦</span>Play & learn</button>
-<button class="navbtn active" data-page="dashboard" onclick="showPage('dashboard')"><span class="ico">⌂</span>Dashboard</button>
-<button class="navbtn" data-page="courses" onclick="showPage('courses')"><span class="ico">▤</span>My chemen aprantisaj</button>
-<button class="navbtn" data-page="lessons" onclick="showPage('lessons')"><span class="ico">▣</span>All lessons</button>
-<button class="navbtn" data-page="progress" onclick="showPage('progress')"><span class="ico">◔</span>My progress</button>
-<button class="navbtn" data-page="studentBoard" onclick="showPage('studentBoard')"><span class="ico">👥</span>Student Board</button>
-<div class="navlabel">ACCOUNT</div>
-<button class="navbtn" id="profileNav" data-page="profile" onclick="showPage('profile')"><span class="ico">◎</span>My profile</button>
+<button class="navbtn active" data-page="dashboard" onclick="showPage('dashboard')"><span class="ico">⌂</span>Akèy</button>
+<button class="navbtn" data-page="courses" onclick="showPage('courses')"><span class="ico">▤</span>Chemen aprantisaj mwen</button>
+<button class="navbtn" data-page="lessons" onclick="showPage('lessons')"><span class="ico">▣</span>Tout leson yo</button>
+<button class="navbtn" data-page="progress" onclick="showPage('progress')"><span class="ico">◔</span>Pwogrè mwen</button>
+<button class="navbtn" data-page="studentBoard" onclick="showPage('studentBoard')"><span class="ico">👥</span>Kominote elèv yo</button>
+<div class="navlabel">KONT</div>
+<button class="navbtn" id="profileNav" data-page="profile" onclick="showPage('profile')"><span class="ico">◎</span>Pwofil mwen</button>
 <button class="navbtn" id="adminNav" data-page="admin" onclick="showPage('admin')"><span class="ico">⚙</span>Zòn administratè</button>
-<div class="sidebottom"><b>Keep your momentum ✨</b><p>A little English practice every day can make a big difference.</p><button class="btn ghost" style="width:100%" onclick="showPage('lessons')">Continue learning →</button></div>
+<div class="sidebottom"><b>Kontinye vanse ✨</b><p>Yon ti pratik anglè chak jou ka fè gwo diferans.</p><button class="btn ghost" style="width:100%" onclick="showPage('lessons')">Kontinye aprann →</button></div>
 </aside>
 <main class="main">
-<div class="topbar"><button class="mobilemenu" type="button" onclick="toggleSidebar()" aria-label="Open navigation menu" title="Menu">☰</button><button class="homebtn" onclick="showPage('dashboard')" aria-label="Back to dashboard">⌂</button><div class="crumb">SpeakEasy <span style="color:#b5bdcc">/</span> <b id="crumb">Dashboard</b></div><div class="topright"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Aktive tèm nwa" title="Aktive tèm nwa">☾</button><button class="avatar profile-trigger" id="topAvatar" onclick="openAdminFromProfile()" aria-label="Louvri tablodbò administratè" title="Administratè">S</button></div></div>
+<div class="topbar"><button class="mobilemenu" type="button" onclick="toggleSidebar()" aria-label="Louvri meni navigasyon an" title="Meni">☰</button><button class="homebtn" onclick="showPage('dashboard')" aria-label="Retounen nan Akèy">⌂</button><div class="crumb">SpeakEasy <span style="color:#b5bdcc">/</span> <b id="crumb">Akèy</b></div><div class="topright"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Aktive tèm nwa" title="Aktive tèm nwa">☾</button><button class="avatar profile-trigger" id="topAvatar" onclick="openAdminFromProfile()" aria-label="Louvri tablodbò administratè" title="Administratè">S</button></div></div>
 <div class="content" id="view"></div>
 </main>
-<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main navigation">
- <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Home"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg></span><span>Home</span></button>
- <button type="button" class="mobile-tab" data-tab="courses" onclick="openCategory('learn')" aria-label="Learn"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/><path d="M8 7h8M8 11h8"/></svg></span><span>Learn</span></button>
- <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="openCategory('practice')" aria-label="Practice"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3"/><path d="M12 18v3"/><path d="m4.2 4.2 2.1 2.1"/><path d="m17.7 17.7 2.1 2.1"/><path d="M3 12h3"/><path d="M18 12h3"/><path d="m4.2 19.8 2.1-2.1"/><path d="m17.7 6.3 2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>Practice</span></button>
- <button type="button" class="mobile-tab" data-tab="progress" onclick="openCategory('progress')" aria-label="Progress"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Progress</span></button>
- <button type="button" class="mobile-tab" data-tab="studentBoard" onclick="showPage('studentBoard')" aria-label="Student Board"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 10h8M8 14h5"/></svg></span><span>Community</span></button>
- <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Profile"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Profile</span></button>
+<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navigasyon prensipal">
+ <button type="button" class="mobile-tab" data-tab="dashboard" onclick="showPage('dashboard')" aria-label="Akèy"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg></span><span>Akèy</span></button>
+ <button type="button" class="mobile-tab" data-tab="courses" onclick="openCategory('learn')" aria-label="Aprann"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/><path d="M8 7h8M8 11h8"/></svg></span><span>Aprann</span></button>
+ <button type="button" class="mobile-tab" data-tab="practiceHub" onclick="openCategory('practice')" aria-label="Pratike"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3"/><path d="M12 18v3"/><path d="m4.2 4.2 2.1 2.1"/><path d="m17.7 17.7 2.1 2.1"/><path d="M3 12h3"/><path d="M18 12h3"/><path d="m4.2 19.8 2.1-2.1"/><path d="m17.7 6.3 2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>Pratike</span></button>
+ <button type="button" class="mobile-tab" data-tab="progress" onclick="openCategory('progress')" aria-label="Pwogrè"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Pwogrè</span></button>
+ <button type="button" class="mobile-tab" data-tab="studentBoard" onclick="showPage('studentBoard')" aria-label="Kominote"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 10h8M8 14h5"/></svg></span><span>Kominote</span></button>
+ <button type="button" class="mobile-tab" data-tab="profile" onclick="showPage('profile')" aria-label="Pwofil"><span class="mobile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Pwofil</span></button>
 </nav>
 </div>
 <div class="overlay hidden" id="authOverlay"><div class="authbox" id="authBox"></div></div>
