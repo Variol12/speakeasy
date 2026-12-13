@@ -108,7 +108,7 @@ intermediate:['I would appreciate your help with this task {context}.','The team
 upper:['Although the schedule changed, we completed the project {context}.','I would like to clarify one important point before we continue {context}.','The proposal offers several advantages, but it also presents challenges {context}.','We should consider the long-term consequences of this decision {context}.','Her explanation was persuasive because it included reliable evidence {context}.','Please let me know if you would recommend a different approach {context}.','Despite the unexpected delay, the team remained focused {context}.','The results suggest that our original strategy needs improvement {context}.','I understand your concerns, and I would like to address them {context}.','The information should be reviewed carefully before it is shared {context}.'],
 advanced:['Given the available evidence, we should reconsider our initial assumption {context}.','The findings appear to indicate a significant change in consumer behavior {context}.','I would welcome a more detailed explanation of the proposed methodology {context}.','Notwithstanding the difficulties, the organization maintained its commitments {context}.','It is essential that we distinguish verified facts from reasonable interpretations {context}.','The outcome may depend on factors that have not yet been fully assessed {context}.','A comprehensive review would help us identify the underlying causes {context}.','Were additional resources available, we could expand the project considerably {context}.','The recommendation should be evaluated in light of its broader implications {context}.','I appreciate the opportunity to discuss the matter from a different perspective {context}.']
 };
-let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null;
+let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null,voiceMediaRecorder=null,voiceMediaStream=null,voiceAudioChunks=[],voicePracticeRecording=false;
 const VOICE_DAILY_LIMIT=4,VOICE_CYCLE_SIZE=120;
 function voicePracticeCycleMap(){const v=store.get('voicePracticeCycles',{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}
 function voicePracticeCycle(){const map=voicePracticeCycleMap();let cycle=Math.max(1,Number(map[selected]?.cycle)||1);const finishedOn=map[selected]?.finishedOn||'';if(finishedOn&&practiceToday()>finishedOn){cycle++;map[selected]={cycle,finishedOn:''};store.set('voicePracticeCycles',map)}return cycle}
@@ -157,28 +157,49 @@ function voicePracticeSpeak(){
 function voicePracticeNormalize(v){return String(v||'').toLowerCase().replace(/[^a-z0-9\s']/g,' ').replace(/\s+/g,' ').trim()}
 function voicePracticeDistance(a,b){const row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const old=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old}}return row[b.length]}
 function voicePracticeSimilarity(target,spoken){const a=voicePracticeNormalize(target).split(' ').filter(Boolean),b=voicePracticeNormalize(spoken).split(' ').filter(Boolean);if(!a.length||!b.length)return 0;return Math.max(0,1-voicePracticeDistance(a,b)/Math.max(a.length,b.length))}
-function voicePracticeStart(){
+async function voicePracticeStart(){
  if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
- const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!Recognition){voicePracticeStatus='Live speech checking is not supported in this browser. Try a browser that supports microphone speech recognition.';render();return}
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){voicePracticeStatus='Audio recording is not supported by this browser. Open SpeakEasy in Safari and allow microphone access.';render();return}
  try{
-  if(voiceRecognition){try{voiceRecognition.abort()}catch(e){}}
-  voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='Listening… Speak the full English phrase clearly.';render();
-  const rec=new Recognition();voiceRecognition=rec;rec.lang='en-US';rec.interimResults=false;rec.maxAlternatives=3;
-  rec.onresult=event=>{
-   const alts=Array.from(event.results?.[0]||[]).map(x=>x.transcript||''),target=voicePracticeItems()[voicePracticeIndex]?.phrase||'';
-   const spoken=alts.sort((a,b)=>voicePracticeSimilarity(target,b)-voicePracticeSimilarity(target,a))[0]||'';
-   voicePracticeTranscript=spoken;
-   if(voicePracticeSimilarity(target,spoken)>=.78){
-    const item=voicePracticeItems()[voicePracticeIndex];voicePracticeRecord(item);
-    voicePracticeFeedback={ok:true,message:'Great match! SpeakEasy recognized the target phrase.'};
-   }else voicePracticeFeedback={ok:false,message:'Almost there. Listen once more and try to say the whole phrase.'};
-   voicePracticeStatus='';render();
-  };
-  rec.onerror=event=>{const m={'not-allowed':'Microphone access was blocked. Allow microphone access in your browser settings and try again.','service-not-allowed':'Speech recognition is unavailable. Check your browser permissions.','no-speech':'No speech was detected. Try again and speak a little louder.','audio-capture':'No microphone was found. Check your device microphone.'};voicePracticeStatus=m[event.error]||'Speech recognition stopped. Please try again.';render()};
-  rec.onend=()=>{if(voicePracticeStatus==='Listening… Speak the full English phrase clearly.'){voicePracticeStatus='No complete phrase was recognized. Try again.';render()}};
-  rec.start();
- }catch(e){voicePracticeStatus='Could not start the microphone. Check browser permissions and try again.';render()}
+  voiceAudioChunks=[];
+  voiceMediaStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+  const mimeTypes=['audio/webm;codecs=opus','audio/webm','audio/mp4'];
+  const mimeType=mimeTypes.find(type=>MediaRecorder.isTypeSupported?.(type))||'';
+  voiceMediaRecorder=new MediaRecorder(voiceMediaStream,mimeType?{mimeType}:undefined);
+  voiceMediaRecorder.ondataavailable=event=>{if(event.data&&event.data.size)voiceAudioChunks.push(event.data)};
+  voiceMediaRecorder.onerror=()=>{voicePracticeRecording=false;voicePracticeStatus='Recording failed. Please check microphone permission and try again.';voicePracticeStopTracks();render()};
+  voiceMediaRecorder.onstop=voicePracticeProcessRecording;
+  voicePracticeRecording=true;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='Recording… Tap Stop recording when you finish.';render();
+  voiceMediaRecorder.start(250);
+ }catch(error){
+  voicePracticeRecording=false;voicePracticeStopTracks();
+  voicePracticeStatus=error?.name==='NotAllowedError'?'Microphone access was blocked. Allow microphone access in your browser or iPhone settings.':'SpeakEasy could not access the microphone. Check your connection and microphone permission.';
+  render();
+ }
+}
+function voicePracticeStopTracks(){if(voiceMediaStream){voiceMediaStream.getTracks().forEach(track=>track.stop());voiceMediaStream=null}}
+function voicePracticeStop(){if(voiceMediaRecorder&&voiceMediaRecorder.state!=='inactive'){voicePracticeStatus='Processing your recording…';voicePracticeRecording=false;voiceMediaRecorder.stop();voicePracticeStopTracks();render()}}
+async function voicePracticeProcessRecording(){
+ voicePracticeRecording=false;voicePracticeStopTracks();
+ const type=voiceAudioChunks[0]?.type||'audio/webm';
+ const blob=new Blob(voiceAudioChunks,{type});
+ voiceAudioChunks=[];
+ if(blob.size<1200){voicePracticeStatus='The recording was too short or no voice was detected. Please record again.';render();return}
+ if(blob.size>5*1024*1024){voicePracticeStatus='This recording is too large. Please keep it short and try again.';render();return}
+ try{
+  voicePracticeStatus='Checking what you said…';render();
+  const form=new FormData();form.append('audio',blob,'speaking-practice.'+(type.includes('mp4')?'mp4':type.includes('ogg')?'ogg':'webm'));
+  const response=await fetch('/api/speech/transcribe',{method:'POST',credentials:'same-origin',body:form});
+  const result=await response.json().catch(()=>({}));
+  if(!response.ok)throw new Error(result.error||'Speech checking is temporarily unavailable.');
+  const spoken=String(result.text||'').trim(),target=voicePracticeItems()[voicePracticeIndex]?.phrase||'';
+  voicePracticeTranscript=spoken;
+  if(voicePracticeSimilarity(target,spoken)>=.78){
+   voicePracticeRecord(voicePracticeItems()[voicePracticeIndex]);
+   voicePracticeFeedback={ok:true,message:'Great match! SpeakEasy recognized the phrase you practiced.'};
+  }else voicePracticeFeedback={ok:false,message:spoken?'SpeakEasy heard your words, but they do not match the full phrase yet. Listen again and retry.':'No clear words were detected. Speak a little louder and try again.'};
+  voicePracticeStatus='';render();
+ }catch(error){voicePracticeStatus=error?.message||'We could not check this recording. Please try again.';render()}
 }
 function voicePracticeMarkDone(){
  if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
@@ -194,7 +215,7 @@ function voicePracticePage(){
  return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
  '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>Day '+day+' of 30 · Cycle '+cycle+'</span></div><div class="progressline"><i style="width:'+(completed/VOICE_CYCLE_SIZE*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+voicePracticeDailyCount()+'/4 speaking activities</b><span>'+(limited?'Daily limit reached.':'Complete four speaking activities today to finish today’s target.')+'</span></div>'+(limited?'<div class="notice good"><b>Great work!</b><p>You have completed your 4 speaking activities for today. Continue tomorrow from the same day if you still have activities left.</p></div>':'')+
  (next<0?'<div class="notice good">Excellent work! You completed all 30 days of this speaking cycle. Your next 30-day cycle will begin tomorrow.</div>':
- '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record & check</button><button class="btn secondary" type="button" onclick="voicePracticeMarkDone()" '+(limited||done.includes(current.id)?'disabled':'')+'>✓ I practiced this phrase</button></div>'+
+ '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record your voice</button><button class="btn secondary" type="button" onclick="voicePracticeStop()" '+(voicePracticeRecording?'':'hidden')+'>Stop recording</button></button><button class="btn secondary" type="button" onclick="voicePracticeMarkDone()" '+(limited||done.includes(current.id)?'disabled':'')+'>✓ I practiced this phrase</button></div>'+
  (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
  (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
  (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
