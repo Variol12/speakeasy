@@ -177,6 +177,253 @@ async function handleAccountApi(request, env, url) {
   return json({error:"Metòd sa a pa disponib."},405);
 }
 
+
+async function handlePlatformApi(request, env, url) {
+  const path=url.pathname;
+  const routes=[
+    "/api/student/data","/api/student/profile","/api/student/subscription",
+    "/api/leaderboard","/api/admin/data","/api/teacher/messages",
+    "/api/community/chat","/api/community/profiles","/api/speakeasy/updates",
+    "/api/push/public-key","/api/push/subscribe","/api/payments/tranzak/create",
+    "/api/payments/tranzak/refresh","/api/auth/google"
+  ];
+  if(!routes.includes(path)) return null;
+  if(!env.DB) return json({error:"Sèvis sa a pa disponib kounye a."},503);
+  if(request.method==="OPTIONS") return new Response(null,{status:204});
+  const student=await authCurrentStudent(request,env);
+  if(!student) return json({error:"Sesyon an fini. Konekte ankò."},401);
+  const admin=String(student.email||"").toLowerCase()==="khabylame752@gmail.com";
+  const readBody=async()=>{try{return await request.json()}catch{return null}};
+  const parseData=value=>{try{const x=JSON.parse(value||"{}");return x&&typeof x==="object"&&!Array.isArray(x)?x:{}}catch{return {}}};
+  const getSaved=async id=>{
+    const row=await env.DB.prepare("SELECT data_json,updated_at FROM student_data WHERE student_id=?").bind(id).first();
+    return {data:parseData(row?.data_json),updatedAt:row?.updated_at||null};
+  };
+  const saveData=async(id,data)=>{
+    const encoded=JSON.stringify(data);
+    if(encoded.length>700000) return false;
+    await env.DB.prepare("INSERT INTO student_data (student_id,data_json,updated_at) VALUES (?,?,datetime('now')) ON CONFLICT(student_id) DO UPDATE SET data_json=excluded.data_json,updated_at=datetime('now')").bind(id,encoded).run();
+    return true;
+  };
+  const subscription=async id=>{
+    const row=await env.DB.prepare("SELECT status,starts_at,expires_at FROM subscriptions WHERE student_id=?").bind(id).first();
+    const now=Math.floor(Date.now()/1000),active=!!row&&row.status==="active"&&Number(row.expires_at)>now;
+    return {active,status:active?"active":(row?.status||"free"),expiresAt:row?.expires_at?Number(row.expires_at)*1000:null,daysRemaining:active?Math.max(0,Math.ceil((Number(row.expires_at)-now)/86400)):0,paymentStatus:"none"};
+  };
+  const scoreStats=data=>{
+    const completed=Array.isArray(data.completed)?data.completed:[];
+    const scores=data.scores&&typeof data.scores==="object"?data.scores:{};
+    const speaking=Array.isArray(data.voicePracticeCompleted)?data.voicePracticeCompleted:[];
+    const vocabulary=Array.isArray(data.knownVocabulary)?data.knownVocabulary:[];
+    const games=data.gameStats&&typeof data.gameStats==="object"?data.gameStats:{};
+    const quizzes=Object.values(scores).filter(v=>v!==null&&v!==undefined&&v!==false).length;
+    return {lessons:completed.length,quizzes,speaking:speaking.length,vocabulary:vocabulary.length,games:Math.max(0,Number(games.xp)||0)};
+  };
+  if(path==="/api/student/data"){
+    if(request.method==="GET"){const saved=await getSaved(student.id);return json({data:saved.data,updatedAt:saved.updatedAt})}
+    if(request.method==="PUT"){
+      const body=await readBody();if(!body||!body.data||typeof body.data!=="object"||Array.isArray(body.data))return json({error:"Done pwogrè yo pa nan bon fòma."},400);
+      const saved=await getSaved(student.id);
+      const allowed=new Set(["dailyLevelAssessmentProgram","gameStats","profilePicture","completed","selectedLevel","scores","dailyPracticeDone","knownVocabulary","vocabularyPracticeCompleted","vocabularyDailyLog","vocabularyCycles","listeningCompleted","listeningDailyLog","grammarCompleted","grammarPracticeCompleted","grammarDailyLog","grammarCycles","readingCompleted","readingDailyLog","writingDrafts","writingCompleted","writingDailyLog","vocabTestHistory","vocabTestProgram","learningEvents","engagementLog","personalDictionary","dailyGoal","studyReminderEnabled","pronunciationResults","pronunciationProgram","teacherMessages","practiceCompleted","practiceDailyLog","voicePracticeCompleted","voicePracticeCycles","voicePracticeEvaluations","programStartDate","levelAssessments","levelAssessmentHistory","programCompletedAt"]);
+      for(const [key,value] of Object.entries(body.data)){if(allowed.has(key))saved.data[key]=value}
+      if(!await saveData(student.id,saved.data))return json({error:"Done pwogrè yo twò gwo pou senkronize."},413);
+      return json({ok:true,updatedAt:new Date().toISOString()});
+    }
+    return json({error:"Metòd sa a pa disponib."},405);
+  }
+  if(path==="/api/student/profile"){
+    if(request.method!=="PUT")return json({error:"Metòd sa a pa disponib."},405);
+    const body=await readBody();if(!body)return json({error:"Done pwofil yo pa valab."},400);
+    const name=String(body.name||"").trim();
+    if(name.length<2||name.length>80)return json({error:"Non an dwe gen ant 2 ak 80 karaktè."},400);
+    const saved=await getSaved(student.id);
+    if(body.profilePicture!==undefined){
+      const photo=String(body.profilePicture||"");
+      if(photo && (!/^data:image\/(jpeg|png|webp);base64,/.test(photo)||photo.length>300000))return json({error:"Foto a pa valab oswa li twò gwo."},400);
+      saved.data.profilePicture=photo;
+      if(!await saveData(student.id,saved.data))return json({error:"Nou pa kapab sove foto a."},413);
+    }
+    await env.DB.prepare("UPDATE students SET name=?,updated_at=datetime('now') WHERE id=?").bind(name,student.id).run();
+    return json({ok:true,student:{...authStudent({...student,name}),name}});
+  }
+  if(path==="/api/student/subscription"||path==="/api/payments/tranzak/refresh"){
+    if(request.method!=="GET"&&request.method!=="POST")return json({error:"Metòd sa a pa disponib."},405);
+    return json(await subscription(student.id));
+  }
+  if(path==="/api/payments/tranzak/create"){
+    if(request.method!=="POST")return json({error:"Metòd sa a pa disponib."},405);
+    return json({error:"Peman sou entènèt poko aktive. Kont ou ak pwogrè ou rete an sekirite."},503);
+  }
+  if(path==="/api/leaderboard"){
+    if(request.method!=="GET")return json({error:"Metòd sa a pa disponib."},405);
+    const rows=await env.DB.prepare("SELECT s.id,s.name,s.selected_level,sd.data_json FROM students s LEFT JOIN student_data sd ON sd.student_id=s.id").all();
+    const list=(rows.results||[]).map(row=>{
+      const data=parseData(row.data_json),stats=scoreStats(data),points=stats.lessons*10+stats.quizzes*8+stats.speaking*12+stats.vocabulary*2+stats.games;
+      return {id:row.id,name:row.name,level:row.selected_level||null,points,stats,avatar:String(data.profilePicture||"")};
+    }).sort((a,b)=>b.points-a.points||a.name.localeCompare(b.name));
+    const students=list.map((item,index)=>({...item,rank:index+1,isMe:item.id===student.id}));
+    const me=students.find(item=>item.id===student.id)||null;
+    if(me)me.stats={...me.stats};
+    return json({students:students.slice(0,100),me});
+  }
+  if(path==="/api/admin/data"){
+    if(request.method!=="GET")return json({error:"Metòd sa a pa disponib."},405);
+    if(!admin)return json({error:"Ou pa gen otorizasyon administratè."},403);
+    const rows=await env.DB.prepare("SELECT s.id,s.name,s.email,s.selected_level,s.created_at,sd.data_json,sd.updated_at FROM students s LEFT JOIN student_data sd ON sd.student_id=s.id ORDER BY s.created_at DESC").all();
+    const now=Date.now(),week=7*86400000;
+    const students=(rows.results||[]).map(row=>{
+      const d=parseData(row.data_json),completed=Array.isArray(d.completed)?d.completed:[],scores=d.scores&&typeof d.scores==="object"?d.scores:{},events=Array.isArray(d.learningEvents)?d.learningEvents:[];
+      const practice={listening:(d.listeningCompleted||[]).length,reading:(d.readingCompleted||[]).length,writing:(d.writingCompleted||[]).length,speaking:(d.voicePracticeCompleted||[]).length,grammar:(d.grammarCompleted||[]).length+(d.grammarPracticeCompleted||[]).length,otherPractice:(d.practiceCompleted||[]).length,dailyPractice:(d.dailyPracticeDone||[]).length,pronunciation:(d.pronunciationProgram?.completed||d.pronunciationResults||[]).length};
+      const practiceActivities=Object.values(practice).reduce((a,b)=>a+(Number(b)||0),0);
+      const last= row.updated_at||null,activeRecently=!!last&&(now-Date.parse(last.replace(" ","T")+"Z")<=week);
+      const days=new Set(events.map(e=>String(e.at||"").slice(0,10)).filter(Boolean));
+      return {id:row.id,name:row.name,email:row.email,level:row.selected_level||"unselected",createdAt:row.created_at||"",completed:completed.length,completedLessonIds:completed,lessonQuizzesPassed:Object.values(scores).filter(v=>v!==null&&v!==undefined&&v!==false).length,practiceActivities,learningDays:days.size,vocabularyTests:(d.vocabTestHistory||[]).length,levelAssessments:(d.levelAssessmentHistory||[]).length,passedLevels:Array.isArray(d.levelAssessments)?d.levelAssessments.length:0,learningActions:events.length||completed.length+practiceActivities,programStartDate:d.programStartDate||"",programCompletedAt:d.programCompletedAt||"",assessmentHistory:Array.isArray(d.levelAssessmentHistory)?d.levelAssessmentHistory.slice(-20).reverse():[],practice,lastProgressUpdate:last,activeRecently};
+    });
+    const levels={};for(const s of students)levels[s.level]=(levels[s.level]||0)+1;
+    const totals={students:students.length,activeRecently:students.filter(s=>s.activeRecently).length,noRecentProgress:students.filter(s=>!s.activeRecently).length,completedLessons:students.reduce((n,s)=>n+s.completed,0),practiceActivities:students.reduce((n,s)=>n+s.practiceActivities,0),lessonQuizzesPassed:students.reduce((n,s)=>n+s.lessonQuizzesPassed,0),learningActions:students.reduce((n,s)=>n+s.learningActions,0),levels:Object.entries(levels).map(([level,count])=>({level,count}))};
+    return json({students,totals});
+  }
+  if(path==="/api/teacher/messages"){
+    if(request.method==="GET"){
+      if(admin){
+        const q=await env.DB.prepare("SELECT m.id,m.student_id,m.topic,m.message,m.reply,m.created_at,m.replied_at,m.reply_seen_at,s.name AS student_name,s.email AS student_email FROM teacher_messages m JOIN students s ON s.id=m.student_id ORDER BY m.id DESC LIMIT 200").all();
+        return json({messages:(q.results||[]).map(m=>({id:m.id,studentId:m.student_id,studentName:m.student_name,studentEmail:m.student_email,topic:m.topic,message:m.message,reply:m.reply,createdAt:m.created_at,repliedAt:m.replied_at,replySeenAt:m.reply_seen_at}))});
+      }
+      const q=await env.DB.prepare("SELECT id,topic,message,reply,created_at,replied_at,reply_seen_at FROM teacher_messages WHERE student_id=? ORDER BY id DESC LIMIT 100").bind(student.id).all();
+      const messages=(q.results||[]).map(m=>({id:m.id,topic:m.topic,message:m.message,reply:m.reply,createdAt:m.created_at,repliedAt:m.replied_at,replySeenAt:m.reply_seen_at}));
+      return json({messages,unreadRepliesCount:messages.filter(m=>m.reply&&!m.replySeenAt).length});
+    }
+    if(request.method==="POST"){
+      const body=await readBody();if(!body)return json({error:"Done mesaj la pa valab."},400);
+      if(body.action==="mark_all_read"){
+        await env.DB.prepare("UPDATE teacher_messages SET reply_seen_at=datetime('now') WHERE student_id=? AND reply IS NOT NULL AND reply_seen_at IS NULL").bind(student.id).run();
+        return json({ok:true});
+      }
+      if(body.action==="reply"){
+        if(!admin)return json({error:"Ou pa gen otorizasyon pou reponn mesaj sa yo."},403);
+        const id=Number(body.id),reply=String(body.reply||"").trim();
+        if(!Number.isInteger(id)||id<1||!reply||reply.length>2000)return json({error:"Repons lan pa valab."},400);
+        await env.DB.prepare("UPDATE teacher_messages SET reply=?,replied_at=datetime('now'),reply_seen_at=NULL WHERE id=?").bind(reply,id).run();
+        return json({ok:true});
+      }
+      const topic=String(body.topic||"Kesyon jeneral").trim().slice(0,100),message=String(body.message||"").trim();
+      if(!message||message.length>2000)return json({error:"Mesaj la dwe gen ant 1 ak 2,000 karaktè."},400);
+      await env.DB.prepare("INSERT INTO teacher_messages (student_id,topic,message) VALUES (?,?,?)").bind(student.id,topic,message).run();
+      return json({ok:true},201);
+    }
+    return json({error:"Metòd sa a pa disponib."},405);
+  }
+  if(path==="/api/community/chat"){
+    if(request.method==="GET"){
+      const q=await env.DB.prepare("SELECT m.id,m.student_id,m.message,m.created_at,m.media_data,m.reply_to_id,m.deleted_at,s.name,s.selected_level,sd.data_json,p.message AS parent_message,p.deleted_at AS parent_deleted,ps.name AS parent_name FROM community_messages m JOIN students s ON s.id=m.student_id LEFT JOIN student_data sd ON sd.student_id=s.id LEFT JOIN community_messages p ON p.id=m.reply_to_id LEFT JOIN students ps ON ps.id=p.student_id ORDER BY m.id DESC LIMIT 100").all();
+      const messages=(q.results||[]).reverse().map(m=>{
+        const d=parseData(m.data_json),replyTo=m.reply_to_id?{id:m.reply_to_id,name:m.parent_name||"Student",message:m.parent_message||"",deletedAt:m.parent_deleted||null}:null;
+        return {id:m.id,studentId:m.student_id,name:m.name,level:m.selected_level||null,message:m.message,mediaData:m.media_data||"",profilePicture:d.profilePicture||"",replyTo,deletedAt:m.deleted_at||null,createdAt:m.created_at};
+      });
+      return json({messages});
+    }
+    if(request.method==="POST"){
+      const body=await readBody();if(!body)return json({error:"Done mesaj la pa valab."},400);
+      const message=String(body.message||"").trim(),media=String(body.mediaData||"");
+      if(message.length>1000)return json({error:"Mesaj la twò long."},400);
+      if(media&&(!/^data:image\/(jpeg|png|webp);base64,/.test(media)||media.length>300000))return json({error:"Foto a pa valab oswa li twò gwo."},400);
+      if(!message&&!media)return json({error:"Ekri yon mesaj oswa chwazi yon foto."},400);
+      const reply=body.replyToId===null||body.replyToId===undefined?null:Number(body.replyToId);
+      if(reply!==null&&(!Number.isInteger(reply)||reply<1))return json({error:"Repons lan pa valab."},400);
+      if(reply!==null){const exists=await env.DB.prepare("SELECT id FROM community_messages WHERE id=? AND deleted_at IS NULL").bind(reply).first();if(!exists)return json({error:"Mesaj w ap reponn lan pa disponib."},404)}
+      const result=await env.DB.prepare("INSERT INTO community_messages (student_id,message,media_data,reply_to_id) VALUES (?,?,?,?)").bind(student.id,message||"",media||null,reply).run();
+      return json({ok:true,id:result.meta?.last_row_id||null},201);
+    }
+    if(request.method==="DELETE"){
+      const body=await readBody();const id=Number(body?.messageId);
+      if(!Number.isInteger(id)||id<1)return json({error:"Mesaj la pa valab."},400);
+      const row=await env.DB.prepare("SELECT student_id FROM community_messages WHERE id=?").bind(id).first();
+      if(!row)return json({error:"Mesaj sa a pa egziste."},404);
+      if(row.student_id!==student.id&&!admin)return json({error:"Ou pa gen dwa efase mesaj sa a."},403);
+      await env.DB.prepare("UPDATE community_messages SET deleted_at=datetime('now'),message='',media_data=NULL WHERE id=?").bind(id).run();
+      return json({ok:true});
+    }
+    return json({error:"Metòd sa a pa disponib."},405);
+  }
+  if(path==="/api/community/profiles"){
+    if(request.method==="GET"){
+      const q=await env.DB.prepare("SELECT profile_key,name,description,avatar FROM community_profiles").all(),profiles={};
+      for(const p of q.results||[])profiles[p.profile_key]={name:p.name,description:p.description,avatar:p.avatar||""};
+      return json({profiles});
+    }
+    if(request.method==="PUT"){
+      if(!admin)return json({error:"Se administratè a sèlman ki ka modifye pwofil kominote a."},403);
+      const body=await readBody();const key=String(body?.key||"");
+      if(!["group","updates"].includes(key))return json({error:"Pwofil sa a pa valab."},400);
+      const name=String(body.name||"").trim(),description=String(body.description||"").trim(),avatar=String(body.avatar||"");
+      if(name.length<2||name.length>80||!description||description.length>300)return json({error:"Non oswa deskripsyon an pa valab."},400);
+      if(avatar&&(!/^data:image\/(jpeg|png|webp);base64,/.test(avatar)||avatar.length>300000))return json({error:"Foto a pa valab oswa li twò gwo."},400);
+      await env.DB.prepare("INSERT INTO community_profiles (profile_key,name,description,avatar,updated_at) VALUES (?,?,?, ?,datetime('now')) ON CONFLICT(profile_key) DO UPDATE SET name=excluded.name,description=excluded.description,avatar=excluded.avatar,updated_at=datetime('now')").bind(key,name,description,avatar).run();
+      return json({profile:{name,description,avatar}});
+    }
+    return json({error:"Metòd sa a pa disponib."},405);
+  }
+  if(path==="/api/speakeasy/updates"){
+    if(request.method==="GET"){
+      const q=await env.DB.prepare("SELECT id,title,message,category,created_at FROM speakeasy_updates ORDER BY id DESC LIMIT 100").all();
+      return json({updates:(q.results||[]).map(x=>({id:x.id,title:x.title,message:x.message,category:x.category,createdAt:x.created_at}))});
+    }
+    if(!admin)return json({error:"Se administratè a sèlman ki ka jere anons yo."},403);
+    if(request.method==="POST"){
+      const body=await readBody(),title=String(body?.title||"").trim(),message=String(body?.message||"").trim(),category=String(body?.category||"announcement");
+      if(title.length<3||title.length>100||!message||message.length>3000||!["announcement","congratulations","app_update"].includes(category))return json({error:"Tit, mesaj oswa kategori anons lan pa valab."},400);
+      const result=await env.DB.prepare("INSERT INTO speakeasy_updates (title,message,category,created_by) VALUES (?,?,?,?)").bind(title,message,category,student.id).run();
+      return json({ok:true,id:result.meta?.last_row_id||null},201);
+    }
+    if(request.method==="DELETE"){
+      const body=await readBody(),id=Number(body?.id);
+      if(!Number.isInteger(id)||id<1)return json({error:"Anons lan pa valab."},400);
+      await env.DB.prepare("DELETE FROM speakeasy_updates WHERE id=?").bind(id).run();
+      return json({ok:true});
+    }
+    return json({error:"Metòd sa a pa disponib."},405);
+  }
+  if(path==="/api/push/public-key"){
+    if(request.method!=="GET")return json({error:"Metòd sa a pa disponib."},405);
+    const row=await env.DB.prepare("SELECT public_key FROM push_config WHERE id=1").first();
+    if(!row?.public_key)return json({error:"Notifikasyon yo poko konfigire sou sèvè a."},503);
+    return json({publicKey:row.public_key});
+  }
+  if(path==="/api/push/subscribe"){
+    if(request.method!=="POST")return json({error:"Metòd sa a pa disponib."},405);
+    const body=await readBody(),endpoint=String(body?.endpoint||""),p256dh=String(body?.keys?.p256dh||""),auth=String(body?.keys?.auth||"");
+    if(!/^https:\/\/.+/.test(endpoint)||endpoint.length>2048||!p256dh||!auth)return json({error:"Abònman notifikasyon an pa valab."},400);
+    await env.DB.prepare("INSERT INTO push_subscriptions (endpoint,student_id,p256dh,auth,expiration_time) VALUES (?,?,?,?,?) ON CONFLICT(endpoint) DO UPDATE SET student_id=excluded.student_id,p256dh=excluded.p256dh,auth=excluded.auth,expiration_time=excluded.expiration_time,updated_at=datetime('now')").bind(endpoint,student.id,p256dh,auth,body.expirationTime?Number(body.expirationTime):null).run();
+    return json({ok:true});
+  }
+  if(path==="/api/auth/google"){
+    if(request.method!=="POST")return json({error:"Metòd sa a pa disponib."},405);
+    if(!env.GOOGLE_CLIENT_ID)return json({error:"Google Sign-In poko konfigire."},503);
+    const body=await readBody(),credential=String(body?.credential||"");
+    if(!credential||credential.length>10000)return json({error:"Google credential la pa valab."},400);
+    const verify=await fetch("https://oauth2.googleapis.com/tokeninfo?id_token="+encodeURIComponent(credential));
+    if(!verify.ok)return json({error:"Google pa t kapab verifye kont sa a."},401);
+    const claims=await verify.json();
+    if(claims.aud!==env.GOOGLE_CLIENT_ID||claims.email_verified!=="true"||!claims.sub||!claims.email)return json({error:"Kont Google sa a pa verifye."},401);
+    const email=String(claims.email).trim().toLowerCase();
+    let row=await env.DB.prepare("SELECT id,name,email,selected_level,google_sub FROM students WHERE email=? COLLATE NOCASE LIMIT 1").bind(email).first();
+    let created=false;
+    if(row&&row.google_sub&&row.google_sub!==claims.sub)return json({error:"Adrès imèl sa a deja konekte ak yon lòt kont Google."},409);
+    if(!row){
+      const id=crypto.randomUUID(),salt=crypto.getRandomValues(new Uint8Array(16)),randomPassword=authBase64(crypto.getRandomValues(new Uint8Array(32)));
+      const hash=await authPasswordHash(randomPassword,salt);
+      await env.DB.prepare("INSERT INTO students (id,name,email,password_hash,password_salt,google_sub) VALUES (?,?,?,?,?,?)").bind(id,String(claims.name||email.split("@")[0]).slice(0,80),email,hash,authBase64(salt),claims.sub).run();
+      await env.DB.prepare("INSERT INTO student_data (student_id,data_json) VALUES (?, '{}')").bind(id).run();
+      row={id,name:String(claims.name||email.split("@")[0]).slice(0,80),email,selected_level:null};created=true;
+    }else if(!row.google_sub){
+      await env.DB.prepare("UPDATE students SET google_sub=?,updated_at=datetime('now') WHERE id=?").bind(claims.sub,row.id).run();
+    }
+    const token=await authCreateSession(env,row.id);
+    return json({student:authStudent(row),created},200,{"set-cookie":authSessionCookie(token)});
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -208,6 +455,8 @@ export default {
     try {
       const accountResponse = await handleAccountApi(request, env, url);
       if (accountResponse) return accountResponse;
+      const platformResponse = await handlePlatformApi(request, env, url);
+      if (platformResponse) return platformResponse;
     } catch (error) {
       console.error("SpeakEasy account API failure:", error);
       if (url.pathname.startsWith("/api/")) {
