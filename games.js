@@ -96,3 +96,11 @@
  // Compatibility alias for older Play & Learn entry points.
  window.LearnPlay = window.playLearnPage;
 })();
+
+// Expose a real global function as well as the window property. Some page
+// renderers resolve legacy page names as bare identifiers (LearnPlay).
+function LearnPlay(){
+  if(typeof window.playLearnPage === 'function') return window.playLearnPage();
+  return '<section class="se-game-space"><div class="se-game-question-card"><h2>Play &amp; Learn</h2><p>The game area is loading. Please refresh the page.</p></div></section>';
+}
+
