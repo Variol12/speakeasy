@@ -109,6 +109,30 @@ upper:['Although the schedule changed, we completed the project {context}.','I w
 advanced:['Given the available evidence, we should reconsider our initial assumption {context}.','The findings appear to indicate a significant change in consumer behavior {context}.','I would welcome a more detailed explanation of the proposed methodology {context}.','Notwithstanding the difficulties, the organization maintained its commitments {context}.','It is essential that we distinguish verified facts from reasonable interpretations {context}.','The outcome may depend on factors that have not yet been fully assessed {context}.','A comprehensive review would help us identify the underlying causes {context}.','Were additional resources available, we could expand the project considerably {context}.','The recommendation should be evaluated in light of its broader implications {context}.','I appreciate the opportunity to discuss the matter from a different perspective {context}.']
 };
 let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null,voiceMediaRecorder=null,voiceMediaStream=null,voiceAudioChunks=[],voicePracticeRecording=false,voicePracticeAudioUrl='';
+let voicePracticeDbPromise=null,voicePracticeCurrentItemId='',voicePracticeEvaluation=null,voicePracticeEvaluating=false;
+function voicePracticeDb(){
+ if(!('indexedDB' in window))return Promise.reject(new Error('IndexedDB is not supported on this device.'));
+ if(!voicePracticeDbPromise)voicePracticeDbPromise=new Promise((resolve,reject)=>{
+  const request=indexedDB.open('speakeasy-voice-recordings',1);
+  request.onupgradeneeded=()=>{const db=request.result;if(!db.objectStoreNames.contains('recordings'))db.createObjectStore('recordings',{keyPath:'id'});};
+  request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error||new Error('Could not open local recording storage.'));
+ });
+ return voicePracticeDbPromise;
+}
+async function voicePracticeSaveAudio(id,blob){
+ const db=await voicePracticeDb();return new Promise((resolve,reject)=>{const tx=db.transaction('recordings','readwrite');tx.objectStore('recordings').put({id,blob,updatedAt:new Date().toISOString(),type:blob.type||'audio/webm'});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||new Error('Could not save this recording.'));});
+}
+async function voicePracticeGetAudio(id){
+ const db=await voicePracticeDb();return new Promise((resolve,reject)=>{const tx=db.transaction('recordings','readonly'),req=tx.objectStore('recordings').get(id);req.onsuccess=()=>resolve(req.result?.blob||null);req.onerror=()=>reject(req.error||new Error('Could not load this recording.'));});
+}
+async function voicePracticeLoadAudio(id){
+ voicePracticeCurrentItemId=id;voicePracticeEvaluation=(store.get('voicePracticeEvaluations',{})||{})[id]||null;
+ if(voicePracticeAudioUrl){URL.revokeObjectURL(voicePracticeAudioUrl);voicePracticeAudioUrl='';}
+ try{const blob=await voicePracticeGetAudio(id);if(blob&&voicePracticeCurrentItemId===id){voicePracticeAudioUrl=URL.createObjectURL(blob);voicePracticeStatus='Anrejistreman kesyon sa a te sove. Ou ka koute l ankò oswa evalye l.';render();}}
+ catch(error){console.warn('SpeakEasy recording restore failed:',error);if(voicePracticeCurrentItemId===id){voicePracticeStatus='Nou pa t kapab relouvri ansyen anrejistreman an sou aparèy sa a.';render();}}
+}
+function voicePracticeSaveEvaluation(id,result){const all=store.get('voicePracticeEvaluations',{})||{};all[id]=result;store.set('voicePracticeEvaluations',all);voicePracticeEvaluation=result;}
+
 const VOICE_DAILY_LIMIT=4,VOICE_CYCLE_SIZE=120;
 function voicePracticeCycleMap(){const v=store.get('voicePracticeCycles',{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}
 function voicePracticeCycle(){const map=voicePracticeCycleMap();let cycle=Math.max(1,Number(map[selected]?.cycle)||1);const finishedOn=map[selected]?.finishedOn||'';if(finishedOn&&practiceToday()>finishedOn){cycle++;map[selected]={cycle,finishedOn:''};store.set('voicePracticeCycles',map)}return cycle}
@@ -128,7 +152,14 @@ function voicePracticeRecord(item){
 function voicePracticeDailyCount(){const row=practiceDailyLog()[practiceToday()];return Array.isArray(row)?row.filter(id=>String(id).startsWith('voice-'+selected+'-cycle')).length:0}
 function voicePracticeAtDailyLimit(){return voicePracticeDailyCount()>=VOICE_DAILY_LIMIT}
 function voicePracticeDay(){const done=voicePracticeDone(),count=done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length;return Math.min(30,Math.max(1,Math.ceil(count/4)))}
-function voicePracticeOpen(index){const next=voicePracticeNextIndex();if(next<0){voicePracticeIndex=0;showPage('voicePractice');return}if(index>next){toast('Finish the previous speaking activity first.');return}if(index===next&&voicePracticeAtDailyLimit()){showPage('practiceHub');toast('You have completed your 4 speaking activities for today. Come back tomorrow.');return}voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';showPage('voicePractice');window.scrollTo({top:0,behavior:'instant'})}
+function voicePracticeOpen(index){
+ const next=voicePracticeNextIndex(),items=voicePracticeItems();
+ if(index<0||index>=items.length)return;
+ if(next>=0&&index>next){toast('Fini aktivite anvan an anvan ou kontinye.');return}
+ if(index===next&&voicePracticeAtDailyLimit()&&!voicePracticeDone().includes(items[index].id)){showPage('practiceHub');toast('Ou fini 4 aktivite pale pou jodi a. Kontinye demen.');return}
+ voicePracticeIndex=index;voicePracticeFeedback=null;voicePracticeTranscript='';voicePracticeStatus='';voicePracticeEvaluation=null;
+ showPage('voicePractice');voicePracticeLoadAudio(items[index].id);window.scrollTo({top:0,behavior:'instant'});
+}
 
 function voicePracticeSpeak(){
   const phrase=voicePracticeItems()[voicePracticeIndex]?.phrase;
@@ -179,16 +210,43 @@ async function voicePracticeStart(){
 }
 function voicePracticeStopTracks(){if(voiceMediaStream){voiceMediaStream.getTracks().forEach(track=>track.stop());voiceMediaStream=null}}
 function voicePracticeStop(){if(voiceMediaRecorder&&voiceMediaRecorder.state!=='inactive'){voicePracticeStatus='Processing your recording…';voicePracticeRecording=false;voiceMediaRecorder.stop();voicePracticeStopTracks();render()}}
-function voicePracticeProcessRecording(){
+async function voicePracticeProcessRecording(){
  voicePracticeRecording=false;voicePracticeStopTracks();
  const type=voiceAudioChunks[0]?.type||'audio/webm';
  const blob=new Blob(voiceAudioChunks,{type});voiceAudioChunks=[];
- if(blob.size<1200){voicePracticeStatus='The recording was too short or no voice was detected. Please record again.';render();return}
- if(voicePracticeAudioUrl)URL.revokeObjectURL(voicePracticeAudioUrl);
- voicePracticeAudioUrl=URL.createObjectURL(blob);
- voicePracticeStatus='Your recording is ready. Play it below, then mark the practice complete.';
- voicePracticeTranscript='';voicePracticeFeedback=null;render();
+ if(blob.size<1200){voicePracticeStatus='Anrejistreman an twò kout oswa pa gen vwa ladan. Tanpri anrejistre ankò.';render();return}
+ const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
+ try{
+  await voicePracticeSaveAudio(item.id,blob);
+  if(voicePracticeAudioUrl)URL.revokeObjectURL(voicePracticeAudioUrl);
+  voicePracticeAudioUrl=URL.createObjectURL(blob);voicePracticeCurrentItemId=item.id;
+  voicePracticeEvaluation=null;
+  voicePracticeStatus='Vwa ou sove pou kesyon sa a. Ou ka koute l, evalye l, epi retounen pita.';
+ }catch(error){
+  voicePracticeStatus='Anrejistreman an pare, men aparèy la pa t kapab sove li. Eseye ankò.';
+  if(voicePracticeAudioUrl)URL.revokeObjectURL(voicePracticeAudioUrl);
+  voicePracticeAudioUrl=URL.createObjectURL(blob);
+ }
+ render();
 }
+async function voicePracticeEvaluate(){
+ const item=voicePracticeItems()[voicePracticeIndex];if(!item||voicePracticeEvaluating)return;
+ let blob=null;try{blob=await voicePracticeGetAudio(item.id)}catch(e){}
+ if(!blob){voicePracticeStatus='Anrejistre repons ou anvan ou mande evalyasyon.';render();return}
+ if(blob.size>4*1024*1024){voicePracticeStatus='Dosye odyo a twò gwo. Tanpri fè yon anrejistreman ki pi kout.';render();return}
+ voicePracticeEvaluating=true;voicePracticeStatus='AI ap koute anrejistreman ou epi prepare evalyasyon an…';render();
+ try{
+  const bytes=new Uint8Array(await blob.arrayBuffer());let binary='';for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+  const audioBase64=btoa(binary);
+  const response=await fetch('/api/voice-evaluation',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({audioBase64,mimeType:blob.type||'audio/webm',expected:item.phrase,level:selected,itemId:item.id})});
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok)throw new Error(data.error||'Evalyasyon AI a pa disponib kounye a.');
+  voicePracticeTranscript=data.transcript||'';voicePracticeSaveEvaluation(item.id,data.evaluation);
+  voicePracticeStatus='Evalyasyon fini. Gade nòt ak konsèy AI a anba anrejistreman an.';
+ }catch(error){voicePracticeStatus=error.message||'Nou pa t kapab evalye anrejistreman an. Eseye ankò.'}
+ finally{voicePracticeEvaluating=false;render()}
+}
+
 function voicePracticeMarkDone(){
  if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
  const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
@@ -198,19 +256,23 @@ function voicePracticeMarkDone(){
 function voicePracticeNext(){if(voicePracticeAtDailyLimit()){showPage('practiceHub');return}const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}voicePracticeOpen(next)}
 function voicePracticePage(){
  const items=voicePracticeItems(),done=voicePracticeDone(),next=voicePracticeNextIndex(),cycle=voicePracticeCycle(),completed=done.filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+cycle+'-')).length,limited=voicePracticeAtDailyLimit(),day=voicePracticeDay();
- if(next>=0&&voicePracticeIndex!==next&&!done.includes(items[voicePracticeIndex]?.id)){voicePracticeIndex=next}
- const current=items[Math.min(voicePracticeIndex,VOICE_CYCLE_SIZE-1)];
- return '<div class="voicePractice-screen">'+pageHead('VOICE PRACTICE','Speak English out loud','Listen to the example, say the same phrase, and check the words your browser recognizes.')+
- '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>Day '+day+' of 30 · Cycle '+cycle+'</span></div><div class="progressline"><i style="width:'+(completed/VOICE_CYCLE_SIZE*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+voicePracticeDailyCount()+'/4 speaking activities</b><span>'+(limited?'Daily limit reached.':'Complete four speaking activities today to finish today’s target.')+'</span></div>'+(limited?'<div class="notice good"><b>Great work!</b><p>You have completed your 4 speaking activities for today. Continue tomorrow from the same day if you still have activities left.</p></div>':'')+
- (next<0?'<div class="notice good">Excellent work! You completed all 30 days of this speaking cycle. Your next 30-day cycle will begin tomorrow.</div>':
- '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)||voicePracticeRecording?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record your voice</button><button class="btn secondary" type="button" onclick="voicePracticeStop()" '+(voicePracticeRecording?'':'hidden')+'>Stop recording</button><button class="btn secondary" type="button" onclick="voicePracticeMarkDone()" '+(limited||done.includes(current.id)?'disabled':'')+'>✓ I practiced this phrase</button></div>'+
- (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+(voicePracticeAudioUrl?'<div class="voicePractice-recording"><b>Your recording</b><audio controls playsinline src="'+voicePracticeAudioUrl+'" style="width:100%;margin-top:8px"></audio></div>':'')+
- (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
- (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
- (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
- ((voicePracticeFeedback?.ok||done.includes(current.id))?'<button class="btn voicePractice-next" type="button" onclick="voicePracticeNext()">Next practice →</button>':'')+
- '<p class="voicePractice-note">Use microphone checking when your browser supports it. If it does not, listen to the example, repeat the phrase aloud, then tap “I practiced this phrase”. SpeakEasy does not store an audio recording.</p></div>')+
- '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\'practiceHub\')">← Back to Practice</button></div></section></div>';
+ if(next>=0&&voicePracticeIndex!==next&&!done.includes(items[voicePracticeIndex]?.id))voicePracticeIndex=next;
+ const current=items[Math.min(voicePracticeIndex,VOICE_CYCLE_SIZE-1)],currentDone=done.includes(current.id),hasAudio=!!voicePracticeAudioUrl,ev=voicePracticeEvaluation;
+ const scoreCard=(label,key)=>'<div class="voicePractice-score"><span>'+label+'</span><b>'+Math.max(0,Math.min(100,Number(ev?.scores?.[key])||0))+'/100</b></div>';
+ return '<div class="voicePractice-screen">'+pageHead('PRATIK PALE','Pratik pale anglè','Koute modèl la, anrejistre repons ou, epi resevwa konsèy pou amelyore anglè ou.')+
+ '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>Jou '+day+' sou 30 · Sik '+cycle+'</span></div><div class="progressline"><i style="width:'+(completed/VOICE_CYCLE_SIZE*100)+'%"></i></div><div class="voicePractice-daily"><b>Jodi a: '+voicePracticeDailyCount()+'/4 aktivite pale</b><span>'+(limited?'Ou rive nan limit jodi a.':'Fini kat aktivite pale pou objektif jodi a.')+'</span></div>'+
+ (limited?'<div class="notice good"><b>Bon travay!</b><p>Ou fini kat aktivite pale pou jodi a. Kontinye demen.</p></div>':'')+
+ '<div class="voicePractice-card"><div class="eyebrow">JOU '+day+' · KESYON '+(voicePracticeIndex+1)+' SOU '+VOICE_CYCLE_SIZE+'</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Koute fraz anglè a, epi repete li ak pwòp vwa ou.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div>'+
+ '<div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Koute modèl anglè a</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||voicePracticeRecording?'disabled':'')+'>🎙️ Anrejistre vwa mwen</button><button class="btn secondary" type="button" onclick="voicePracticeStop()" '+(voicePracticeRecording?'':'hidden')+'>Sispann anrejistre</button></div>'+
+ (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
+ (hasAudio?'<div class="voicePractice-recording"><b>Anrejistreman kesyon sa a</b><audio controls playsinline src="'+voicePracticeAudioUrl+'" style="width:100%;margin-top:8px"></audio><button class="btn" type="button" onclick="voicePracticeEvaluate()" '+(voicePracticeEvaluating?'disabled':'')+' style="margin-top:12px">'+(voicePracticeEvaluating?'AI ap evalye…':'Evalye vwa mwen ak AI')+'</button></div>':'')+
+ (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>Sa AI a tande:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
+ (ev?'<section class="voicePractice-ai-result"><div class="eyebrow">REZILTA EVALYASYON AI</div><div class="voicePractice-overall"><b>'+Math.max(0,Math.min(100,Number(ev.overallScore)||0))+'/100</b><span>Nòt jeneral</span></div><div class="voicePractice-scores">'+scoreCard('Pwononsyasyon','pronunciation')+scoreCard('Fasilite nan pale','fluency')+scoreCard('Klète vwa','clarity')+scoreCard('Gramè','grammar')+scoreCard('Vokabilè','vocabulary')+'</div><div class="voicePractice-feedback"><h3>Sa ou fè byen</h3><p>'+seEscape(ev.strengths||'Kontinye pratike.')+'</p><h3>Sa pou amelyore</h3><p>'+seEscape(ev.improvements||'Kontinye travay sou fraz yo.')+'</p><h3>Konsèy pwofesè AI a</h3><p>'+seEscape(ev.recommendation||'Koute modèl la epi repete fraz la.')+'</p><small>'+seEscape(ev.scoringNote||'Nòt yo se estimasyon aprantisaj ki baze sou analiz odyo ak transkripsyon.')+'</small></div></section>':'')+
+ (currentDone?'<div class="notice good">✓ Ou te fini aktivite sa a deja. Anrejistreman ak evalyasyon ou rete disponib.</div>':'<button class="btn" type="button" onclick="voicePracticeMarkDone()" '+(!hasAudio?'disabled':'')+'>✓ Make kòm fini</button>')+
+ '<div class="voicePractice-nav" style="display:flex;gap:10px;justify-content:space-between;margin-top:18px"><button class="btn secondary" type="button" onclick="voicePracticeOpen('+Math.max(0,voicePracticeIndex-1)+')" '+(voicePracticeIndex===0||!done.includes(items[voicePracticeIndex-1]?.id)?'disabled':'')+'>← Kesyon anvan an</button><button class="btn" type="button" onclick="voicePracticeNext()" '+(!currentDone||next<0?'disabled':'')+'>Pwochen kesyon →</button></div>'+
+ '<div class="voicePractice-history"><b>Anrejistreman kesyon ki fini</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">'+items.slice(0,Math.min(next<0?VOICE_CYCLE_SIZE:next+1,VOICE_CYCLE_SIZE)).filter(x=>done.includes(x.id)).slice(-12).map(x=>'<button class="btn secondary" type="button" onclick="voicePracticeOpen('+x.number+')" style="padding:8px 11px;font-size:12px">Kesyon '+(x.number+1)+' ✓</button>').join('')+'</div></div>'+
+ '<p class="voicePractice-note">Anrejistreman yo sove sou aparèy sa a pou chak kesyon apa. Lè ou retounen sou yon kesyon, ou ka koute ansyen vwa ou. Ou ka ranplase l ak yon nouvo anrejistreman.</p></div>'+
+ '<div class="voicePractice-footer"><button class="btn secondary" type="button" onclick="showPage(\'practiceHub\')">← Retounen nan pratik</button></div></section></div>';
 }
 
 function practiceHubPage(){
