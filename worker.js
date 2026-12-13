@@ -137,7 +137,7 @@ async function handleAccountApi(request, env, url) {
     if(!row || !row.password_hash || !row.password_salt || !await authVerifyPassword(password,row.password_salt,row.password_hash))
       return json({error:"Adrès imèl oswa modpas la pa kòrèk."},401);
     const token=await authCreateSession(env,row.id);
-    return json({student:authStudent(row)},{status:200,"set-cookie":authSessionCookie(token)});
+    return json({student:authStudent(row)},200,{"set-cookie":authSessionCookie(token)});
   }
   if (path === "/api/auth/password" && request.method === "POST") {
     const row=await authCurrentStudent(request,env);
