@@ -108,7 +108,7 @@ intermediate:['I would appreciate your help with this task {context}.','The team
 upper:['Although the schedule changed, we completed the project {context}.','I would like to clarify one important point before we continue {context}.','The proposal offers several advantages, but it also presents challenges {context}.','We should consider the long-term consequences of this decision {context}.','Her explanation was persuasive because it included reliable evidence {context}.','Please let me know if you would recommend a different approach {context}.','Despite the unexpected delay, the team remained focused {context}.','The results suggest that our original strategy needs improvement {context}.','I understand your concerns, and I would like to address them {context}.','The information should be reviewed carefully before it is shared {context}.'],
 advanced:['Given the available evidence, we should reconsider our initial assumption {context}.','The findings appear to indicate a significant change in consumer behavior {context}.','I would welcome a more detailed explanation of the proposed methodology {context}.','Notwithstanding the difficulties, the organization maintained its commitments {context}.','It is essential that we distinguish verified facts from reasonable interpretations {context}.','The outcome may depend on factors that have not yet been fully assessed {context}.','A comprehensive review would help us identify the underlying causes {context}.','Were additional resources available, we could expand the project considerably {context}.','The recommendation should be evaluated in light of its broader implications {context}.','I appreciate the opportunity to discuss the matter from a different perspective {context}.']
 };
-let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null,voiceMediaRecorder=null,voiceMediaStream=null,voiceAudioChunks=[],voicePracticeRecording=false;
+let voicePracticeIndex=0,voicePracticeFeedback=null,voicePracticeTranscript='',voicePracticeStatus='',voiceRecognition=null,voiceMediaRecorder=null,voiceMediaStream=null,voiceAudioChunks=[],voicePracticeRecording=false,voicePracticeAudioUrl='';
 const VOICE_DAILY_LIMIT=4,VOICE_CYCLE_SIZE=120;
 function voicePracticeCycleMap(){const v=store.get('voicePracticeCycles',{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}
 function voicePracticeCycle(){const map=voicePracticeCycleMap();let cycle=Math.max(1,Number(map[selected]?.cycle)||1);const finishedOn=map[selected]?.finishedOn||'';if(finishedOn&&practiceToday()>finishedOn){cycle++;map[selected]={cycle,finishedOn:''};store.set('voicePracticeCycles',map)}return cycle}
@@ -179,27 +179,15 @@ async function voicePracticeStart(){
 }
 function voicePracticeStopTracks(){if(voiceMediaStream){voiceMediaStream.getTracks().forEach(track=>track.stop());voiceMediaStream=null}}
 function voicePracticeStop(){if(voiceMediaRecorder&&voiceMediaRecorder.state!=='inactive'){voicePracticeStatus='Processing your recording…';voicePracticeRecording=false;voiceMediaRecorder.stop();voicePracticeStopTracks();render()}}
-async function voicePracticeProcessRecording(){
+function voicePracticeProcessRecording(){
  voicePracticeRecording=false;voicePracticeStopTracks();
  const type=voiceAudioChunks[0]?.type||'audio/webm';
- const blob=new Blob(voiceAudioChunks,{type});
- voiceAudioChunks=[];
+ const blob=new Blob(voiceAudioChunks,{type});voiceAudioChunks=[];
  if(blob.size<1200){voicePracticeStatus='The recording was too short or no voice was detected. Please record again.';render();return}
- if(blob.size>5*1024*1024){voicePracticeStatus='This recording is too large. Please keep it short and try again.';render();return}
- try{
-  voicePracticeStatus='Checking what you said…';render();
-  const form=new FormData();form.append('audio',blob,'speaking-practice.'+(type.includes('mp4')?'mp4':type.includes('ogg')?'ogg':'webm'));
-  const response=await fetch('/api/speech/transcribe',{method:'POST',credentials:'same-origin',body:form});
-  const result=await response.json().catch(()=>({}));
-  if(!response.ok)throw new Error(result.error||'Speech checking is temporarily unavailable.');
-  const spoken=String(result.text||'').trim(),target=voicePracticeItems()[voicePracticeIndex]?.phrase||'';
-  voicePracticeTranscript=spoken;
-  if(voicePracticeSimilarity(target,spoken)>=.78){
-   voicePracticeRecord(voicePracticeItems()[voicePracticeIndex]);
-   voicePracticeFeedback={ok:true,message:'Great match! SpeakEasy recognized the phrase you practiced.'};
-  }else voicePracticeFeedback={ok:false,message:spoken?'SpeakEasy heard your words, but they do not match the full phrase yet. Listen again and retry.':'No clear words were detected. Speak a little louder and try again.'};
-  voicePracticeStatus='';render();
- }catch(error){voicePracticeStatus=error?.message||'We could not check this recording. Please try again.';render()}
+ if(voicePracticeAudioUrl)URL.revokeObjectURL(voicePracticeAudioUrl);
+ voicePracticeAudioUrl=URL.createObjectURL(blob);
+ voicePracticeStatus='Your recording is ready. Play it below, then mark the practice complete.';
+ voicePracticeTranscript='';voicePracticeFeedback=null;render();
 }
 function voicePracticeMarkDone(){
  if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
@@ -216,7 +204,7 @@ function voicePracticePage(){
  '<section class="panel voicePractice-panel"><div class="voicePractice-meta"><b>'+seEscape((CUR.find(x=>x.id===selected)||CUR[0]).name)+'</b><span>Day '+day+' of 30 · Cycle '+cycle+'</span></div><div class="progressline"><i style="width:'+(completed/VOICE_CYCLE_SIZE*100)+'%"></i></div><div class="voicePractice-daily"><b>Today: '+voicePracticeDailyCount()+'/4 speaking activities</b><span>'+(limited?'Daily limit reached.':'Complete four speaking activities today to finish today’s target.')+'</span></div>'+(limited?'<div class="notice good"><b>Great work!</b><p>You have completed your 4 speaking activities for today. Continue tomorrow from the same day if you still have activities left.</p></div>':'')+
  (next<0?'<div class="notice good">Excellent work! You completed all 30 days of this speaking cycle. Your next 30-day cycle will begin tomorrow.</div>':
  '<div class="voicePractice-card"><div class="eyebrow">DAY '+day+' · ACTIVITY '+((next%4)+1)+' OF 4</div><h2>Listen and speak</h2><p class="voicePractice-instruction">Listen to the English example, then tap the microphone and repeat it clearly.</p><div class="voicePractice-phrase">'+seEscape(current.phrase)+'</div><div class="voicePractice-actions"><button class="btn" type="button" onclick="voicePracticeSpeak()">▶ Listen to English example</button><button class="btn secondary" type="button" onclick="voicePracticeStart()" '+(limited||done.includes(current.id)||voicePracticeRecording?'disabled':'')+'><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Record your voice</button><button class="btn secondary" type="button" onclick="voicePracticeStop()" '+(voicePracticeRecording?'':'hidden')+'>Stop recording</button><button class="btn secondary" type="button" onclick="voicePracticeMarkDone()" '+(limited||done.includes(current.id)?'disabled':'')+'>✓ I practiced this phrase</button></div>'+
- (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+
+ (voicePracticeStatus?'<p class="voicePractice-status" role="status">'+seEscape(voicePracticeStatus)+'</p>':'')+(voicePracticeAudioUrl?'<div class="voicePractice-recording"><b>Your recording</b><audio controls playsinline src="'+voicePracticeAudioUrl+'" style="width:100%;margin-top:8px"></audio></div>':'')+
  (voicePracticeTranscript?'<div class="voicePractice-transcript"><b>What SpeakEasy heard:</b><p>'+seEscape(voicePracticeTranscript)+'</p></div>':'')+
  (voicePracticeFeedback?'<div class="notice '+(voicePracticeFeedback.ok?'good':'bad')+'"><b>'+(voicePracticeFeedback.ok?'✓ Great job!':'Try again')+'</b><p>'+seEscape(voicePracticeFeedback.message)+'</p></div>':'')+
  (done.includes(current.id)?'<div class="notice good">✓ You have already completed this activity.</div>':'')+
