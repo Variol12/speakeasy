@@ -49,11 +49,22 @@ jobs:
         working-directory: mobile/android
         run: |
           chmod +x ./gradlew
-          ./gradlew assembleDebug
+          for attempt in 1 2 3 4; do
+            ./gradlew assembleDebug && exit 0
+            echo "Android dependency/build attempt $attempt failed; retrying after a short pause."
+            sleep 30
+          done
+          exit 1
 
       - name: Build release bundle for validation
         working-directory: mobile/android
-        run: ./gradlew bundleRelease
+        run: |
+          for attempt in 1 2 3 4; do
+            ./gradlew bundleRelease && exit 0
+            echo "Release bundle attempt $attempt failed; retrying after a short pause."
+            sleep 30
+          done
+          exit 1
 
       - name: Upload Android test APK
         uses: actions/upload-artifact@v4
