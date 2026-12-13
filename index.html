@@ -1356,7 +1356,23 @@ const ANAMES=["Maya","Daniel","Sofia","Noah","Ava","Ethan","Lina","Samuel","Grac
 function assessmentProgram(){const x=store.get("dailyLevelAssessmentProgram",{}),p={month:Math.max(1,Number(x.month)||1),day:Math.min(30,Math.max(1,Number(x.day)||1)),completed:x.completed&&typeof x.completed==="object"?x.completed:{},attempts:x.attempts&&typeof x.attempts==="object"?x.attempts:{},active:x.active&&typeof x.active==="object"?x.active:null,history:Array.isArray(x.history)?x.history:[],nextDayUnlockDate:x.nextDayUnlockDate||null};if(p.nextDayUnlockDate&&new Date().toLocaleDateString("en-CA")>=p.nextDayUnlockDate){if(p.day===30){p.month++;p.day=1}else p.day++;p.nextDayUnlockDate=null;p.active=null;store.set("dailyLevelAssessmentProgram",p)}return p}
 function saveAssessmentProgram(x){store.set("dailyLevelAssessmentProgram",x)}
 function aKey(p,i){return p.month+"-"+p.day+"-"+i}
-function aOptions(correct,wrong1,wrong2,seed){const v=[correct,wrong1,wrong2],shift=seed%3;return {options:v.map((_,i)=>v[(i+shift)%3]),correct:(3-shift)%3}}
+function aOptions(correct,wrong1,wrong2,seed){
+ const clean=v=>String(v??"").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/^[\\s]*(the|a|an)\\s+/,"").replace(/[^a-z0-9]+/g," ").trim();
+ const same=(a,b)=>clean(a)===clean(b);
+ const poolFor=value=>{
+  const groups=[APLACES,ADAYS,ANAMES,AACTS,["to improve English","to prepare for an exam","to meet a new friend","to learn five new words","to become a better reader"],ASSESSMENT_WORDS.map(x=>x[1])];
+  for(const group of groups)if(group.some(x=>same(x,value)))return group;
+  return [];
+ };
+ const values=[correct,wrong1,wrong2],unique=[correct],keys=new Set([clean(correct)]);
+ for(const candidate of values.slice(1)){const key=clean(candidate);if(key&&!keys.has(key)){unique.push(candidate);keys.add(key)}}
+ const pool=poolFor(correct);
+ for(let offset=0;unique.length<3&&offset<pool.length*2;offset++){const candidate=pool[(seed+offset)%pool.length],key=clean(candidate);if(key&&!keys.has(key)){unique.push(candidate);keys.add(key)}}
+ const fallback=["a different place","another day","a different person","a separate activity","to solve a problem","to visit a friend","to study mathematics","to play a sport","to cook dinner","to read a newspaper","to travel abroad","to help a neighbor"];
+ for(let offset=0;unique.length<3&&offset<fallback.length;offset++){const candidate=fallback[(seed+offset)%fallback.length],key=clean(candidate);if(key&&!keys.has(key)){unique.push(candidate);keys.add(key)}}
+ const shift=((seed%3)+3)%3,options=unique.slice(0,3).map((_,i)=>unique[(i+shift)%3]);
+ return {options,correct:(3-shift)%3};
+}
 function aStory(day,month){const n=day-1+(month-1)*7,name=ANAMES[n%12],place=APLACES[n*3%10],weekday=ADAYS[n*2%7],activity=AACTS[n*5%10],time=["8:00 a.m.","9:30 a.m.","10:00 a.m.","2:00 p.m.","3:30 p.m."][n%5],goal=["to improve English","to prepare for an exam","to meet a new friend","to learn five new words","to become a better reader"][n%5];return {name,place,weekday,activity,goal,text:name+" visits "+place+" every "+weekday+". The visit begins at "+time+". "+name+" "+activity+" because "+name+" wants "+goal+". Before going home, "+name+" writes three new sentences in a notebook."}}
 function assessmentQuestionSet(k,day,month){const seed=(month-1)*30+day-1;
  if(k===0)return Array.from({length:5},(_,i)=>{const n=seed*5+i,s=ASUBJ[n%12],v=AVERBS[(n*3+Math.floor(n/7))%15],singular=!["They","We","I","The students","The children","My friends"].includes(s),right=singular?(v==="go"?"goes":v==="watch"||v==="wash"?"watches":v.endsWith("e")?v+"s":v.endsWith("y")?v.slice(0,-1)+"ies":v+"s"):v,wrong=singular?v:v+"s",o=aOptions(right,wrong,singular?v+"ing":"is "+v+"ing",n);return {q:"Choose the correct verb: "+s+" ___ "+(v==="go"?"to school":v==="read"?"books":v==="study"?"English":v+" every day")+".",options:o.options,correct:o.correct}});
