@@ -92,4 +92,7 @@
   const opts=q.o.map((o,i)=>'<button type="button" class="se-game-option '+(g.answered&&i===q.a?'correct':g.answered&&i===g.choice?'wrong':'')+'" '+(g.answered?'disabled':'')+' onclick="answerSpeakEasyGame('+i+')">'+esc(o)+'</button>').join('');
   return '<div class="se-game-play"><div class="se-game-play-head"><button class="se-game-back" onclick="gameHubAgain()">← Game space</button><span class="se-game-score-pill">⭐ '+g.score+' correct</span></div><div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);font-weight:800"><span>'+esc(g.game.title)+'</span><span>QUESTION '+(g.index+1)+' / '+g.questions.length+'</span></div><div class="se-game-progress"><i style="width:'+pct+'%"></i></div><section class="se-game-question-card"><div class="se-game-question-kicker">YOUR NEXT CHALLENGE</div><h2>'+esc(q.q)+'</h2><p>Take your time. Choose the best answer.</p>'+(q.listen?'<button class="se-game-listen" onclick="speakGamePrompt()">▶ Listen to the English sentence</button>':'')+'<div class="se-game-options">'+opts+'</div>'+(g.answered?'<div class="se-game-feedback '+(g.choice===q.a?'good':'')+'"><b>'+(g.choice===q.a?'Correct!':'Not quite — keep going!')+'</b><br>'+esc(q.e)+'</div><button class="se-game-next" onclick="nextSpeakEasyQuestion()">'+(g.index===g.questions.length-1?'Finish challenge':'Next question →')+'</button>':'')+'</section></div>';
  };
+
+ // Compatibility alias for older Play & Learn entry points.
+ window.LearnPlay = window.playLearnPage;
 })();
