@@ -198,8 +198,9 @@ async function handlePlatformApi(request, env, url) {
     if(origin&&origin!==url.origin)return json({error:"Demann sa a pa soti nan SpeakEasy la."},403);
   }
   const student=await authCurrentStudent(request,env);
-  if(!student) return json({error:"Sesyon an fini. Konekte ankò."},401);
-  const admin=String(student.email||"").toLowerCase()==="khabylame752@gmail.com";
+  // Google sign-in is the one unauthenticated route in this handler; it creates the session.
+  if(!student && path!=="/api/auth/google") return json({error:"Sesyon an fini. Konekte ankò."},401);
+  const admin=String(student?.email||"").toLowerCase()==="khabylame752@gmail.com";
   const readBody=async()=>{try{return await request.json()}catch{return null}};
   const parseData=value=>{try{const x=JSON.parse(value||"{}");return x&&typeof x==="object"&&!Array.isArray(x)?x:{}}catch{return {}}};
   const getSaved=async id=>{
