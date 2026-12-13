@@ -81,10 +81,11 @@ function practiceUniqueOptions(options,correctIndex,pool=[]){
 function practiceActivities(){
  const seeds=PRACTICE_BANK[selected]||PRACTICE_BANK.starter;
  const activities=[];
- for(let round=0;round<12;round++){
+ for(let round=0;activities.length<120;round++){
+  const setting=PRACTICE_VARIANTS[round%PRACTICE_VARIANTS.length];
   seeds.forEach((seed,index)=>{
+   if(activities.length>=120)return;
    const [title,category,question,options,correct,explanation]=seed;
-   const setting=PRACTICE_VARIANTS[round];
    const safe=practiceUniqueOptions(options,correct,seeds.flatMap(item=>Array.isArray(item[3])?item[3]:[]));
    activities.push([
     title+' · '+setting,
@@ -103,7 +104,7 @@ function practiceTodayIds(){const log=practiceDailyLog();const row=log[practiceT
 function practiceDailyCount(){return practiceTodayIds().filter(id=>!String(id).startsWith('voice-')&&String(id).includes('-'+selected+'-')).length}
 function practiceAtDailyLimit(){return practiceDailyCount()>=PRACTICE_DAILY_LIMIT}
 function practiceDailyMessage(){
- return '<div class="notice good practice-daily-limit" style="margin-top:16px"><b>Bravo! 🎉</b><p><strong>English:</strong> You have completed your 4 activities for today! Great job. Come back tomorrow for 4 new activities.</p><p><strong>Kreyòl:</strong> Ou fini 4 aktivite ou yo pou jodi a! Bèl travay. Tounen demen pou 3 nouvo aktivite.</p></div>';
+ return '<div class="notice good practice-daily-limit" style="margin-top:16px"><b>Bravo! 🎉</b><p><strong>English:</strong> You have completed your 4 activities for today! Great job. Come back tomorrow for 4 new activities.</p><p><strong>Kreyòl:</strong> Ou fini 4 aktivite ou yo pou jodi a! Bèl travay. Tounen demen pou 4 nouvo aktivite.</p></div>';
 }
 
 /* Speaking plan: 30 days per cycle, four completed speaking activities per day. */
@@ -296,7 +297,7 @@ function practiceHubPage(){
  const visible=Math.max(1,next<0?list.length:next+1);
  const reachedDaily=today>=PRACTICE_DAILY_LIMIT;
  return '<div class="practiceHub-screen"><div class="greeting" style="align-items:flex-start"><div><div class="eyebrow">PRATIK ANGLE</div><h1 class="sectiontitle">Sant pratik mwen</h1><p class="subtext">Fè jiska 4 aktivite chak jou. Pase chak egzèsis pou debloke pwochen an.</p></div><div style="display:flex;align-items:center;justify-content:center;flex:0 0 48px;background:transparent;padding:0;border:0;box-shadow:none"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 8h13a5 5 0 0 1 5 5v27H13a5 5 0 0 1-5-5Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><path d="M40 8H27a5 5 0 0 0-5 5v27h13a5 5 0 0 0 5-5Z" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><path d="M15 17h6m-6 6h6m7-6h6m-6 6h6" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round"/></svg></div></div>'+
- '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(practiceActivityId(i))).length+'/120 aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(list.filter((x,i)=>done.includes(practiceActivityId(i))).length/120*100)+'%"></i></div><div class="practice-daily-progress"><b>Aktivite jodi a: '+today+'/3</b><span>'+(reachedDaily?'Limit jodi a rive.':'Ou ka fè '+(4-today)+' lòt aktivite jodi a.')+'</span></div>'+
+ '<section class="panel" style="max-width:920px"><div class="progressmeta"><span>Nivo: '+seEscape(level)+'</span><b>'+list.filter((x,i)=>done.includes(practiceActivityId(i))).length+'/120 aktivite fini</b></div><div class="progressline"><i style="width:'+Math.round(list.filter((x,i)=>done.includes(practiceActivityId(i))).length/120*100)+'%"></i></div><div class="practice-daily-progress"><b>Aktivite jodi a: '+today+'/4</b><span>'+(reachedDaily?'Limit jodi a rive.':'Ou ka fè '+(4-today)+' lòt aktivite jodi a.')+'</span></div>'+
  (reachedDaily?practiceDailyMessage():'')+
  '<div class="voicePractice-entry"><div><b><svg class="mic-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="vertical-align:middle;margin-right:7px;flex-shrink:0"><rect x="8" y="3" width="8" height="13" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/></svg>Pratik pale anglè</b><small>4 aktivite pale chak jou · 30 jou nan chak sik.</small><small>Jou '+voicePracticeDay()+' sou 30 · '+voicePracticeDailyCount()+'/4 fini jodi a.</small></div><button class="btn" onclick="voicePracticeOpen(voicePracticeNextIndex())">Kòmanse pale →</button></div>'+
  '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px">'+list.slice(0,visible).map((a,i)=>{const ok=done.includes(practiceActivityId(i)),isNext=i===next,canOpen=ok||(isNext&&!reachedDaily);return '<button class="activity practice-activity-card '+(ok?'is-complete':isNext?'is-next':'is-locked')+'" style="text-align:left;border:1px solid var(--line);border-radius:14px;padding:15px;cursor:'+(canOpen?'pointer':'not-allowed')+'" '+(canOpen?'onclick="openPracticeActivity('+i+')"':'disabled')+'><div class="acticon">'+(ok?'✓':isNext?'▶':'🔒')+'</div><div style="flex:1"><b>'+seEscape(a[0])+'</b><small>'+seEscape(a[1])+' · '+(ok?'Fini':isNext?(reachedDaily?'Tounen demen':'Aktivite aktyèl'):'Fè aktivite anvan an')+'</small></div></button>'}).join('')+'</div>'+(next<0?'<div class="notice good" style="margin-top:16px">Bravo! Ou fini tout 120 aktivite nan sik aprantisaj sa a pou nivo sa a.</div>':'')+'</section></div>';
