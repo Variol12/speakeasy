@@ -234,6 +234,7 @@ async function voicePracticeProcessRecording(){
 }
 async function voicePracticeEvaluate(){
  const item=voicePracticeItems()[voicePracticeIndex];if(!item||voicePracticeEvaluating)return;
+ if(voicePracticeEvaluation){voicePracticeStatus='Kesyon sa a deja gen evalyasyon li. Gade rezilta yo anba a.';render();return}
  let blob=null;try{blob=await voicePracticeGetAudio(item.id)}catch(e){}
  if(!blob){voicePracticeStatus='Anrejistre repons ou anvan ou mande evalyasyon.';render();return}
  if(blob.size>1100000){voicePracticeStatus='Dosye odyo a twò gwo. Tanpri fè yon anrejistreman ki pi kout, jiska 45 segonn.';render();return}
