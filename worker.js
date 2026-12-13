@@ -866,9 +866,6 @@ export default {
       if (!env.AI || typeof env.AI.run !== "function") return json({ error: "Sèvis AI a poko aktive sou Cloudflare." }, 503);
       const ip = request.headers.get("CF-Connecting-IP") || "unknown";
       if (!allowRequest("voice-evaluation:" + ip)) return json({ error: "Ou voye twòp evalyasyon. Tann yon ti moman epi eseye ankò." }, 429);
-      // Hard daily cap for this feature keeps its expected use inside the shared free Workers AI allowance.
-      const dailySlot = await env.DB.prepare("INSERT INTO ai_daily_usage (usage_date, voice_evaluations) VALUES (date('now'), 1) ON CONFLICT(usage_date) DO UPDATE SET voice_evaluations = voice_evaluations + 1, updated_at = datetime('now') WHERE voice_evaluations < 50 RETURNING voice_evaluations").first();
-      if (!dailySlot) return json({ error: "SpeakEasy rive nan limit evalyasyon AI gratis pou jodi a. Limit la ap rekòmanse demen; ou p ap bezwen peye." }, 429);
       let rawBody;
       try { rawBody = await request.text(); } catch { return json({ error: "Nou pa kapab li anrejistreman an." }, 400); }
       if (rawBody.length > 1_600_000) return json({ error: "Anrejistreman an twò gwo. Fè yon anrejistreman ki pi kout." }, 413);
@@ -878,6 +875,9 @@ export default {
       const expected = typeof body.expected === "string" ? body.expected.trim().slice(0, 500) : "";
       if (!audioBase64 || !expected) return json({ error: "Nou bezwen anrejistreman an ak fraz pou pratike a." }, 400);
       if (audioBase64.length > 1_500_000 || !/^[A-Za-z0-9+/=]+$/.test(audioBase64)) return json({ error: "Done odyo yo pa valab oswa yo twò gwo." }, 413);
+      // Hard daily cap for this feature keeps its expected use inside the shared free Workers AI allowance.
+      const dailySlot = await env.DB.prepare("INSERT INTO ai_daily_usage (usage_date, voice_evaluations) VALUES (date('now'), 1) ON CONFLICT(usage_date) DO UPDATE SET voice_evaluations = voice_evaluations + 1, updated_at = datetime('now') WHERE voice_evaluations < 50 RETURNING voice_evaluations").first();
+      if (!dailySlot) return json({ error: "SpeakEasy rive nan limit evalyasyon AI gratis pou jodi a. Limit la ap rekòmanse demen; ou p ap bezwen peye." }, 429);
       try {
         const transcription = await env.AI.run("@cf/openai/whisper-large-v3-turbo", {
           audio: audioBase64,
