@@ -634,8 +634,8 @@ export default {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       const origin = request.headers.get("Origin");
       if (origin !== url.origin) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
-      if (!env.AI || typeof env.AI.run !== "function") {
-        return json({ error: "Sèvis AI a poko aktive sou Cloudflare." }, 503);
+      if ((!env.AI || typeof env.AI.run !== "function") && !(typeof env.GROQ_API_KEY === "string" && env.GROQ_API_KEY.trim())) {
+        return json({ error: "Sèvis AI a pa disponib. Verifye Workers AI oswa koneksyon founisè sekou a." }, 503);
       }
       const ip = request.headers.get("CF-Connecting-IP") || "unknown";
       if (!allowRequest("tutor:" + ip)) return json({ error: "Ou voye twòp mesaj twò vit. Tann yon minit epi eseye ankò." }, 429);
@@ -658,23 +658,51 @@ export default {
       if (!messages.length || messages[messages.length - 1].role !== "user") {
         return json({ error: "Ekri yon kesyon anvan ou voye mesaj la." }, 400);
       }
-      try {
-        const result = await env.AI.run(MODEL, {
-          messages: [
-            { role: "system", content: systemPrompt(level, mode) },
-            ...messages
-          ],
-          max_tokens: 450,
-          temperature: 0.45
-        });
-        const reply = result?.response || result?.choices?.[0]?.message?.content || result?.result?.response;
-        if (typeof reply !== "string" || !reply.trim()) {
-          return json({ error: "Modèl AI a pa retounen yon repons. Eseye ankò." }, 502);
+      const tutorMessages = [
+        { role: "system", content: systemPrompt(level, mode) },
+        ...messages
+      ];
+      if (env.AI && typeof env.AI.run === "function") {
+        try {
+          const result = await env.AI.run(MODEL, {
+            messages: tutorMessages,
+            max_tokens: 450,
+            temperature: 0.45
+          });
+          const reply = result?.response || result?.choices?.[0]?.message?.content || result?.result?.response;
+          if (typeof reply === "string" && reply.trim()) return json({ reply: reply.trim().slice(0, 5000) });
+          throw new Error("Workers AI returned an empty tutor response");
+        } catch (error) {
+          console.warn("SpeakEasy tutor Workers AI unavailable; switching to Groq:", error?.message || String(error));
         }
-        return json({ reply: reply.trim().slice(0, 5000) });
-      } catch (error) {
-        return json({ error: "Sèvis AI a pa disponib kounye a. Verifye Workers AI nan kont Cloudflare la epi eseye ankò." }, 502);
       }
+      if (typeof env.GROQ_API_KEY === "string" && env.GROQ_API_KEY.trim()) {
+        try {
+          const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+            method: "POST",
+            headers: { Authorization: "Bearer " + env.GROQ_API_KEY, "Content-Type": "application/json" },
+            body: JSON.stringify({
+              model: "openai/gpt-oss-20b",
+              messages: tutorMessages,
+              max_completion_tokens: 700,
+              temperature: 0.45
+            })
+          });
+          if (!response.ok) {
+            const detail = await response.text();
+            console.error("SpeakEasy tutor Groq fallback failed:", response.status, detail.slice(0, 400));
+            return json({ error: "Sèvis AI a okipe kounye a. Tanpri eseye ankò." }, 503);
+          }
+          const result = await response.json();
+          const reply = result?.choices?.[0]?.message?.content;
+          if (typeof reply !== "string" || !reply.trim()) throw new Error("Groq returned an empty tutor response");
+          return json({ reply: reply.trim().slice(0, 5000) });
+        } catch (error) {
+          console.error("SpeakEasy tutor fallback failed:", error?.message || String(error));
+          return json({ error: "Sèvis AI a pa disponib kounye a. Tanpri eseye ankò." }, 502);
+        }
+      }
+      return json({ error: "Sèvis AI a pa disponib kounye a." }, 503);
     }
     if (request.method === "GET" && url.pathname === "/admin/") return Response.redirect(new URL("/admin", url), 308);
     if (request.method === "GET" && ["/", "/index.html", "/admin"].includes(url.pathname)) {
