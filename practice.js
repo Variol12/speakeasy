@@ -228,7 +228,7 @@ async function voicePracticeProcessRecording(){
  const type=voiceAudioChunks[0]?.type||'audio/webm';
  const blob=new Blob(voiceAudioChunks,{type});voiceAudioChunks=[];
  if(blob.size<1200){voicePracticeStatus='Anrejistreman an twò kout oswa pa gen vwa ladan. Tanpri anrejistre ankò.';render();return}
- if(blob.size>1100000){voicePracticeStatus='Anrejistreman an twò gwo. Fè yon anrejistreman ki pi kout, jiska 45 segonn.';render();return}
+ if(blob.size>18000000){voicePracticeStatus='Anrejistreman an depase 18 MB. Tanpri fè yon anrejistreman ki pi kout.';render();return}
  const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
  try{
   await voicePracticeSaveAudio(item.id,blob);
@@ -248,7 +248,7 @@ async function voicePracticeEvaluate(){
  if(voicePracticeEvaluation){voicePracticeStatus='Kesyon sa a deja gen evalyasyon li. Gade rezilta yo anba a.';render();return}
  let blob=null;try{blob=await voicePracticeGetAudio(item.id)}catch(e){}
  if(!blob){voicePracticeStatus='Anrejistre repons ou anvan ou mande evalyasyon.';render();return}
- if(blob.size>1100000){voicePracticeStatus='Dosye odyo a twò gwo. Tanpri fè yon anrejistreman ki pi kout, jiska 45 segonn.';render();return}
+ if(blob.size>18000000){voicePracticeStatus='Dosye odyo a depase 18 MB. Tanpri fè yon anrejistreman ki pi kout.';render();return}
  voicePracticeEvaluating=true;voicePracticeStatus='AI ap koute anrejistreman ou epi prepare evalyasyon an…';render();
  try{
   const bytes=new Uint8Array(await blob.arrayBuffer());let binary='';for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
@@ -266,7 +266,8 @@ function voicePracticeMarkDone(){
  if(voicePracticeAtDailyLimit()){voicePracticeStatus='You have completed your 4 speaking activities for today. Come back tomorrow.';render();return}
  const item=voicePracticeItems()[voicePracticeIndex];if(!item)return;
  if(voicePracticeDone().includes(item.id)){voicePracticeFeedback={ok:true,message:'You have already completed this speaking activity.'};render();return}
- if(voicePracticeRecord(item)){voicePracticeTranscript='';voicePracticeStatus='';voicePracticeFeedback={ok:true,message:'Activity completed. You confirmed that you listened and repeated the English phrase.'};render()}
+ if(!voicePracticeEvaluation){voicePracticeStatus='Fè evalyasyon AI a sou anrejistreman ou anvan ou fini aktivite sa a.';render();return}
+ if(voicePracticeRecord(item)){voicePracticeTranscript='';voicePracticeStatus='';voicePracticeFeedback={ok:true,message:'AI evaluation saved. Speaking activity completed.'};render()}
 }
 function voicePracticeNext(){if(voicePracticeAtDailyLimit()){showPage('practiceHub');return}const next=voicePracticeNextIndex();if(next<0){showPage('practiceHub');return}voicePracticeOpen(next)}
 function voicePracticePage(){
