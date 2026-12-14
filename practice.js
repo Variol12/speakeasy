@@ -161,7 +161,7 @@ function voicePracticeRecord(item){
  map[selected]=cycleRow;store.set('voicePracticeCycles',map);
  logLearningEvent('practice','Voice: '+item.phrase);return true;
 }
-function voicePracticeDailyCount(){const done=voicePracticeDone().filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length,remainder=done%VOICE_DAILY_LIMIT;if(remainder)return remainder;const row=practiceDailyLog()[practiceToday()],legacyCount=Array.isArray(row)?row.filter(id=>String(id).startsWith('voice-'+selected+'-cycle')).length:0;return (done>0&&voicePracticeCycleMap()[selected]?.dayCompletedOn===practiceToday())||legacyCount>=VOICE_DAILY_LIMIT?VOICE_DAILY_LIMIT:0}
+function voicePracticeDailyCount(){const prefix='voice-'+selected+'-cycle'+voicePracticeCycle()+'-',row=practiceDailyLog()[practiceToday()],count=Array.isArray(row)?new Set(row.filter(id=>String(id).startsWith(prefix))).size:0;return Math.min(VOICE_DAILY_LIMIT,count|| (voicePracticeCycleMap()[selected]?.dayCompletedOn===practiceToday()?VOICE_DAILY_LIMIT:0))}
 function voicePracticeAtDailyLimit(){return voicePracticeDailyCount()>=VOICE_DAILY_LIMIT}
 function voicePracticeDay(){const done=voicePracticeDone().filter(id=>String(id).startsWith('voice-'+selected+'-cycle'+voicePracticeCycle()+'-')).length,completedToday=done>0&&done%VOICE_DAILY_LIMIT===0&&voicePracticeCycleMap()[selected]?.dayCompletedOn===practiceToday();return Math.min(30,Math.max(1,Math.floor(done/VOICE_DAILY_LIMIT)+(completedToday?0:1)))}
 function voicePracticeOpen(index){
