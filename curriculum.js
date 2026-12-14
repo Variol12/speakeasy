@@ -489,7 +489,7 @@ window.SPEAKEASY_CURRICULUM = [
             "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher.",
             "Chwazi egzanp sa yo: What do you do?; I'm a nurse.; He is an engineer.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
             [
-              "Choose the correct sentence.",
+              "Which sentence correctly describes a person’s job?",
               [
                 "He is an engineer.",
                 "He are an engineer.",
@@ -813,7 +813,7 @@ window.SPEAKEASY_CURRICULUM = [
             "He is tall and slim. · She has curly hair. · My brother wears glasses.",
             "Chwazi egzanp sa yo: He is tall and slim.; She has curly hair.; My brother wears glasses.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
             [
-              "Choose the correct sentence.",
+              "Which sentence correctly describes someone’s appearance?",
               [
                 "She have curly hair.",
                 "She has curly hair.",
@@ -914,7 +914,7 @@ window.SPEAKEASY_CURRICULUM = [
             "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night.",
             "Chwazi egzanp sa yo: I study in the morning.; We eat lunch in the afternoon.; She reads in the evening.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
             [
-              "Which phrase is correct?",
+              "Which expression correctly describes the evening?",
               [
                 "in night",
                 "at the morning",
@@ -1185,7 +1185,7 @@ window.SPEAKEASY_CURRICULUM = [
             "I go to work by bus. · She rides a bicycle. · We take a taxi. · He walks to school.",
             "Chwazi egzanp sa yo: I go to work by bus.; She rides a bicycle.; We take a taxi.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
             [
-              "Which phrase is correct?",
+              "Which expression correctly describes walking?",
               [
                 "by foot",
                 "on foot",
@@ -1477,7 +1477,7 @@ window.SPEAKEASY_CURRICULUM = [
             "I can swim. · She can speak English. · They can play chess. · Can you drive?",
             "Chwazi egzanp sa yo: I can swim.; She can speak English.; They can play chess.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
             [
-              "Choose the correct sentence.",
+              "Which sentence uses “can” correctly?",
               [
                 "She can sings.",
                 "She can sing.",
