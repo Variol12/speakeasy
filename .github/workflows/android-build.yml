@@ -45,6 +45,12 @@ jobs:
       - name: Sync Capacitor Android project
         run: npx cap sync android
 
+      - name: Enable automatic refresh when Android app resumes
+        working-directory: mobile
+        run: |
+          mkdir -p android/app/src/main/java/com/variol12/speakeasy
+          cp android-template/src/main/java/com/variol12/speakeasy/MainActivity.java android/app/src/main/java/com/variol12/speakeasy/MainActivity.java
+
       - name: Apply SpeakEasy launcher icon
         working-directory: mobile
         run: |
