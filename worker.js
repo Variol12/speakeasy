@@ -231,7 +231,7 @@ async function sendOneWebPush(subscription, payload, publicKey, privateJwk) {
   const sharedSecret = new Uint8Array(await crypto.subtle.deriveBits(
     {name:"ECDH",public:userPublicKey},serverKeys.privateKey,256));
   const authInfo = pushConcat(pushEncoder.encode("WebPush: info\0"),userPublicBytes,serverPublicBytes);
-  const inputKey = await pushHkdf(authSecret,new Uint8Array(32),authInfo,32);
+  const inputKey = await pushHkdf(sharedSecret,authSecret,authInfo,32);
   const salt = crypto.getRandomValues(new Uint8Array(16));
   const cek = await pushHkdf(inputKey,salt,pushEncoder.encode("Content-Encoding: aes128gcm\0"),16);
   const nonce = await pushHkdf(inputKey,salt,pushEncoder.encode("Content-Encoding: nonce\0"),12);
