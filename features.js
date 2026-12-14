@@ -63,7 +63,7 @@ function pronunciationProgram(){
  if(finishedOn&&seDateKey()>finishedOn){cycle++;completed=[];dailyLog={};finishedOn='';dayCompletedOn='';}
  const next={cycle,completed,dailyLog,finishedOn,dayCompletedOn};if(JSON.stringify(raw)!==JSON.stringify(next))store.set('pronunciationProgram',next);return next;
 }
-function pronunciationTodayCount(p=pronunciationProgram()){const remainder=p.completed.length%SE_PRONUNCIATION_DAILY_LIMIT;return remainder?remainder:(p.completed.length>0&&p.dayCompletedOn===seDateKey()?SE_PRONUNCIATION_DAILY_LIMIT:0)}
+function pronunciationTodayCount(p=pronunciationProgram()){const row=Array.isArray(p.dailyLog?.[seDateKey()])?p.dailyLog[seDateKey()]:[],prefix='pron-'+p.cycle+'-';return Math.min(SE_PRONUNCIATION_DAILY_LIMIT,new Set(row.filter(id=>String(id).startsWith(prefix))).size)}
 function pronunciationProgressLabel(p=pronunciationProgram()){return p.completed.length+'/'+SE_PRONUNCIATION_CYCLE_SIZE+' evalyasyon fini · '+pronunciationTodayCount(p)+'/'+SE_PRONUNCIATION_DAILY_LIMIT+' jodi a'}
 function pronunciationPage(){
  const p=pronunciationProgram(),done=p.completed.length,today=pronunciationTodayCount(p),finished=done>=SE_PRONUNCIATION_CYCLE_SIZE,locked=!!p.finishedOn||finished||today>=SE_PRONUNCIATION_DAILY_LIMIT;
