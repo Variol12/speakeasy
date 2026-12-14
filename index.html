@@ -1731,7 +1731,7 @@ function pageHead(kicker,title,desc,action){return '<div class="greeting"><div><
 function subscriptionPage(){
  const plans=[{id:'month1',name:'1 Mwa',duration:'30 jou',priceText:'150 HTG'},{id:'month2',name:'2 Mwa',duration:'60 jou',priceText:'300 HTG'},{id:'month3',name:'3 Mwa',duration:'90 jou',priceText:'450 HTG'},{id:'year1',name:'1 Ane',duration:'12 mwa',priceText:'1,800 HTG',featured:true}];
  const active=!!subscriptionState?.active,freeAccess=subscriptionState?.status==='free_access',daysLeft=Number(subscriptionState?.daysRemaining)||0,expiresAt=Number(subscriptionState?.expiresAt)||0;
- const expiryLabel=expiresAt?new Date(expiresAt*1000).toLocaleDateString():'';
+ const expiryLabel=expiresAt?new Intl.DateTimeFormat('en-US',{timeZone:'America/Port-au-Prince',dateStyle:'medium',timeStyle:'short'}).format(new Date(expiresAt)):'';
  const paymentPending=['pending','processing'].includes(subscriptionState?.paymentStatus);
  const status=freeAccess?'<div class="subscription-current"><b>Aksè gratis aktif</b><span>Tout fonksyonalite SpeakEasy yo disponib pandan platfòm nan nan mòd gratis.</span></div>':active?'<div class="subscription-current"><b>Abònman ou aktif</b><span>Ou gen aksè ak SpeakEasy jiska '+expiryLabel+'.</span></div>':'<div class="subscription-current"><b>Chwazi yon plan pou kontinye aprann</b><span>Chwazi dire aksè ki pi bon pou ou.</span></div>';
  const renewalNotice=freeAccess?'':active&&daysLeft<=7?'<div class="subscription-renewal-warning" role="status"><b>Abònman ou ap fini byento.</b><span>Li ap fini nan '+daysLeft+' jou ('+expiryLabel+'). Renouvle kounye a pou kontinye aprann san entèripsyon.</span></div>':active?'<div class="subscription-renewal-info"><b>Tout bagay anfòm!</b><span>Abònman ou rete aktif pandan '+daysLeft+' jou ankò.</span></div>':'';
@@ -1770,7 +1770,7 @@ function dashboard(){
  const assessmentPassed=!!levelAssessments()[level.id]?.passed;
  const planIsActive=hasActiveSubscription();
  const planDaysLeft=Number(subscriptionState?.daysRemaining)||0;
- const planExpiry=subscriptionState?.expiresAt?new Date(Number(subscriptionState.expiresAt)*1000).toLocaleDateString():'';
+ const planExpiry=subscriptionState?.expiresAt?new Intl.DateTimeFormat('en-US',{timeZone:'America/Port-au-Prince',dateStyle:'medium',timeStyle:'short'}).format(new Date(Number(subscriptionState.expiresAt))):'';
  const planCardTitle=planIsActive?(planDaysLeft<=7?'Renouvle byento':'Abònman aktif'):'Chwazi plan ou';
  const planCardSubtitle=planIsActive?(planDaysLeft<=7?'Li fini nan '+planDaysLeft+' jou':'Aksè jiska '+planExpiry):'Abònman · Depi 150 HTG';
  const continueIcon='<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M9 39 22 25l9 8 16-20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m36 13 11 0-1 11" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="39" r="4" fill="#34d399"/><circle cx="22" cy="25" r="4" fill="#7dd3fc"/></svg>';
@@ -2645,7 +2645,7 @@ function ensureStudentNotificationPolling(){if(!user||isAdminUser()){if(studentN
 let communityPollTimer=null,communityBusy=false;
 function communityEscape(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function communityLevelName(v){return ({starter:'Starter',beginner:'Beginner',intermediate:'Intermediate',upper:'Upper-intermediate',advanced:'Advanced'})[v]||'Student'}
-function communityTime(v){const d=new Date(v);return Number.isNaN(d.getTime())?'':d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}
+function communityTime(v){if(!v)return '';let raw=String(v).trim();if(/^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}$/.test(raw))raw=raw.replace(' ','T')+'Z';const d=new Date(raw);return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('en-US',{timeZone:'America/Port-au-Prince',hour:'2-digit',minute:'2-digit'}).format(d)}
 let communityReplyTarget=null;
 function communityReplyPreview(m){if(!m)return '';const text=String(m.message||'');return m.mediaData?'📷 Photo':text.startsWith('[[sticker]]')?'Sticker '+text.slice(11):text||'Message';}
 function setCommunityReply(id,name,preview){communityReplyTarget={id:Number(id),name:String(name||'Student'),preview:String(preview||'').slice(0,180)};const box=$('communityReplyPreview');if(box){box.hidden=false;box.innerHTML='<span><b>Replying to '+communityEscape(communityReplyTarget.name)+'</b><small>'+communityEscape(communityReplyTarget.preview)+'</small></span><button type="button" aria-label="Cancel reply" onclick="clearCommunityReply()">×</button>';}const input=$('communityInput');if(input)input.focus();}
