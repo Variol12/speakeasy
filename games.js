@@ -48,6 +48,7 @@
    {q:'Choose the best word order.',o:['Because tired I am, sleep.','I am tired because I worked late.','I tired am worked late because.','Worked late because tired.'],a:1,e:'This sentence gives a clear reason.'}
   ]
  };
+ function levelProgress(){const value=store.get('seAdventureLevels',{});return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}
  function getStats(){return store.get('gameStats',{xp:0,best:0,played:0,correct:0,streak:0,lastDay:'',dailyDone:''})}
  function level(){try{return String(selected||'Starter').replace(/[-_]/g,' ')}catch(e){return 'Starter'}}
  function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
