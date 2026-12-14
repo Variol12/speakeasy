@@ -45,7 +45,7 @@ jobs:
       - name: Sync Capacitor Android project
         run: npx cap sync android
 
-      - name: Enable automatic refresh when Android app resumes
+      - name: Install safe automatic website update check for Android
         working-directory: mobile
         run: |
           mkdir -p android/app/src/main/java/com/variol12/speakeasy
