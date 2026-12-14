@@ -1,31 +1,11 @@
 package com.variol12.speakeasy;
 
-import android.os.Bundle;
 import com.getcapacitor.BridgeActivity;
 
 /**
- * Refreshes the hosted SpeakEasy site when the app returns from the background.
- * Student sessions and progress remain on the hosted site/backend.
+ * Keep the hosted SpeakEasy WebView alive when Android returns the app
+ * from the background. Avoid forced reloads that cause visible flicker
+ * and interrupt an active lesson or recording.
  */
 public class MainActivity extends BridgeActivity {
-    private boolean returnedFromBackground = false;
-
-    @Override
-    public void onStop() {
-        returnedFromBackground = true;
-        super.onStop();
-    }
-
-    @Override
-    public void onResume() {
-        super.onResume();
-        if (returnedFromBackground && getBridge() != null) {
-            returnedFromBackground = false;
-            getBridge().getWebView().post(() -> {
-                if (getBridge() != null && getBridge().getWebView() != null) {
-                    getBridge().getWebView().reload();
-                }
-            });
-        }
-    }
 }
