@@ -475,8 +475,12 @@ export default {
     if (url.pathname === "/api/voice-evaluation") {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       if (request.headers.get("Origin") !== url.origin) return json({ error: "Demann sa a pa soti nan SpeakEasy la." }, 403);
-      const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-      if (!allowRequest("voice-evaluation:" + ip)) return json({ error: "Twòp demann nan yon ti moman. Tanpri tann yon ti moman epi eseye ankò." }, 429);
+      let evaluationStudent = null;
+      try { evaluationStudent = await authCurrentStudent(request, env); }
+      catch (error) { console.error("SpeakEasy voice evaluation session check failed:", error?.message || String(error)); return json({ error: "Sèvis evalyasyon an pa disponib kounye a." }, 503); }
+      if (!evaluationStudent) return json({ error: "Sesyon an fini. Konekte ankò." }, 401);
+      // Apply burst protection per student, not per shared IP, so an entire classroom can evaluate at once.
+      if (!allowRequest("voice-evaluation:" + evaluationStudent.id)) return json({ error: "Twòp demann nan yon ti moman. Tanpri tann yon ti moman epi eseye ankò." }, 429);
       let rawBody;
       try { rawBody = await request.text(); } catch { return json({ error: "Nou pa kapab li anrejistreman an." }, 400); }
       if (rawBody.length > 25_500_000) return json({ error: "Anrejistreman an depase limit 18 MB. Fè yon anrejistreman ki pi kout." }, 413);
