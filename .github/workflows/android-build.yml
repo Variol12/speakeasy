@@ -100,14 +100,37 @@ jobs:
           (anydpi / "ic_launcher_round.xml").write_text(adaptive)
           PY
 
+      - name: Configure reliable Maven Central mirror
+        working-directory: mobile
+        run: |
+          cat > "$RUNNER_TEMP/speakeasy-maven-mirror.gradle" <<'GRADLE'
+          def mirrorUrl = "https://maven-central.storage-download.googleapis.com/maven2"
+          gradle.beforeProject { project ->
+              project.buildscript.repositories {
+                  maven { url = uri(mirrorUrl) }
+              }
+              project.repositories {
+                  maven { url = uri(mirrorUrl) }
+              }
+          }
+          gradle.settingsEvaluated { settings ->
+              settings.pluginManagement.repositories {
+                  maven { url = uri(mirrorUrl) }
+              }
+              settings.dependencyResolutionManagement.repositories {
+                  maven { url = uri(mirrorUrl) }
+              }
+          }
+          GRADLE
+
       - name: Build debug APK
         working-directory: mobile/android
         run: |
           chmod +x ./gradlew
           for attempt in 1 2 3 4; do
-            ./gradlew assembleDebug && exit 0
-            echo "Android dependency/build attempt $attempt failed; retrying after a short pause."
-            sleep 30
+            ./gradlew -I "$RUNNER_TEMP/speakeasy-maven-mirror.gradle" --no-daemon --max-workers=2 assembleDebug && exit 0
+            echo "Android dependency/build attempt $attempt failed; retrying with a longer pause."
+            sleep $((attempt * 45))
           done
           exit 1
 
@@ -115,9 +138,9 @@ jobs:
         working-directory: mobile/android
         run: |
           for attempt in 1 2 3 4; do
-            ./gradlew bundleRelease && exit 0
-            echo "Release bundle attempt $attempt failed; retrying after a short pause."
-            sleep 30
+            ./gradlew -I "$RUNNER_TEMP/speakeasy-maven-mirror.gradle" --no-daemon --max-workers=2 bundleRelease && exit 0
+            echo "Release bundle attempt $attempt failed; retrying with a longer pause."
+            sleep $((attempt * 45))
           done
           exit 1
 
