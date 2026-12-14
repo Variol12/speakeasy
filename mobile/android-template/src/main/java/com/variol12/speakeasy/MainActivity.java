@@ -29,13 +29,13 @@ public class MainActivity extends BridgeActivity {
         "      const active = document.activeElement;" +
         "      const editing = !!(active && (active.matches('input,textarea,select,[contenteditable=true]')));" +
         "      const currentPage = (typeof page !== 'undefined') ? page : '';" +
-        "      const learningPages = ['lesson','pronunciation','voicePractice','speakingPractice','vocabularyTest','levelAssessment','placement','practiceActivity'];" +
+        "      const learningPages = ['lesson','pronunciation','voicePractice','speakingPractice','vocabularyTest','levelAssessment','placement','practiceActivity','profile','admin','communityChat','teacherContact'];" +
         "      const recording = (typeof sePronunciationRecording !== 'undefined' && sePronunciationRecording) ||" +
         "        (typeof voicePracticeRecording !== 'undefined' && voicePracticeRecording) ||" +
         "        (typeof sePronunciationBusy !== 'undefined' && sePronunciationBusy) ||" +
         "        (typeof voicePracticeEvaluating !== 'undefined' && voicePracticeEvaluating);" +
         "      const playingAudio = Array.from(document.querySelectorAll('audio,video')).some(media => !media.paused && !media.ended);" +
-        "      const openOverlay = !!document.querySelector('.overlay:not(.hidden),.modal:not(.hidden)');" +
+        "      const openOverlay = !!document.querySelector('.overlay:not(.hidden),.modal:not(.hidden),#authOverlay:not(.hidden),#paymentGateOverlay,.payment-gate-overlay');" +
         "      if (editing || recording || playingAudio || openOverlay || learningPages.includes(currentPage)) return;" +
         "      localStorage.setItem('speakeasy-app-build', build);" +
         "      location.reload();" +
