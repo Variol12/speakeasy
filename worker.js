@@ -733,6 +733,11 @@ export default {
         "cache-control": "no-store, no-cache, must-revalidate"
       }});
     }
+    if (request.method === "GET" && url.pathname === "/robots.txt") {
+      return new Response("User-agent: *\nAllow: /\n", {
+        headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" }
+      });
+    }
     // Keep older cached pages working while the background asset is renamed.
     if (request.method === "GET" && url.pathname === "/assets/speakeasy-background-desktop.jpg") {
       return Response.redirect(new URL("/assets/speakeasy-background-mobile.jpg", url), 302);
