@@ -64,9 +64,108 @@ function seGameUniqueOptions(options,correctIndex,pool=[]){
  return {options:out,correct};
 }
 window.playLearnPage=function(){const s=getStats(),p=levelProgress(),done=Object.keys(p).filter(k=>p[k]>=1).length,unlocked=Math.min(500,done+1);const rows=[];for(let row=0;row<50;row++){const nums=Array.from({length:10},(_,i)=>row*10+i+1);if(row%2)nums.reverse();rows.push('<div class="se-level-row '+(row%2?'reverse':'')+'">'+nums.map(n=>{const state=p[n]?'done':n<=unlocked?'open':'locked';return '<button class="se-map-level '+state+'" '+(state==='locked'?'disabled':'onclick="startSpeakEasyLevel('+n+')"')+' aria-label="Level '+n+(p[n]?' completed':'')+'"><small>LEVEL</small><b>'+n+'</b><span>'+(p[n]?'★'.repeat(p[n])+'☆'.repeat(3-p[n]):state==='open'?'▶':'🔒')+'</span></button>'}).join('')+'</div>')}return '<div class="se-world-shell se-adventure"><header class="se-world-head"><div><small>SPEAKEASY • LEARN & PLAY</small><h1>Adventure World</h1><p>500 levels. One English adventure. Earn stars as you grow.</p></div><b>⭐ '+Number(s.xp||0)+' XP</b></header><div class="se-map-legend"><span>⭐ '+done+' completed</span><span>🔓 Level '+unlocked+' unlocked</span><span>🏆 500 levels</span></div><div class="se-long-map"><div class="se-map-scenery"><div class="se-map-sun"></div><div class="se-map-mountain"></div><div class="se-map-river"></div><div class="se-map-forest"></div><div class="se-map-village">🏡　🌳　🏠　🌳　🏡</div><div class="se-map-waterfall">💧</div><div class="se-map-hills"></div></div><div class="se-map-top-banner"><b>THE SPEAKEASY ADVENTURE</b><span>Start at Level 1 • Reach Level 500</span></div>'+rows.join('')+'<div class="se-map-finish">🏆 YOU REACHED THE END OF THE ADVENTURE 🏆</div></div><div class="se-map-back"><button onclick="showPage(\'dashboard\')">←</button></div><div class="se-world-stats"><div>QUESTS PLAYED<b>'+Number(s.played||0)+'</b></div><div>BEST SCORE<b>'+Number(s.best||0)+'%</b></div><div>DAILY STREAK<b>🔥 '+Number(s.streak||0)+'</b></div></div></div>'};
- function levelProgress(){return store.get('seAdventureLevels',{})||{}}
- function questionsForLevel(n){const types=['words','grammar','sentence','spelling','listening'];const type=types[(n-1)%types.length],pool=banks[type]||banks.words;const mixed=pool.slice();for(let i=mixed.length-1;i>0;i--){const j=(n*17+i*13)%(i+1);[mixed[i],mixed[j]]=[mixed[j],mixed[i]]}return mixed.map(q=>{const safe=seGameUniqueOptions(q.o,q.a,Object.values(banks).flatMap(group=>group.flatMap(item=>item.o||[])));return {...q,o:safe.options,a:safe.correct}})}
- window.startSpeakEasyLevel=function(n){n=Math.max(1,Math.min(500,Number(n)||1));const progress=levelProgress(),done=Object.keys(progress).filter(k=>progress[k]>=1).length;if(n>done+1&&!progress[n])return;const types=['words','grammar','sentence','spelling','listening'],id=types[(n-1)%types.length],game=games.find(g=>g.id===id);window.seGameSession={id,level:n,game,questions:questionsForLevel(n),index:0,score:0,answered:false,choice:-1,finished:false};showPage('gamePlay')};
+
+ const adventureWords=[
+ ['brave','showing courage','courageous','cowardly','The brave firefighter entered the building.'],
+ ['ancient','very old','old-fashioned','modern','The ancient castle stood on the hill.'],
+ ['accurate','correct and exact','precise','incorrect','Please give an accurate answer.'],
+ ['generous','willing to give and share','giving','selfish','Our generous neighbor shared the harvest.'],
+ ['curious','wanting to learn or know','interested','uninterested','The curious child asked many questions.'],
+ ['fragile','easy to break','delicate','strong','Handle the fragile glass carefully.'],
+ ['reliable','able to be trusted','dependable','untrustworthy','A reliable friend keeps a promise.'],
+ ['discover','to find something new','find','lose','Scientists discover new ways to solve problems.'],
+ ['patient','able to wait calmly','tolerant','impatient','Be patient while the teacher explains.'],
+ ['ordinary','usual or common','normal','unusual','It was an ordinary Monday morning.'],
+ ['protect','to keep safe from harm','defend','endanger','Helmets protect riders from injury.'],
+ ['reduce','to make smaller or less','decrease','increase','We should reduce plastic waste.'],
+ ['confident','sure about your ability','self-assured','uncertain','She felt confident before the interview.'],
+ ['hesitate','to pause before acting','pause','rush','Do not hesitate to ask for help.'],
+ ['valuable','worth a lot or very useful','precious','worthless','Your time is valuable.'],
+ ['improve','to make or become better','develop','worsen','Practice will improve your pronunciation.'],
+ ['borrow','to take and return later','take temporarily','keep permanently','May I borrow your dictionary?'],
+ ['avoid','to stay away from something','prevent','approach','Avoid crossing the road carelessly.'],
+ ['journey','a trip from one place to another','trip','stay','Their journey across the island was exciting.'],
+ ['celebrate','to show happiness about an event','honor','mourn','Families celebrate important achievements.']
+ ];
+ const adventureGrammar=[
+ ['She walks to school every morning.','She walk to school every morning.','She walking to school every morning.','She walked to school every morning.','Use the present simple with -s for he, she and it.'],
+ ['They are preparing dinner now.','They is preparing dinner now.','They be preparing dinner now.','They preparing dinner now.','Use are with they in the present continuous.'],
+ ['I have lived here since 2020.','I have lived here for 2020.','I live here since 2020.','I has lived here since 2020.','Use since with a starting point in time.'],
+ ['There are three books on the table.','There is three books on the table.','There be three books on the table.','There am three books on the table.','Use are with a plural noun.'],
+ ['He does not like cold coffee.','He do not likes cold coffee.','He does not likes cold coffee.','He not like cold coffee.','After does not, use the base form of the verb.'],
+ ['If it rains, we will stay inside.','If it will rain, we stay inside.','If it rain, we will stayed inside.','If it raining, we stay inside.','Use present simple in the if-clause for a real future condition.'],
+ ['The children were playing outside.','The children was playing outside.','The children is playing outside.','The children be playing outside.','Use were with a plural subject in the past continuous.'],
+ ['She has already finished her homework.','She have already finish her homework.','She has already finish her homework.','She already finishing her homework.','Use has + past participle with she.'],
+ ['We went to the market yesterday.','We go to the market yesterday.','We gone to the market yesterday.','We going to the market yesterday.','Use went for a completed past action.'],
+ ['This book is more interesting than that one.','This book is interestinger than that one.','This book more interesting that one.','This book is most interesting than that one.','Use more + adjective + than for longer adjectives.'],
+ ['I can speak English clearly.','I can to speak English clearly.','I can speaks English clearly.','I can speaking English clearly.','Use the base verb after can.'],
+ ['There was a problem with the computer.','There were a problem with the computer.','There be a problem with the computer.','There are a problem with the computer.','Use was with a singular noun in the past.'],
+ ['Neither answer is correct.','Neither answer are correct.','Neither answers is correct.','Neither answer be correct.','Neither is treated as singular here.'],
+ ['The letter was written yesterday.','The letter were written yesterday.','The letter is write yesterday.','The letter written yesterday.','Use was + past participle in the passive voice.'],
+ ['She asked me where I lived.','She asked me where did I live.','She asked me where do I lived.','She asked me where I live yesterday.','Use statement word order in reported questions.'],
+ ['By next June, he will have graduated.','By next June, he will graduated.','By next June, he has graduate.','By next June, he will have graduate.','Use will have + past participle for the future perfect.'],
+ ['I enjoy reading before bedtime.','I enjoy to read before bedtime.','I enjoys reading before bedtime.','I enjoying read before bedtime.','Enjoy is followed by a gerund.'],
+ ['The news is surprising today.','The news are surprising today.','The news be surprising today.','The news were surprising today.','News is an uncountable singular noun.'],
+ ['You should have called earlier.','You should called earlier.','You should had call earlier.','You should have call earlier.','Use should have + past participle for past advice or regret.'],
+ ['Although he was tired, he continued working.','Although he was tired, but he continued working.','Although tired he continue working.','Although he is tired, he continued work.','Do not use although and but together in the same clause.']
+ ];
+ const adventureSentences=[
+ ['The students are studying in the library.','The students studying are in library the.','In the library studying the students are.','The students is study in the library.'],
+ ['My brother bought fresh fruit at the market.','Fresh fruit my brother at bought the market.','My brother buyed fresh fruit at the market.','At the market bought my fresh brother fruit.'],
+ ['We will visit our grandparents next weekend.','Next weekend our grandparents visit we will.','We will visiting our grandparents next weekend.','Our grandparents next weekend we visits.'],
+ ['The little dog slept beside the warm fireplace.','Beside slept the warm dog little fireplace the.','The little dog sleep beside the warm fireplace.','The warm fireplace beside dog the little slept.'],
+ ['Please close the window before you leave.','Before leave the window please you close.','Please closes the window before you left.','The window before you leave closes please.'],
+ ['A good friend listens when you need help.','When need help a good friend listens you.','A good friend listen when you needs help.','Listens a friend good when help need you.'],
+ ['Our teacher explained the lesson very clearly.','The lesson our teacher very explained clearly.','Our teacher explain the lesson very clearly.','Clearly very lesson the explained teacher our.'],
+ ['The bus arrives at the station every hour.','At the station every hour arrives bus the.','The bus arrive at the station every hour.','Every hour the station the bus arriving.'],
+ ['I usually drink a glass of water after exercise.','After exercise usually I water a glass drink.','I usually drinks a glass of water after exercise.','A glass after exercise water I drink usually.'],
+ ['They were excited about their school celebration.','About their school celebration excited they were.','They was excited about their school celebration.','They exciting were about school celebration their.'],
+ ['The farmer grows vegetables behind his house.','Behind his house vegetables the farmer grow.','The farmer grow vegetables behind his house.','Vegetables grows the farmer behind house his.'],
+ ['She carefully placed the flowers on the table.','On the table carefully flowers placed she the.','She careful place the flowers on the table.','The flowers carefully she table placed on the.'],
+ ['We should respect people from every culture.','People from every culture respect should we.','We should respects people from every culture.','Every culture people should we respecting.'],
+ ['The airplane landed safely despite the heavy rain.','Despite the heavy rain safely landed airplane the.','The airplane land safely despite the heavy rain.','Safely the heavy rain airplane despite landed.'],
+ ['My cousin is learning to play the guitar.','To play the guitar my cousin learning is.','My cousin learning is play the guitar.','My cousin are learning to played guitar.'],
+ ['The museum opens at ten o’clock on Sundays.','At ten o’clock the museum on Sundays opens.','The museum open at ten o’clock on Sundays.','On Sundays opens museum the ten at o’clock.'],
+ ['A healthy breakfast gives you energy for the day.','Energy for the day gives breakfast a healthy you.','A healthy breakfast give you energy for the day.','For the day you gives a breakfast healthy energy.'],
+ ['The children built a sandcastle near the sea.','Near the sea a sandcastle built children the.','The children builded a sandcastle near the sea.','A sandcastle near sea the children building.'],
+ ['Our team practiced together before the final match.','Before the final match together practiced our team.','Our team practice together before the final match.','Together our team practicing before final match the.'],
+ ['Please remember to bring your notebook tomorrow.','Your notebook tomorrow remember please bring to.','Please remembers to brought your notebook tomorrow.','Tomorrow your notebook to remember bringing please.']
+ ];
+ const adventureSpelling=[
+ ['beautiful','pleasing to look at'],['because','for the reason that'],['knowledge','information and understanding'],['necessary','needed or required'],['environment','the natural world around us'],['different','not the same'],['Wednesday','the day after Tuesday'],['beginning','the starting point'],['favorite','liked more than others'],['important','having great value'],['comfortable','making you feel relaxed'],['business','an organization that sells goods or services'],['language','a system of communication'],['medicine','something used to treat illness'],['restaurant','a place where meals are served'],['opportunity','a chance to do something'],['experience','knowledge gained by doing something'],['government','the group that leads a country'],['pronunciation','the way a word is spoken'],['responsibility','a duty that you are expected to handle']
+ ];
+ const adventureListening=[
+ ['Could you show me the way to the bus station?','Èske ou ta ka montre m chemen pou ale nan estasyon bis la?','Mwen deja achte tikè a.','Ki lè magazen an fèmen?','Mwen bezwen yon doktè.'],
+ ['I have an appointment at half past two.','Mwen gen yon randevou a dezè edmi.','Mwen rive lakay mwen a midi.','Mwen pa gen okenn randevou.','Mwen travay chak samdi.'],
+ ['Would you mind opening the door, please?','Èske ou ta deranje ouvri pòt la, tanpri?','Tanpri pa antre nan chanm nan.','Mwen pèdi kle pòt la.','Pòt la deja fèmen.'],
+ ['The train has been delayed because of the weather.','Tren an anreta akoz move tan an.','Tren an rive bonè maten an.','Mwen pran bis la chak jou.','Tan an bèl anpil jodi a.'],
+ ['I need to exchange these dollars for gourdes.','Mwen bezwen chanje dola sa yo an goud.','Mwen bezwen achte kèk liv.','Mwen peye bòdwo a demen.','Mwen bliye bous mwen lakay.'],
+ ['Please leave a message after the tone.','Tanpri kite yon mesaj apre son an.','Tanpri rele m anvan midi.','Mwen pa tande telefòn nan.','Mesaj la deja voye.'],
+ ['She has been working here for three years.','Li ap travay isit la depi twa zan.','Li pral kòmanse travay demen.','Li te vizite isit la twa fwa.','Li fini travay a twazè.'],
+ ['Could I have the menu, please?','Èske mwen ka jwenn meni an, tanpri?','Èske mwen ka peye ak kat?','Mwen pa grangou kounye a.','Mwen ta renmen rezève yon chanm.'],
+ ['The pharmacy is opposite the post office.','Famasi a anfas biwo lapòs la.','Famasi a dèyè lopital la.','Biwo lapòs la fèmen bonè.','Mwen travay toupre famasi a.'],
+ ['I am calling to confirm your reservation.','M ap rele pou konfime rezèvasyon ou.','M ap rele pou anile reyinyon an.','Mwen bezwen chanje nimewo telefòn mwen.','M ap tann yon livrezon.'],
+ ['Please speak clearly so everyone can understand.','Tanpri pale klè pou tout moun ka konprann.','Tanpri ekri tout bagay sou papye.','Tout moun dwe kite sal la.','Mwen pa kapab pale kounye a.'],
+ ['The meeting has been moved to Friday afternoon.','Reyinyon an deplase pou vandredi aprèmidi.','Reyinyon an ap fèt lendi maten.','Reyinyon an anile nèt.','Mwen pral nan reyinyon an yè.'],
+ ['I would rather walk than wait for another bus.','Mwen ta pito mache olye m tann yon lòt bis.','Mwen prefere tann taksi a.','Mwen pran bis la chak maten.','Mwen pa renmen mache nan lapli.'],
+ ['Your package should arrive within two business days.','Pake ou ta dwe rive nan de jou ouvrab.','Pake a te rive semèn pase.','Ou dwe voye pake a jodi a.','Pake a pa gen okenn adrès.'],
+ ['I forgot to bring my identification card.','Mwen bliye pote kat idantite mwen.','Mwen pèdi tikè otobis mwen.','Mwen jwenn kle machin mwen.','Mwen bezwen ranpli yon fòm.'],
+ ['The doctor advised him to get more rest.','Doktè a konseye l repoze plis.','Doktè a mande l kouri pi vit.','Li pran medikaman an maten an.','Doktè a ap vini demen.'],
+ ['We are looking forward to meeting your family.','Nou kontan anpil pou nou rankontre fanmi ou.','Nou bezwen rele fanmi ou aswè a.','Fanmi ou te kite vil la yè.','Nou rankontre pwofesè a deja.'],
+ ['The shop offers a discount for students.','Boutik la ofri yon rabè pou etidyan yo.','Boutik la fèmen pou vakans.','Etidyan yo bezwen achte inifòm.','Pri a ogmante semèn sa a.'],
+ ['Make sure you save your work before closing the computer.','Asire w ou sove travay ou anvan ou fèmen òdinatè a.','Pa sèvi ak òdinatè a jodi a.','Mete òdinatè a sou tab la.','Mwen bliye modpas mwen.'],
+ ['The road is closed, so please take another route.','Wout la fèmen, tanpri pran yon lòt chemen.','Wout la louvri depi maten.','Tanpri kondwi pi vit.','Bis la ap tann devan kay la.']
+ ];
+ const adventureLeads=['Adventure mission','Explorer challenge','Trail task','World quest','Checkpoint challenge','Discovery mission','Language expedition','Forest challenge','River crossing task','Village quest','Mountain pass challenge','Golden field mission','Travel challenge','Daily explorer task','Skill checkpoint','English journey task','Treasure trail question','Learning adventure','Pathfinder challenge','New horizon mission','Brave explorer task','Wisdom quest','Journey checkpoint','Adventure stage','Mastery challenge'];
+ function adventureChoices(correct,wrong,seed){const list=[String(correct),...wrong.map(String)].filter((v,i,a)=>v.trim()&&a.findIndex(x=>x.toLowerCase()===v.toLowerCase())===i);while(list.length<4)list.push('Choose the most suitable answer');const chosen=list.slice(0,4),shift=(seed*7+3)%4,rotated=chosen.map((_,i)=>chosen[(i+shift)%4]);return {o:rotated,a:rotated.indexOf(String(correct))}}
+ function adventureQuestion(n,slot){const idx=(n-1)%20,variant=Math.floor((n-1)/20),lead=adventureLeads[variant],zone=Math.floor((n-1)/100),zoneNames=['Green Valley','River Village','Sunset Canyon','Mountain Kingdom','Golden Fields'];let q;
+ if(slot===0){const x=adventureWords[idx],pool=adventureWords.filter((_,i)=>i!==idx),mode=variant%5;let correct,wrong,prompt;if(mode===0){correct=x[1];wrong=pool.slice(0,3).map(v=>v[1]);prompt='What does “'+x[0]+'” mean?'}else if(mode===1){correct=x[2];wrong=pool.slice(0,3).map(v=>v[2]);prompt='Choose the closest synonym for “'+x[0]+'”.'}else if(mode===2){correct=x[3];wrong=pool.slice(0,3).map(v=>v[3]);prompt='Which word is the opposite of “'+x[0]+'”?'}else if(mode===3){correct=x[0];wrong=pool.slice(0,3).map(v=>v[0]);prompt='Complete the sentence: '+x[4].replace(new RegExp(x[0],'i'),'_____')}else{correct=x[4];wrong=pool.slice(0,3).map(v=>v[4]);prompt='Which sentence uses “'+x[0]+'” correctly?'}const a=adventureChoices(correct,wrong,n+slot);q={q:lead+' • '+zoneNames[zone]+': '+prompt,o:a.o,a:a.a,e:'“'+x[0]+'” means '+x[1]+'. Example: '+x[4]}}
+ else if(slot===1){const x=adventureGrammar[idx],a=adventureChoices(x[0],[x[1],x[2],x[3]],n+slot);q={q:lead+' • Choose the grammatically correct sentence for this checkpoint.',o:a.o,a:a.a,e:x[4]}}
+ else if(slot===2){const x=adventureSentences[idx],a=adventureChoices(x[0],[x[1],x[2],x[3]],n+slot);q={q:lead+' • Rebuild the sentence: choose the natural English word order.',o:a.o,a:a.a,e:'Correct sentence: '+x[0]}}
+ else if(slot===3){const x=adventureSpelling[idx],word=x[0],mode=variant%5;let correct,wrong,prompt;if(mode===0){const at=(variant+idx)%word.length,pattern=word.slice(0,at)+'_'+word.slice(at+1);correct=word[at];wrong=['a','e','i','o','u','r','s','t'].filter(v=>v!==correct).slice(0,3);prompt='Complete the spelling: '+pattern}else if(mode===1){correct=word;wrong=[word.slice(0,-1)+'e',word.slice(0,-1)+'y',word.slice(0,-1)+'a'];prompt='Choose the correctly spelled word for “'+x[1]+'”.'}else if(mode===2){correct=word;wrong=[word.split('').reverse().join(''),word.slice(1)+word[0],word.slice(0,Math.max(1,word.length-1))];prompt='Which spelling is correct?'}else if(mode===3){correct=word;wrong=[word.replace(/(.)\1/,'$1'),word.replace(/i/g,'e'),word.replace(/e/g,'a')];prompt='Select the correct spelling of the word meaning “'+x[1]+'”.'}else{correct=word;wrong=[word.slice(0,-1),word+'s',word.replace(/a/g,'e')];prompt='Choose the word that completes this spelling challenge: '+x[1]}const a=adventureChoices(correct,wrong,n+slot);q={q:lead+' • '+prompt,o:a.o,a:a.a,e:'The correct spelling is '+word+'. It means '+x[1]+'.'}}
+ else{const x=adventureListening[idx],mode=variant%5,prompts=['Listen and choose the correct Haitian Creole meaning.','Listen carefully: what is the speaker saying?','Choose the translation that matches the recording.','What is the main message of the speaker?','Select the meaning you hear.'];const a=adventureChoices(x[1],[x[2],x[3],x[4]],n+slot);q={q:lead+' • '+prompts[mode],listen:x[0],o:a.o,a:a.a,e:'“'+x[0]+'” means: '+x[1]}}
+ return q}
+ window.startSpeakEasyLevel=function(n){n=Math.max(1,Math.min(500,Number(n)||1));const progress=levelProgress(),done=Object.keys(progress).filter(k=>progress[k]>=1).length;if(n>done+1&&!progress[n])return;const types=['words','grammar','sentence','spelling','listening'],id=types[(n-1)%types.length],game=games.find(g=>g.id===id);window.seGameSession={id,level:n,game,questions:questionsForLevel(n),index:0,score:0,answered:false,choice:-1,finished:false,zone:Math.floor((n-1)/100)};showPage('gamePlay')};
  window.startSpeakEasyGame=function(id){window.startSpeakEasyLevel(Math.min(500,Object.keys(levelProgress()).length+1))};
 
  window.answerSpeakEasyGame=function(choice){
