@@ -733,6 +733,14 @@ export default {
         "cache-control": "no-store, no-cache, must-revalidate"
       }});
     }
+    // Keep older cached pages working while the background asset is renamed.
+    if (request.method === "GET" && url.pathname === "/assets/speakeasy-background-desktop.jpg") {
+      return Response.redirect(new URL("/assets/speakeasy-background-mobile.jpg", url), 302);
+    }
+    // Browsers commonly request /favicon.ico even when an SVG icon is linked.
+    if (request.method === "GET" && url.pathname === "/favicon.ico") {
+      return Response.redirect(new URL("/assets/speakeasy-logo-black-blue.svg", url), 302);
+    }
     const adminShell = request.method === "GET" && url.pathname === "/admin";
     const assetRequest = adminShell ? new Request(new URL("/", url), { method: "GET", headers: request.headers }) : request;
     const assetResponse = await env.ASSETS.fetch(assetRequest);
