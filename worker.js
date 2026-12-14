@@ -182,6 +182,107 @@ async function handleAccountApi(request, env, url) {
 }
 
 
+function pushB64UrlBytes(value) {
+  const text = String(value || "").replace(/-/g, "+").replace(/_/g, "/");
+  const binary = atob(text + "=".repeat((4 - text.length % 4) % 4));
+  return Uint8Array.from(binary, c => c.charCodeAt(0));
+}
+function pushB64Url(bytes) {
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+}
+function pushConcat(...parts) {
+  const length = parts.reduce((n, part) => n + part.length, 0);
+  const output = new Uint8Array(length);
+  let offset = 0;
+  for (const part of parts) { output.set(part, offset); offset += part.length; }
+  return output;
+}
+const pushEncoder = new TextEncoder();
+async function pushHkdf(input, salt, info, length) {
+  const key = await crypto.subtle.importKey("raw", input, "HKDF", false, ["deriveBits"]);
+  return new Uint8Array(await crypto.subtle.deriveBits({name:"HKDF",hash:"SHA-256",salt,info},key,length*8));
+}
+async function pushVapidToken(endpoint, publicKey, privateJwk) {
+  const origin = new URL(endpoint).origin;
+  const header = pushB64Url(pushEncoder.encode(JSON.stringify({typ:"JWT",alg:"ES256"})));
+  const claims = pushB64Url(pushEncoder.encode(JSON.stringify({
+    aud:origin, exp:Math.floor(Date.now()/1000)+12*60*60,
+    sub:"https://speakeasy.smg81506.workers.dev/"
+  })));
+  const unsigned = header + "." + claims;
+  const signingKey = await crypto.subtle.importKey("jwk",
+    {...privateJwk,ext:true,key_ops:["sign"]},
+    {name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
+  const signature = new Uint8Array(await crypto.subtle.sign(
+    {name:"ECDSA",hash:"SHA-256"},signingKey,pushEncoder.encode(unsigned)));
+  return unsigned + "." + pushB64Url(signature);
+}
+async function sendOneWebPush(subscription, payload, publicKey, privateJwk) {
+  const endpoint = subscription.endpoint;
+  const userPublicBytes = pushB64UrlBytes(subscription.p256dh);
+  const authSecret = pushB64UrlBytes(subscription.auth);
+  const userPublicKey = await crypto.subtle.importKey("raw",userPublicBytes,
+    {name:"ECDH",namedCurve:"P-256"},false,[]);
+  const serverKeys = await crypto.subtle.generateKey(
+    {name:"ECDH",namedCurve:"P-256"},true,["deriveBits"]);
+  const serverPublicBytes = new Uint8Array(await crypto.subtle.exportKey("raw",serverKeys.publicKey));
+  const sharedSecret = new Uint8Array(await crypto.subtle.deriveBits(
+    {name:"ECDH",public:userPublicKey},serverKeys.privateKey,256));
+  const authInfo = pushConcat(pushEncoder.encode("WebPush: info\0"),userPublicBytes,serverPublicBytes);
+  const inputKey = await pushHkdf(authSecret,new Uint8Array(32),authInfo,32);
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const cek = await pushHkdf(inputKey,salt,pushEncoder.encode("Content-Encoding: aes128gcm\0"),16);
+  const nonce = await pushHkdf(inputKey,salt,pushEncoder.encode("Content-Encoding: nonce\0"),12);
+  const aesKey = await crypto.subtle.importKey("raw",cek,{name:"AES-GCM"},false,["encrypt"]);
+  const plain = pushConcat(pushEncoder.encode(JSON.stringify(payload)),new Uint8Array([2]));
+  const encrypted = new Uint8Array(await crypto.subtle.encrypt(
+    {name:"AES-GCM",iv:nonce,tagLength:128},aesKey,plain));
+  const recordSize = new Uint8Array([0,0,16,0]);
+  const body = pushConcat(salt,recordSize,new Uint8Array([serverPublicBytes.length]),serverPublicBytes,encrypted);
+  const token = await pushVapidToken(endpoint,publicKey,privateJwk);
+  return fetch(endpoint,{method:"POST",headers:{
+    "Authorization":"vapid t="+token+", k="+publicKey,
+    "Crypto-Key":"p256ecdsa="+publicKey,
+    "Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",
+    "TTL":"86400","Urgency":"normal"
+  },body});
+}
+async function sendSpeakEasyPush(env, payload, excludeStudentId = null) {
+  const config = await env.DB.prepare("SELECT public_key,private_jwk FROM push_config WHERE id=1").first();
+  if (!config?.public_key || !config?.private_jwk) {
+    console.warn("SpeakEasy push is not configured.");
+    return {sent:0,failed:0};
+  }
+  const rows = await env.DB.prepare(
+    "SELECT endpoint,student_id,p256dh,auth FROM push_subscriptions" +
+    (excludeStudentId ? " WHERE student_id<>?" : "")
+  ).bind(...(excludeStudentId ? [excludeStudentId] : [])).all();
+  const privateJwk = JSON.parse(config.private_jwk);
+  let sent = 0, failed = 0;
+  await Promise.all((rows.results || []).map(async sub => {
+    try {
+      const response = await sendOneWebPush(sub,payload,config.public_key,privateJwk);
+      if (response.ok || response.status === 201 || response.status === 202) sent++;
+      else {
+        failed++;
+        if (response.status === 404 || response.status === 410) {
+          await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint=?").bind(sub.endpoint).run();
+        } else console.warn("SpeakEasy push provider returned",response.status);
+      }
+    } catch (error) {
+      failed++;
+      console.warn("SpeakEasy push delivery failed:",error?.message || String(error));
+    }
+  }));
+  return {sent,failed};
+}
+async function sendSpeakEasyPushSafely(env,payload,excludeStudentId=null) {
+  try { return await sendSpeakEasyPush(env,payload,excludeStudentId); }
+  catch (error) { console.error("SpeakEasy push batch failed:",error?.message || String(error)); return {sent:0,failed:1}; }
+}
+
 async function handleTranzakWebhook(request, env) {
   return json({error:"Webhook peman an poko konfigire."},503);
 }
@@ -350,7 +451,16 @@ async function handlePlatformApi(request, env, url) {
       if(reply!==null&&(!Number.isInteger(reply)||reply<1))return json({error:"Repons lan pa valab."},400);
       if(reply!==null){const exists=await env.DB.prepare("SELECT id FROM community_messages WHERE id=? AND deleted_at IS NULL").bind(reply).first();if(!exists)return json({error:"Mesaj w ap reponn lan pa disponib."},404)}
       const result=await env.DB.prepare("INSERT INTO community_messages (student_id,message,media_data,reply_to_id) VALUES (?,?,?,?)").bind(student.id,message||"Photo",media||null,reply).run();
-      return json({ok:true,id:result.meta?.last_row_id||null},201);
+      const messageId=result.meta?.last_row_id||null;
+      const sender=await env.DB.prepare("SELECT name FROM students WHERE id=?").bind(student.id).first();
+      const group=await env.DB.prepare("SELECT name FROM community_profiles WHERE profile_key='group'").first();
+      await sendSpeakEasyPushSafely(env,{
+        title:"SpeakEasy · "+String(group?.name||"Student Group").slice(0,55),
+        body:String(sender?.name||"A student")+": "+String(message||"Shared a photo").slice(0,130),
+        tag:"group-"+String(messageId||Date.now()),
+        url:messageId?"/?open=community&messageId="+encodeURIComponent(messageId):"/"
+      },student.id);
+      return json({ok:true,id:messageId},201);
     }
     if(request.method==="DELETE"){
       const body=await readBody();const id=Number(body?.messageId);
@@ -391,7 +501,14 @@ async function handlePlatformApi(request, env, url) {
       const body=await readBody(),title=String(body?.title||"").trim(),message=String(body?.message||"").trim(),category=String(body?.category||"announcement");
       if(title.length<3||title.length>100||!message||message.length>3000||!["announcement","congratulations","app_update"].includes(category))return json({error:"Tit, mesaj oswa kategori anons lan pa valab."},400);
       const result=await env.DB.prepare("INSERT INTO speakeasy_updates (title,message,category,created_by) VALUES (?,?,?,?)").bind(title,message,category,student.id).run();
-      return json({ok:true,id:result.meta?.last_row_id||null},201);
+      const updateId=result.meta?.last_row_id||null;
+      await sendSpeakEasyPushSafely(env,{
+        title:"SpeakEasy · Announcement",
+        body:title+": "+message.slice(0,130),
+        tag:"announcement-"+String(updateId||Date.now()),
+        url:"/"
+      });
+      return json({ok:true,id:updateId},201);
     }
     if(request.method==="DELETE"){
       const body=await readBody(),id=Number(body?.id);
