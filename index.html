@@ -5,7 +5,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="SpeakEasy">
-  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><link rel="icon" type="image/svg+xml" href="/assets/speakeasy-logo-black-blue.svg">
 <title>SpeakEasy — Aprann anglè an kreyòl</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -111,7 +111,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(3,12,34
 /* SpeakEasy background correction: show the artwork clearly behind every screen */
 html,body{min-height:100%;background:transparent!important}
 body{position:relative;isolation:isolate}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("assets/speakeasy-background-desktop.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;filter:none!important;opacity:1;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("assets/speakeasy-background-mobile.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(7px)!important;transform:scale(1.04);opacity:.28;pointer-events:none}
 body::after{content:"";position:fixed;inset:0;z-index:0;background:rgba(3,10,29,.16);pointer-events:none}
 #app,.app{position:relative;z-index:1;background:transparent!important}
 .main,.content{background:transparent!important}
