@@ -2645,7 +2645,9 @@ function ensureStudentNotificationPolling(){if(!user||isAdminUser()){if(studentN
 let communityPollTimer=null,communityBusy=false;
 function communityEscape(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function communityLevelName(v){return ({starter:'Starter',beginner:'Beginner',intermediate:'Intermediate',upper:'Upper-intermediate',advanced:'Advanced'})[v]||'Student'}
-function parseSpeakEasyTimestamp(value){if(!value)return null;if(value instanceof Date)return Number.isNaN(value.getTime())?null:value;let raw=String(value).trim();if(/^\\d{4}-\\d{2}-\\d{2}[ T]\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?$/.test(raw))raw=raw.replace(' ','T')+'Z';const date=new Date(raw);return Number.isNaN(date.getTime())?null:date}
+function parseSpeakEasyTimestamp(value){if(!value)return null;if(value instanceof Date)return Number.isNaN(value.getTime())?null:value;let raw=String(value).trim();if(/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/.test(raw))raw=raw.replace(' ','T')+'Z';const date=new Date(raw);return Number.isNaN(date.getTime())?null:date}
+function formatHaitiDateTime(value,options={dateStyle:'medium',timeStyle:'short'}){const date=parseSpeakEasyTimestamp(value);return date?new Intl.DateTimeFormat('en-US',{timeZone:'America/Port-au-Prince',...options}).format(date):''}
+function communityTime(v){return formatHaitiDateTime(v,{hour:'2-digit',minute:'2-digit'})}
 function formatHaitiDateTime(value,options={dateStyle:'medium',timeStyle:'short'}){const date=parseSpeakEasyTimestamp(value);return date?new Intl.DateTimeFormat('en-US',{timeZone:'America/Port-au-Prince',...options}).format(date):''}
 function communityTime(v){return formatHaitiDateTime(v,{hour:'2-digit',minute:'2-digit'})}
 let communityReplyTarget=null;
