@@ -434,7 +434,7 @@ async function handlePlatformApi(request, env, url) {
   }
   if(path==="/api/community/chat"){
     if(request.method==="GET"){
-      const q=await env.DB.prepare("SELECT m.id,m.student_id,m.message,m.created_at,m.media_data,m.reply_to_id,m.deleted_at,s.name,s.selected_level,sd.data_json,p.message AS parent_message,p.deleted_at AS parent_deleted,ps.name AS parent_name FROM community_messages m JOIN students s ON s.id=m.student_id LEFT JOIN student_data sd ON sd.student_id=s.id LEFT JOIN community_messages p ON p.id=m.reply_to_id LEFT JOIN students ps ON ps.id=p.student_id ORDER BY m.id DESC LIMIT 100").all();
+      const q=await env.DB.prepare("SELECT m.id,m.student_id,m.message,m.created_at,m.media_data,m.reply_to_id,m.deleted_at,s.name,s.selected_level,sd.data_json,p.message AS parent_message,p.deleted_at AS parent_deleted,ps.name AS parent_name FROM community_messages m JOIN students s ON s.id=m.student_id LEFT JOIN student_data sd ON sd.student_id=s.id LEFT JOIN community_messages p ON p.id=m.reply_to_id AND p.created_at>=? LEFT JOIN students ps ON ps.id=p.student_id WHERE m.created_at>=? ORDER BY m.id DESC LIMIT 100").bind(student.created_at,student.created_at).all();
       const messages=(q.results||[]).reverse().map(m=>{
         const d=parseData(m.data_json),replyTo=m.reply_to_id?{id:m.reply_to_id,name:m.parent_name||"Student",message:m.parent_message||"",deletedAt:m.parent_deleted||null}:null;
         return {id:m.id,studentId:m.student_id,name:m.name,level:m.selected_level||null,message:m.message,mediaData:m.media_data||"",profilePicture:d.profilePicture||"",replyTo,deletedAt:m.deleted_at||null,createdAt:m.created_at};
@@ -449,7 +449,7 @@ async function handlePlatformApi(request, env, url) {
       if(!message&&!media)return json({error:"Ekri yon mesaj oswa chwazi yon foto."},400);
       const reply=body.replyToId===null||body.replyToId===undefined?null:Number(body.replyToId);
       if(reply!==null&&(!Number.isInteger(reply)||reply<1))return json({error:"Repons lan pa valab."},400);
-      if(reply!==null){const exists=await env.DB.prepare("SELECT id FROM community_messages WHERE id=? AND deleted_at IS NULL").bind(reply).first();if(!exists)return json({error:"Mesaj w ap reponn lan pa disponib."},404)}
+      if(reply!==null){const exists=await env.DB.prepare("SELECT id FROM community_messages WHERE id=? AND deleted_at IS NULL AND created_at>=?").bind(reply,student.created_at).first();if(!exists)return json({error:"Mesaj w ap reponn lan pa disponib."},404)}
       const result=await env.DB.prepare("INSERT INTO community_messages (student_id,message,media_data,reply_to_id) VALUES (?,?,?,?)").bind(student.id,message||"Photo",media||null,reply).run();
       const messageId=result.meta?.last_row_id||null;
       const sender=await env.DB.prepare("SELECT name FROM students WHERE id=?").bind(student.id).first();
