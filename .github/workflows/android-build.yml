@@ -51,53 +51,75 @@ jobs:
           mkdir -p android/app/src/main/java/com/variol12/speakeasy
           cp android-template/src/main/java/com/variol12/speakeasy/MainActivity.java android/app/src/main/java/com/variol12/speakeasy/MainActivity.java
 
-      - name: Apply latest black-and-blue SpeakEasy launcher icon
+      - name: Generate dashboard-matched app icon and branded launch screen
         working-directory: mobile
         run: |
           python3 -m pip install --quiet pillow cairosvg
           python3 - <<'PY'
-          from PIL import Image
+          from PIL import Image, ImageDraw, ImageFont
           from pathlib import Path
           from io import BytesIO
           import cairosvg
 
+          # Use the exact black-and-blue SVG used in the live dashboard.
           svg = Path("../assets/speakeasy-logo-black-blue.svg").read_bytes()
           rendered = cairosvg.svg2png(bytestring=svg, output_width=1520, output_height=720)
           logo = Image.open(BytesIO(rendered)).convert("RGBA")
           logo = logo.crop(logo.getbbox())
 
           res = Path("android/app/src/main/res")
-          sizes = {"mdpi":48, "hdpi":72, "xhdpi":96, "xxhdpi":144, "xxxhdpi":192}
+          densities = {"mdpi":48, "hdpi":72, "xhdpi":96, "xxhdpi":144, "xxxhdpi":192}
 
-          def make_icon(size, foreground=False):
-              bg = Image.new("RGBA", (size, size), (0, 0, 0, 0) if foreground else (8, 11, 18, 255))
+          # Keep the full dashboard wordmark readable on a clean light tile.
+          def launcher_icon(size):
+              canvas = Image.new("RGBA", (size, size), "#F6F7FC")
               mark = logo.copy()
-              mark.thumbnail((int(size * 0.88), int(size * 0.48)), Image.Resampling.LANCZOS)
-              bg.alpha_composite(mark, ((size - mark.width) // 2, (size - mark.height) // 2))
-              return bg
+              mark.thumbnail((int(size * 0.86), int(size * 0.42)), Image.Resampling.LANCZOS)
+              canvas.alpha_composite(mark, ((size-mark.width)//2, (size-mark.height)//2))
+              return canvas
 
-          for density, px in sizes.items():
+          for density, px in densities.items():
               folder = res / f"mipmap-{density}"
               folder.mkdir(parents=True, exist_ok=True)
-              make_icon(px).save(folder / "ic_launcher.png")
-              make_icon(px).save(folder / "ic_launcher_round.png")
+              launcher_icon(px).save(folder / "ic_launcher.png")
+              launcher_icon(px).save(folder / "ic_launcher_round.png")
+              fg = Image.new("RGBA", (px, px), (0,0,0,0))
+              mark = logo.copy()
+              mark.thumbnail((int(px * 0.78), int(px * 0.36)), Image.Resampling.LANCZOS)
+              fg.alpha_composite(mark, ((px-mark.width)//2, (px-mark.height)//2))
+              fg.save(folder / "ic_launcher_foreground.png")
 
-          anydpi = res / "mipmap-anydpi-v26"
-          anydpi.mkdir(parents=True, exist_ok=True)
-          make_icon(432, foreground=True).save(res / "mipmap-xxxhdpi" / "ic_launcher_foreground.png")
-          colors = res / "values"
-          colors.mkdir(parents=True, exist_ok=True)
-          (colors / "ic_launcher_background.xml").write_text(
-              '<resources><color name="ic_launcher_background">#080B12</color></resources>'
+          (res / "values").mkdir(parents=True, exist_ok=True)
+          (res / "values" / "ic_launcher_background.xml").write_text(
+              '<resources><color name="ic_launcher_background">#F6F7FC</color></resources>'
           )
-          adaptive = (
+          adaptive_dir = res / "mipmap-anydpi-v26"
+          adaptive_dir.mkdir(parents=True, exist_ok=True)
+          adaptive_xml = (
               '<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">'
               '<background android:drawable="@color/ic_launcher_background"/>'
               '<foreground android:drawable="@mipmap/ic_launcher_foreground"/>'
               '</adaptive-icon>'
           )
-          (anydpi / "ic_launcher.xml").write_text(adaptive)
-          (anydpi / "ic_launcher_round.xml").write_text(adaptive)
+          (adaptive_dir / "ic_launcher.xml").write_text(adaptive_xml)
+          (adaptive_dir / "ic_launcher_round.xml").write_text(adaptive_xml)
+
+          # Native launch screen: same dashboard logo, clear tagline, no generic placeholder.
+          splash = Image.new("RGB", (1200, 1200), "#F6F7FC")
+          draw = ImageDraw.Draw(splash)
+          mark = logo.copy()
+          mark.thumbnail((980, 470), Image.Resampling.LANCZOS)
+          splash.paste(mark, ((1200-mark.width)//2, 420), mark)
+          try:
+              font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 30)
+          except OSError:
+              font = ImageFont.load_default()
+          tagline = "LEARN  •  PRACTICE  •  SPEAK WITH CONFIDENCE"
+          bounds = draw.textbbox((0,0), tagline, font=font)
+          draw.text(((1200-(bounds[2]-bounds[0]))//2, 940), tagline, fill="#5265E8", font=font)
+          drawable = res / "drawable"
+          drawable.mkdir(parents=True, exist_ok=True)
+          splash.save(drawable / "splash.png")
           PY
 
       - name: Configure reliable Maven Central mirror
