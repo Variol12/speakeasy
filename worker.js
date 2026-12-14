@@ -81,7 +81,7 @@ async function authCurrentStudent(request, env) {
   if (!token) return null;
   const tokenHash = await authSha256(token);
   const row = await env.DB.prepare(
-    "SELECT s.id, s.name, s.email, s.selected_level FROM sessions x JOIN students s ON s.id=x.student_id WHERE x.token_hash=? AND x.expires_at>? LIMIT 1"
+    "SELECT s.id, s.name, s.email, s.selected_level, s.created_at FROM sessions x JOIN students s ON s.id=x.student_id WHERE x.token_hash=? AND x.expires_at>? LIMIT 1"
   ).bind(tokenHash, Math.floor(Date.now()/1000)).first();
   return row || null;
 }
