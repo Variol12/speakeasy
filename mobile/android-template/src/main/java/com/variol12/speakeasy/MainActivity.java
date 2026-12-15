@@ -1,8 +1,15 @@
 package com.variol12.speakeasy;
 
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.content.Intent;
+import android.os.Build;
 import android.webkit.WebView;
 
 import com.getcapacitor.BridgeActivity;
+import com.google.firebase.messaging.FirebaseMessaging;
+
+import org.json.JSONObject;
 
 /**
  * Keep SpeakEasy smooth while students are learning. Check for a newer
@@ -56,36 +63,42 @@ public class MainActivity extends BridgeActivity {
     }
 
 
-    private static final String FCM_REGISTRATION_JS =
-        "(function() {" +
-        "  const C = window.Capacitor;" +
-        "  const P = C && ((C.Plugins && C.Plugins.PushNotifications) || (typeof C.registerPlugin === 'function' ? C.registerPlugin('PushNotifications') : null));" +
-        "  if (!P || window.__seFcmRegistrationStarted) return;" +
-        "  window.__seFcmRegistrationStarted = true;" +
-        "  P.addListener('registration', async function(token) {" +
-        "    try { await fetch('/api/push/fcm-token', { method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'}, body:JSON.stringify({token:token.value}) }); }" +
-        "    catch (e) { console.warn('SpeakEasy device notification registration failed.'); }" +
-        "  });" +
-        "  P.addListener('registrationError', function() { console.warn('SpeakEasy notification registration failed.'); });" +
-        "  P.addListener('pushNotificationActionPerformed', function(action) {" +
-        "    try { const target = action && action.notification && action.notification.data && action.notification.data.url;" +
-        "      if (target) { const url = new URL(target, window.location.origin); if (url.origin === window.location.origin) window.location.href = url.href; }" +
-        "    } catch (e) {}" +
-        "  });" +
-        "  (async function() {" +
-        "    try {" +
-        "      if (P.createChannel) await P.createChannel({id:'default', name:'SpeakEasy', description:'Group messages and SpeakEasy updates', importance:5});" +
-        "      let permission = await P.checkPermissions();" +
-        "      if (permission.receive === 'prompt') permission = await P.requestPermissions();" +
-        "      if (permission.receive === 'granted') await P.register();" +
-        "    } catch (e) { console.warn('SpeakEasy notification setup is unavailable.'); }" +
-        "  })();" +
-        "})();";
+    private static final String NOTIFICATION_CHANNEL_ID = "default";
 
-    private void installFcmRegistration() {
+    private void ensureNotificationChannel() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
+        NotificationManager manager = getSystemService(NotificationManager.class);
+        if (manager == null) return;
+        NotificationChannel channel = new NotificationChannel(
+            NOTIFICATION_CHANNEL_ID,
+            "SpeakEasy",
+            NotificationManager.IMPORTANCE_HIGH
+        );
+        channel.setDescription("SpeakEasy Group messages and updates");
+        manager.createNotificationChannel(channel);
+    }
+
+    private void registerFcmToken() {
         if (getBridge() == null || getBridge().getWebView() == null) return;
+        FirebaseMessaging.getInstance().getToken().addOnCompleteListener(task -> {
+            if (!task.isSuccessful() || task.getResult() == null) return;
+            String token = task.getResult();
+            WebView webView = getBridge().getWebView();
+            String quotedToken = JSONObject.quote(token);
+            String js = "(async function(){try{await fetch('/api/push/fcm-token',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:" + quotedToken + "})})}catch(e){console.warn('SpeakEasy notification token sync failed.')}})();";
+            webView.postDelayed(() -> webView.evaluateJavascript(js, null), 2800);
+        });
+    }
+
+    private void openNotificationDestination(Intent intent) {
+        if (intent == null || intent.getExtras() == null) return;
+        String target = intent.getExtras().getString("url");
+        if (target == null || target.isEmpty() || !target.startsWith("/")) return;
+        if (getBridge() == null || getBridge().getWebView() == null) return;
+        String quotedTarget = JSONObject.quote(target);
         WebView webView = getBridge().getWebView();
-        webView.postDelayed(() -> webView.evaluateJavascript(FCM_REGISTRATION_JS, null), 2800);
+        String js = "(function(){try{const u=new URL(" + quotedTarget + ",location.origin);if(u.origin===location.origin)location.href=u.href;}catch(e){}})();";
+        webView.postDelayed(() -> webView.evaluateJavascript(js, null), 3200);
     }
 
     private void stopSafeUpdateCheck() {
@@ -100,7 +113,16 @@ public class MainActivity extends BridgeActivity {
     public void onResume() {
         super.onResume();
         installSafeUpdateCheck();
-        installFcmRegistration();
+        ensureNotificationChannel();
+        registerFcmToken();
+        openNotificationDestination(getIntent());
+    }
+
+    @Override
+    public void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        openNotificationDestination(intent);
     }
 
     @Override
