@@ -85,7 +85,7 @@ public class MainActivity extends BridgeActivity {
             String token = task.getResult();
             WebView webView = getBridge().getWebView();
             String quotedToken = JSONObject.quote(token);
-            String js = "(async function(){try{await fetch('/api/push/fcm-token',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:" + quotedToken + "})})}catch(e){console.warn('SpeakEasy notification token sync failed.')}})();";
+            String js = "(function(){const token=" + quotedToken + ";let tries=0;async function sync(){try{const r=await fetch('/api/push/fcm-token',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({token})});if(r.ok&&window.__seFcmSyncTimer){clearInterval(window.__seFcmSyncTimer);window.__seFcmSyncTimer=null;}}catch(e){}}sync();if(window.__seFcmSyncTimer)clearInterval(window.__seFcmSyncTimer);window.__seFcmSyncTimer=setInterval(function(){tries++;sync();if(tries>=120){clearInterval(window.__seFcmSyncTimer);window.__seFcmSyncTimer=null;}},15000);})();";
             webView.postDelayed(() -> webView.evaluateJavascript(js, null), 2800);
         });
     }
