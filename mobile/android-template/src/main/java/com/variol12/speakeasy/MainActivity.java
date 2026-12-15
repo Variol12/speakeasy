@@ -58,7 +58,8 @@ public class MainActivity extends BridgeActivity {
 
     private static final String FCM_REGISTRATION_JS =
         "(function() {" +
-        "  const P = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.PushNotifications;" +
+        "  const C = window.Capacitor;" +
+        "  const P = C && ((C.Plugins && C.Plugins.PushNotifications) || (typeof C.registerPlugin === 'function' ? C.registerPlugin('PushNotifications') : null));" +
         "  if (!P || window.__seFcmRegistrationStarted) return;" +
         "  window.__seFcmRegistrationStarted = true;" +
         "  P.addListener('registration', async function(token) {" +
