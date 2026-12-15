@@ -62,11 +62,11 @@ jobs:
               marker = "dependencies {"
               if marker not in root_text:
                   raise SystemExit("Could not find Android root Gradle dependencies block.")
-              root_text = root_text.replace(marker, marker + "\\n        classpath 'com.google.gms:google-services:4.4.2'", 1)
+              root_text = root_text.replace(marker, marker + "\n        classpath 'com.google.gms:google-services:4.4.2'", 1)
               root.write_text(root_text)
 
           if "com.google.gms.google-services" not in app_text:
-              app_text += "\\n\\n// Firebase Cloud Messaging configuration\\napply plugin: 'com.google.gms.google-services'\\n"
+              app_text += "\n\n// Firebase Cloud Messaging configuration\napply plugin: 'com.google.gms.google-services'\n"
               app.write_text(app_text)
           PY
 
