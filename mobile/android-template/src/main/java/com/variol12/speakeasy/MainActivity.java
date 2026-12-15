@@ -1,8 +1,10 @@
 package com.variol12.speakeasy;
 
+import android.Manifest;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.os.Build;
 import android.webkit.WebView;
 
@@ -78,6 +80,16 @@ public class MainActivity extends BridgeActivity {
         manager.createNotificationChannel(channel);
     }
 
+    private void requestNotificationPermissionIfNeeded() {
+        if (Build.VERSION.SDK_INT < 33) return;
+        if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) return;
+        boolean asked = getPreferences(MODE_PRIVATE).getBoolean("notification_permission_asked", false);
+        if (!asked) {
+            getPreferences(MODE_PRIVATE).edit().putBoolean("notification_permission_asked", true).apply();
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1001);
+        }
+    }
+
     private void registerFcmToken() {
         if (getBridge() == null || getBridge().getWebView() == null) return;
         FirebaseMessaging.getInstance().getToken().addOnCompleteListener(task -> {
@@ -114,6 +126,7 @@ public class MainActivity extends BridgeActivity {
         super.onResume();
         installSafeUpdateCheck();
         ensureNotificationChannel();
+        requestNotificationPermissionIfNeeded();
         registerFcmToken();
         openNotificationDestination(getIntent());
     }
