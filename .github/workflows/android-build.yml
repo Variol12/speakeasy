@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - ios-app-prep
+      - fcm-android-push
     paths:
       - "mobile/**"
       - ".github/workflows/android-build.yml"
