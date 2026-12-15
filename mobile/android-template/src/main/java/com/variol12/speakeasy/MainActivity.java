@@ -55,6 +55,38 @@ public class MainActivity extends BridgeActivity {
         webView.postDelayed(() -> webView.evaluateJavascript(UPDATE_CHECK_JS, null), 1800);
     }
 
+
+    private static final String FCM_REGISTRATION_JS =
+        "(function() {" +
+        "  const P = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.PushNotifications;" +
+        "  if (!P || window.__seFcmRegistrationStarted) return;" +
+        "  window.__seFcmRegistrationStarted = true;" +
+        "  P.addListener('registration', async function(token) {" +
+        "    try { await fetch('/api/push/fcm-token', { method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'}, body:JSON.stringify({token:token.value}) }); }" +
+        "    catch (e) { console.warn('SpeakEasy device notification registration failed.'); }" +
+        "  });" +
+        "  P.addListener('registrationError', function() { console.warn('SpeakEasy notification registration failed.'); });" +
+        "  P.addListener('pushNotificationActionPerformed', function(action) {" +
+        "    try { const target = action && action.notification && action.notification.data && action.notification.data.url;" +
+        "      if (target) { const url = new URL(target, window.location.origin); if (url.origin === window.location.origin) window.location.href = url.href; }" +
+        "    } catch (e) {}" +
+        "  });" +
+        "  (async function() {" +
+        "    try {" +
+        "      if (P.createChannel) await P.createChannel({id:'default', name:'SpeakEasy', description:'Group messages and SpeakEasy updates', importance:5});" +
+        "      let permission = await P.checkPermissions();" +
+        "      if (permission.receive === 'prompt') permission = await P.requestPermissions();" +
+        "      if (permission.receive === 'granted') await P.register();" +
+        "    } catch (e) { console.warn('SpeakEasy notification setup is unavailable.'); }" +
+        "  })();" +
+        "})();";
+
+    private void installFcmRegistration() {
+        if (getBridge() == null || getBridge().getWebView() == null) return;
+        WebView webView = getBridge().getWebView();
+        webView.postDelayed(() -> webView.evaluateJavascript(FCM_REGISTRATION_JS, null), 2800);
+    }
+
     private void stopSafeUpdateCheck() {
         if (getBridge() == null || getBridge().getWebView() == null) return;
         getBridge().getWebView().evaluateJavascript(
@@ -67,6 +99,7 @@ public class MainActivity extends BridgeActivity {
     public void onResume() {
         super.onResume();
         installSafeUpdateCheck();
+        installFcmRegistration();
     }
 
     @Override
