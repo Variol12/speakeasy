@@ -282,7 +282,7 @@ async function getFirebaseAccessToken(env) {
     exp: now + 3600
   })));
   const unsigned = header + "." + claim;
-  const pem = service.private_key.replace(/-----BEGIN PRIVATE KEY-----/g, "").replace(/-----END PRIVATE KEY-----/g, "").replace(/\\s+/g, "");
+  const pem = service.private_key.replace(/-----BEGIN PRIVATE KEY-----/g, "").replace(/-----END PRIVATE KEY-----/g, "").replace(/\s+/g, "");
   const keyBytes = Uint8Array.from(atob(pem), c => c.charCodeAt(0));
   const signingKey = await crypto.subtle.importKey("pkcs8", keyBytes, {name:"RSASSA-PKCS1-v1_5",hash:"SHA-256"}, false, ["sign"]);
   const signature = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", signingKey, pushEncoder.encode(unsigned));
