@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600967510898",
+    "project_id": "speakeasy-ab80c",
+    "storage_bucket": "speakeasy-ab80c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600967510898:android:08331b8008cb57916bbbeb",
+        "android_client_info": {
+          "package_name": "com.variol12.speakeasy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8vcv1Hf1KTlWhixPhcYlZqXmpZ2A68lM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
