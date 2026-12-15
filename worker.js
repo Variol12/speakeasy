@@ -381,7 +381,7 @@ async function handleAccountApi(request, env, url) {
     if (!student) return json({error:"Tanpri konekte ankò."},401);
     let body; try { body = await request.json(); } catch { return json({error:"Done notifikasyon yo pa valab."},400); }
     const token = typeof body?.token === "string" ? body.token.trim() : "";
-    if (!token || token.length > 4096 || !/^[A-Za-z0-9_:.\\-]+$/.test(token)) return json({error:"Token notifikasyon an pa valab."},400);
+    if (!token || token.length > 4096 || !/^[A-Za-z0-9_.:-]+$/.test(token)) return json({error:"Token notifikasyon an pa valab."},400);
     await ensureFcmTokenTable(env);
     if (request.method === "DELETE") {
       await env.DB.prepare("DELETE FROM fcm_tokens WHERE token = ? AND student_id = ?").bind(token,student.id).run();
