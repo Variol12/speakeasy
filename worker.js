@@ -1,3 +1,5 @@
+import { sendNativePush } from "./native-push.js";
+
 // Push notification delivery events: teacher messages, community posts, announcements, and payment updates.
 const MODEL = "@cf/meta/llama-3.2-3b-instruct";
 const RATE_WINDOW_MS = 60_000;
@@ -249,16 +251,17 @@ async function sendOneWebPush(subscription, payload, publicKey, privateJwk) {
     "TTL":"86400","Urgency":"normal"
   },body});
 }
-async function sendSpeakEasyPush(env, payload, excludeStudentId = null) {
+async function sendSpeakEasyPush(env, payload, excludeStudentId = null, targetStudentId = null) {
   const config = await env.DB.prepare("SELECT public_key,private_jwk FROM push_config WHERE id=1").first();
   if (!config?.public_key || !config?.private_jwk) {
-    console.warn("SpeakEasy push is not configured.");
+    console.warn("SpeakEasy web push is not configured.");
     return {sent:0,failed:0};
   }
-  const rows = await env.DB.prepare(
-    "SELECT endpoint,student_id,p256dh,auth FROM push_subscriptions" +
-    (excludeStudentId ? " WHERE student_id<>?" : "")
-  ).bind(...(excludeStudentId ? [excludeStudentId] : [])).all();
+  let sql = "SELECT endpoint,student_id,p256dh,auth FROM push_subscriptions";
+  const params = [];
+  if (targetStudentId) { sql += " WHERE student_id=?"; params.push(targetStudentId); }
+  else if (excludeStudentId) { sql += " WHERE student_id<>?"; params.push(excludeStudentId); }
+  const rows = await env.DB.prepare(sql).bind(...params).all();
   const privateJwk = JSON.parse(config.private_jwk);
   let sent = 0, failed = 0;
   await Promise.all((rows.results || []).map(async sub => {
@@ -269,18 +272,25 @@ async function sendSpeakEasyPush(env, payload, excludeStudentId = null) {
         failed++;
         if (response.status === 404 || response.status === 410) {
           await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint=?").bind(sub.endpoint).run();
-        } else console.warn("SpeakEasy push provider returned",response.status);
+        } else console.warn("SpeakEasy web push provider returned",response.status);
       }
     } catch (error) {
       failed++;
-      console.warn("SpeakEasy push delivery failed:",error?.message || String(error));
+      console.warn("SpeakEasy web push delivery failed:",error?.message || String(error));
     }
   }));
   return {sent,failed};
 }
-async function sendSpeakEasyPushSafely(env,payload,excludeStudentId=null) {
-  try { return await sendSpeakEasyPush(env,payload,excludeStudentId); }
-  catch (error) { console.error("SpeakEasy push batch failed:",error?.message || String(error)); return {sent:0,failed:1}; }
+async function sendSpeakEasyPushSafely(env,payload,excludeStudentId=null,targetStudentId=null) {
+  const results = await Promise.allSettled([
+    sendSpeakEasyPush(env,payload,excludeStudentId,targetStudentId),
+    sendNativePush(env,payload,excludeStudentId,targetStudentId)
+  ]);
+  const web = results[0].status === "fulfilled" ? results[0].value : {sent:0,failed:1};
+  const native = results[1].status === "fulfilled" ? results[1].value : {sent:0,failed:1};
+  if (results[0].status === "rejected") console.error("SpeakEasy web push batch failed:",results[0].reason?.message || String(results[0].reason));
+  if (results[1].status === "rejected") console.error("SpeakEasy native push batch failed:",results[1].reason?.message || String(results[1].reason));
+  return {sent:(web.sent||0)+(native.sent||0),failed:(web.failed||0)+(native.failed||0),web,native};
 }
 
 async function handleTranzakWebhook(request, env) {
@@ -292,7 +302,7 @@ async function handlePlatformApi(request, env, url) {
     "/api/student/data","/api/student/profile","/api/student/subscription",
     "/api/leaderboard","/api/admin/data","/api/teacher/messages",
     "/api/community/chat","/api/community/profiles","/api/speakeasy/updates",
-    "/api/push/public-key","/api/push/subscribe","/api/payments/tranzak/create",
+    "/api/push/public-key","/api/push/subscribe","/api/push/native-token","/api/payments/tranzak/create",
     "/api/payments/tranzak/refresh","/api/auth/google"
   ];
   if(!routes.includes(path)) return null;
@@ -307,6 +317,24 @@ async function handlePlatformApi(request, env, url) {
   if(!student && path!=="/api/auth/google") return json({error:"Sesyon an fini. Konekte ankò."},401);
   const admin=String(student?.email||"").toLowerCase()==="khabylame752@gmail.com";
   const readBody=async()=>{try{return await request.json()}catch{return null}};
+  if(path==="/api/push/native-token"){
+    const body=await readBody();
+    if(request.method==="POST"){
+      const token=String(body?.token||"").trim();
+      const platform=String(body?.platform||"");
+      if(platform!=="android")return json({error:"Native push is currently enabled for Android only."},400);
+      if(token.length<50||token.length>4096)return json({error:"FCM token is not valid."},400);
+      await env.DB.prepare("INSERT INTO native_push_tokens (token,student_id,platform) VALUES (?,?,?) ON CONFLICT(token) DO UPDATE SET student_id=excluded.student_id,platform=excluded.platform,updated_at=datetime('now')").bind(token,student.id,platform).run();
+      return json({ok:true});
+    }
+    if(request.method==="DELETE"){
+      const token=String(body?.token||"").trim();
+      if(!token||token.length>4096)return json({error:"FCM token is not valid."},400);
+      await env.DB.prepare("DELETE FROM native_push_tokens WHERE token=? AND student_id=?").bind(token,student.id).run();
+      return json({ok:true});
+    }
+    return json({error:"Method not allowed."},405);
+  }
   const parseData=value=>{try{const x=JSON.parse(value||"{}");return x&&typeof x==="object"&&!Array.isArray(x)?x:{}}catch{return {}}};
   const getSaved=async id=>{
     const row=await env.DB.prepare("SELECT data_json,updated_at FROM student_data WHERE student_id=?").bind(id).first();
@@ -422,7 +450,15 @@ async function handlePlatformApi(request, env, url) {
         if(!admin)return json({error:"Ou pa gen otorizasyon pou reponn mesaj sa yo."},403);
         const id=Number(body.id),reply=String(body.reply||"").trim();
         if(!Number.isInteger(id)||id<1||!reply||reply.length>2000)return json({error:"Repons lan pa valab."},400);
+        const target=await env.DB.prepare("SELECT student_id FROM teacher_messages WHERE id=?").bind(id).first();
+        if(!target)return json({error:"Mesaj sa a pa egziste."},404);
         await env.DB.prepare("UPDATE teacher_messages SET reply=?,replied_at=datetime('now'),reply_seen_at=NULL WHERE id=?").bind(reply,id).run();
+        await sendSpeakEasyPushSafely(env,{
+          title:"SpeakEasy · Teacher reply",
+          body:reply.slice(0,130),
+          tag:"teacher-reply-"+String(id),
+          url:"/?open=teacher"
+        },null,target.student_id);
         return json({ok:true});
       }
       const topic=String(body.topic||"Kesyon jeneral").trim().slice(0,100),message=String(body.message||"").trim();
@@ -574,9 +610,9 @@ export default {
       if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
       try {
         await env.DB.prepare("SELECT 1 AS ok").first();
-        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions','community_messages','speakeasy_updates','push_subscriptions','push_config')").all();
+        const tables = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('students','sessions','student_data','payments','subscriptions','community_messages','speakeasy_updates','push_subscriptions','push_config','native_push_tokens')").all();
         const found = new Set((tables.results || []).map(row => row.name));
-        const missing = ["students", "sessions", "student_data", "payments", "subscriptions", "community_messages", "speakeasy_updates", "push_subscriptions", "push_config"].filter(name => !found.has(name));
+        const missing = ["students", "sessions", "student_data", "payments", "subscriptions", "community_messages", "speakeasy_updates", "push_subscriptions", "push_config", "native_push_tokens"].filter(name => !found.has(name));
         if (missing.length) return json({ status: "error", build: BUILD_VERSION, database: "connected", missingTables: missing }, 503);
         await env.DB.prepare("SELECT id, name, email, password_hash, password_salt, selected_level FROM students LIMIT 0").all();
         await env.DB.prepare("SELECT id, student_id, token_hash, expires_at FROM sessions LIMIT 0").all();
