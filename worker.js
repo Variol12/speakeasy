@@ -322,7 +322,7 @@ async function handlePlatformApi(request, env, url) {
     if(request.method==="POST"){
       const token=String(body?.token||"").trim();
       const platform=String(body?.platform||"");
-      if(platform!=="android")return json({error:"Native push is currently enabled for Android only."},400);
+      if(!["android","ios"].includes(platform))return json({error:"Platform not supported."},400);
       if(token.length<50||token.length>4096)return json({error:"FCM token is not valid."},400);
       await env.DB.prepare("INSERT INTO native_push_tokens (token,student_id,platform) VALUES (?,?,?) ON CONFLICT(token) DO UPDATE SET student_id=excluded.student_id,platform=excluded.platform,updated_at=datetime('now')").bind(token,student.id,platform).run();
       return json({ok:true});
