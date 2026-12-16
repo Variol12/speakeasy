@@ -36,6 +36,56 @@ jobs:
       - name: Add iOS platform
         run: npx cap add ios
 
+      - name: Configure Firebase Cloud Messaging for iOS
+        run: |
+          mkdir -p ios/App/App
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsS "$SPEAKEASY_APP_URL/api/push/firebase-config?platform=ios" -o ios/App/App/GoogleService-Info.plist; then
+              break
+            fi
+            echo "Waiting for Firebase iOS configuration (attempt $attempt)."
+            sleep 10
+          done
+          test -s ios/App/App/GoogleService-Info.plist
+          grep -q "GOOGLE_APP_ID" ios/App/App/GoogleService-Info.plist
+          echo "Firebase iOS app configuration downloaded."
+
+      - name: Sync Capacitor project
+        run: npx cap sync ios
+
+      - name: Configure Firebase and APNs callbacks
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          app_delegate = Path("ios/App/App/AppDelegate.swift")
+          source = app_delegate.read_text()
+          if "import FirebaseCore" not in source:
+              source = source.replace("import UIKit", "import UIKit\\nimport FirebaseCore\\nimport FirebaseMessaging", 1)
+          if "FirebaseApp.configure()" not in source:
+              launch = "func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {"
+              if launch not in source:
+                  raise SystemExit("Could not find the Capacitor iOS launch callback.")
+              source = source.replace(launch, launch + "\\n        FirebaseApp.configure()", 1)
+          if "capacitorDidRegisterForRemoteNotifications" not in source:
+              methods = """
+              func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+                  NotificationCenter.default.post(name: .capacitorDidRegisterForRemoteNotifications, object: deviceToken)
+                  Messaging.messaging().apnsToken = deviceToken
+              }
+
+              func application(_ application: UIApplication, didFailToRegisterForRemoteNotificationsWithError error: Error) {
+                  NotificationCenter.default.post(name: .capacitorDidFailToRegisterForRemoteNotifications, object: error)
+              }
+              """
+              source = source[:source.rfind("}")] + methods + "\\n" + source[source.rfind("}"):]
+          app_delegate.write_text(source)
+          plist = Path("ios/App/App/Info.plist")
+          info = plist.read_text()
+          if "FirebaseAppDelegateProxyEnabled" not in info:
+              info = info.replace("</dict>", "  <key>FirebaseAppDelegateProxyEnabled</key>\\n  <false/>\\n</dict>")
+              plist.write_text(info)
+          PY
+
       - name: Sync Capacitor project
         run: npx cap sync ios
 
