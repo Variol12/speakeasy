@@ -18,6 +18,7 @@ public class MainActivity extends BridgeActivity {
         "    if (window.__seUpdateCheckBusy) return;" +
         "    window.__seUpdateCheckBusy = true;" +
         "    try {" +
+        "      if (document.readyState !== 'complete' || !document.body || (document.body.innerText || '').trim().length < 40) return;" +
         "      const response = await fetch('/api/health?appCheck=' + Date.now(), { cache: 'no-store', credentials: 'same-origin' });" +
         "      if (!response.ok) return;" +
         "      const health = await response.json();" +
@@ -37,6 +38,7 @@ public class MainActivity extends BridgeActivity {
         "      const playingAudio = Array.from(document.querySelectorAll('audio,video')).some(media => !media.paused && !media.ended);" +
         "      const openOverlay = !!document.querySelector('.overlay:not(.hidden),.modal:not(.hidden),#authOverlay:not(.hidden),#paymentGateOverlay,.payment-gate-overlay');" +
         "      if (editing || recording || playingAudio || openOverlay || learningPages.includes(currentPage)) return;" +
+        "      if (document.visibilityState !== 'visible' || document.readyState !== 'complete') return;" +
         "      localStorage.setItem('speakeasy-app-build', build);" +
         "      location.reload();" +
         "    } catch (error) {" +
@@ -52,7 +54,7 @@ public class MainActivity extends BridgeActivity {
     private void installSafeUpdateCheck() {
         if (getBridge() == null || getBridge().getWebView() == null) return;
         WebView webView = getBridge().getWebView();
-        webView.postDelayed(() -> webView.evaluateJavascript(UPDATE_CHECK_JS, null), 1800);
+        webView.postDelayed(() -> webView.evaluateJavascript(UPDATE_CHECK_JS, null), 8000);
     }
 
     private void stopSafeUpdateCheck() {
