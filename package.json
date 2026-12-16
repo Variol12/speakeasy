@@ -1,0 +1,16 @@
+{
+  "name": "speakeasy-shared-mobile-runtime",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:native-push": "esbuild native-push-bridge.js --bundle --format=iife --target=es2020 --outfile=native-push-bridge.bundle.js"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/push-notifications": "^9.0.2",
+    "@capacitor-community/fcm": "^8.2.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
