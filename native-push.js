@@ -23,7 +23,7 @@ function privateKeyBytes(pem) {
   return Uint8Array.from(binary, character => character.charCodeAt(0));
 }
 
-async function firebaseAuth(env) {
+async function firebaseAuth(env, scope = "https://www.googleapis.com/auth/firebase.messaging") {
   if (!env.FIREBASE_SERVICE_ACCOUNT_JSON) throw new Error("Firebase service account is not configured.");
   const service = JSON.parse(env.FIREBASE_SERVICE_ACCOUNT_JSON);
   if (!service.project_id || !service.client_email || !service.private_key) {
@@ -33,6 +33,7 @@ async function firebaseAuth(env) {
   const now = Math.floor(Date.now() / 1000);
   if (cachedFirebaseAuth &&
       cachedFirebaseAuth.clientEmail === service.client_email &&
+      cachedFirebaseAuth.scope === scope &&
       cachedFirebaseAuth.expiresAt > now + 60) {
     return cachedFirebaseAuth;
   }
@@ -40,7 +41,7 @@ async function firebaseAuth(env) {
   const header = base64UrlText(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const claim = base64UrlText(JSON.stringify({
     iss: service.client_email,
-    scope: "https://www.googleapis.com/auth/firebase.messaging",
+    scope,
     aud: TOKEN_ENDPOINT,
     iat: now,
     exp: now + 3600
@@ -76,6 +77,7 @@ async function firebaseAuth(env) {
     accessToken: result.access_token,
     projectId: service.project_id,
     clientEmail: service.client_email,
+    scope,
     expiresAt: now + Number(result.expires_in || 3600)
   };
   return cachedFirebaseAuth;
@@ -157,4 +159,88 @@ export async function sendNativePush(env, payload, excludedStudentId = null, tar
     console.error("SpeakEasy native push batch failed:", error?.message || String(error));
     return { sent: 0, failed: 1, skipped: false };
   }
+}
+
+export async function getFirebaseAppConfig(env, platform) {
+  const definitions = {
+    android: {
+      collection: "androidApps",
+      identifierField: "packageName",
+      identifier: "com.variol12.speakeasy",
+      displayName: "SpeakEasy Android",
+      contentType: "application/json"
+    },
+    ios: {
+      collection: "iosApps",
+      identifierField: "bundleId",
+      identifier: "com.variol12.speakeasy",
+      displayName: "SpeakEasy iOS",
+      contentType: "application/x-plist"
+    }
+  };
+  const definition = definitions[platform];
+  if (!definition) throw new Error("Unsupported Firebase app platform.");
+
+  const auth = await firebaseAuth(env, "https://www.googleapis.com/auth/cloud-platform");
+  const headers = {
+    Authorization: "Bearer " + auth.accessToken,
+    "Content-Type": "application/json"
+  };
+  const collectionUrl = "https://firebase.googleapis.com/v1beta1/projects/" +
+    encodeURIComponent(auth.projectId) + "/" + definition.collection;
+
+  const listResponse = await fetch(collectionUrl, { headers });
+  const listResult = await listResponse.json().catch(() => ({}));
+  if (!listResponse.ok) {
+    throw new Error("Firebase app lookup failed with HTTP " + listResponse.status + ".");
+  }
+
+  let app = (listResult.apps || []).find(item => item[definition.identifierField] === definition.identifier);
+  if (!app) {
+    const createResponse = await fetch(collectionUrl, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        displayName: definition.displayName,
+        [definition.identifierField]: definition.identifier
+      })
+    });
+    const operation = await createResponse.json().catch(() => ({}));
+    if (!createResponse.ok) {
+      throw new Error("Firebase app creation failed with HTTP " + createResponse.status + ".");
+    }
+
+    let completed = operation;
+    if (!operation.done && operation.name) {
+      for (let attempt = 0; attempt < 12; attempt++) {
+        await new Promise(resolve => setTimeout(resolve, 1000));
+        const poll = await fetch("https://firebase.googleapis.com/v1beta1/" + operation.name, { headers });
+        completed = await poll.json().catch(() => ({}));
+        if (!poll.ok) throw new Error("Firebase app creation status check failed.");
+        if (completed.done) break;
+      }
+    }
+    if (completed.error) throw new Error("Firebase app creation was rejected by Google.");
+    app = completed.response;
+    if (!app?.appId) {
+      const refreshed = await fetch(collectionUrl, { headers });
+      const refreshedList = await refreshed.json().catch(() => ({}));
+      app = (refreshedList.apps || []).find(item => item[definition.identifierField] === definition.identifier);
+    }
+  }
+  if (!app?.appId) throw new Error("Firebase app configuration is not available.");
+
+  const configUrl = collectionUrl + "/" + encodeURIComponent(app.appId) + "/config";
+  const configResponse = await fetch(configUrl, { headers });
+  const configResult = await configResponse.json().catch(() => ({}));
+  if (!configResponse.ok || !configResult.configFileContents) {
+    throw new Error("Firebase app configuration download failed with HTTP " + configResponse.status + ".");
+  }
+  const bytes = Uint8Array.from(atob(configResult.configFileContents), character => character.charCodeAt(0));
+  return {
+    content: new TextDecoder().decode(bytes),
+    contentType: definition.contentType,
+    projectId: auth.projectId,
+    appId: app.appId
+  };
 }
