@@ -14,6 +14,9 @@ const config: CapacitorConfig = {
       }
     : undefined,
   plugins: {
+    PushNotifications: {
+      presentationOptions: ['badge', 'sound', 'alert', 'banner', 'list']
+    },
     SplashScreen: {
       launchShowDuration: 2200,
       launchFadeOutDuration: 350,
