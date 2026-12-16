@@ -261,13 +261,104 @@ async function sendWebPush(env,sub,payload){
   return response.ok;
  }catch(error){console.warn("SpeakEasy Web Push failed:",error?.message||String(error));return false}
 }
-async function sendPushToStudent(env,id,payload){try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions WHERE student_id = ?").bind(id).all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Student push failed:",e?.message||String(e))}}
-async function sendPushToAll(env,payload){try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions LIMIT 1000").all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Broadcast push failed:",e?.message||String(e))}}
-async function sendPushToEveryoneExcept(env,excludedStudentId,payload){try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions WHERE student_id != ? LIMIT 1000").bind(excludedStudentId).all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Community message push failed:",e?.message||String(e))}}
+
+let firebaseAccessTokenCache = null;
+async function ensureFcmTokenTable(env) {
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS fcm_tokens (token TEXT PRIMARY KEY, student_id TEXT NOT NULL, updated_at TEXT NOT NULL DEFAULT (datetime('now')))").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_fcm_tokens_student ON fcm_tokens(student_id)").run();
+}
+async function getFirebaseAccessToken(env) {
+  if (firebaseAccessTokenCache && firebaseAccessTokenCache.expiresAt > Date.now() + 60000) return firebaseAccessTokenCache.token;
+  if (typeof env.FIREBASE_SERVICE_ACCOUNT_JSON !== "string" || !env.FIREBASE_SERVICE_ACCOUNT_JSON) throw new Error("Firebase service account is not configured");
+  const service = JSON.parse(env.FIREBASE_SERVICE_ACCOUNT_JSON);
+  if (!service.client_email || !service.private_key || !service.project_id) throw new Error("Firebase service account JSON is incomplete");
+  const now = Math.floor(Date.now() / 1000);
+  const header = pushBytesToB64Url(pushEncoder.encode(JSON.stringify({alg:"RS256",typ:"JWT"})));
+  const claim = pushBytesToB64Url(pushEncoder.encode(JSON.stringify({
+    iss: service.client_email,
+    scope: "https://www.googleapis.com/auth/firebase.messaging",
+    aud: "https://oauth2.googleapis.com/token",
+    iat: now,
+    exp: now + 3600
+  })));
+  const unsigned = header + "." + claim;
+  const pem = service.private_key.replace(/-----BEGIN PRIVATE KEY-----/g, "").replace(/-----END PRIVATE KEY-----/g, "").replace(/\s+/g, "");
+  const keyBytes = Uint8Array.from(atob(pem), c => c.charCodeAt(0));
+  const signingKey = await crypto.subtle.importKey("pkcs8", keyBytes, {name:"RSASSA-PKCS1-v1_5",hash:"SHA-256"}, false, ["sign"]);
+  const signature = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", signingKey, pushEncoder.encode(unsigned));
+  const assertion = unsigned + "." + pushBytesToB64Url(signature);
+  const response = await fetch("https://oauth2.googleapis.com/token", {
+    method:"POST",
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body:new URLSearchParams({grant_type:"urn:ietf:params:oauth:grant-type:jwt-bearer",assertion})
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok || !data.access_token) throw new Error("Firebase OAuth token request failed");
+  firebaseAccessTokenCache = {token:data.access_token,expiresAt:Date.now() + Math.max(60,Number(data.expires_in)||3600)*1000};
+  return data.access_token;
+}
+async function sendFcmToToken(env, token, payload) {
+  try {
+    const service = JSON.parse(env.FIREBASE_SERVICE_ACCOUNT_JSON || "{}");
+    const accessToken = await getFirebaseAccessToken(env);
+    const response = await fetch("https://fcm.googleapis.com/v1/projects/" + encodeURIComponent(service.project_id) + "/messages:send", {
+      method:"POST",
+      headers:{"Authorization":"Bearer " + accessToken,"Content-Type":"application/json"},
+      body:JSON.stringify({message:{
+        token,
+        notification:{title:String(payload.title||"SpeakEasy"),body:String(payload.body||"Nouvo mesaj nan SpeakEasy")},
+        data:{url:String(payload.url||"/"),tag:String(payload.tag||"speakeasy")},
+        android:{priority:"HIGH",notification:{channel_id:"default",sound:"default"}}
+      }})
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      const details = Array.isArray(result.error?.details) ? result.error.details : [];
+      if (response.status === 404 || details.some(item => item.errorCode === "UNREGISTERED")) {
+        await env.DB.prepare("DELETE FROM fcm_tokens WHERE token = ?").bind(token).run();
+      }
+      console.warn("SpeakEasy FCM delivery failed:", response.status);
+      return false;
+    }
+    return true;
+  } catch (error) {
+    console.warn("SpeakEasy FCM delivery failed:", error?.message || String(error));
+    return false;
+  }
+}
+async function sendFcmToStudent(env, id, payload) {
+  try {
+    await ensureFcmTokenTable(env);
+    const rows = await env.DB.prepare("SELECT token FROM fcm_tokens WHERE student_id = ?").bind(id).all();
+    await Promise.all((rows.results || []).map(row => sendFcmToToken(env,row.token,payload)));
+  } catch (error) { console.warn("SpeakEasy student FCM failed:",error?.message||String(error)); }
+}
+async function sendFcmToAll(env, payload) {
+  try {
+    await ensureFcmTokenTable(env);
+    const rows = await env.DB.prepare("SELECT token FROM fcm_tokens LIMIT 1000").all();
+    await Promise.all((rows.results || []).map(row => sendFcmToToken(env,row.token,payload)));
+  } catch (error) { console.warn("SpeakEasy broadcast FCM failed:",error?.message||String(error)); }
+}
+async function sendFcmToEveryoneExcept(env, excludedStudentId, payload) {
+  try {
+    await ensureFcmTokenTable(env);
+    const rows = await env.DB.prepare("SELECT token FROM fcm_tokens WHERE student_id != ? LIMIT 1000").bind(excludedStudentId).all();
+    await Promise.all((rows.results || []).map(row => sendFcmToToken(env,row.token,payload)));
+  } catch (error) { console.warn("SpeakEasy community FCM failed:",error?.message||String(error)); }
+}
+async function sendPushToStudent(env,id,payload){
+  await Promise.all([
+    (async()=>{try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions WHERE student_id = ?").bind(id).all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Student push failed:",e?.message||String(e))}})(),
+    sendFcmToStudent(env,id,payload)
+  ]);
+}
+async function sendPushToAll(env,payload){await Promise.all([(async()=>{try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions LIMIT 1000").all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Broadcast push failed:",e?.message||String(e))}})(),sendFcmToAll(env,payload)])}
+async function sendPushToEveryoneExcept(env,excludedStudentId,payload){await Promise.all([(async()=>{try{const rows=await env.DB.prepare("SELECT endpoint,p256dh,auth FROM push_subscriptions WHERE student_id != ? LIMIT 1000").bind(excludedStudentId).all();await Promise.all((rows.results||[]).map(s=>sendWebPush(env,s,payload)))}catch(e){console.warn("Community message push failed:",e?.message||String(e))}})(),sendFcmToEveryoneExcept(env,excludedStudentId,payload)])}
 
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
-  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat" && path !== "/api/teacher/messages" && path !== "/api/community/profiles" && path !== "/api/speakeasy/updates" && path !== "/api/push/public-key" && path !== "/api/push/subscribe" && path !== "/api/push/unsubscribe") return null;
+  if (!path.startsWith("/api/auth/") && path !== "/api/student/data" && path !== "/api/admin/data" && path !== "/api/student/profile" && path !== "/api/student/subscription" && path !== "/api/payments/tranzak/create" && path !== "/api/payments/tranzak/refresh" && path !== "/api/community/chat" && path !== "/api/teacher/messages" && path !== "/api/community/profiles" && path !== "/api/speakeasy/updates" && path !== "/api/push/public-key" && path !== "/api/push/subscribe" && path !== "/api/push/unsubscribe" && path !== "/api/push/fcm-token") return null;
   if (!env.DB) return json({ error: "Sèvis kont yo poko konekte ak baz done D1 la." }, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   if (path === "/api/push/public-key" && request.method === "GET") { const vapid=await getVapidConfig(env); return json({ publicKey: vapid.public_key }); }
@@ -281,6 +372,22 @@ async function handleAccountApi(request, env, url) {
     const allowed=endpointUrl.protocol==="https:"&&PUSH_ALLOWED_HOSTS.some(h=>endpointUrl.hostname===h||endpointUrl.hostname.endsWith("."+h));
     if(!allowed||endpoint.length>2048||p256dh.length>200||auth.length>100)return json({error:"Sèvis notifikasyon sa a pa sipòte."},400);
     await env.DB.prepare("INSERT INTO push_subscriptions (endpoint,student_id,p256dh,auth,expiration_time,updated_at) VALUES (?,?,?,?,?,datetime('now')) ON CONFLICT(endpoint) DO UPDATE SET student_id=excluded.student_id,p256dh=excluded.p256dh,auth=excluded.auth,expiration_time=excluded.expiration_time,updated_at=datetime('now')").bind(endpoint,student.id,p256dh,auth,Number.isFinite(body.expirationTime)?body.expirationTime:null).run();
+    return json({success:true});
+  }
+  if (path === "/api/push/fcm-token" && ["POST","DELETE"].includes(request.method)) {
+    if (!validOrigin(request,url)) return json({error:"Demann sa a pa soti nan SpeakEasy la."},403);
+    if (!allowRequest("fcm-token:"+ip)) return json({error:"Twòp tantativ. Eseye ankò pita."},429);
+    const student = await getSessionStudent(request,env);
+    if (!student) return json({error:"Tanpri konekte ankò."},401);
+    let body; try { body = await request.json(); } catch { return json({error:"Done notifikasyon yo pa valab."},400); }
+    const token = typeof body?.token === "string" ? body.token.trim() : "";
+    if (!token || token.length > 4096 || !/^[A-Za-z0-9_.:-]+$/.test(token)) return json({error:"Token notifikasyon an pa valab."},400);
+    await ensureFcmTokenTable(env);
+    if (request.method === "DELETE") {
+      await env.DB.prepare("DELETE FROM fcm_tokens WHERE token = ? AND student_id = ?").bind(token,student.id).run();
+      return json({success:true});
+    }
+    await env.DB.prepare("INSERT INTO fcm_tokens (token,student_id,updated_at) VALUES (?,?,datetime('now')) ON CONFLICT(token) DO UPDATE SET student_id=excluded.student_id,updated_at=datetime('now')").bind(token,student.id).run();
     return json({success:true});
   }
   if (path === "/api/push/unsubscribe" && request.method === "POST") {

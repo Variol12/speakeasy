@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - ios-app-prep
+      - fcm-android-push
     paths:
       - "mobile/**"
       - ".github/workflows/android-build.yml"
@@ -30,6 +31,9 @@ jobs:
         with:
           node-version: 24
 
+      - name: Validate Cloudflare Worker JavaScript syntax
+        run: node --check ../worker.js
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
@@ -44,6 +48,44 @@ jobs:
 
       - name: Sync Capacitor Android project
         run: npx cap sync android
+
+      - name: Configure Firebase Cloud Messaging for Android
+        working-directory: mobile
+        run: |
+          cp google-services.json android/app/google-services.json
+          python3 - <<'PY'
+          from pathlib import Path
+
+          root = Path("android/build.gradle")
+          app = Path("android/app/build.gradle")
+          root_text = root.read_text()
+          app_text = app.read_text()
+
+          if "com.google.gms:google-services" not in root_text:
+              marker = "dependencies {"
+              if marker not in root_text:
+                  raise SystemExit("Could not find Android root Gradle dependencies block.")
+              root_text = root_text.replace(marker, marker + "\n        classpath 'com.google.gms:google-services:4.4.2'", 1)
+              root.write_text(root_text)
+
+          if "com.google.gms.google-services" not in app_text:
+              app_text += "\n\n// Firebase Cloud Messaging configuration\napply plugin: 'com.google.gms.google-services'\n"
+          if "firebase-messaging" not in app_text:
+              marker = "dependencies {"
+              if marker not in app_text:
+                  raise SystemExit("Could not find Android app dependencies block.")
+              app_text = app_text.replace(marker, marker + "\n    implementation platform('com.google.firebase:firebase-bom:34.0.0')\n    implementation 'com.google.firebase:firebase-messaging'", 1)
+          app.write_text(app_text)
+
+          import re
+          manifest = Path("android/app/src/main/AndroidManifest.xml")
+          manifest_text = manifest.read_text()
+          if "android.permission.POST_NOTIFICATIONS" not in manifest_text:
+              manifest_text = re.sub(r'(<manifest[^>]*>)', r'\1\n    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />', manifest_text, count=1)
+          if "com.google.firebase.messaging.default_notification_channel_id" not in manifest_text:
+              manifest_text = re.sub(r'(<application[^>]*>)', r'\1\n        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="default" />', manifest_text, count=1)
+          manifest.write_text(manifest_text)
+          PY
 
       - name: Install safe automatic website update check for Android
         working-directory: mobile
