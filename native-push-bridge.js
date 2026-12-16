@@ -3,7 +3,7 @@ import { PushNotifications } from "@capacitor/push-notifications";
 import { FCM } from "@capacitor-community/fcm";
 
 let listenersReady = false;
-let permissionChecked = false;
+let registeringStudent = "";
 let lastRegisteredStudent = "";
 let lastSavedToken = "";
 
@@ -79,47 +79,74 @@ async function setupListeners() {
 }
 
 async function registerSpeakEasyNativePush() {
-  if (!Capacitor.isNativePlatform() || !currentStudent()) return;
-  await setupListeners();
-
   const student = currentStudent();
-  if (!student) return;
+  if (!Capacitor.isNativePlatform() || !student) return;
+  if (lastRegisteredStudent === student.id || registeringStudent === student.id) return;
+  registeringStudent = student.id;
+  try {
+    await setupListeners();
+    let permission = await PushNotifications.checkPermissions();
+    if (permission.receive === "prompt" || permission.receive === "prompt-with-rationale") {
+      permission = await PushNotifications.requestPermissions();
+    }
+    if (permission.receive !== "granted") {
+      lastRegisteredStudent = student.id;
+      return;
+    }
 
-  let permission = await PushNotifications.checkPermissions();
-  if (permission.receive === "prompt" || permission.receive === "prompt-with-rationale") {
-    permission = await PushNotifications.requestPermissions();
+    if (Capacitor.getPlatform() === "android") {
+      await PushNotifications.createChannel({
+        id: "speakeasy_updates",
+        name: "SpeakEasy notifications",
+        description: "Announcements, group messages, and teacher replies",
+        importance: 4,
+        vibration: true
+      }).catch(() => {});
+    }
+
+    await PushNotifications.register();
+    lastRegisteredStudent = student.id;
+  } catch (error) {
+    // Avoid a permission or configuration retry loop; a fresh app launch can retry.
+    lastRegisteredStudent = student.id;
+    throw error;
+  } finally {
+    registeringStudent = "";
   }
-  if (permission.receive !== "granted") return;
+}
 
-  if (Capacitor.getPlatform() === "android") {
-    await PushNotifications.createChannel({
-      id: "speakeasy_updates",
-      name: "SpeakEasy notifications",
-      description: "Announcements, group messages, and teacher replies",
-      importance: 4,
-      vibration: true
+async function unregisterSpeakEasyNativePush() {
+  const student = currentStudent();
+  const token = lastSavedToken;
+  if (student && token) {
+    await fetch("/api/push/native-token", {
+      method: "DELETE",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ token })
     }).catch(() => {});
   }
-
-  if (permissionChecked && lastRegisteredStudent === student.id) return;
-  permissionChecked = true;
-  await PushNotifications.register();
+  lastSavedToken = "";
+  lastRegisteredStudent = "";
+  registeringStudent = "";
+  await PushNotifications.unregister().catch(() => {});
 }
 
 window.SpeakEasyNativePush = {
-  register: registerSpeakEasyNativePush
+  isNative: () => Capacitor.isNativePlatform(),
+  register: registerSpeakEasyNativePush,
+  unregister: unregisterSpeakEasyNativePush
 };
 
-// The hosted app restores the student session asynchronously. Wait for that session,
-// then register once without interfering with the website's browser notification flow.
+// The hosted app restores the student session asynchronously. Register only after login.
 const registrationTimer = window.setInterval(() => {
   if (!Capacitor.isNativePlatform()) {
     window.clearInterval(registrationTimer);
     return;
   }
-  if (!currentStudent()) return;
+  const student = currentStudent();
+  if (!student || lastRegisteredStudent === student.id || registeringStudent === student.id) return;
   registerSpeakEasyNativePush().catch(error => {
     console.warn("SpeakEasy native push setup failed:", error?.message || String(error));
   });
-  if (permissionChecked) window.clearInterval(registrationTimer);
 }, 1500);
