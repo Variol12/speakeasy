@@ -84,6 +84,25 @@ jobs:
           if "FirebaseAppDelegateProxyEnabled" not in info:
               info = info.replace("</dict>", "  <key>FirebaseAppDelegateProxyEnabled</key>\n  <false/>\n</dict>")
               plist.write_text(info)
+
+          project_path = Path("ios/App/App.xcodeproj/project.pbxproj")
+          project = project_path.read_text()
+          build_file_id = "A11CE0000000000000000001"
+          file_ref_id = "A11CE0000000000000002"
+          if "GoogleService-Info.plist in Resources" not in project:
+              build_file = f"\t\t{build_file_id} /* GoogleService-Info.plist in Resources */ = {{isa = PBXBuildFile; fileRef = {file_ref_id} /* GoogleService-Info.plist */; }};\n"
+              file_ref = f"\t\t{file_ref_id} /* GoogleService-Info.plist */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = \"GoogleService-Info.plist\"; sourceTree = \"<group>\"; }};\n"
+              project = project.replace("/* Begin PBXBuildFile section */\n", "/* Begin PBXBuildFile section */\n" + build_file, 1)
+              project = project.replace("/* Begin PBXFileReference section */\n", "/* Begin PBXFileReference section */\n" + file_ref, 1)
+              group_start = project.index("/* Begin PBXGroup section */")
+              group_pos = project.index("/* Info.plist */", group_start)
+              group_line_end = project.index("\n", group_pos)
+              project = project[:group_line_end] + f"\n\t\t\t\t{file_ref_id} /* GoogleService-Info.plist */," + project[group_line_end:]
+              resources_start = project.index("/* Begin PBXResourcesBuildPhase section */")
+              resources_files = project.index("files = (", resources_start)
+              resources_line_end = project.index("\n", resources_files) + 1
+              project = project[:resources_line_end] + f"\t\t\t\t{build_file_id} /* GoogleService-Info.plist in Resources */," + project[resources_line_end:]
+              project_path.write_text(project)
           PY
 
       - name: Build unsigned iOS Simulator app
