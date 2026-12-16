@@ -133,8 +133,8 @@ export async function sendNativePush(env, payload, excludedStudentId = null, tar
                   headers: { "apns-priority": "10" },
                   payload: { aps: { sound: "default" } }
                 }
-              })
-            }
+              }
+            })
           }
         );
         const result = await response.json().catch(() => ({}));
