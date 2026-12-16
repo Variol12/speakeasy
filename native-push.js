@@ -85,7 +85,7 @@ export async function sendNativePush(env, payload, excludedStudentId = null, tar
   try {
     if (!env.FIREBASE_SERVICE_ACCOUNT_JSON) return { sent: 0, failed: 0, skipped: true };
 
-    let sql = "SELECT token,student_id FROM native_push_tokens WHERE platform='android'";
+    let sql = "SELECT token,student_id FROM native_push_tokens WHERE platform IN ('android','ios')";
     const params = [];
     if (targetStudentId) {
       sql += " AND student_id=?";
@@ -126,6 +126,10 @@ export async function sendNativePush(env, payload, excludedStudentId = null, tar
                 android: {
                   priority: "HIGH",
                   notification: { channel_id: "speakeasy_updates", tag }
+                },
+                apns: {
+                  headers: { "apns-priority": "10" },
+                  payload: { aps: { sound: "default" } }
                 }
               })
             }
