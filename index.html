@@ -2843,4 +2843,68 @@ setInterval(async()=>{
  }catch(error){console.warn('Subscription status refresh failed:',error?.message||String(error))}
 },60000);
 bootstrapAccountSession();
-</script></body>
+
+<script>
+/* One shared safe-update controller for the website, Android WebView, and iOS WebView. */
+(function () {
+  if (window.__seUnifiedUpdateCheckInstalled) return;
+  window.__seUnifiedUpdateCheckInstalled = true;
+  const BUILD_KEY = "speakeasy-shared-web-build";
+  const protectedPages = new Set([
+    "lesson", "pronunciation", "voicePractice", "speakingPractice",
+    "vocabularyTest", "levelAssessment", "placement", "practiceActivity",
+    "communityChat", "teacherContact", "profile", "admin"
+  ]);
+  let checking = false;
+  function isSafeToRefresh() {
+    if (document.visibilityState !== "visible" || document.readyState !== "complete") return false;
+    if (!document.body || (document.body.innerText || "").trim().length < 40) return false;
+    const active = document.activeElement;
+    if (active && active.matches("input,textarea,select,[contenteditable=true]")) return false;
+    const currentPage = typeof page !== "undefined" ? String(page) : "";
+    if (protectedPages.has(currentPage)) return false;
+    const recording =
+      (typeof sePronunciationRecording !== "undefined" && !!sePronunciationRecording) ||
+      (typeof voicePracticeRecording !== "undefined" && !!voicePracticeRecording) ||
+      (typeof sePronunciationBusy !== "undefined" && !!sePronunciationBusy) ||
+      (typeof voicePracticeEvaluating !== "undefined" && !!voicePracticeEvaluating);
+    if (recording) return false;
+    if (Array.from(document.querySelectorAll("audio,video")).some(media => !media.paused && !media.ended)) return false;
+    if (document.querySelector(".overlay:not(.hidden),.modal:not(.hidden),#authOverlay:not(.hidden),#paymentGateOverlay,.payment-gate-overlay,#pushSetupPrompt")) return false;
+    return true;
+  }
+  async function checkForSharedUpdate() {
+    if (checking || !isSafeToRefresh()) return;
+    checking = true;
+    try {
+      const response = await fetch("/api/health?appCheck=" + Date.now(), {
+        cache: "no-store",
+        credentials: "same-origin"
+      });
+      if (!response.ok) return;
+      const health = await response.json();
+      if (health?.status !== "ok" || !health?.build) return;
+      const build = String(health.build);
+      const previous = localStorage.getItem(BUILD_KEY);
+      if (!previous) {
+        localStorage.setItem(BUILD_KEY, build);
+        return;
+      }
+      if (previous !== build && isSafeToRefresh()) {
+        localStorage.setItem(BUILD_KEY, build);
+        window.location.reload();
+      }
+    } catch (error) {
+      // Keep the current session usable if the network or health endpoint is unavailable.
+    } finally {
+      checking = false;
+    }
+  }
+  window.setTimeout(checkForSharedUpdate, 12000);
+  window.setInterval(checkForSharedUpdate, 180000);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") window.setTimeout(checkForSharedUpdate, 1500);
+  });
+})();
+</script>
+</body>
