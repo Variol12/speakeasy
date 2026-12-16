@@ -129,7 +129,6 @@ async function unregisterSpeakEasyNativePush() {
   lastSavedToken = "";
   lastRegisteredStudent = "";
   registeringStudent = "";
-  await PushNotifications.unregister().catch(() => {});
 }
 
 window.SpeakEasyNativePush = {
