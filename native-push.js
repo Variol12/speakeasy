@@ -5,7 +5,7 @@ let cachedFirebaseAuth = null;
 function base64UrlBytes(bytes) {
   let binary = "";
   for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
-  return btoa(binary).replace(/=/g, "").replace(/\\+/g, "-").replace(/\\//g, "_");
+  return btoa(binary).replace(/=/g, "").replaceAll("+", "-").replaceAll("/", "_");
 }
 
 function base64UrlText(value) {
@@ -14,10 +14,11 @@ function base64UrlText(value) {
 
 function privateKeyBytes(pem) {
   const clean = String(pem || "")
-    .replace(/\\n/g, "\n")
     .replace(/-----BEGIN PRIVATE KEY-----/g, "")
     .replace(/-----END PRIVATE KEY-----/g, "")
-    .replace(/\\s/g, "");
+    .replaceAll("\n", "")
+    .replaceAll("\r", "")
+    .replaceAll(" ", "");
   const binary = atob(clean);
   return Uint8Array.from(binary, character => character.charCodeAt(0));
 }
