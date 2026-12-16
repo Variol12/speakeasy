@@ -1,4 +1,4 @@
-import { sendNativePush } from "./native-push.js";
+import { sendNativePush, getFirebaseAppConfig } from "./native-push.js";
 
 // Push notification delivery events: teacher messages, community posts, announcements, and payment updates.
 const MODEL = "@cf/meta/llama-3.2-3b-instruct";
@@ -606,6 +606,21 @@ export default {
       catch (error) { console.error("SpeakEasy Tranzak webhook processing failed:", error?.message || String(error)); return json({ error: "Webhook processing failed" }, 503); }
     }
     if(request.method==="GET"&&url.pathname==="/service-worker.js")return new Response("self.addEventListener(\"push\", event => {\n let data = {}; try { data = event.data ? event.data.json() : {}; } catch {}\n const title = typeof data.title === \"string\" ? data.title.slice(0,80) : \"SpeakEasy\";\n event.waitUntil(self.registration.showNotification(title, {\n  body: typeof data.body === \"string\" ? data.body.slice(0,180) : \"Ou gen yon nouvo notifikasyon.\",\n  icon: \"/icons/apple-touch-icon.png\", badge: \"/icons/apple-touch-icon.png\",\n  tag: typeof data.tag === \"string\" ? data.tag.slice(0,80) : \"speakeasy\",\n  data: { url: typeof data.url === \"string\" && data.url.startsWith(\"/\") ? data.url : \"/\" }\n }));\n});\nself.addEventListener(\"notificationclick\", event => {\n event.notification.close();\n const target = event.notification.data?.url || \"/\";\n event.waitUntil((async () => {\n  const windows = await self.clients.matchAll({type:\"window\",includeUncontrolled:true});\n  for (const client of windows) { if (\"focus\" in client) { await client.focus(); if (\"navigate\" in client) await client.navigate(target); return; } }\n  if (self.clients.openWindow) await self.clients.openWindow(target);\n })());\n});\n",{headers:{"content-type":"application/javascript; charset=utf-8","service-worker-allowed":"/","cache-control":"no-cache"}});
+    if (url.pathname === "/api/push/firebase-config" && request.method === "GET") {
+      try {
+        const platform = url.searchParams.get("platform");
+        const config = await getFirebaseAppConfig(env, platform);
+        return new Response(config.content, {
+          headers: {
+            "content-type": config.contentType,
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        });
+      } catch (error) {
+        console.error("SpeakEasy Firebase app configuration failed:", error?.message || String(error));
+        return json({ error: "Firebase app configuration could not be prepared. Check the Firebase project permissions and API setup." }, 503);
+      }
+    }
     if (url.pathname === "/api/health" && request.method === "GET") {
       if (!env.DB) return json({ status: "error", build: BUILD_VERSION, database: "not_configured" }, 503);
       try {
