@@ -42,6 +42,27 @@ jobs:
       - name: Add Android platform
         run: npx cap add android
 
+      - name: Configure Firebase Cloud Messaging for Android
+        run: |
+          mkdir -p android/app
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsS "$SPEAKEASY_APP_URL/api/push/firebase-config?platform=android" -o android/app/google-services.json; then
+              break
+            fi
+            echo "Waiting for Firebase Android configuration (attempt $attempt)."
+            sleep 10
+          done
+          test -s android/app/google-services.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          config = json.loads(Path("android/app/google-services.json").read_text())
+          packages = [client.get("client_info", {}).get("android_client_info", {}).get("package_name") for client in config.get("client", [])]
+          if "com.variol12.speakeasy" not in packages:
+              raise SystemExit("Firebase config does not match com.variol12.speakeasy")
+          print("Firebase Android app configuration verified.")
+          PY
+
       - name: Sync Capacitor Android project
         run: npx cap sync android
 
