@@ -484,7 +484,7 @@ async function handlePlatformApi(request, env, url) {
         const d=parseData(m.data_json),replyTo=m.reply_to_id?{id:m.reply_to_id,name:m.parent_name||"Student",message:m.parent_message||"",deletedAt:m.parent_deleted||null}:null;
         return {id:m.id,studentId:m.student_id,name:m.name,level:m.selected_level||null,message:m.message,mediaData:m.media_data||"",profilePicture:d.profilePicture||"",replyTo,deletedAt:m.deleted_at||null,createdAt:m.created_at};
       });
-      const presenceQuery=await env.DB.prepare("SELECT s.id AS student_id,p.last_seen,p.typing_until,s.name,sd.data_json FROM students s LEFT JOIN community_presence p ON p.student_id=s.id LEFT JOIN student_data sd ON sd.student_id=s.id WHERE s.created_at>=? ORDER BY s.name COLLATE NOCASE").bind(student.created_at).all();
+      const presenceQuery=await env.DB.prepare("SELECT s.id AS student_id,p.last_seen,p.typing_until,s.name,sd.data_json FROM students s LEFT JOIN community_presence p ON p.student_id=s.id LEFT JOIN student_data sd ON sd.student_id=s.id WHERE lower(s.email)!='khabylame752@gmail.com' ORDER BY s.name COLLATE NOCASE").all();
       const now=Date.now();
       const students=(presenceQuery.results||[]).map(p=>{const d=parseData(p.data_json),last=Date.parse(String(p.last_seen||"").replace(" ","T")+"Z"),typing=Date.parse(String(p.typing_until||"").replace(" ","T")+"Z");return {id:p.student_id,name:p.name||"Student",profilePicture:d.profilePicture||"",lastSeen:p.last_seen||null,online:Number.isFinite(last)&&now-last<=60000,typing:Number.isFinite(typing)&&typing>now};});
       return json({messages,students,onlineCount:students.filter(x=>x.online).length,typingStudents:students.filter(x=>x.typing).map(x=>({id:x.id,name:x.name}))});
