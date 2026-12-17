@@ -1205,6 +1205,16 @@ body:not(.dark-theme) .lesson-practice-list .lesson-example-ht{color:#536078!imp
 
 <style id="speakeasy-simple-assessment-board">
 .level-assessment-program{max-width:680px!important;padding:clamp(17px,4vw,26px)!important}.assessment-program-head{margin-bottom:16px!important}.assessment-program-head .eyebrow{margin-bottom:7px!important}.assessment-program-head .sectiontitle{font-size:25px!important;line-height:1.25!important;margin:0 0 7px!important}.assessment-program-head .subtext{font-size:13px!important;line-height:1.6!important}.assessment-simple-progress{margin:16px 0 20px}.assessment-simple-progress>div{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-bottom:9px}.assessment-simple-progress>div span{color:var(--muted);font-weight:700}.assessment-simple-progress>i,.assessment-progress>i{display:block;height:8px;border-radius:20px;background:var(--line);overflow:hidden}.assessment-simple-progress>i>span,.assessment-progress>i>span{display:block;height:100%;border-radius:20px;background:var(--blue)}.assessment-test-list{gap:9px!important;margin:14px 0!important}.assessment-test-card{grid-template-columns:38px minmax(0,1fr) auto!important;padding:12px 14px!important;gap:11px!important;min-height:62px}.assessment-test-icon{width:36px!important;height:36px!important;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-weight:800}.assessment-test-copy b{font-size:14px!important}.assessment-test-status{font-size:12px!important;font-weight:800;color:var(--blue)}.assessment-test-card.done .assessment-test-icon{background:#e6f7ef;color:#16835e}.assessment-program-note{margin-top:14px!important;font-size:11px!important}.assessment-option:disabled{opacity:1;cursor:default}.assessment-option.assessment-correct{border-color:#239b6e!important;background:#e9f8f1!important;color:#176b4d!important}.assessment-option.assessment-incorrect{border-color:#d66a54!important;background:#fff1ed!important;color:#a74432!important}.assessment-feedback{display:grid;gap:5px;padding:13px 14px;border-radius:12px;margin:12px 0;font-size:13px;line-height:1.5}.assessment-feedback b{font-size:14px}.assessment-feedback.good{background:#e9f8f1;color:#176b4d}.assessment-feedback.bad{background:#fff1ed;color:#a74432}.assessment-actions{margin-top:14px}.assessment-actions button:disabled{opacity:.45;cursor:not-allowed}@media(max-width:600px){.assessment-test-card{grid-template-columns:36px minmax(0,1fr) auto!important}.assessment-test-copy{grid-column:auto!important;grid-row:auto!important}.assessment-test-status{grid-column:auto!important;margin:0!important}.assessment-program-head{grid-template-columns:1fr!important}}
+
+/* Clear, high-contrast password visibility control */
+.password-input-wrap{position:relative;width:100%}
+.password-input-wrap input{padding-right:58px!important}
+.password-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:46px;height:44px;display:grid;place-items:center;border:1px solid #a9bfff;border-radius:11px;background:#e8efff;color:#173b91;cursor:pointer;padding:9px;z-index:2}
+.password-eye:hover{background:#d8e4ff;color:#102e78}
+.password-eye:focus-visible{outline:3px solid #789cff;outline-offset:2px}
+.password-eye svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2.35;stroke-linecap:round;stroke-linejoin:round}
+body.dark-theme .password-eye{background:#24365b;border-color:#6f8ed0;color:#fff}
+body.dark-theme .password-eye:hover{background:#304a79;color:#fff}
 </style>
 <script src="/native-push-bridge.bundle.js?v=__SPEAKEASY_BUILD_VERSION__" defer></script>
 </head>
@@ -2264,13 +2274,6 @@ body.dark-theme .assessment-test-card.done .assessment-test-icon{background:#173
 body.dark-theme .assessment-passage{background:#17243d}
 @media(max-width:600px){.assessment-program-head .sectiontitle{font-size:22px}.assessment-program-stats b{font-size:19px}.assessment-program-stats small{font-size:10px}.assessment-test-card{gap:9px;padding:12px}.assessment-test-icon{width:36px;height:36px;flex-basis:36px}.assessment-test-copy b{font-size:12px}.assessment-test-copy b small{display:block;margin:3px 0 0}.assessment-test-copy em{font-size:10px}.assessment-test-status{font-size:10px;max-width:72px}.assessment-actions{align-items:flex-end}.assessment-actions>span{max-width:125px;line-height:1.5}.assessment-question{font-size:17px}}
 
-
-/* Password visibility eye stays inside the sign-in/sign-up password field. */
-.password-input-wrap{position:relative;width:100%}
-.password-input-wrap input{padding-right:48px!important}
-.password-eye{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:38px;height:38px;display:grid;place-items:center;border:0;border-radius:9px;background:transparent;color:#7b859d;cursor:pointer;padding:8px}
-.password-eye:hover{background:#eef0ff;color:#5265e8}
-.password-eye svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style></svg>`;
  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
 }
