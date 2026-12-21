@@ -351,10 +351,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Asking how someone feels",
-            "Aprann konprann epi itilize asking how someone feels nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Asking how someone feels. Gade egzanp sa yo epi remake kijan yo sèvi: How are you?; I'm fine, thanks.; I'm a little tired.; I'm excited about the trip..",
-            "How are you? · I'm fine, thanks. · I'm a little tired. · I'm excited about the trip.",
-            "Chwazi egzanp sa yo: How are you?; I'm fine, thanks.; I'm a little tired.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Aprann mande kijan yon moun santi l epi bay repons ki apwopriye.",
+            "How are you? se yon kesyon jeneral pou mande kijan yon moun ye. Ou ka reponn I'm fine, thanks; I'm okay; I'm a little tired; oswa I'm excited. Pou pale de santiman kounye a, itilize I'm + adjektif: I'm happy, I'm nervous. Apre ou reponn, ou ka mande And you? pou kontinye konvèsasyon an. Pa santi ou oblije di I'm fine si se pa sa ou santi.",
+            "How are you? · How are you feeling today? · I'm fine, thanks. · I'm okay. · I'm a little tired. · I'm excited about the trip. · And you?\nDialogue: A: Hi, Ana. How are you feeling today? B: I'm a little tired, but I'm okay. And you? A: I'm great, thanks.",
+            "Pratike twa repons diferan pou How are you? Chwazi youn ki montre ou byen, youn ki montre ou fatige, epi youn ki montre ou kontan. Fè yon dyalòg kout kote ou mande yon zanmi kijan li ye, reponn, epi poze kesyon an tounen.",
             [
               "Which is a natural answer to 'How are you?'",
               [
@@ -367,10 +367,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Formal and informal greetings",
-            "Aprann konprann epi itilize formal and informal greetings nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Formal and informal greetings. Gade egzanp sa yo epi remake kijan yo sèvi: Good morning, Ms. Lee.; Hello, Mr. Brown.; Hi, Sam!; Hey, everyone!.",
-            "Good morning, Ms. Lee. · Hello, Mr. Brown. · Hi, Sam! · Hey, everyone!",
-            "Chwazi egzanp sa yo: Good morning, Ms. Lee.; Hello, Mr. Brown.; Hi, Sam!. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi salitasyon ki adapte ak yon sitiyasyon fòmèl oswa enfòmèl.",
+            "Salitasyon fòmèl sèvi nan travay, lekòl, oswa lè w ap pale ak yon moun ou pa konnen byen. Good morning, Ms. Lee ak Hello, Mr. Brown se egzanp fòmèl. Hi, Sam ak Hey, everyone pi enfòmèl; yo mache pi byen ak zanmi oswa moun ou abitye. Chwazi mo yo selon relasyon an ak kote nou ye. Nan yon sitiyasyon fòmèl, sèvi ak tit tankou Mr. oswa Ms. si ou konnen kijan moun nan prefere yo.",
+            "Formal: Good morning, Ms. Lee. · Hello, Mr. Brown. · Good afternoon, everyone.\nInformal: Hi, Sam! · Hey, everyone! · What's up?\nDialogue: A: Good morning, Mr. Brown. B: Good morning, Ana. How can I help you?",
+            "Imajine ou rankontre yon pwofesè ak yon zanmi. Salye pwofesè a avèk yon fraz fòmèl, epi salye zanmi an avèk yon fraz enfòmèl. Ekri yon egzanp pou chak sitiyasyon epi esplike poukisa ou chwazi yo.",
             [
               "Which greeting is more formal?",
               [
@@ -383,10 +383,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Introducing another person",
-            "Aprann konprann epi itilize introducing another person nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Introducing another person. Gade egzanp sa yo epi remake kijan yo sèvi: This is my friend, Ana.; I'd like you to meet my teacher.; Meet my brother, Paul.; Nice to meet you..",
-            "This is my friend, Ana. · I'd like you to meet my teacher. · Meet my brother, Paul. · Nice to meet you.",
-            "Chwazi egzanp sa yo: This is my friend, Ana.; I'd like you to meet my teacher.; Meet my brother, Paul.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Aprann prezante yon moun bay yon lòt moun epi reponn avèk politès.",
+            "Lè w ap prezante yon moun, ou ka di This is my friend, Ana oswa I'd like you to meet my teacher. Apre sa, bay non moun nan oswa relasyon li avèk ou. Moun ki fèk rankontre a ka reponn Nice to meet you. Lòt moun nan ka reponn Nice to meet you, too. Itilize this is pou prezante yon sèl moun. Pale klè epi kite chak moun jwenn chans pou salye lòt la.",
+            "This is my friend, Ana. · I'd like you to meet my teacher. · Meet my brother, Paul. · Nice to meet you. · Nice to meet you, too.\nDialogue: A: Paul, this is my friend, Ana. B: Hi, Ana. Nice to meet you. C: Nice to meet you, too, Paul.",
+            "Imajine ou prezante yon zanmi ak yon pwofesè youn ak lòt. Ekri de fraz pou prezante yo, epi ekri repons chak moun. Pratike tout wòl yo awotvwa. Sèvi ak This is… ak Nice to meet you.",
             [
               "Complete: '____ is my sister, Maria.'",
               [
@@ -399,10 +399,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking someone to repeat",
-            "Aprann konprann epi itilize asking someone to repeat nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Asking someone to repeat. Gade egzanp sa yo epi remake kijan yo sèvi: Could you repeat that, please?; Sorry, I didn't catch that.; Could you speak more slowly?.",
-            "Could you repeat that, please? · Sorry, I didn't catch that. · Could you speak more slowly?",
-            "Chwazi egzanp sa yo: Could you repeat that, please?; Sorry, I didn't catch that.; Could you speak more slowly?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande yon moun repete oswa pale pi dousman lè ou pa tande oswa konprann.",
+            "Lè ou pa tande yon moun byen, pa devine sa li di. Mande avèk respè: Could you repeat that, please? Si ou pa t konprann, di Sorry, I didn't catch that. Si moun nan pale twò vit, mande Could you speak more slowly, please? Mo please fè demann lan pi janti. Apre moun nan repete, ou ka di Thank you.",
+            "Could you repeat that, please? · Sorry, I didn't catch that. · Could you speak more slowly, please? · Could you say that again? · Thank you for explaining.\nDialogue: A: The meeting starts at three. B: Sorry, I didn't catch that. Could you repeat it, please? A: It starts at three. B: Thank you.",
+            "Fè yon dyalòg kote yon moun bay yon lè oswa yon adrès epi ou pa tande l byen. Mande moun nan repete, apre sa mande li pale pi dousman. Fini avèk Thank you. Pratike dyalòg la nan toude wòl yo.",
             [
               "Which phrase politely asks someone to repeat?",
               [
@@ -415,10 +415,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ending a conversation politely",
-            "Aprann konprann epi itilize ending a conversation politely nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Ending a conversation politely. Gade egzanp sa yo epi remake kijan yo sèvi: It was nice talking to you.; See you tomorrow.; Have a wonderful evening.; Take care!.",
-            "It was nice talking to you. · See you tomorrow. · Have a wonderful evening. · Take care!",
-            "Chwazi egzanp sa yo: It was nice talking to you.; See you tomorrow.; Have a wonderful evening.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fini yon konvèsasyon avèk respè epi chwazi yon ekspresyon ki adapte ak moman an.",
+            "Lè w ap fini yon konvèsasyon, ou ka montre respè lè ou remèsye moun nan oswa di sa te fè ou plezi pale avè l. It was nice talking to you se yon bon fason pou fèmen yon konvèsasyon. See you tomorrow vle di ou espere wè moun nan demen. Have a wonderful evening se yon swè pou aswè a; Take care se yon fason janti pou di orevwa. Chwazi ekspresyon an selon si n ap rankontre ankò byento oswa non.",
+            "It was nice talking to you. · See you tomorrow. · Have a wonderful evening. · Take care! · Have a good day.\nDialogue: A: I have to go now. It was nice talking to you. B: You too. See you tomorrow! A: Take care!",
+            "Fè yon ti konvèsasyon sou yon aktivite ou renmen. Lè w fini, fèmen li avèk It was nice talking to you epi chwazi yon lòt fraz pou di orevwa. Kreye de vèsyon: youn lè w ap wè moun nan demen, youn lè ou pa konnen kilè n ap rankontre ankò.",
             [
               "Which phrase politely ends a conversation?",
               [
