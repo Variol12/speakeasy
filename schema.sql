@@ -62,3 +62,37 @@ CREATE TABLE IF NOT EXISTS native_push_tokens (
 
 CREATE INDEX IF NOT EXISTS idx_native_push_tokens_student_id
   ON native_push_tokens(student_id);
+
+
+-- Shared student community (current Worker API schema)
+CREATE TABLE IF NOT EXISTS community_messages (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  message TEXT NOT NULL CHECK (length(message) BETWEEN 1 AND 1000),
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  media_data TEXT,
+  reply_to_id INTEGER REFERENCES community_messages(id) ON DELETE SET NULL,
+  deleted_at TEXT
+);
+CREATE INDEX IF NOT EXISTS community_messages_created_idx ON community_messages(id DESC);
+CREATE INDEX IF NOT EXISTS community_messages_student_idx ON community_messages(student_id, id DESC);
+CREATE INDEX IF NOT EXISTS community_messages_reply_idx ON community_messages(reply_to_id);
+
+CREATE TABLE IF NOT EXISTS community_profiles (
+  profile_key TEXT PRIMARY KEY CHECK (profile_key IN ('group','updates')),
+  name TEXT NOT NULL,
+  description TEXT NOT NULL,
+  avatar TEXT NOT NULL DEFAULT '',
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+INSERT OR IGNORE INTO community_profiles (profile_key,name,description,avatar)
+VALUES
+  ('group','Gwoup Elèv SpeakEasy','Tout elèv · Tout nivo',''),
+  ('updates','Anons SpeakEasy','Nouvèl ak mesaj ofisyèl','');
+
+CREATE TABLE IF NOT EXISTS community_presence (
+  student_id TEXT PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  last_seen TEXT NOT NULL DEFAULT (datetime('now')),
+  typing_until TEXT
+);
+CREATE INDEX IF NOT EXISTS community_presence_last_seen_idx ON community_presence(last_seen);
