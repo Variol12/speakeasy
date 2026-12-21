@@ -97,9 +97,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Common classroom objects",
             "Aprann non objè ou jwenn nan yon sal klas.",
-            "Non (noun) se mo ki nonmen moun, kote, bèt oswa bagay. Nan klas, ou ka jwenn teacher, student, desk, chair, board, book, notebook, pen, pencil ak eraser. Mete a devan son konsòn: a book; mete an devan son vwayèl: an eraser. Sèvi ak This is pou yon bagay epi These are pou plizyè bagay.",
-            "a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack. Sentences: This is a book. That is a desk. These are pencils. I have an eraser.",
-            "Point to five objects and name each one in English.",
+            "Yon noun (non) se mo ki nonmen yon moun, yon kote, yon bèt oswa yon bagay. Nan klas, ou ka wè a book, a notebook, a pen, a pencil, an eraser, a ruler, a desk ak a chair. Itilize a devan yon son konsòn (a book) epi an devan yon son vwayèl (an eraser). Pou montre yon sèl bagay, di This is a book. Pou plizyè bagay, di These are books. Sonje: anvan ou chwazi a oswa an, koute premye son mo a.",
+            "a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack.\nThis is a book. · That is a desk. · These are pencils. · Those are chairs. · I have an eraser. · Is this your notebook?",
+            "Chwazi senk objè nan yon sal klas oswa bò kote ou. Pou chak objè, di non li avèk a oswa an, tankou “a pen” oswa “an eraser”. Apre sa, fè de fraz: “This is a ___” pou yon sèl objè ak “These are ___” pou plizyè objè.",
             [
               "Choose the correct phrase:",
               [
@@ -113,9 +113,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Colors",
             "Identify and use basic color words.",
-            "Mo koulè yo dekri aparans bagay. Mete koulè a anvan non an: a red bag, a blue pen. Koulè a pa pran -s lè non an vin pliryèl: two green apples. Pou mande koulè, di What color is it? Ou ka reponn It is blue. Gray ak grey se de òtograf ki sèvi selon varyete anglè a.",
-            "red · blue · green · yellow · black · white · orange · purple · pink · brown · gray. Examples: The sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes. Dialogue: A: What color is your notebook? B: It is purple.",
-            "Describe the color of three objects near you.",
+            "Adjektif koulè a vini anvan non li dekri: a red bag, a blue pen. Koulè a pa chanje lè non an pliryèl: two green apples, pa “greens apples”. Pou mande koulè yon sèl bagay, di What color is it? Reponn: It is blue. Pou plizyè bagay, mande What color are they? Repons lan ka: They are blue. Gray ak grey se de òtograf ki kòrèk.",
+            "red · blue · green · yellow · black · white · orange · purple · pink · brown · gray.\nThe sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes.\nDialogue: A: What color is your notebook? B: It is purple. A: What color are your shoes? B: They are brown.",
+            "Gade twa objè bò kote ou. Di koulè chak objè an anglè epi mete koulè a anvan non an: “a black phone”. Apre sa, fè yon fraz konplè pou chak objè, tankou “My phone is black.”",
             [
               "In 'a green apple', which word is the color?",
               [
@@ -129,9 +129,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Days of the week",
             "Name the seven days and talk about today.",
-            "Gen sèt jou nan yon semèn. Non yo toujou kòmanse ak lèt majiskil: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Mete on devan jou a lè w ap pale de yon aktivite: on Monday. Today vle di jodi a, tomorrow demen, yesterday yè. Weekend anjeneral vle di Saturday ak Sunday.",
-            "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday. Examples: Today is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I work on Fridays. · We rest on the weekend. Dialogue: A: What day is it today? B: It is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday.",
-            "Say today's day and the day after tomorrow.",
+            "Gen sèt jou nan yon semèn. Non yo toujou kòmanse ak lèt majiskil: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Sèvi ak on devan yon jou lè w ap pale de yon aktivite: I study on Monday. Today vle di jodi a; tomorrow vle di demen; yesterday vle di yè. Saturday ak Sunday fòme weekend nan. Pou mande jou a, di What day is it today? Reponn: Today is Monday.",
+            "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday.\nToday is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I study on Fridays. · We rest on the weekend.\nDialogue: A: What day is it today? B: Today is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday. A: Do you study on Saturday? B: No, I rest on Saturday.",
+            "Di jou jodi a an anglè. Apre sa, di ki jou demen ak apre demen ap ye. Fè twa fraz ki kòmanse ak Today is, Tomorrow is, ak The day after tomorrow is. Finalman, di yon aktivite ou fè on Monday oswa on Friday.",
             [
               "Which day comes after Friday?",
               [
@@ -145,9 +145,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Family words",
             "Talk about close family members.",
-            "Mo fanmi yo nonmen moun ki gen relasyon avè w. Mother ak father se paran; parents vle di toude. Brother ak sister se frè ak sè; siblings vle di frè ak sè ansanm. Aunt se sè manman oswa papa; uncle se frè manman oswa papa. Cousin se pitit matant oswa tonton. Sèvi ak my pou pale de fanmi pa ou.",
-            "mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin. Examples: This is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins. Dialogue: A: Do you have any brothers or sisters? B: Yes, I have two sisters. A: What is your brother's name? B: His name is Daniel.",
-            "Introduce two people in your family using 'This is my…'.",
+            "Mo fanmi yo ede w prezante moun ki pwòch ou. Mother se manman; father se papa; parents vle di toude paran yo. Brother se frè; sister se sè; siblings vle di frè ak sè ansanm. Grandmother se grann; grandfather se granpapa. Aunt se matant oswa matant/pè; uncle se tonton; cousin se kouzen oswa kouzin. Mete my devan mo a lè w ap pale de fanmi pa ou: my mother, my brother. Ou ka itilize his pou gason an ak her pou fi a: his name, her name.",
+            "mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin.\nThis is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins.\nDialogue: A: Do you have any brothers or sisters? B: Yes, I have one brother and two sisters. A: What is your sister's name? B: Her name is Ana.",
+            "Prezante de moun nan fanmi ou san ou pa bezwen bay enfòmasyon prive. Itilize “This is my…” pou chak moun, epi ajoute yon fraz kout sou yo: “This is my brother. His name is Paul.” Apre sa, pratike mande “Do you have any brothers or sisters?”",
             [
               "Your mother's son is your…",
               [
@@ -161,9 +161,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Everyday objects",
             "Aprann non bagay ou itilize lakay ou ak nan lavi chak jou.",
-            "Sèvi ak this pou yon sèl bagay ki toupre ou, that pou yon sèl bagay ki pi lwen. These sèvi pou plizyè bagay toupre, those pou plizyè bagay ki pi lwen. This/that pran is; these/those pran are. Egzanp: This is my phone; Those are shoes.",
-            "This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.",
-            "Gade bagay ki bò kote ou. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those.",
+            "This ak these montre bagay ki toupre: this pou yon sèl bagay, these pou plizyè. That ak those montre bagay ki pi lwen: that pou yon sèl bagay, those pou plizyè. Itilize is apre this/that: This is my cup. That is a door. Itilize are apre these/those: These are my keys. Those are shoes. Sonje diferans lan: this/that = yon sèl; these/those = plizyè.",
+            "This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.\nQuestion: What are these? Answer: These are pencils. · What is that? That is a window.",
+            "Chwazi de objè ki toupre ou ak de objè ki pi lwen. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those. Verifye si ou itilize is pou this/that epi are pou these/those. Li fraz yo awotvwa epi montre objè w ap pale a.",
             [
               "Which word points to several nearby things?",
               [
