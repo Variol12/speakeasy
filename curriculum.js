@@ -267,9 +267,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Short vowel sounds",
             "Aprann konprann epi itilize short vowel sounds nan fraz ak konvèsasyon senp.",
-            "Vwayèl kout yo parèt nan mo tankou cat, bed, sit, hot ak cup. Koute son ki nan mitan mo a epi repete mo a byen klè.",
-            "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/ · The cat sat on the mat.",
-            "Chwazi egzanp sa yo: cat /æ/; bed /e/; sit /ɪ/. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nan anglè, vwayèl kout yo gen son diferan. Koute son ki nan mitan mo yo: cat /æ/, bed /e/, sit /ɪ/, hot /ɒ/ (son sa a ka varye selon aksan), cup /ʌ/. Pa lonje son an twòp. Pratike chak mo dousman, apre sa mete li nan yon fraz. Konpare cat ak cake: yon ti chanjman nan son vwayèl la ka chanje sans mo a.",
+            "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/.\nThe cat sat on the mat. · The red pen is big. · I sit on the bus. · The cup is hot.\nRemak: son vwayèl nan hot ka diferan nan aksan ameriken ak britanik.",
+            "Koute epi repete cat, bed, sit, hot, ak cup. Apre sa, konpare cat/cake, sit/seat, ak not/note. Chwazi twa mo epi fè yon fraz kout ak chak. Anrejistre vwa ou si fonksyon an disponib, epi koute pou verifye si vwayèl la rete kout.",
             [
               "Which word has the short /æ/ sound?",
               [
@@ -283,9 +283,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Long vowel sounds",
             "Aprann konprann epi itilize long vowel sounds nan fraz ak konvèsasyon senp.",
-            "Vwayèl long yo souvan fè son ki sanble ak non lèt la. Konpare cake ak cat, bike ak bit, home ak hot.",
-            "cake · these · bike · home · cute · Jake made a cake at home.",
-            "Chwazi egzanp sa yo: cake; these; bike. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Vwayèl long yo souvan diferan ak vwayèl kout yo. Koute diferans lan: cake /eɪ/ kont cat /æ/; bike /aɪ/ kont bit /ɪ/; home /oʊ/ kont hot /ɒ/; cute /juː/. Son yo ka varye yon ti jan selon aksan. Pratike pè mo yo youn apre lòt pou zòrèy ou ka remake diferans lan.",
+            "cake /eɪ/ · these /iː/ · bike /aɪ/ · home /oʊ/ · cute /juː/.\nJake made a cake at home. · These three bikes are new. · I like this blue home.\nKonpare: cap/cape · bit/bite · hop/hope.",
+            "Repete pè mo sa yo: cap/cape, bit/bite, hop/hope. Koute si son vwayèl la chanje. Chwazi twa mo ki gen vwayèl long epi fè yon fraz ak chak. Li fraz yo dousman yon premye fwa, epi li yo ankò nan vitès nòmal.",
             [
               "Which word has a long A sound?",
               [
@@ -299,9 +299,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Beginning consonant sounds",
             "Aprann rekonèt epi pwononse son konsòn ki parèt nan kòmansman mo anglè yo.",
-            "Koute premye son mo a. Pa ajoute yon vwayèl apre konsòn nan; pratike son an ak plizyè mo.",
-            "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table · Ben has a blue bag.",
-            "Chwazi egzanp sa yo: /b/ ball; /f/ fish; /s/ sun. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Son konsòn nan kòmansman mo a dwe rete klè. Lè yon mo kòmanse ak /b/, /f/, /s/, /m/ oswa /t/, pa ajoute yon son vwayèl anvan oswa apre li. Pa egzanp, /b/ nan ball dwe kòmanse dirèkteman; pa di “bə-ball”. Mete bouch ou nan bon pozisyon, fè son an, epi kontinye ak rès mo a.",
+            "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table.\nBen has a blue bag. · Five fish swim. · Sam sees the sun. · Tom has two toys.\nKonsantre sou premye son chak mo; pa ajoute yon silab devan li.",
+            "Repete ball, fish, sun, moon, ak table. Apre sa, jwenn yon lòt mo ou konnen ki kòmanse ak chak son /b/, /f/, ak /s/. Fè twa ti fraz. Koute kòmansman chak mo pou asire ou pa mete yon vwayèl anplis.",
             [
               "Which word begins with /f/?",
               [
@@ -315,9 +315,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Ending consonant sounds",
             "Aprann konprann epi itilize ending consonant sounds nan fraz ak konvèsasyon senp.",
-            "Dènye konsòn lan enpòtan pou sans mo a. Pwononse dènye son an byen klè san ou pa ajoute yon lòt silab.",
-            "caT · baG · buS · fiSH · teN · Say the final sound clearly.",
-            "Chwazi egzanp sa yo: caT; baG; buS. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dènye son yon mo ede moun konprann mo a. Lè mo a fini ak yon konsòn, fèmen mo a ak son sa a san ou pa ajoute yon vwayèl apre li. Pa egzanp, bus fini ak /s/; bag fini ak /g/; ten fini ak /n/. Kenbe dènye son an kout epi klè. Pa ajoute “uh” apre li.",
+            "caT /t/ · baG /g/ · buS /s/ · fiSH /ʃ/ · teN /n/.\nThe bus is big. · I have a red bag. · Ten students sit here.\nLi lèt final la kòm son, pa kòm non lèt la.",
+            "Repete cat, bag, bus, fish, ak ten. Apre chak mo, rete yon ti moman pou verifye dènye son an. Chwazi twa lòt mo ou konnen ki fini ak konsòn epi mete yo nan fraz. Pa ajoute okenn son apre dènye konsòn lan.",
             [
               "What is the final sound in 'bus'?",
               [
@@ -331,9 +331,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Syllables and word stress",
             "Aprann konprann epi itilize syllables and word stress nan fraz ak konvèsasyon senp.",
-            "Yon silab se yon pati nan mo ki gen yon son vwayèl. Bat men pou chak silab epi koute pati ki pi fò a.",
-            "ta-ble (2) · ba-na-na (3) · pen-cil (2) · com-pu-ter (3).",
-            "Chwazi egzanp sa yo: ta-ble (2); ba-na-na (3); pen-cil (2). Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Yon silab se yon pati nan mo ou ka tande kòm yon batman vwa. Ou ka bat men pou chak silab: ta-ble gen de; ba-na-na gen twa; pen-cil gen de; com-pu-ter gen twa. Nan mo ki gen plizyè silab, yon silab souvan pi fò pase lòt yo; sa rele word stress. Koute ki pati ki pi fò a, epi pa bay tout silab yo menm fòs.",
+            "TA-ble (2 silab) · ba-NA-na (3 silab) · PEN-cil (2 silab) · com-PU-ter (3 silab).\nI have a pencil. · The computer is new. · I ate a banana.\nGwo lèt yo montre silab ki pran plis aksan nan egzanp yo.",
+            "Bat men pou chak silab nan table, banana, pencil, ak computer. Apre sa, repete mo yo pandan w ap mete plis fòs sou silab ki make ak lèt majiskil yo. Chwazi de lòt mo, konte silab yo, epi mete yo nan yon fraz.",
             [
               "How many syllables are in 'banana'?",
               [
