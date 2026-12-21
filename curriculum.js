@@ -266,7 +266,7 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Short vowel sounds",
-            "Aprann konprann epi itilize short vowel sounds nan fraz ak konvèsasyon senp.",
+            "Idantifye son vwayèl kout nan mo anglè epi distenge yo ak son vwayèl long.",
             "Nan anglè, vwayèl kout yo gen son diferan. Koute son ki nan mitan mo yo: cat /æ/, bed /e/, sit /ɪ/, hot /ɒ/ (son sa a ka varye selon aksan), cup /ʌ/. Pa lonje son an twòp. Pratike chak mo dousman, apre sa mete li nan yon fraz. Konpare cat ak cake: yon ti chanjman nan son vwayèl la ka chanje sans mo a.",
             "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/.\nThe cat sat on the mat. · The red pen is big. · I sit on the bus. · The cup is hot.\nRemak: son vwayèl nan hot ka diferan nan aksan ameriken ak britanik.",
             "Koute epi repete cat, bed, sit, hot, ak cup. Apre sa, konpare cat/cake, sit/seat, ak not/note. Chwazi twa mo epi fè yon fraz kout ak chak. Anrejistre vwa ou si fonksyon an disponib, epi koute pou verifye si vwayèl la rete kout.",
@@ -282,7 +282,7 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Long vowel sounds",
-            "Aprann konprann epi itilize long vowel sounds nan fraz ak konvèsasyon senp.",
+            "Pwononse vwayèl long yo epi konpare pè mo kote longè oswa kalite son an chanje sans.",
             "Vwayèl long yo souvan diferan ak vwayèl kout yo. Koute diferans lan: cake /eɪ/ kont cat /æ/; bike /aɪ/ kont bit /ɪ/; home /oʊ/ kont hot /ɒ/; cute /juː/. Son yo ka varye yon ti jan selon aksan. Pratike pè mo yo youn apre lòt pou zòrèy ou ka remake diferans lan.",
             "cake /eɪ/ · these /iː/ · bike /aɪ/ · home /oʊ/ · cute /juː/.\nJake made a cake at home. · These three bikes are new. · I like this blue home.\nKonpare: cap/cape · bit/bite · hop/hope.",
             "Repete pè mo sa yo: cap/cape, bit/bite, hop/hope. Koute si son vwayèl la chanje. Chwazi twa mo ki gen vwayèl long epi fè yon fraz ak chak. Li fraz yo dousman yon premye fwa, epi li yo ankò nan vitès nòmal.",
@@ -314,7 +314,7 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ending consonant sounds",
-            "Aprann konprann epi itilize ending consonant sounds nan fraz ak konvèsasyon senp.",
+            "Pwononse dènye konsòn mo yo klèman san ajoute yon silab apre yo.",
             "Dènye son yon mo ede moun konprann mo a. Lè mo a fini ak yon konsòn, fèmen mo a ak son sa a san ou pa ajoute yon vwayèl apre li. Pa egzanp, bus fini ak /s/; bag fini ak /g/; ten fini ak /n/. Kenbe dènye son an kout epi klè. Pa ajoute “uh” apre li.",
             "caT /t/ · baG /g/ · buS /s/ · fiSH /ʃ/ · teN /n/.\nThe bus is big. · I have a red bag. · Ten students sit here.\nLi lèt final la kòm son, pa kòm non lèt la.",
             "Repete cat, bag, bus, fish, ak ten. Apre chak mo, rete yon ti moman pou verifye dènye son an. Chwazi twa lòt mo ou konnen ki fini ak konsòn epi mete yo nan fraz. Pa ajoute okenn son apre dènye konsòn lan.",
@@ -330,7 +330,7 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Syllables and word stress",
-            "Aprann konprann epi itilize syllables and word stress nan fraz ak konvèsasyon senp.",
+            "Konte silab nan mo epi idantifye silab ki pran pi gwo aksan.",
             "Yon silab se yon pati nan mo ou ka tande kòm yon batman vwa. Ou ka bat men pou chak silab: ta-ble gen de; ba-na-na gen twa; pen-cil gen de; com-pu-ter gen twa. Nan mo ki gen plizyè silab, yon silab souvan pi fò pase lòt yo; sa rele word stress. Koute ki pati ki pi fò a, epi pa bay tout silab yo menm fòs.",
             "TA-ble (2 silab) · ba-NA-na (3 silab) · PEN-cil (2 silab) · com-PU-ter (3 silab).\nI have a pencil. · The computer is new. · I ate a banana.\nGwo lèt yo montre silab ki pran plis aksan nan egzanp yo.",
             "Bat men pou chak silab nan table, banana, pencil, ak computer. Apre sa, repete mo yo pandan w ap mete plis fòs sou silab ki make ak lèt majiskil yo. Chwazi de lòt mo, konte silab yo, epi mete yo nan yon fraz.",
