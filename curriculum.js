@@ -1048,7 +1048,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Common feelings",
             "Eksprime santiman avèk feel/be epi mande lòt moun kijan yo santi yo.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Common feelings. Gade egzanp sa yo epi remake kijan yo sèvi: I feel excited about the trip.; He is worried about the test.; She feels calm today..",
+            "Santiman dekri kijan yon moun santi l. Happy, excited ak calm se santiman pozitif; sad, worried, angry ak nervous ka dekri moman difisil. Ou ka di I feel happy oswa I am happy. Apre feel, adjektif la dekri santiman an: She feels calm. Pou mande yon moun, di How are you feeling today? Reponn onètman epi avèk respè. Pa gen yon sèl repons ki kòrèk pou santiman pèsonèl.",
             "I feel excited about the trip. · He is worried about the test. · She feels calm today.",
             "Chwazi twa santiman epi ekri yon fraz ak I feel oswa I am pou chak. Apre sa, fè yon dyalòg kote ou mande yon zanmi “How are you feeling today?” epi reponn ak yon santiman. Eseye itilize because pou bay yon rezon.",
             [
@@ -1064,7 +1064,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Simple health problems",
             "Dekri kèk sentòm komen an anglè epi mande èd avèk fraz senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Simple health problems. Gade egzanp sa yo epi remake kijan yo sèvi: I have a headache.; She has a cough.; My stomach hurts.; He doesn't feel well..",
+            "Pou dekri yon pwoblèm sante nan anglè, ou ka di I have a headache (mwen gen maltèt), I have a cough (mwen ap touse), oswa My stomach hurts (vant mwen fè m mal). Itilize have a + non pou kèk sentòm, men hurt kòm vèb pou doulè: My back hurts. Pou pale de lòt moun, sonje he/she has a headache. Si ou pa santi w byen, di I don't feel well. Leson sa a se vokabilè anglè, li pa ranplase konsèy yon pwofesyonèl sante.",
             "I have a headache. · She has a cough. · My stomach hurts. · He doesn't feel well.",
             "Imajine w ap esplike yon pwofesè oswa yon zanmi poukisa ou pa santi w byen. Chwazi de sentòm epi ekri yon fraz pou chak. Fè yon dyalòg kout kote lòt moun nan mande “What's wrong?” epi ou reponn. Itilize egzanp imajinè sèlman.",
             [
@@ -1080,7 +1080,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "At the pharmacy",
             "Mande kote pwodwi debaz yo ye nan famasi epi mande enfòmasyon avèk respè.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou At the pharmacy. Gade egzanp sa yo epi remake kijan yo sèvi: Do you have bandages?; Where can I find tissues?; I need a thermometer..",
+            "Nan famasi, ou ka mande kote yon pwodwi ye oswa si yo genyen li. Di Do you have bandages? pou mande pansman; Where can I find tissues? pou mande kote mouchwa papye ye; I need a thermometer pou mande yon tèmomèt. Pou mande èd, di Could you help me, please? Anplwaye a ka reponn They're on aisle three oswa Let me check. Lè w ap pale de medikaman oswa sentòm reyèl, mande famasyen an pou konsèy; leson sa a anseye fraz anglè sèlman.",
             "Do you have bandages? · Where can I find tissues? · I need a thermometer.",
             "Jwe wòl yon kliyan nan yon famasi. Mande kote de pwodwi debaz ye epi mande anplwaye a ede w. Ekri repons anplwaye a tou. Itilize please ak thank you pou fè konvèsasyon an janti.",
             [
@@ -1096,7 +1096,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Healthy daily habits",
             "Pale de abitid chak jou ki sipòte byennèt avèk present simple ak should.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Healthy daily habits. Gade egzanp sa yo epi remake kijan yo sèvi: I drink water.; She washes her hands before eating.; We walk every morning.; You should get enough sleep..",
+            "Healthy daily habits se abitid chak jou ki ede moun pran swen tèt yo. Drink water, wash your hands, eat balanced meals, walk regularly ak get enough sleep se ekspresyon itil. Pou pale de abitid, itilize present simple: I drink water every day. Avèk she/he, vèb la souvan pran -s: She washes her hands. Pou bay yon konsèy jeneral, itilize should + vèb san -s: You should get enough sleep. Pa di “should to sleep”.",
             "I drink water. · She washes her hands before eating. · We walk every morning. · You should get enough sleep.",
             "Ekri twa abitid pozitif ou fè oswa ou ta renmen mete nan woutin ou. Itilize present simple pou de abitid, epi should pou bay yon konsèy jeneral. Li fraz yo awotvwa epi verifye -s nan fraz ki gen he/she.",
             [
