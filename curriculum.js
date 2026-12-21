@@ -979,7 +979,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Asking for help in class",
             "Mande pwofesè oswa kamarad èd, klarifikasyon, ak fason pou eple yon mo.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Asking for help in class. Gade egzanp sa yo epi remake kijan yo sèvi: I don't understand this question.; Could you explain that again?; How do you spell this word?.",
+            "Lè ou pa konprann yon leson, mande èd avèk politès. Di I don't understand this question pou esplike difikilte a. Sèvi ak Could you explain that again, please? pou mande yon lòt eksplikasyon. Pou mande fason pou ekri yon mo, di How do you spell this word? Ou ka mande What does this word mean? pou konnen sans li. Could you… pi janti pase yon lòd dirèk. Apre moun nan ede ou, di Thank you.",
             "I don't understand this question. · Could you explain that again? · How do you spell this word?",
             "Imajine ou pa konprann yon mo nan liv ou. Mande pwofesè a pou l esplike li, epi mande kijan pou eple mo a. Ekri yon dyalòg 4 liy epi li li nan toude wòl yo.",
             [
@@ -995,7 +995,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "School supplies and materials",
             "Nonmen materyèl lekòl epi di sa ou bezwen oswa kote yo ye.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou School supplies and materials. Gade egzanp sa yo epi remake kijan yo sèvi: I need a notebook and two pencils.; Use a ruler to draw a line.; The worksheet is on your desk..",
+            "School supplies se materyèl ou itilize pou etidye. A notebook sèvi pou ekri nòt; a ruler sèvi pou trase liy dwat; an eraser efase; a pencil ak a pen sèvi pou ekri; a backpack pote liv. Pou di sa ou bezwen, sèvi ak I need a… oswa I need two… Sonje a/an pou yon sèl objè konte, epi fòm pliryèl la apre two: two pencils. Pou dekri kote materyèl la ye, sèvi ak on, in oswa under.",
             "I need a notebook and two pencils. · Use a ruler to draw a line. · The worksheet is on your desk.",
             "Fè yon lis senk materyèl lekòl ou ta mete nan yon sak. Ekri twa fraz avèk I need… epi dekri kote de materyèl ye avèk on, in oswa under. Pratike mande “Do you have a ruler?” epi reponn Yes, I do oswa No, I don't.",
             [
@@ -1011,7 +1011,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Study habits",
             "Dekri bon abitid etid ak frekans ou fè yo avèk present simple.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Study habits. Gade egzanp sa yo epi remake kijan yo sèvi: I review my notes every evening.; She takes notes during class.; We practice vocabulary daily..",
+            "Study habits se abitid ki ede w aprann regilyèman. Review my notes vle di revize nòt mwen; take notes vle di pran nòt; practice vocabulary vle di pratike vokabilè; prepare for a test vle di prepare pou yon egzamen. Sèvi ak mo frekans tankou every day, often, sometimes ak never pou esplike konbyen fwa ou fè yon aktivite. Mete mo frekans lan anvan vèb prensipal la: I often review my notes. Men apre vèb be, li vini apre: I am always ready.",
             "I review my notes every evening. · She takes notes during class. · We practice vocabulary daily.",
             "Ekri twa abitid etid ou fè oswa ou ta renmen kòmanse. Itilize omwen de mo frekans tankou often, sometimes, every day oswa never. Apre sa, bay yon zanmi imajinè yon konsèy ki kòmanse ak “You should…” epi li fraz ou yo awotvwa.",
             [
