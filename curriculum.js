@@ -1133,7 +1133,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Shops and services",
             "Di ki sèvis diferan magazen bay epi esplike ki kote ou achte bagay.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Shops and services. Gade egzanp sa yo epi remake kijan yo sèvi: I buy bread at the bakery.; She gets medicine at the pharmacy.; He works at a bookstore..",
+            "Magazen ak sèvis yo gen diferan fonksyon. A bakery vann pen; a pharmacy vann pwodwi famasi; a bookstore vann liv; a supermarket vann manje ak lòt pwodwi; a barber shop bay sèvis koupe cheve. Itilize at the pou pale de kote ou fè yon aktivite: I buy bread at the bakery. Itilize in a lè w ap pale de yon kote kòm espas: She works in a pharmacy. Pou mande sèvis, di Where can I…? oswa Do you have…?",
             "I buy bread at the bakery. · She gets medicine at the pharmacy. · He works at a bookstore.",
             "Kreye twa bezwen: achte pen, achte yon liv, epi voye yon lèt. Pou chak bezwen, chwazi bon magazen an epi fè yon fraz ki kòmanse ak “I go to…” oswa “I buy… at the…”.",
             [
@@ -1149,7 +1149,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Asking where a place is",
             "Mande kote yon kote ye avèk politès epi konprann repons debaz.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Asking where a place is. Gade egzanp sa yo epi remake kijan yo sèvi: Excuse me, where is the bank?; How can I get to the park?; Is the station near here?.",
+            "Pou mande kote yon kote ye, kòmanse avèk Excuse me pou atire atansyon avèk respè. Di Where is the bank? pou mande pozisyon; How can I get to the park? pou mande kijan pou rive; Is the station near here? pou mande si li toupre. Moun nan ka reponn It's next to the supermarket oswa It's across from the school. Remake diferans ant Where is…? (kote li ye) ak How can I get to…? (ki wout pou pran).",
             "Excuse me, where is the bank? · How can I get to the park? · Is the station near here?",
             "Imajine ou nan yon vil epi ou bezwen jwenn bibliyotèk la. Mande yon moun kote li ye; ekri yon repons ki sèvi ak next to oswa across from. Apre sa, fè menm dyalòg la pou yon bank.",
             [
@@ -1165,7 +1165,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Basic directions",
             "Bay epi swiv direksyon senp tankou ale dwat, vire agoch oswa adwat.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Basic directions. Gade egzanp sa yo epi remake kijan yo sèvi: Go straight for two blocks.; Turn left at the light.; The bank is across from the school..",
+            "Pou bay direksyon, itilize fòm enperatif la: Go straight (ale dwat), Turn left (vire agoch), Turn right (vire adwat), Cross the street (travèse lari a), Stop at the corner (kanpe nan kwen an). Ajoute yon pwen referans: Turn left at the traffic light. Across from vle di anfas; next to vle di bò kote. Bay etap yo nan lòd pou moun nan ka swiv yo fasil.",
             "Go straight for two blocks. · Turn left at the light. · The bank is across from the school.",
             "Bay twa etap pou ede yon moun ale soti nan yon lekòl pou rive nan yon bank imajinè. Itilize go straight, turn left oswa turn right, epi yon pwen referans. Li direksyon yo tankou w ap pale ak yon vizitè.",
             [
@@ -1181,7 +1181,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Transportation in town",
             "Nonmen mwayen transpò epi di kijan ou vwayaje nan vil.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Transportation in town. Gade egzanp sa yo epi remake kijan yo sèvi: I go to work by bus.; She rides a bicycle.; We take a taxi.; He walks to school..",
+            "Pou pale de transpò, aprann bus, taxi, car, bicycle, motorcycle, train ak subway. Itilize by + mwayen transpò pou di kijan ou vwayaje: I go to work by bus; She travels by car. Men, lè w ap pale de mache, di on foot, pa “by foot”. Pou bisiklèt, ou ka di by bicycle oswa ride a bicycle. Pou mande transpò, di Which bus goes downtown? oswa Where is the bus stop?",
             "I go to work by bus. · She rides a bicycle. · We take a taxi. · He walks to school.",
             "Chwazi twa mwayen transpò epi fè yon fraz ak chak. Fè yon dyalòg kote ou mande “How do you get to the market?” epi lòt moun nan reponn. Mete on foot nan youn nan fraz yo.",
             [
@@ -1202,7 +1202,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Prices and money",
             "Mande pri, konprann total la, epi pale sou si yon bagay chè oswa bon mache.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Prices and money. Gade egzanp sa yo epi remake kijan yo sèvi: How much is this?; The total is twelve dollars.; It's too expensive.; Do you have change?.",
+            "Pou mande pri yon sèl bagay, di How much is this? Pou plizyè bagay, di How much are these? Repons lan ka The total is twelve dollars. Pou dekri pri, itilize expensive (chè) ak cheap (bon mache). Change se lajan yo remèt ou apre ou fin peye. Si ou pa konprann pri a, mande Could you repeat the price, please? Sonje sèvi ak currency name la lè sa nesesè: dollars, gourdes, euros.",
             "How much is this? · The total is twelve dollars. · It's too expensive. · Do you have change?",
             "Imajine ou nan yon magazen. Mande pri yon sèl atik epi mande pri de lòt atik ansanm. Ekri repons vandè a epi di si pri a cheap oswa expensive. Sèvi ak yon kantite lajan imajinè.",
             [
@@ -1218,7 +1218,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Shopping phrases",
             "Sèvi ak fraz natirèl pou eseye rad, mande lòt koulè, epi pran desizyon achte.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Shopping phrases. Gade egzanp sa yo epi remake kijan yo sèvi: Can I try this on?; Do you have another color?; I'm just looking.; I'll take it..",
+            "Nan magazen, ou ka mande Can I try this on? pou eseye yon rad. Pou mande yon lòt koulè, di Do you have this in another color? Si ou poko pare pou achte, di I'm just looking. Lè ou deside achte, di I'll take it. Pou mande gwosè, di Do you have this in a medium? Sonje sèvi ak please pou fè demann yo pi janti.",
             "Can I try this on? · Do you have another color? · I'm just looking. · I'll take it.",
             "Jwe wòl kliyan nan yon magazen rad. Di w ap jis gade, mande pou eseye yon chemiz, epi mande si gen yon lòt koulè. Fini ak I'll take it oswa Thank you, I'm still looking.",
             [
@@ -1234,7 +1234,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Quantities and containers",
             "Mande kantite manje oswa bwason avèk mo mezi ak resipyan ki komen.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Quantities and containers. Gade egzanp sa yo epi remake kijan yo sèvi: a bottle of water; a cup of tea; a bag of rice; a slice of bread.",
+            "Gen kèk manje ak bwason ki pa konte youn pa youn nan sans nòmal la, tankou water, rice ak bread. Pou mezire yo, itilize yon resipyan oswa kantite: a bottle of water, a bag of rice, a slice of bread, a cup of tea, a kilo of apples. Apre a bottle of oswa a cup of, non an rete nan fòm nòmal li. Pou plizyè, di two bottles of water oswa three slices of bread.",
             "a bottle of water · a cup of tea · a bag of rice · a slice of bread · a kilo of apples.",
             "Ekri yon lis acha ki gen senk atik. Itilize mo mezi tankou a bottle of, a cup of, a bag of, a slice of oswa a kilo of. Apre sa, pase kòmann pou de atik nan yon ti dyalòg.",
             [
@@ -1250,7 +1250,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "At the market",
             "Mande pri ak kantite nan mache epi poze kesyon sou frechè pwodwi.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou At the market. Gade egzanp sa yo epi remake kijan yo sèvi: How much are these mangoes?; I'd like a kilo, please.; Are these vegetables fresh?.",
+            "Nan mache, sèvi ak How much are these mangoes? pou mande pri plizyè mango. Pou mande kantite, di I'd like a kilo, please. Pou verifye kalite, mande Are these vegetables fresh? Ou ka mande tou Can I have half a kilo? Lè vandè a bay kantite a, ou ka reponn That's fine oswa Could I have a little more? Sèvi ak please ak thank you pou rete janti.",
             "How much are these mangoes? · I'd like a kilo, please. · Are these vegetables fresh?",
             "Imajine ou nan yon mache. Mande pri mango yo, mande yon kilo, epi poze kesyon si legim yo fre. Ekri dyalòg ant ou menm ak vandè a. Eseye mete yon lòt kesyon sou kantite oswa pri.",
             [
@@ -1266,7 +1266,7 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Paying and receipts",
             "Pale sou fason pou peye, verifye total la, epi mande oswa resevwa resi.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Paying and receipts. Gade egzanp sa yo epi remake kijan yo sèvi: Can I pay by card?; Here is your receipt.; The total is ten dollars.; Keep the change..",
+            "Lè w ap peye, mande Can I pay by card? oswa Can I pay in cash? Cash vle di lajan kach; card vle di kat. The total is ten dollars bay kantite lajan final la. A receipt se resi ki montre sa ou achte ak kantite ou peye. Lè vandè a remèt li, ou ka di Thank you. Keep the change vle di ou pa bezwen yo remèt rès la kòm monnen. Toujou verifye total la sou resi a.",
             "Can I pay by card? · Here is your receipt. · The total is ten dollars. · Keep the change.",
             "Ekri yon dyalòg kout kote ou achte yon atik, mande total la, chwazi peye pa kat oswa kach, epi resevwa resi a. Ajoute yon repons vandè a epi fini avèk Thank you.",
             [
