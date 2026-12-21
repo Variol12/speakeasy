@@ -861,10 +861,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Months of the year",
-            "Aprann konprann epi itilize months of the year nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Months of the year. Gade egzanp sa yo epi remake kijan yo sèvi: January; February; March; April.",
-            "January · February · March · April · May · June · July · August · September · October · November · December.",
-            "Chwazi egzanp sa yo: January; February; March. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen 12 mwa yo, pale de mwa ou pi renmen, epi itilize in ak on nan dat.",
+            "Gen 12 mwa nan yon ane. January se premye mwa a; December se dènye a. Non mwa yo toujou kòmanse ak lèt majiskil. Sèvi ak in devan yon mwa: in July; in December. Pou bay yon dat konplè, sèvi ak on: on July 4th. Pou mande mwa yon evènman fèt, di What month is your birthday? Reponn My birthday is in May. Aprann mwa yo nan lòd epi pratike di yo san w pa gade lis la.",
+            "January · February · March · April · May · June · July · August · September · October · November · December.\nMy birthday is in May. · School starts in September. · December is the last month of the year.\nQuestion: What month comes before August? Answer: July.",
+            "Di 12 mwa yo nan lòd san w pa gade lis la. Apre sa, chwazi twa mwa epi fè yon fraz ak chak: “My birthday is in ___.” “We travel in ___.” “The year ends in ___.” Finalman, mande yon patnè imajinè “What month is your birthday?” epi reponn.",
             [
               "Which month comes after April?",
               [
@@ -877,10 +877,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ordinal numbers and dates",
-            "Aprann konprann epi itilize ordinal numbers and dates nan fraz ak konvèsasyon senp.",
+            "Itilize nonb òdinal pou di dat epi ekri dat ak fòm anglè ki kòrèk.",
             "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Ordinal numbers and dates. Gade egzanp sa yo epi remake kijan yo sèvi: first (1st); second (2nd); third (3rd); fourth (4th). My appointment is on May 22nd..",
-            "first (1st) · second (2nd) · third (3rd) · fourth (4th). My appointment is on May 22nd.",
-            "Chwazi egzanp sa yo: first (1st); second (2nd); third (3rd). Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "first (1st) · second (2nd) · third (3rd) · fourth (4th) · fifth (5th) · eighth (8th) · ninth (9th) · twelfth (12th) · twentieth (20th) · twenty-first (21st).\nMy birthday is on June 5th. · The meeting is on October 12th.",
+            "Ekri dat twa evènman imajinè avèk nonb òdinal. Li chak dat awotvwa, tankou “April third” oswa “November twenty-first.” Apre sa, mande “What's the date today?” epi bay yon repons konplè ki kòmanse ak “It's…”.",
             [
               "What is the ordinal form of 3?",
               [
@@ -893,10 +893,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Telling the time: basics",
-            "Aprann konprann epi itilize telling the time: basics nan fraz ak konvèsasyon senp.",
+            "Mande epi bay lè avèk o'clock, half past, quarter past ak quarter to.",
             "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Telling the time: basics. Gade egzanp sa yo epi remake kijan yo sèvi: What time is it?; It's three o'clock.; It's half past four.; It's a quarter past six..",
-            "What time is it? · It's three o'clock. · It's half past four. · It's a quarter past six.",
-            "Chwazi egzanp sa yo: What time is it?; It's three o'clock.; It's half past four.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "What time is it? · It's three o'clock (3:00). · It's half past four (4:30). · It's a quarter past six (6:15). · It's a quarter to eight (7:45). · The lesson starts at nine.",
+            "Pratike li lè sa yo an anglè: 2:00, 4:30, 6:15, 7:45. Pou chak, di lè a ak mo yo. Apre sa, kreye yon ti orè ki gen twa aktivite epi di ki lè chak kòmanse avèk “at”.",
             [
               "What does 'half past seven' mean?",
               [
@@ -909,10 +909,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Parts of the day",
-            "Aprann konprann epi itilize parts of the day nan fraz ak konvèsasyon senp.",
+            "Dekri aktivite maten, apremidi, aswè ak lannuit avèk prepozisyon ki kòrèk.",
             "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Parts of the day. Gade egzanp sa yo epi remake kijan yo sèvi: I study in the morning.; We eat lunch in the afternoon.; She reads in the evening.; I sleep at night..",
-            "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night.",
-            "Chwazi egzanp sa yo: I study in the morning.; We eat lunch in the afternoon.; She reads in the evening.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night. · The bus leaves at 7 a.m.\nQuestion: When do you study? Answer: I study in the evening.",
+            "Ekri kat fraz sou aktivite ou fè nan diferan moman jounen an. Sèvi ak in the morning, in the afternoon, in the evening, ak at night. Apre sa, poze kesyon “When do you…?” pou mande yon lòt moun kilè li fè yon aktivite.",
             [
               "Which expression correctly describes the evening?",
               [
@@ -925,10 +925,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Making simple plans",
-            "Aprann konprann epi itilize making simple plans nan fraz ak konvèsasyon senp.",
+            "Pwopoze yon lè ak yon jou pou rankontre, mande si yon moun disponib, epi konfime plan.",
             "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Making simple plans. Gade egzanp sa yo epi remake kijan yo sèvi: Let's meet on Saturday.; What about 2 p.m.?; Are you free tomorrow?; That sounds good..",
-            "Let's meet on Saturday. · What about 2 p.m.? · Are you free tomorrow? · That sounds good.",
-            "Chwazi egzanp sa yo: Let's meet on Saturday.; What about 2 p.m.?; Are you free tomorrow?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Are you free on Friday? · Let's meet on Saturday. · What about 2 p.m.? · That sounds good. · Sorry, I'm busy. · See you then!\nDialogue: A: Are you free on Saturday? B: Yes, I am. A: Let's meet at 2 p.m. B: Great. See you then!",
+            "Fè yon plan pou rankontre yon zanmi imajinè. Chwazi yon jou, yon lè ak yon kote. Ekri yon dyalòg kote ou pwopoze plan an, zanmi an reponn, epi nou konfime detay yo. Itilize on pou jou a ak at pou lè a.",
             [
               "Which phrase makes a suggestion?",
               [
