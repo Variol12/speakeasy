@@ -1271,6 +1271,8 @@ const lessons=allLessons();
 const lessonById=new Map(lessons.map(item=>[item.id,item]));
 const levelLessonCache=new Map();
 const normalizedLessonQuizzes=new WeakSet();
+const lessonViewCache=new Map();
+let lessonWarmQueue=[];let lessonWarmScheduled=false;
 let allLessonChoicePool=null;
 let completed=store.get('completed',[]);let custom=store.get('customLessons',[]);let users=store.get('users',[]);let selected=store.get('selectedLevel','starter');if(CUR.some(x=>x.id===selected))activeLevel=selected;
 function hydrateStudentState(){completed=store.get('completed',[]);selected=store.get('selectedLevel','starter');if(!CUR.some(x=>x.id===selected))selected='starter';activeLevel=selected}
@@ -1943,12 +1945,45 @@ function lessonsPage(){
  const level=CUR.find(x=>x.id===selected)||CUR[0];
  activeLevel=level.id;
  const visible=levelLessons(level.id).filter(x=>isLessonPassed(x.id)||isLessonUnlocked(x.id));
+ scheduleLessonPrewarm(visible.map(item=>item.id));
  const rows=visible.map(item=>{
   const done=isLessonPassed(item.id);
   return '<button class="lessonrow '+(done?'lesson-completed':'lesson-current')+'" onclick="openLesson(\''+item.id+'\')"><span class="lesson-row-copy"><b>'+item.title+'</b><small>'+(done?'Leson fini':'Leson aktyèl ou · Kòmanse lè ou pare')+'</small></span><span class="state">'+(done?'✓ Fini':'Kòmanse →')+'</span></button>';
  }).join('');
  return pageHead('APRANN ANGLÈ','Leson mwen','Men leson ou kapab etidye kounye a. Lòt leson yo ap parèt youn apre lòt, lè ou fin pase chak tès.')+
  '<section class="unit"><div class="lessonlist">'+(rows||'<div class="empty">Pa gen leson ki disponib pou kounye a.</div>')+'</div></section>';
+}
+function lessonView(){
+ const id=activeLesson;
+ if(!lessonById.has(id))return buildLessonView();
+ let template=lessonViewCache.get(id);
+ if(!template){
+  template=buildLessonView().replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\\s\\S]*?<\\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');
+  lessonViewCache.set(id,template);
+ }
+ const passed=isLessonPassed(id);
+ return template.replace('class="lesson-completion-status"','class="lesson-completion-status'+(passed?' is-done':'')+'"').replace('__SE_LESSON_STATUS__',passed?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.');
+}
+function scheduleLessonPrewarm(ids){
+ const known=new Set(lessonWarmQueue);
+ ids.forEach(id=>{if(!lessonViewCache.has(id)&&!known.has(id)){lessonWarmQueue.push(id);known.add(id)}});
+ if(lessonWarmScheduled||!lessonWarmQueue.length)return;
+ lessonWarmScheduled=true;
+ const warm=deadline=>{
+  const started=Date.now();
+  while(lessonWarmQueue.length&&(deadline?.timeRemaining?.()>5||Date.now()-started<7)){
+   const id=lessonWarmQueue.shift();
+   if(!lessonViewCache.has(id)){
+    const previous=activeLesson;activeLesson=id;
+    try{const html=buildLessonView();const template=html.replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\\s\\S]*?<\\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');lessonViewCache.set(id,template)}
+    catch(error){console.warn('SpeakEasy lesson prewarm skipped:',id,error?.message||error)}
+    finally{activeLesson=previous}
+   }
+  }
+  if(lessonWarmQueue.length){if(typeof requestIdleCallback==='function')requestIdleCallback(warm,{timeout:1200});else setTimeout(()=>warm(null),24)}
+  else lessonWarmScheduled=false;
+ };
+ if(typeof requestIdleCallback==='function')requestIdleCallback(warm,{timeout:1200});else setTimeout(()=>warm(null),24);
 }
 function lessonTopicIcon(l){
  const t=(String(l?.title||'')+' '+String(l?.unit||'')+' '+String(l?.examples||'')).toLowerCase();
@@ -2297,7 +2332,7 @@ body.dark-theme .assessment-passage{background:#17243d}
 </style></svg>`;
  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
 }
-function lessonView(){
+function buildLessonView(){
  let l=getLesson(activeLesson);if(!l)return '<div class="empty">Nou pa jwenn leson sa a.</div>';
  let q=l.quiz,explanation=shortLessonText(KREYOL_EXPLANATIONS[l.title]||l.explain),image=lessonAnimation(l);
  return '<div class="lessonview simple-lesson"><div class="lessonhero"><div class="lesson-hero-heading"><div class="lesson-hero-title"><small>'+l.levelName.toUpperCase()+' · '+l.unit.toUpperCase()+'</small><h1>'+l.title+'</h1></div></div><p>'+explanation+'</p></div><section class="lessonblock lesson-main"><div class="lesson-section-label">GADE EPI APRANN</div><img class="lesson-visual" src="'+image+'" alt="Imaj pou leson '+l.title+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><div class="lesson-section-label">LESON AN ANGLÈ</div><h2>'+l.title+'</h2><div class="example lesson-english">'+renderLessonExampleList(l.examples,l.title,'statements')+'</div>'+(lessonExampleParts(l.examples).some(lessonExampleIsQuestion)?'<div class="lesson-section-label">KESYON POU POZE</div><div class="example lesson-english lesson-questions">'+renderLessonExampleList(l.examples,l.title,'questions')+'</div>':'')+'<div class="lesson-section-label creole-label">ESPLIKASYON KOUT AN KREYÒL</div><p class="lesson-explanation">'+explanation+'</p>'+(String(l.title||'').trim().toLowerCase()==='the english alphabet'?'':'<div class="lesson-audio-actions"><button class="voicebtn" onclick="speakLessonPart(&quot;examples&quot;)"><svg class="se-play-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".13"/><path d="M9.5 7.7a.8.8 0 0 1 1.2-.68l7 4.3a.8.8 0 0 1 0 1.36l-7 4.3a.8.8 0 0 1-1.2-.68V7.7Z" fill="currentColor"/></svg><span>Koute anglè a</span></button><button class="voicebtn stopvoice" onclick="stopLessonVoice()">■ Kanpe</button></div>')+'</section><section class="lessonblock lesson-practice"><div class="lesson-section-label">PRATIK</div><h2>Eseye poukont ou</h2>'+renderLessonPractice(l)+''+'</section><section class="lessonblock lesson-quiz" id="quiz"><div class="lesson-section-label">TI TÈS</div><h2>Verifye sa ou aprann</h2><p class="quiz-question">'+q[0]+'</p>'+q[1].map((o,i)=>'<label class="quizoption"><input type="radio" name="answer" value="'+i+'"> '+o+'</label>').join('')+'<button class="btn quiz-submit" onclick="checkAnswer(\''+l.id+'\','+q[2]+')">Verifye repons mwen</button><div id="quizResult"></div></section><div class="lesson-completion-status '+(isLessonPassed(l.id)?'is-done':'')+'" id="lessonCompletionStatus">'+(isLessonPassed(l.id)?'✓ Leson fini · Ou deja pase tès la.':'🔒 Pase tès la pou make leson sa a kòm fini.')+'</div></div>'
