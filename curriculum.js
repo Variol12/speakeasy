@@ -1116,10 +1116,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Places in a neighborhood",
-            "Aprann konprann epi itilize places in a neighborhood nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Places in a neighborhood. Gade egzanp sa yo epi remake kijan yo sèvi: There is a park near my home.; The library is across from the bank.; We wait at the bus stop..",
-            "There is a park near my home. · The library is across from the bank. · We wait at the bus stop.",
-            "Chwazi egzanp sa yo: There is a park near my home.; The library is across from the bank.; We wait at the bus stop.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kote komen nan yon katye epi dekri pozisyon yo avèk prepozisyon.",
+            "Yon neighborhood se katye kote moun rete. Kote komen yo gen ladan park, library, bank, school, hospital, bus stop, post office ak supermarket. Pou dekri pozisyon, itilize near (toupre), next to (bò kote), across from (anfas), between (ant de kote), ak behind (dèyè). There is sèvi pou yon sèl kote; There are sèvi pou plizyè: There is a park near my home. There are two shops on this street.",
+            "a park · a library · a bank · a school · a hospital · a bus stop · a post office · a supermarket.\nThere is a park near my home. · The library is across from the bank. · The café is next to the bank. · The school is between the library and the park.",
+            "Desine oswa imajine yon ti katye ki gen yon bank, yon lekòl ak yon pak. Ekri twa fraz pou dekri kote yo ye avèk near, next to, across from oswa between. Apre sa, reponn kesyon “What's near your home?”",
             [
               "Where can you borrow books?",
               [
@@ -1132,10 +1132,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Shops and services",
-            "Aprann konprann epi itilize shops and services nan fraz ak konvèsasyon senp.",
+            "Di ki sèvis diferan magazen bay epi esplike ki kote ou achte bagay.",
             "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Shops and services. Gade egzanp sa yo epi remake kijan yo sèvi: I buy bread at the bakery.; She gets medicine at the pharmacy.; He works at a bookstore..",
             "I buy bread at the bakery. · She gets medicine at the pharmacy. · He works at a bookstore.",
-            "Chwazi egzanp sa yo: I buy bread at the bakery.; She gets medicine at the pharmacy.; He works at a bookstore.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Kreye twa bezwen: achte pen, achte yon liv, epi voye yon lèt. Pou chak bezwen, chwazi bon magazen an epi fè yon fraz ki kòmanse ak “I go to…” oswa “I buy… at the…”.",
             [
               "Where can you buy medicine?",
               [
@@ -1148,10 +1148,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking where a place is",
-            "Aprann konprann epi itilize asking where a place is nan fraz ak konvèsasyon senp.",
+            "Mande kote yon kote ye avèk politès epi konprann repons debaz.",
             "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Asking where a place is. Gade egzanp sa yo epi remake kijan yo sèvi: Excuse me, where is the bank?; How can I get to the park?; Is the station near here?.",
             "Excuse me, where is the bank? · How can I get to the park? · Is the station near here?",
-            "Chwazi egzanp sa yo: Excuse me, where is the bank?; How can I get to the park?; Is the station near here?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon vil epi ou bezwen jwenn bibliyotèk la. Mande yon moun kote li ye; ekri yon repons ki sèvi ak next to oswa across from. Apre sa, fè menm dyalòg la pou yon bank.",
             [
               "Which question asks for a location?",
               [
@@ -1164,10 +1164,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Basic directions",
-            "Aprann konprann epi itilize basic directions nan fraz ak konvèsasyon senp.",
+            "Bay epi swiv direksyon senp tankou ale dwat, vire agoch oswa adwat.",
             "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Basic directions. Gade egzanp sa yo epi remake kijan yo sèvi: Go straight for two blocks.; Turn left at the light.; The bank is across from the school..",
             "Go straight for two blocks. · Turn left at the light. · The bank is across from the school.",
-            "Chwazi egzanp sa yo: Go straight for two blocks.; Turn left at the light.; The bank is across from the school.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Bay twa etap pou ede yon moun ale soti nan yon lekòl pou rive nan yon bank imajinè. Itilize go straight, turn left oswa turn right, epi yon pwen referans. Li direksyon yo tankou w ap pale ak yon vizitè.",
             [
               "What does 'turn right' mean?",
               [
@@ -1180,10 +1180,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Transportation in town",
-            "Aprann konprann epi itilize transportation in town nan fraz ak konvèsasyon senp.",
+            "Nonmen mwayen transpò epi di kijan ou vwayaje nan vil.",
             "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Transportation in town. Gade egzanp sa yo epi remake kijan yo sèvi: I go to work by bus.; She rides a bicycle.; We take a taxi.; He walks to school..",
             "I go to work by bus. · She rides a bicycle. · We take a taxi. · He walks to school.",
-            "Chwazi egzanp sa yo: I go to work by bus.; She rides a bicycle.; We take a taxi.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi twa mwayen transpò epi fè yon fraz ak chak. Fè yon dyalòg kote ou mande “How do you get to the market?” epi lòt moun nan reponn. Mete on foot nan youn nan fraz yo.",
             [
               "Which expression correctly describes walking?",
               [
@@ -1201,10 +1201,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Prices and money",
-            "Aprann konprann epi itilize prices and money nan fraz ak konvèsasyon senp.",
+            "Mande pri, konprann total la, epi pale sou si yon bagay chè oswa bon mache.",
             "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Prices and money. Gade egzanp sa yo epi remake kijan yo sèvi: How much is this?; The total is twelve dollars.; It's too expensive.; Do you have change?.",
             "How much is this? · The total is twelve dollars. · It's too expensive. · Do you have change?",
-            "Chwazi egzanp sa yo: How much is this?; The total is twelve dollars.; It's too expensive.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon magazen. Mande pri yon sèl atik epi mande pri de lòt atik ansanm. Ekri repons vandè a epi di si pri a cheap oswa expensive. Sèvi ak yon kantite lajan imajinè.",
             [
               "Which question asks for the price?",
               [
@@ -1217,10 +1217,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Shopping phrases",
-            "Aprann konprann epi itilize shopping phrases nan fraz ak konvèsasyon senp.",
+            "Sèvi ak fraz natirèl pou eseye rad, mande lòt koulè, epi pran desizyon achte.",
             "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Shopping phrases. Gade egzanp sa yo epi remake kijan yo sèvi: Can I try this on?; Do you have another color?; I'm just looking.; I'll take it..",
             "Can I try this on? · Do you have another color? · I'm just looking. · I'll take it.",
-            "Chwazi egzanp sa yo: Can I try this on?; Do you have another color?; I'm just looking.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Jwe wòl kliyan nan yon magazen rad. Di w ap jis gade, mande pou eseye yon chemiz, epi mande si gen yon lòt koulè. Fini ak I'll take it oswa Thank you, I'm still looking.",
             [
               "What do you say when you decide to buy?",
               [
@@ -1233,10 +1233,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Quantities and containers",
-            "Aprann konprann epi itilize quantities and containers nan fraz ak konvèsasyon senp.",
+            "Mande kantite manje oswa bwason avèk mo mezi ak resipyan ki komen.",
             "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Quantities and containers. Gade egzanp sa yo epi remake kijan yo sèvi: a bottle of water; a cup of tea; a bag of rice; a slice of bread.",
             "a bottle of water · a cup of tea · a bag of rice · a slice of bread · a kilo of apples.",
-            "Chwazi egzanp sa yo: a bottle of water; a cup of tea; a bag of rice. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri yon lis acha ki gen senk atik. Itilize mo mezi tankou a bottle of, a cup of, a bag of, a slice of oswa a kilo of. Apre sa, pase kòmann pou de atik nan yon ti dyalòg.",
             [
               "Which phrase is a container of water?",
               [
@@ -1249,10 +1249,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the market",
-            "Aprann konprann epi itilize at the market nan fraz ak konvèsasyon senp.",
+            "Mande pri ak kantite nan mache epi poze kesyon sou frechè pwodwi.",
             "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou At the market. Gade egzanp sa yo epi remake kijan yo sèvi: How much are these mangoes?; I'd like a kilo, please.; Are these vegetables fresh?.",
             "How much are these mangoes? · I'd like a kilo, please. · Are these vegetables fresh?",
-            "Chwazi egzanp sa yo: How much are these mangoes?; I'd like a kilo, please.; Are these vegetables fresh?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon mache. Mande pri mango yo, mande yon kilo, epi poze kesyon si legim yo fre. Ekri dyalòg ant ou menm ak vandè a. Eseye mete yon lòt kesyon sou kantite oswa pri.",
             [
               "Which sentence asks for one kilogram?",
               [
@@ -1265,10 +1265,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Paying and receipts",
-            "Aprann konprann epi itilize paying and receipts nan fraz ak konvèsasyon senp.",
+            "Pale sou fason pou peye, verifye total la, epi mande oswa resevwa resi.",
             "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Paying and receipts. Gade egzanp sa yo epi remake kijan yo sèvi: Can I pay by card?; Here is your receipt.; The total is ten dollars.; Keep the change..",
             "Can I pay by card? · Here is your receipt. · The total is ten dollars. · Keep the change.",
-            "Chwazi egzanp sa yo: Can I pay by card?; Here is your receipt.; The total is ten dollars.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri yon dyalòg kout kote ou achte yon atik, mande total la, chwazi peye pa kat oswa kach, epi resevwa resi a. Ajoute yon repons vandè a epi fini avèk Thank you.",
             [
               "What document shows what you bought?",
               [
