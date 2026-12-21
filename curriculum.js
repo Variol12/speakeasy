@@ -691,10 +691,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Fruits and vegetables",
-            "Aprann konprann epi itilize fruits and vegetables nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Fruits and vegetables. Gade egzanp sa yo epi remake kijan yo sèvi: I eat an apple every day.; Mangoes are sweet.; Carrots are orange.; We need onions and potatoes..",
-            "I eat an apple every day. · Mangoes are sweet. · Carrots are orange. · We need onions and potatoes.",
-            "Chwazi egzanp sa yo: I eat an apple every day.; Mangoes are sweet.; Carrots are orange.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen fwi ak legim, epi dekri koulè oswa gou yo.",
+            "Fruits se fwi tankou apple, mango, banana, orange ak pineapple. Vegetables se legim tankou carrot, onion, potato, cabbage ak tomato (tomato se yon fwi nan botanik, men yo itilize li kòm legim nan kwizin). Pou dekri yo, sèvi ak koulè oswa gou: Mangoes are sweet; lemons are sour; carrots are orange. Pou pale de abitid, itilize present simple: I eat an apple every day. Lè w ap pale de plizyè fwi, non an ka pran -s: mango/mangoes, banana/bananas.",
+            "apple · mango · banana · orange · pineapple · carrot · onion · potato · cabbage · tomato.\nI eat an apple every day. · Mangoes are sweet. · Carrots are orange. · Lemons are sour. · We need onions and potatoes.\nQuestion: Which fruits do you like?",
+            "Fè de lis: twa fwi ak twa legim. Chwazi twa ladan yo epi ekri yon fraz pou chak, kote ou dekri koulè oswa gou yo. Apre sa, reponn kesyon “Which fruits and vegetables do you like?” avèk omwen de non manje.",
             [
               "Which one is a vegetable?",
               [
@@ -707,10 +707,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Meals of the day",
-            "Aprann konprann epi itilize meals of the day nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Meals of the day. Gade egzanp sa yo epi remake kijan yo sèvi: I eat eggs for breakfast.; We have lunch at noon.; Dinner is ready at seven..",
-            "I eat eggs for breakfast. · We have lunch at noon. · Dinner is ready at seven.",
-            "Chwazi egzanp sa yo: I eat eggs for breakfast.; We have lunch at noon.; Dinner is ready at seven.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen repa prensipal jounen an epi di kilè ou manje yo.",
+            "Gen twa repa prensipal: breakfast se dejene, lunch se manje midi, dinner se dine oswa manje aswè. Itilize for anvan non repa a lè w ap di sa ou manje: I eat eggs for breakfast. Ou ka di have breakfast/lunch/dinner pou pale de repa a. Pou pale de lè, itilize at: We have lunch at noon; Dinner is at seven. Nan anpil varyete anglè, supper ka sèvi tou pou repa aswè.",
+            "I have eggs for breakfast. · We eat lunch at noon. · Dinner is ready at seven. · I usually have fruit for breakfast.\nDialogue: A: What do you have for lunch? B: I have rice and beans. A: What time do you eat dinner? B: At seven.",
+            "Ekri yon ti orè manje pou yon jounen: sa ou manje for breakfast, for lunch, ak for dinner. Ajoute lè ou manje chak repa. Apre sa, poze yon zanmi imajinè “What do you have for breakfast?” epi ekri repons lan.",
             [
               "Which meal is usually eaten in the morning?",
               [
@@ -723,10 +723,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Drinks and ordering",
-            "Aprann konprann epi itilize drinks and ordering nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Drinks and ordering. Gade egzanp sa yo epi remake kijan yo sèvi: A glass of water; a cup of tea; orange juice; I'd like a coffee, please..",
-            "A glass of water · a cup of tea · orange juice · I'd like a coffee, please.",
-            "Chwazi egzanp sa yo: A glass of water; a cup of tea; orange juice. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen bwason, mande yon bwason, epi pase kòmann avèk politès.",
+            "Pou mande bwason, aprann non yo ak kantite yo: a glass of water, a cup of tea, a bottle of juice. Lè w ap pase kòmann, “I'd like…” se yon fason polit: I'd like a coffee, please. Ou ka di Can I have some water, please? Some sèvi ak non ki pa konte nan sans sa a, tankou water oswa juice. Fini kòmann lan avèk please epi remèsye moun k ap sèvi ou a.",
+            "a glass of water · a cup of tea · a bottle of juice · a cup of coffee · I'd like a coffee, please. · Can I have some water, please?\nDialogue: Server: What would you like? Customer: I'd like an orange juice, please. Server: Certainly. Customer: Thank you.",
+            "Imajine ou nan yon kafe. Pase kòmann pou de bwason avèk “I'd like…” oswa “Can I have… please?” Apre sa, jwe wòl moun k ap sèvi a epi mande “What would you like?” Fini dyalòg la avèk Thank you.",
             [
               "Which sentence is a polite order?",
               [
@@ -739,10 +739,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Food preferences",
-            "Aprann konprann epi itilize food preferences nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Food preferences. Gade egzanp sa yo epi remake kijan yo sèvi: I love rice and beans.; He likes chicken.; They don't like onions.; She enjoys eating mangoes..",
-            "I love rice and beans. · He likes chicken. · They don't like onions. · She enjoys eating mangoes.",
-            "Chwazi egzanp sa yo: I love rice and beans.; He likes chicken.; They don't like onions.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Eksprime manje ou renmen oswa ou pa renmen avèk like, love ak enjoy.",
+            "Pou pale de sa ou renmen, sèvi ak I like oswa I love. Pou sa ou pa renmen, di I don't like. Avèk he/she/it, vèb la pran -s: He likes chicken; She enjoys mangoes. Nan fraz negatif ak he/she, itilize doesn't + vèb san -s: He doesn't like onions. Enjoys ka swiv ak yon non oswa yon vèb ki fini ak -ing: She enjoys eating mangoes.",
+            "I love rice and beans. · He likes chicken. · They don't like onions. · She enjoys eating mangoes. · We like fresh vegetables. · My brother doesn't like coffee.",
+            "Ekri de manje ou renmen ak de manje ou pa renmen. Sèvi ak I like, I love, ak I don't like. Apre sa, ekri yon fraz sou yon lòt moun avèk he/she likes oswa doesn't like. Tcheke -s la nan fraz pozitif la epi sonje pa mete -s apre doesn't.",
             [
               "Complete: 'She ____ vegetables.'",
               [
@@ -755,10 +755,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the table",
-            "Aprann konprann epi itilize at the table nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou At the table. Gade egzanp sa yo epi remake kijan yo sèvi: Pass the salt, please.; Could I have a fork?; Would you like some more rice?; I'm full..",
-            "Pass the salt, please. · Could I have a fork? · Would you like some more rice? · I'm full.",
-            "Chwazi egzanp sa yo: Pass the salt, please.; Could I have a fork?; Would you like some more rice?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi ofri bagay sou tab la avèk fraz kout ki janti.",
+            "Lè w ap manje ak lòt moun, sèvi ak demann janti: Pass the salt, please; Could I have a fork? Pou ofri yon lòt moun manje, mande Would you like some more rice? Moun nan ka reponn Yes, please oswa No, thank you. I'm full vle di ou fin manje epi ou pa bezwen plis. Sonje itilize please pou demann, epi thank you lè yon moun ede ou.",
+            "Pass the salt, please. · Could I have a fork? · Would you like some more rice? · Yes, please. · No, thank you. · I'm full.\nDialogue: A: Would you like some more rice? B: No, thank you. I'm full. A: Would you like some water? B: Yes, please.",
+            "Jwe yon sèn kote w ap manje ak yon zanmi. Mande yon fouchèt avèk politès, ofri zanmi an plis diri, epi reponn Yes, please oswa No, thank you. Fini sèn nan avèk I'm full. Pratike toude wòl yo.",
             [
               "What do you use to eat soup?",
               [
