@@ -640,7 +640,7 @@ window.SPEAKEASY_CURRICULUM = [
             "Household appliances",
             "Nonmen aparèy elektrik nan kay epi esplike sa yo sèvi fè.",
             "Household appliances se aparèy ki ede nan travay chak jou lakay. A refrigerator kenbe manje frèt; a washing machine lave rad; a microwave chofe manje; a stove sèvi pou kwit manje. Itilize the lè w ap pale de yon aparèy espesifik: The refrigerator is in the kitchen. Pou esplike fonksyon li, sèvi ak vèb nan present simple: It keeps food cold. We wash clothes in it.",
-            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · We wash clothes in the washing machine. · Heat soup in the microwave. · The stove cooks food. · The fan moves air.",
+            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · Heat soup in the microwave. · The stove cooks food. · The fan moves air.",
             "Chwazi twa aparèy lakay. Pou chak, ekri non li ak yon fraz ki esplike fonksyon li. Egzanp: “A fan moves air.” Apre sa, fè yon ti devinèt: dekri fonksyon yon aparèy san w pa bay non li, epi kite yon lòt moun devine.",
             [
               "Which appliance washes clothes?",
