@@ -4,7 +4,7 @@ CREATE TABLE IF NOT EXISTS payments (
   student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
   reference TEXT NOT NULL UNIQUE,
   transaction_id TEXT NOT NULL UNIQUE,
-  amount INTEGER NOT NULL CHECK (amount = 500),
+  amount INTEGER NOT NULL CHECK (amount IN (500, 1000, 1500, 6000)),
   currency TEXT NOT NULL CHECK (currency = 'HTG'),
   payment_method TEXT NOT NULL CHECK (payment_method IN ('moncash','natcash')),
   status TEXT NOT NULL CHECK (status IN ('pending','processing','completed','failed','refunded')),
