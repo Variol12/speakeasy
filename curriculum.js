@@ -436,10 +436,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Age and birthdays",
-            "Aprann konprann epi itilize age and birthdays nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Age and birthdays. Gade egzanp sa yo epi remake kijan yo sèvi: How old are you?; I'm eighteen years old.; When is your birthday?; My birthday is on June fifth..",
-            "How old are you? · I'm eighteen years old. · When is your birthday? · My birthday is on June fifth.",
-            "Chwazi egzanp sa yo: How old are you?; I'm eighteen years old.; When is your birthday?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi bay laj ak dat anivèsè nesans avèk fraz anglè ki kòrèk.",
+            "Pou mande laj yon moun, di How old are you? Reponn avèk I'm + nimewo + years old: I'm eighteen years old. Pa bliye years pran -s lè laj la pi gran pase one. Pou mande dat anivèsè, di When is your birthday? Reponn My birthday is on June fifth. Nan dat, fifth se fòm ordinal (senkyèm). Si ou pa vle bay laj oswa dat ou, ou ka pratike avèk yon laj ak yon dat imajinè.",
+            "How old are you? · I'm eighteen years old. · I'm twenty years old. · When is your birthday? · My birthday is on June fifth. · My birthday is on October twelfth.\nDialogue: A: How old are you? B: I'm sixteen years old. A: When is your birthday? B: It's on March second.",
+            "Pratike yon dyalòg kote yon moun mande laj ou ak dat anivèsè ou. Ou ka itilize enfòmasyon imajinè. Ekri repons yo avèk “I'm ___ years old” ak “My birthday is on ___.” Apre sa, poze de kesyon yo tounen.",
             [
               "Complete: 'I am 16 ____ old.'",
               [
@@ -452,10 +452,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Countries and nationalities",
-            "Aprann konprann epi itilize countries and nationalities nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Countries and nationalities. Gade egzanp sa yo epi remake kijan yo sèvi: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian; Canada — Canadian..",
-            "Haiti — Haitian · Japan — Japanese · Brazil — Brazilian · Canada — Canadian.",
-            "Chwazi egzanp sa yo: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kèk peyi ak nasyonalite epi di ki kote yon moun soti.",
+            "Country se non peyi a; nationality se mo ki dekri moun ki soti nan peyi sa a. Egzanp: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian; Canada — Canadian. Pou mande kote yon moun soti, di Where are you from? Reponn I'm from Haiti. Pou di nasyonalite, di I'm Haitian. Non peyi ak nasyonalite toujou kòmanse ak lèt majiskil an anglè. Fòm nasyonalite yo pa toujou swiv menm règ, kidonk aprann yo kòm pè.",
+            "Haiti — Haitian · Japan — Japanese · Brazil — Brazilian · Canada — Canadian · France — French · the United States — American.\nI'm from Haiti. I'm Haitian. · She is from Japan. She is Japanese. · They are from Brazil. They are Brazilian.",
+            "Chwazi twa peyi epi ekri nasyonalite ki mache ak chak. Apre sa, ekri fraz “I'm from ___” ak “I'm ___” pou chak peyi. Pratike mande yon lòt moun “Where are you from?” epi reponn avèk yon peyi ak yon nasyonalite.",
             [
               "A person from Japan is…",
               [
@@ -468,10 +468,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Languages you speak",
-            "Aprann konprann epi itilize languages you speak nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Languages you speak. Gade egzanp sa yo epi remake kijan yo sèvi: I speak Haitian Creole and French.; Do you speak English?; He speaks Spanish.; She is learning Korean..",
-            "I speak Haitian Creole and French. · Do you speak English? · He speaks Spanish. · She is learning Korean.",
-            "Chwazi egzanp sa yo: I speak Haitian Creole and French.; Do you speak English?; He speaks Spanish.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Di ki lang ou pale epi poze lòt moun kesyon sou lang yo.",
+            "Pou di ki lang ou pale, sèvi ak speak + non lang lan: I speak English. Ou pa bezwen mete a devan non lang lan. Avèk he, she oswa it nan present simple, vèb la pran -s: He speaks Spanish. Pou poze kesyon avèk you, di Do you speak English? Reponn Yes, I do oswa No, I don't. Learning vle di w ap aprann: She is learning Korean. Non lang yo kòmanse ak lèt majiskil.",
+            "I speak Haitian Creole and French. · Do you speak English? · He speaks Spanish. · She is learning Korean. · We speak English at school.\nDialogue: A: Do you speak French? B: Yes, I do. I also speak Haitian Creole. A: Are you learning English? B: Yes, I am.",
+            "Ekri de lang ou pale oswa de lang imajinè pou pratike. Fè yon fraz avèk “I speak ___” epi yon kesyon avèk “Do you speak ___?” Apre sa, ekri yon fraz sou yon lòt moun avèk he/she speaks. Sonje mete -s sou speaks.",
             [
               "Complete: 'They ____ French at home.'",
               [
@@ -484,10 +484,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Jobs and occupations",
-            "Aprann konprann epi itilize jobs and occupations nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Jobs and occupations. Gade egzanp sa yo epi remake kijan yo sèvi: What do you do?; I'm a nurse.; He is an engineer.; My mother is a teacher..",
-            "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher.",
-            "Chwazi egzanp sa yo: What do you do?; I'm a nurse.; He is an engineer.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande ki travay yon moun fè epi dekri travay avèk a oswa an.",
+            "What do you do? se yon fason nòmal pou mande ki travay yon moun fè. Pou reponn, di I'm a nurse oswa I'm a teacher. Mete a devan yon travay ki kòmanse ak son konsòn (a nurse); mete an devan yon son vwayèl (an engineer, an artist). Avèk he oswa she, sèvi ak is: He is an engineer. Ou ka di I am a student si w ap etidye, oswa I am not working at the moment si sa pi byen dekri sitiyasyon an.",
+            "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher. · She is an artist. · I'm a student.\nDialogue: A: What do you do? B: I'm a teacher. A: What does your brother do? B: He's an engineer.",
+            "Chwazi twa metye epi ekri yon fraz pou chak: youn avèk a, youn avèk an, epi youn avèk yon travay ki dekri yon lòt moun. Apre sa, fè yon dyalòg kote ou mande yon moun “What do you do?” epi reponn kesyon an.",
             [
               "Which sentence correctly describes a person’s job?",
               [
@@ -500,10 +500,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Contact details",
-            "Aprann konprann epi itilize contact details nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Contact details. Gade egzanp sa yo epi remake kijan yo sèvi: What is your phone number?; My email address is alex@example.com.; Could I have your contact details?.",
-            "What is your phone number? · My email address is alex@example.com. · Could I have your contact details?",
-            "Chwazi egzanp sa yo: What is your phone number?; My email address is alex@example.com.; Could I have your contact details?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi bay nimewo telefòn oswa adrès imèl nan yon fason klè epi responsab.",
+            "Pou mande nimewo telefòn, di What is your phone number? Pou mande imèl, di What is your email address? Ou ka reponn My phone number is… oswa My email address is… Lè w ap li nimewo telefòn, di chif yo youn apre lòt oswa an ti gwoup. Nan yon imèl, @ li kòm “at” epi pwen an li kòm “dot”. Enpòtan: itilize nimewo ak adrès imèl imajinè nan egzèsis; pa mete enfòmasyon prive ou nan yon espas piblik.",
+            "What is your phone number? · My phone number is 555-0142. · What is your email address? · My email address is alex@example.com. · Could I have your contact details, please?\nDialogue: A: Could I have your email address? B: Yes. It's alex@example.com. A: Thank you.",
+            "Sèvi ak enfòmasyon envante sèlman. Ekri yon ti dyalòg kote yon moun mande nimewo telefòn ak imèl, epi lòt la reponn avèk yon nimewo ak adrès imèl fiktif. Pratike li chif yo byen klè epi li siy @ kòm “at” ak pwen kòm “dot”. Pa pataje vrè enfòmasyon kontak ou nan aktivite a.",
             [
               "Which question asks for an email?",
               [
