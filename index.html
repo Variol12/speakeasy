@@ -1395,7 +1395,7 @@ function getLesson(id){
  return item;
 }
 
-function isPaidFeaturePage(target){return false}
+function isPaidFeaturePage(target){const freePages=new Set(["dashboard","subscription","chooseLevel","lessons","profile","studentBoard","communityChat","speakEasyUpdates"]);return !freePages.has(String(target||""))}
 function showPaymentGateModal(){
  if(isAdminUser()||hasActiveSubscription())return;
  if(!subscriptionState?.loaded){refreshSubscription().then(()=>{if(!hasActiveSubscription())showPaymentGateModal()}).catch(error=>toast(error.message||'Nou pa kapab verifye abònman an kounye a.'));return;}
@@ -2404,7 +2404,7 @@ async function checkTranzakPayment(){
  finally{if(button){button.disabled=false;button.textContent='Mwen deja peye — verifye peman'}}
 }
 
-function freeTrialLessonsCompleted(){return 0}
+function freeTrialLessonsCompleted(){return Array.isArray(completed)?completed.filter(id=>isLessonPassed(id)).length:0}
 function showFreeTrialPaymentModal(){if(isAdminUser()||hasActiveSubscription())return;showPaymentGateModal()}
 async function selectFreeTrialPayment(method){
  const buttons=document.querySelectorAll('.free-trial-method');buttons.forEach(button=>button.disabled=true);
