@@ -776,10 +776,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Clothes",
-            "Aprann konprann epi itilize clothes nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothes. Gade egzanp sa yo epi remake kijan yo sèvi: He is wearing a blue shirt.; I need a warm jacket.; She bought a new dress..",
-            "He is wearing a blue shirt. · I need a warm jacket. · She bought a new dress.",
-            "Chwazi egzanp sa yo: He is wearing a blue shirt.; I need a warm jacket.; She bought a new dress.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen rad ak akseswa epi di sa yon moun ap mete.",
+            "Mo clothes vle di rad. Aprann non kèk rad: shirt, T-shirt, trousers, jeans, dress, skirt, jacket, coat, shoes ak socks. Pou di sa yon moun ap mete kounye a, sèvi ak am/is/are wearing: She is wearing a dress. Pou pale de sa ou bezwen, sèvi ak need: I need a warm jacket. Mete adjektif la anvan non an: a blue shirt, new shoes.",
+            "He is wearing a blue shirt. · I need a warm jacket. · She bought a new dress. · They are wearing black shoes. · I wear a uniform at work.\nQuestion: What are you wearing today?",
+            "Nonmen senk rad ou konnen an anglè. Chwazi twa ladan yo epi dekri koulè yo. Apre sa, fè de fraz: youn avèk “I am wearing…” pou sa w ap mete kounye a, epi youn avèk “I need…” pou yon rad ou ta bezwen.",
             [
               "Which item do you wear on your feet?",
               [
@@ -792,10 +792,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Clothing sizes",
-            "Aprann konprann epi itilize clothing sizes nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothing sizes. Gade egzanp sa yo epi remake kijan yo sèvi: Do you have this in a medium?; I need a larger size.; This shirt is too small..",
-            "Do you have this in a medium? · I need a larger size. · This shirt is too small.",
-            "Chwazi egzanp sa yo: Do you have this in a medium?; I need a larger size.; This shirt is too small.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande yon lòt gwosè epi dekri si yon rad twò piti oswa twò gwo.",
+            "Lè w ap achte rad, gwosè komen yo se extra small (XS), small (S), medium (M), large (L), ak extra large (XL). Pou mande yon lòt gwosè, di Do you have this in a medium? Pou mande pi gwo, di I need a larger size. Too small vle di twò piti; too large vle di twò gwo. Itilize this pou rad ou montre a: Is this available in a large?",
+            "Do you have this in a small? · Do you have this in a medium? · I need a larger size. · This shirt is too small. · These shoes are too large.\nDialogue: Customer: Do you have this shirt in a large? Assistant: Yes, here you are. Customer: Thank you.",
+            "Imajine ou nan yon magazen rad. Mande yon chemiz nan medium, epi mande yon pi gwo gwosè si li twò piti. Apre sa, mande si soulye yo disponib nan yon lòt gwosè. Pratike wòl kliyan ak vandè.",
             [
               "Which size comes between small and large?",
               [
@@ -808,10 +808,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing appearance",
-            "Aprann konprann epi itilize describing appearance nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Describing appearance. Gade egzanp sa yo epi remake kijan yo sèvi: He is tall and slim.; She has curly hair.; My brother wears glasses..",
-            "He is tall and slim. · She has curly hair. · My brother wears glasses.",
-            "Chwazi egzanp sa yo: He is tall and slim.; She has curly hair.; My brother wears glasses.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri aparans yon moun avèk mo senp epi avèk respè.",
+            "Pou dekri aparans, itilize be ak adjektif: He is tall; She is short. Pou cheve oswa lòt karakteristik, itilize have/has: She has curly hair; He has short hair. Pou linèt, di wears glasses. Chwazi mo net ak janti; objektif la se idantifye yon moun oswa dekri yon karaktè, pa fè kòmantè ki ka blese moun.",
+            "He is tall. · She has curly hair. · My brother wears glasses. · They have short, dark hair. · My teacher is wearing a blue jacket.",
+            "Chwazi yon pèsonaj imajinè. Ekri twa fraz pou dekri li: youn ak is, youn ak has, epi youn ak wears. Li deskripsyon an awotvwa. Sèvi ak mo ki respekte moun epi pa fè kòmantè sou valè oswa karaktè moun nan.",
             [
               "Which sentence correctly describes someone’s appearance?",
               [
@@ -824,10 +824,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Weather and clothing",
-            "Aprann konprann epi itilize weather and clothing nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Weather and clothing. Gade egzanp sa yo epi remake kijan yo sèvi: It's cold, so wear a coat.; Take an umbrella because it's raining.; I wear sunglasses on sunny days..",
-            "It's cold, so wear a coat. · Take an umbrella because it's raining. · I wear sunglasses on sunny days.",
-            "Chwazi egzanp sa yo: It's cold, so wear a coat.; Take an umbrella because it's raining.; I wear sunglasses on sunny days.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi rad oswa akseswa ki adapte ak kondisyon metewolojik.",
+            "Lè w ap pale de tan an, itilize It's + adjektif: It's cold, hot, sunny, oswa rainy. Konekte kondisyon an ak yon rad oswa akseswa avèk so oswa because: It's cold, so wear a coat. Take an umbrella because it's raining. On sunny days, sunglasses ka itil. Sèvi ak wear pou di ki rad ki bon pou kondisyon an.",
+            "It's cold, so wear a coat. · Take an umbrella because it's raining. · I wear sunglasses on sunny days. · It's hot, so wear light clothes. · It's windy, so take a jacket.",
+            "Chwazi twa kondisyon metewolojik: cold, rainy, ak sunny. Pou chak, ekri yon rad oswa akseswa ou ta itilize. Fè twa fraz ki sèvi ak so oswa because, epi esplike chwa ou yo an anglè.",
             [
               "What should you take when it is raining?",
               [
@@ -840,10 +840,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Clothing colors and patterns",
-            "Aprann konprann epi itilize clothing colors and patterns nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothing colors and patterns. Gade egzanp sa yo epi remake kijan yo sèvi: a red dress; a striped shirt; black dotted socks; a plain white T-shirt..",
-            "a red dress · a striped shirt · black dotted socks · a plain white T-shirt.",
-            "Chwazi egzanp sa yo: a red dress; a striped shirt; black dotted socks. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri koulè ak modèl sou rad avèk adjektif ki vini anvan non an.",
+            "Pou dekri rad, koulè a ak modèl la vini anvan non an. Striped vle di rad la gen bann; dotted vle di li gen ti pwen; plain vle di li pa gen desen. Egzanp: a red dress, a striped shirt, black dotted socks, a plain white T-shirt. Ou ka mete plizyè adjektif ansanm: a plain white shirt. Kenbe lòd la natirèl: koulè + modèl oswa kalite + non.",
+            "a red dress · a striped shirt · black dotted socks · a plain white T-shirt · a blue jacket · a green striped skirt.\nShe is wearing a red dress. · I like your striped shirt.",
+            "Chwazi twa rad imajinè. Bay chak youn yon koulè ak yon modèl oswa yon kalite, tankou a blue striped shirt. Apre sa, ekri de fraz sou sa yon moun ap mete avèk “is wearing”. Li yo awotvwa.",
             [
               "Which word describes a pattern?",
               [
