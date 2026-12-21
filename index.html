@@ -1958,7 +1958,7 @@ function lessonView(){
  if(!lessonById.has(id))return buildLessonView();
  let template=lessonViewCache.get(id);
  if(!template){
-  template=buildLessonView().replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\\s\\S]*?<\\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');
+  template=buildLessonView().replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\s\S]*?<\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');
   lessonViewCache.set(id,template);
  }
  const passed=isLessonPassed(id);
@@ -1975,7 +1975,7 @@ function scheduleLessonPrewarm(ids){
    const id=lessonWarmQueue.shift();
    if(!lessonViewCache.has(id)){
     const previous=activeLesson;activeLesson=id;
-    try{const html=buildLessonView();const template=html.replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\\s\\S]*?<\\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');lessonViewCache.set(id,template)}
+    try{const html=buildLessonView();const template=html.replace(/<div class="lesson-completion-status(?: is-done)?" id="lessonCompletionStatus">[\s\S]*?<\/div>/,'<div class="lesson-completion-status" id="lessonCompletionStatus">__SE_LESSON_STATUS__</div>');lessonViewCache.set(id,template)}
     catch(error){console.warn('SpeakEasy lesson prewarm skipped:',id,error?.message||error)}
     finally{activeLesson=previous}
    }
