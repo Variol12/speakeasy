@@ -72,6 +72,28 @@ jobs:
           mkdir -p android/app/src/main/java/com/variol12/speakeasy
           cp android-template/src/main/java/com/variol12/speakeasy/MainActivity.java android/app/src/main/java/com/variol12/speakeasy/MainActivity.java
 
+      - name: Declare Android Text-to-Speech service visibility
+        working-directory: mobile
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          p = Path("android/app/src/main/AndroidManifest.xml")
+          ET.register_namespace("android", "http://schemas.android.com/apk/res/android")
+          tree = ET.parse(p)
+          root = tree.getroot()
+          ns = "{http://schemas.android.com/apk/res/android}"
+          queries = root.find("queries")
+          if queries is None:
+              queries = ET.Element("queries")
+              root.insert(0, queries)
+          intent = ET.SubElement(queries, "intent")
+          action = ET.SubElement(intent, "action")
+          action.set(ns + "name", "android.intent.action.TTS_SERVICE")
+          tree.write(p, encoding="utf-8", xml_declaration=True)
+          print("Android TTS service visibility configured.")
+          PY
+
       - name: Generate dashboard-matched app icon and branded launch screen
         working-directory: mobile
         run: |
