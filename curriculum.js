@@ -28,9 +28,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Hello and goodbye",
             "Aprann salye moun selon lè jounen an epi fini yon konvèsasyon avèk politès.",
-            "Salitasyon ede w kòmanse oswa fini yon konvèsasyon. Sèvi ak Hello oswa Hi nenpòt lè. Good morning se pou maten, Good afternoon pou apremidi, Good evening pou aswè. Good night sèvi sitou lè yon moun pral dòmi. Pou fini pale, sèvi ak Goodbye, Bye oswa See you later. How are you? mande kijan yon moun ye; ou ka reponn I am fine, thank you oswa bay yon lòt repons ki vre pou ou.",
+            "Salitasyon se premye etap yon konvèsasyon. Hello ak Hi mache nan pifò sitiyasyon. Good morning sèvi nan maten; Good afternoon nan apremidi; Good evening lè w ap salye yon moun nan aswè. Atansyon: Good night pa sèvi nòmalman pou kòmanse yon konvèsasyon; ou di li lè w ap kite yon moun oswa lè moun nan pral dòmi. Pou mande kijan yon moun ye, di How are you? Repons senp yo se I am fine, thank you; I am well; oswa I am a little tired. Ou ka ajoute And you? pou poze menm kesyon an tounen.",
             "Hello! · Hi! · Good morning! · Good afternoon! · Good evening! · How are you? · I am fine, thank you. · I am doing well. · Goodbye! · Bye! · See you later! · Good night! Dialogue: A: Good morning, Ana. How are you? B: I am fine, thank you. How are you? A: I am doing well. See you later! B: Goodbye!",
-            "Choose a greeting for someone you meet at 9 a.m.",
+            "Pratike de ti dyalòg: nan premye a, salye yon zanmi ou rankontre a 9è nan maten epi mande kijan li ye. Nan dezyèm nan, fini konvèsasyon an avèk See you later oswa Goodbye. Chwazi bon salitasyon an pou chak sitiyasyon; pa sèvi ak Good night pou salye yon moun nan maten.",
             [
               "Which greeting fits the morning?",
               [
@@ -45,7 +45,7 @@ window.SPEAKEASY_CURRICULUM = [
             "Introducing yourself",
             "Aprann prezante tèt ou epi mande non yon lòt moun.",
             "Pou prezante tèt ou, sèvi ak I am… oswa My name is… Pou mande non yon moun, di What is your name? Lè ou rankontre yon moun pou premye fwa, Nice to meet you se yon fason janti pou salye li. Ou ka di I am from… pou peyi ou epi I am a student pou wòl ou. Kenbe prezantasyon an kout epi pale klè.",
-            "I am Alex. · My name is Ana. · What is your name? · Nice to meet you. · Nice to meet you, too. · I am from Haiti. · I am a student. · I am learning English. Dialogue: A: Hi! I am Maria. What is your name? B: My name is James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I am from Haiti.",
+            "My name is Alex. · I am Ana. · I'm from Haiti. · What is your name? · Where are you from? · I am a student. · I am learning English. · Nice to meet you. · Nice to meet you, too.\nDialogue: A: Hello! My name is Maria. What's your name? B: I'm James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I'm from Haiti. A: Welcome!",
             "Practice: Hello, I'm ___. What's your name?",
             [
               "Complete: My ___ is Ana.",
@@ -60,9 +60,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Please and thank you",
             "Sèvi ak mo politès pou mande yon bagay, remèsye moun, epi eskize w.",
-            "Please fè yon demann pi janti. Thank you oswa Thanks sèvi pou remèsye; You're welcome se yon repons nòmal. Sèvi ak Excuse me pou atire atansyon oswa entèwonp avèk respè. Sèvi ak I'm sorry lè ou fè yon erè. Ton vwa ou enpòtan tou lè w ap pale avèk politès.",
+            "Please fè yon demann sonnen pi janti: Can I have some water, please? Thank you oswa Thanks se fason pou remèsye. Lè yon moun remèsye ou, reponn You're welcome oswa No problem. Excuse me sèvi pou atire atansyon yon moun oswa pou pase devan li avèk respè. I'm sorry sèvi lè ou fè yon erè oswa ou blese santiman yon moun. Pa konfonn Excuse me ak I'm sorry: premye a souvan vini anvan yon demann; dezyèm nan eksprime regrè.",
             "Please. · Thank you. · Thanks a lot. · You're welcome. · Excuse me. · I'm sorry. · No, thank you. Dialogue: A: Excuse me. Can I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome. Request: Could you help me, please? Apology: I'm sorry I'm late.",
-            "Fè yon ti dyalòg kote ou mande yon vè dlo avèk politès, remèsye moun ki ba ou li, epi reponn lè yon lòt moun remèsye ou. Mete ekspresyon anglè sa yo nan dyalòg la: “Please”, “Thank you” ak “You're welcome”. Apre sa, pratike dyalòg la awotvwa pandan w ap itilize yon ton janti.",
+            "Jwe de wòl. Premyèman, mande yon vè dlo avèk “Could I have a glass of water, please?” epi remèsye moun ki sèvi ou a. Dezyèmman, imajine ou rive anreta: eskize w avèk “I'm sorry I'm late.” Moun nan ka reponn “That's okay.” Li chak wòl awotvwa epi chanje wòl yo.",
             [
               "What do you say after someone helps you?",
               [
@@ -77,7 +77,7 @@ window.SPEAKEASY_CURRICULUM = [
             "Numbers 1–10",
             "Aprann konte soti nan youn rive nan dis, epi sèvi ak chif yo nan fraz senp.",
             "Aprann non chif yo soti nan one rive nan ten. Apre one, non konte yo anjeneral pran fòm pliryèl: one book, two books. Repete chif yo nan lòd epi itilize yo pou konte bagay bò kote ou.",
-            "I have one book. · I have two books. · She has three pens. · There are four chairs. · We have five students. · He is six years old. · I see seven birds. · There are eight apples. · I have nine pencils. · Ten children are in the classroom. Dialogue: A: How many books do you have? B: I have three books. A: How old are you? B: I am ten years old.",
+            "one · two · three · four · five · six · seven · eight · nine · ten.\nI have one book. · I have two books. · She has three pens. · There are four chairs. · He is six years old. · I see seven birds.\nDialogue: A: How many pencils do you have? B: I have five pencils. A: How old are you? B: I am ten years old.",
             "Konte dis bagay ki bò kote ou an anglè. Apre sa, ekri chif yo ak mo yo, soti nan one rive nan ten. Fè twa fraz ki sèvi ak diferan nonb.",
             [
               "What number comes after seven?",
