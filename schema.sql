@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS students (
   password_hash TEXT NOT NULL,
   password_salt TEXT NOT NULL,
   selected_level TEXT,
+  google_sub TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
@@ -19,6 +20,8 @@ CREATE TABLE IF NOT EXISTS sessions (
   expires_at INTEGER NOT NULL,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_students_google_sub ON students(google_sub) WHERE google_sub IS NOT NULL;
 
 CREATE INDEX IF NOT EXISTS idx_sessions_student_id ON sessions(student_id);
 CREATE INDEX IF NOT EXISTS idx_sessions_expires_at ON sessions(expires_at);
@@ -96,3 +99,60 @@ CREATE TABLE IF NOT EXISTS community_presence (
   typing_until TEXT
 );
 CREATE INDEX IF NOT EXISTS community_presence_last_seen_idx ON community_presence(last_seen);
+
+-- Teacher/student messages and replies
+CREATE TABLE IF NOT EXISTS teacher_messages (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  student_id TEXT NOT NULL REFERENCES students(id),
+  topic TEXT NOT NULL,
+  message TEXT NOT NULL,
+  reply TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  replied_at TEXT,
+  reply_seen_at TEXT
+);
+CREATE INDEX IF NOT EXISTS teacher_messages_student_created_idx ON teacher_messages(student_id, id DESC);
+
+-- Daily quota for AI voice evaluations
+CREATE TABLE IF NOT EXISTS ai_daily_usage (
+  usage_date TEXT PRIMARY KEY,
+  voice_evaluations INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Subscription payments and access
+CREATE TABLE IF NOT EXISTS payments (
+  id TEXT PRIMARY KEY,
+  student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  reference TEXT NOT NULL UNIQUE,
+  transaction_id TEXT NOT NULL UNIQUE,
+  amount INTEGER NOT NULL CHECK (amount IN (500, 1000, 1500, 6000)),
+  currency TEXT NOT NULL CHECK (currency = 'HTG'),
+  payment_method TEXT NOT NULL CHECK (payment_method IN ('moncash','natcash')),
+  status TEXT NOT NULL CHECK (status IN ('pending','processing','completed','failed','refunded')),
+  payment_url TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+  paid_at TEXT,
+  subscription_granted_at TEXT
+);
+CREATE INDEX IF NOT EXISTS payments_student_created_idx ON payments(student_id, created_at DESC);
+
+CREATE TABLE IF NOT EXISTS subscriptions (
+  student_id TEXT PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  status TEXT NOT NULL CHECK (status IN ('active','expired')),
+  starts_at INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Official administrator announcements
+CREATE TABLE IF NOT EXISTS speakeasy_updates (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  title TEXT NOT NULL CHECK (length(title) BETWEEN 3 AND 100),
+  message TEXT NOT NULL CHECK (length(message) BETWEEN 1 AND 3000),
+  category TEXT NOT NULL DEFAULT 'announcement' CHECK (category IN ('announcement','congratulations','app_update')),
+  created_by TEXT NOT NULL REFERENCES students(id),
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS speakeasy_updates_created_idx ON speakeasy_updates(id DESC);
