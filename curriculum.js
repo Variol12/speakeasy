@@ -1286,10 +1286,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Common action verbs",
-            "Aprann konprann epi itilize common action verbs nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Common action verbs. Gade egzanp sa yo epi remake kijan yo sèvi: I read books.; She writes emails.; They play football.; He listens to music..",
-            "I read books. · She writes emails. · They play football. · He listens to music. · We cook dinner.",
-            "Chwazi egzanp sa yo: I read books.; She writes emails.; They play football.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen aksyon yo epi mete yo nan fraz present simple.",
+            "Action verbs dekri sa moun fè: read, write, play, listen, cook, work, study, clean. Nan present simple, I/you/we/they pran vèb debaz la: I read books. He/she/it pran -s oswa -es: She writes emails; He watches TV. Pou pale de abitid, ajoute every day, often oswa on weekends.",
+            "read books · write emails · play football · listen to music · cook dinner · study English. I read every day. She writes emails. He listens to music.",
+            "Chwazi senk vèb aksyon epi ekri yon fraz ak chak. Mete I nan de fraz epi he/she nan de lòt fraz. Tcheke si vèb he/she pran -s oswa -es.",
             [
               "Which word is an action verb?",
               [
@@ -1302,10 +1302,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Morning routine",
-            "Aprann konprann epi itilize morning routine nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Morning routine. Gade egzanp sa yo epi remake kijan yo sèvi: I wake up at six.; I brush my teeth.; She takes a shower.; We have breakfast..",
-            "I wake up at six. · I brush my teeth. · She takes a shower. · We have breakfast.",
-            "Chwazi egzanp sa yo: I wake up at six.; I brush my teeth.; She takes a shower.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri woutin maten nan lòd avèk present simple ak ekspresyon lè.",
+            "Morning routine se aktivite ou fè lè ou leve. Wake up = reveye; get out of bed = leve nan kabann; brush my teeth = bwose dan; take a shower = benyen; get dressed = abiye; have breakfast = pran dejene. Itilize present simple pou woutin: I wake up at six. Pou mete aktivite yo nan lòd, itilize first, then, after that ak finally.",
+            "I wake up at six. · First, I brush my teeth. · Then I take a shower. · After that, I get dressed. · Finally, I have breakfast.",
+            "Ekri senk etap woutin maten ou, reyèl oswa imajinè. Itilize first, then, after that, finally epi ajoute yon lè avèk at. Li woutin nan awotvwa.",
             [
               "What do you usually do after waking up?",
               [
@@ -1318,10 +1318,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Evening routine",
-            "Aprann konprann epi itilize evening routine nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Evening routine. Gade egzanp sa yo epi remake kijan yo sèvi: I come home at six.; We cook dinner.; He does his homework.; She relaxes before bed..",
-            "I come home at six. · We cook dinner. · He does his homework. · She relaxes before bed.",
-            "Chwazi egzanp sa yo: I come home at six.; We cook dinner.; He does his homework.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Rakonte aktivite aswè ou avèk present simple ak mo ki montre sekans.",
+            "Evening routine gen aktivite ou fè lè ou fini jounen an. Come home = rive lakay; cook dinner = prepare dine; do homework = fè devwa; relax = detann; get ready for bed = prepare pou dòmi. Remake: he/she does homework, pa “do homework”. Mete aktivite yo nan sekans avèk first, then, later ak before bed.",
+            "I come home at six. · We cook dinner. · He does his homework. · She relaxes before bed. · I go to sleep at ten.",
+            "Ekri kat fraz sou sa yon moun fè apre travay oswa lekòl. Mete yon aktivite ki fèt before dinner ak youn before bed. Itilize he/she nan omwen yon fraz.",
             [
               "Which activity is common in the evening?",
               [
@@ -1334,10 +1334,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Free-time activities",
-            "Aprann konprann epi itilize free-time activities nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Free-time activities. Gade egzanp sa yo epi remake kijan yo sèvi: I enjoy reading novels.; He likes swimming.; They watch movies on Friday..",
-            "I enjoy reading novels. · He likes swimming. · They watch movies on Friday.",
-            "Chwazi egzanp sa yo: I enjoy reading novels.; He likes swimming.; They watch movies on Friday.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale de aktivite lwazi ak sa ou renmen fè nan tan lib.",
+            "Free-time activities se aktivite ou fè lè ou pa nan travay oswa lekòl. Enjoy + verb-ing: I enjoy reading. Like/love ka vini ak yon non oswa verb-ing: She likes swimming; They love movies. Pou mande sa yon moun renmen fè, di What do you do in your free time? oswa What are your hobbies?",
+            "I enjoy reading novels. · He likes swimming. · They watch movies on Friday. · We play board games. · My hobby is drawing.",
+            "Chwazi twa aktivite lwazi. Ekri yon fraz ak enjoy + -ing, youn ak like + -ing, epi youn ak love + non. Fè yon kesyon pou mande yon zanmi sou pastan li.",
             [
               "Complete: 'He enjoys ____.'",
               [
@@ -1350,10 +1350,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Weekend activities",
-            "Aprann konprann epi itilize weekend activities nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Weekend activities. Gade egzanp sa yo epi remake kijan yo sèvi: I visit my grandparents on weekends.; We play football on Saturday.; She rests on Sunday..",
-            "I visit my grandparents on weekends. · We play football on Saturday. · She rests on Sunday.",
-            "Chwazi egzanp sa yo: I visit my grandparents on weekends.; We play football on Saturday.; She rests on Sunday.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri plan ak abitid wikenn avèk on weekends, on Saturday ak on Sunday.",
+            "Weekend se samdi ak dimanch. Sèvi ak on weekends pou yon abitid ki repete: I visit my grandparents on weekends. Pou yon jou presi, di on Saturday oswa on Sunday. Present simple dekri abitid: We play football on Saturday; She rests on Sunday. Pou mande plan yon moun, di What do you usually do on weekends?",
+            "I visit my grandparents on weekends. · We play football on Saturday. · She rests on Sunday. · They go to the beach on weekends.",
+            "Ekri yon ti plan wikenn ki gen omwen kat aktivite. Sèvi ak on Saturday, on Sunday, ak on weekends. Apre sa, reponn kesyon “What do you usually do on weekends?”",
             [
               "Which days are usually the weekend?",
               [
@@ -1371,10 +1371,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Basic adjectives",
-            "Aprann konprann epi itilize basic adjectives nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Basic adjectives. Gade egzanp sa yo epi remake kijan yo sèvi: The tall building is new.; This exercise is easy.; She has a beautiful dress.; The bus is slow..",
-            "The tall building is new. · This exercise is easy. · She has a beautiful dress. · The bus is slow.",
-            "Chwazi egzanp sa yo: The tall building is new.; This exercise is easy.; She has a beautiful dress.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Sèvi ak adjektif debaz pou dekri moun, kote ak bagay.",
+            "Adjektif dekri non. Yo ka vini anvan non an: a tall building; a beautiful dress. Yo ka vini apre vèb be: The building is tall. Adjektif pa pran -s nan pliryèl: two tall buildings, pa “talls buildings”. Chwazi adjektif ki bay enfòmasyon klè tankou tall, short, beautiful, easy, difficult, slow ak interesting.",
+            "The tall building is new. · This exercise is easy. · She has a beautiful dress. · The bus is slow. · These books are interesting.",
+            "Chwazi twa bagay bò kote ou. Pou chak, ekri yon fraz ki mete adjektif la anvan non an oswa apre is. Fè yon fraz pliryèl tou, san ou pa ajoute -s sou adjektif la.",
             [
               "Which word is an adjective in 'a beautiful dress'?",
               [
@@ -1387,10 +1387,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Opposite adjectives",
-            "Aprann konprann epi itilize opposite adjectives nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Opposite adjectives. Gade egzanp sa yo epi remake kijan yo sèvi: big / small; hot / cold; old / new; fast / slow.",
-            "big / small · hot / cold · old / new · fast / slow · happy / sad.",
-            "Chwazi egzanp sa yo: big / small; hot / cold; old / new. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konpare moun ak bagay avèk pè adjektif opoze.",
+            "Opposite adjectives se adjektif ki bay sans kontrè: big/small, hot/cold, old/new, fast/slow, happy/sad, easy/difficult. Itilize than pou konpare de bagay: This bag is bigger than that one. Nan nivo sa a, ou ka kòmanse ak fraz senp: The blue cup is big, but the red cup is small.",
+            "big / small · hot / cold · old / new · fast / slow · happy / sad · easy / difficult. The bus is fast, but the bicycle is slow.",
+            "Chwazi twa pè adjektif opoze. Fè twa konparezon sou objè oswa sitiyasyon imajinè. Itilize but pou mete de lide kontrè nan menm fraz.",
             [
               "What is the opposite of 'expensive'?",
               [
@@ -1403,10 +1403,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "And, but, and because",
-            "Aprann konprann epi itilize and, but, and because nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou And, but, and because. Gade egzanp sa yo epi remake kijan yo sèvi: I like tea and coffee.; It is small but useful.; I study because I have an exam..",
-            "I like tea and coffee. · It is small but useful. · I study because I have an exam.",
-            "Chwazi egzanp sa yo: I like tea and coffee.; It is small but useful.; I study because I have an exam.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konekte lide avèk and, but ak because.",
+            "And ajoute yon enfòmasyon: I like tea and coffee. But montre kontrast: It is small but useful. Because bay rezon: I study because I have an exam. Lè because kòmanse fraz la, mete vigil apre pati ki bay rezon an: Because I have an exam, I study. Pa konfonn because ak so: because bay rezon; so montre rezilta.",
+            "I like tea and coffee. · It is small but useful. · I study because I have an exam. · It was raining, so we stayed home.",
+            "Ekri yon fraz ki ajoute de bagay avèk and, youn ki montre kontrast avèk but, epi youn ki bay rezon avèk because. Souliye mo konektè ou itilize a epi li fraz yo awotvwa.",
             [
               "Which word gives a reason?",
               [
@@ -1419,10 +1419,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Basic question words",
-            "Aprann konprann epi itilize basic question words nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Basic question words. Gade egzanp sa yo epi remake kijan yo sèvi: Who is your teacher?; What is your name?; Where do you live?; When does class start?.",
-            "Who is your teacher? · What is your name? · Where do you live? · When does class start?",
-            "Chwazi egzanp sa yo: Who is your teacher?; What is your name?; Where do you live?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Poze kesyon ak who, what, where, when, why ak how.",
+            "Question words ede w mande enfòmasyon. Who mande kiyès; what mande kisa; where mande kote; when mande kilè; why mande rezon; how mande kijan. Apre question word la, swiv lòd kesyon an: Where do you live? What time does class start? Avèk vèb be, mete li devan sijè a: Who is your teacher?",
+            "Who is your teacher? · What is your name? · Where do you live? · When does class start? · Why are you learning English? · How do you travel?",
+            "Ekri yon kesyon pou chak mo: who, what, where, when, why ak how. Reponn twa ladan yo avèk fraz konplè. Verifye lòd do/does oswa am/is/are nan kesyon yo.",
             [
               "Which question word asks about a place?",
               [
@@ -1435,10 +1435,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Answering with short sentences",
-            "Aprann konprann epi itilize answering with short sentences nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Answering with short sentences. Gade egzanp sa yo epi remake kijan yo sèvi: Where do you live? — I live in Haiti.; What do you study? — I study English..",
-            "Where do you live? — I live in Haiti. · What do you study? — I study English.",
-            "Chwazi egzanp sa yo: Where do you live? — I live in Haiti.; What do you study? — I study English.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Bay repons kout men konplè ki matche ak kesyon an.",
+            "Yon bon repons kout repete enfòmasyon ki nesesè a. Where do you live? — I live in Haiti. What do you study? — I study English. Who is your teacher? — My teacher is Mr. Paul. Pou kesyon yes/no, reponn avèk oksilyè ki nan kesyon an: Do you work? — Yes, I do. Are you ready? — No, I'm not. Evite repons ki pa bay enfòmasyon mande a.",
+            "Where do you live? — I live in Haiti. · What do you study? — I study English. · When does class start? — It starts at eight. · Do you speak French? — Yes, I do.",
+            "Ekri repons konplè pou kat kesyon diferan. Mete yon kesyon where, what, when ak yon yes/no. Apre sa, fè yon dyalòg kote ou poze epi reponn kesyon yo.",
             [
               "Which is a complete answer to 'Where do you live?'",
               [
