@@ -28,9 +28,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Hello and goodbye",
             "Aprann salye moun selon lè jounen an epi fini yon konvèsasyon avèk politès.",
-            "Salitasyon ede w kòmanse oswa fini yon konvèsasyon. Sèvi ak Hello oswa Hi nenpòt lè. Good morning se pou maten, Good afternoon pou apremidi, Good evening pou aswè. Good night sèvi sitou lè yon moun pral dòmi. Pou fini pale, sèvi ak Goodbye, Bye oswa See you later. How are you? mande kijan yon moun ye; ou ka reponn I am fine, thank you oswa bay yon lòt repons ki vre pou ou.",
-            "Hello! · Hi! · Good morning! · Good afternoon! · Good evening! · How are you? · I am fine, thank you. · I am doing well. · Goodbye! · Bye! · See you later! · Good night! Dialogue: A: Good morning, Ana. How are you? B: I am fine, thank you. How are you? A: I am doing well. See you later! B: Goodbye!",
-            "Choose a greeting for someone you meet at 9 a.m.",
+            "Salitasyon se premye etap yon konvèsasyon. Hello ak Hi mache nan pifò sitiyasyon. Good morning sèvi nan maten; Good afternoon nan apremidi; Good evening lè w ap salye yon moun nan aswè. Atansyon: Good night pa sèvi nòmalman pou kòmanse yon konvèsasyon; ou di li lè w ap kite yon moun oswa lè moun nan pral dòmi. Pou mande kijan yon moun ye, di How are you? Repons senp yo se I am fine, thank you; I am well; oswa I am a little tired. Ou ka ajoute And you? pou poze menm kesyon an tounen.",
+            "Hello! · Hi! · Good morning! · Good afternoon! · Good evening! · How are you? · I am fine, thank you. · I am well, thanks. · I am a little tired. · And you? · Goodbye! · Bye! · See you later! · Good night!\nDialogue 1 — Morning: A: Good morning, Ana. How are you? B: I am fine, thank you. And you? A: I am well.\nDialogue 2 — Leaving: A: I have to go now. See you later! B: Goodbye! Have a nice day!",
+            "Pratike de ti dyalòg: nan premye a, salye yon zanmi ou rankontre a 9è nan maten epi mande kijan li ye. Nan dezyèm nan, fini konvèsasyon an avèk See you later oswa Goodbye. Chwazi bon salitasyon an pou chak sitiyasyon; pa sèvi ak Good night pou salye yon moun nan maten.",
             [
               "Which greeting fits the morning?",
               [
@@ -45,8 +45,8 @@ window.SPEAKEASY_CURRICULUM = [
             "Introducing yourself",
             "Aprann prezante tèt ou epi mande non yon lòt moun.",
             "Pou prezante tèt ou, sèvi ak I am… oswa My name is… Pou mande non yon moun, di What is your name? Lè ou rankontre yon moun pou premye fwa, Nice to meet you se yon fason janti pou salye li. Ou ka di I am from… pou peyi ou epi I am a student pou wòl ou. Kenbe prezantasyon an kout epi pale klè.",
-            "I am Alex. · My name is Ana. · What is your name? · Nice to meet you. · Nice to meet you, too. · I am from Haiti. · I am a student. · I am learning English. Dialogue: A: Hi! I am Maria. What is your name? B: My name is James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I am from Haiti.",
-            "Practice: Hello, I'm ___. What's your name?",
+            "My name is Alex. · I am Ana. · I'm from Haiti. · What is your name? · Where are you from? · I am a student. · I am learning English. · Nice to meet you. · Nice to meet you, too.\nDialogue: A: Hello! My name is Maria. What's your name? B: I'm James. Nice to meet you. A: Nice to meet you, too. Where are you from? B: I'm from Haiti. A: Welcome!",
+            "Prepare yon prezantasyon kout ki gen kat enfòmasyon: non ou, peyi ou, sa ou fè, ak rezon ou ap aprann anglè. Apre sa, pratike mande yon lòt moun non li ak kote li soti. Egzanp: “Hello, I'm ___. I'm from ___. I'm a ___. I'm learning English.”",
             [
               "Complete: My ___ is Ana.",
               [
@@ -60,9 +60,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Please and thank you",
             "Sèvi ak mo politès pou mande yon bagay, remèsye moun, epi eskize w.",
-            "Please fè yon demann pi janti. Thank you oswa Thanks sèvi pou remèsye; You're welcome se yon repons nòmal. Sèvi ak Excuse me pou atire atansyon oswa entèwonp avèk respè. Sèvi ak I'm sorry lè ou fè yon erè. Ton vwa ou enpòtan tou lè w ap pale avèk politès.",
-            "Please. · Thank you. · Thanks a lot. · You're welcome. · Excuse me. · I'm sorry. · No, thank you. Dialogue: A: Excuse me. Can I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome. Request: Could you help me, please? Apology: I'm sorry I'm late.",
-            "Fè yon ti dyalòg kote ou mande yon vè dlo avèk politès, remèsye moun ki ba ou li, epi reponn lè yon lòt moun remèsye ou. Mete ekspresyon anglè sa yo nan dyalòg la: “Please”, “Thank you” ak “You're welcome”. Apre sa, pratike dyalòg la awotvwa pandan w ap itilize yon ton janti.",
+            "Please fè yon demann sonnen pi janti: Can I have some water, please? Thank you oswa Thanks se fason pou remèsye. Lè yon moun remèsye ou, reponn You're welcome oswa No problem. Excuse me sèvi pou atire atansyon yon moun oswa pou pase devan li avèk respè. I'm sorry sèvi lè ou fè yon erè oswa ou blese santiman yon moun. Pa konfonn Excuse me ak I'm sorry: premye a souvan vini anvan yon demann; dezyèm nan eksprime regrè.",
+            "Excuse me. · Could you help me, please? · Can I have some water, please? · Thank you very much. · You're welcome. · No problem. · I'm sorry I'm late. · That's okay.\nDialogue: A: Excuse me. Could I have a glass of water, please? B: Of course. Here you are. A: Thank you very much. B: You're welcome.\nApology: A: I'm sorry I'm late. B: That's okay.",
+            "Jwe de wòl. Premyèman, mande yon vè dlo avèk “Could I have a glass of water, please?” epi remèsye moun ki sèvi ou a. Dezyèmman, imajine ou rive anreta: eskize w avèk “I'm sorry I'm late.” Moun nan ka reponn “That's okay.” Li chak wòl awotvwa epi chanje wòl yo.",
             [
               "What do you say after someone helps you?",
               [
@@ -77,8 +77,8 @@ window.SPEAKEASY_CURRICULUM = [
             "Numbers 1–10",
             "Aprann konte soti nan youn rive nan dis, epi sèvi ak chif yo nan fraz senp.",
             "Aprann non chif yo soti nan one rive nan ten. Apre one, non konte yo anjeneral pran fòm pliryèl: one book, two books. Repete chif yo nan lòd epi itilize yo pou konte bagay bò kote ou.",
-            "I have one book. · I have two books. · She has three pens. · There are four chairs. · We have five students. · He is six years old. · I see seven birds. · There are eight apples. · I have nine pencils. · Ten children are in the classroom. Dialogue: A: How many books do you have? B: I have three books. A: How old are you? B: I am ten years old.",
-            "Konte dis bagay ki bò kote ou an anglè. Apre sa, ekri chif yo ak mo yo, soti nan one rive nan ten. Fè twa fraz ki sèvi ak diferan nonb.",
+            "one · two · three · four · five · six · seven · eight · nine · ten.\nI have one book. · I have two books. · She has three pens. · There are four chairs. · He is six years old. · I see seven birds.\nDialogue: A: How many pencils do you have? B: I have five pencils. A: How old are you? B: I am ten years old.",
+            "Konte dis objè ou ka wè. Di kantite a an anglè, epi ekri chak chif ak mo li: 1 — one, 2 — two, jouk 10 — ten. Apre sa, kreye twa fraz pa ou, tankou “I have two phones” oswa “There are four chairs.” Li fraz yo awotvwa.",
             [
               "What number comes after seven?",
               [
@@ -97,9 +97,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Common classroom objects",
             "Aprann non objè ou jwenn nan yon sal klas.",
-            "Non (noun) se mo ki nonmen moun, kote, bèt oswa bagay. Nan klas, ou ka jwenn teacher, student, desk, chair, board, book, notebook, pen, pencil ak eraser. Mete a devan son konsòn: a book; mete an devan son vwayèl: an eraser. Sèvi ak This is pou yon bagay epi These are pou plizyè bagay.",
-            "a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack. Sentences: This is a book. That is a desk. These are pencils. I have an eraser.",
-            "Point to five objects and name each one in English.",
+            "Yon noun (non) se mo ki nonmen yon moun, yon kote, yon bèt oswa yon bagay. Nan klas, ou ka wè a book, a notebook, a pen, a pencil, an eraser, a ruler, a desk ak a chair. Itilize a devan yon son konsòn (a book) epi an devan yon son vwayèl (an eraser). Pou montre yon sèl bagay, di This is a book. Pou plizyè bagay, di These are books. Sonje: anvan ou chwazi a oswa an, koute premye son mo a.",
+            "a book · a notebook · a pen · a pencil · an eraser · a ruler · a desk · a chair · a board · a backpack.\nThis is a book. · That is a desk. · These are pencils. · Those are chairs. · I have an eraser. · Is this your notebook?",
+            "Chwazi senk objè nan yon sal klas oswa bò kote ou. Pou chak objè, di non li avèk a oswa an, tankou “a pen” oswa “an eraser”. Apre sa, fè de fraz: “This is a ___” pou yon sèl objè ak “These are ___” pou plizyè objè.",
             [
               "Choose the correct phrase:",
               [
@@ -113,9 +113,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Colors",
             "Identify and use basic color words.",
-            "Mo koulè yo dekri aparans bagay. Mete koulè a anvan non an: a red bag, a blue pen. Koulè a pa pran -s lè non an vin pliryèl: two green apples. Pou mande koulè, di What color is it? Ou ka reponn It is blue. Gray ak grey se de òtograf ki sèvi selon varyete anglè a.",
-            "red · blue · green · yellow · black · white · orange · purple · pink · brown · gray. Examples: The sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes. Dialogue: A: What color is your notebook? B: It is purple.",
-            "Describe the color of three objects near you.",
+            "Adjektif koulè a vini anvan non li dekri: a red bag, a blue pen. Koulè a pa chanje lè non an pliryèl: two green apples, pa “greens apples”. Pou mande koulè yon sèl bagay, di What color is it? Reponn: It is blue. Pou plizyè bagay, mande What color are they? Repons lan ka: They are blue. Gray ak grey se de òtograf ki kòrèk.",
+            "red · blue · green · yellow · black · white · orange · purple · pink · brown · gray.\nThe sky is blue. · My bag is black. · The flowers are pink. · I have a white shirt and brown shoes.\nDialogue: A: What color is your notebook? B: It is purple. A: What color are your shoes? B: They are brown.",
+            "Gade twa objè bò kote ou. Di koulè chak objè an anglè epi mete koulè a anvan non an: “a black phone”. Apre sa, fè yon fraz konplè pou chak objè, tankou “My phone is black.”",
             [
               "In 'a green apple', which word is the color?",
               [
@@ -129,9 +129,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Days of the week",
             "Name the seven days and talk about today.",
-            "Gen sèt jou nan yon semèn. Non yo toujou kòmanse ak lèt majiskil: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Mete on devan jou a lè w ap pale de yon aktivite: on Monday. Today vle di jodi a, tomorrow demen, yesterday yè. Weekend anjeneral vle di Saturday ak Sunday.",
-            "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday. Examples: Today is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I work on Fridays. · We rest on the weekend. Dialogue: A: What day is it today? B: It is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday.",
-            "Say today's day and the day after tomorrow.",
+            "Gen sèt jou nan yon semèn. Non yo toujou kòmanse ak lèt majiskil: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Sèvi ak on devan yon jou lè w ap pale de yon aktivite: I study on Monday. Today vle di jodi a; tomorrow vle di demen; yesterday vle di yè. Saturday ak Sunday fòme weekend nan. Pou mande jou a, di What day is it today? Reponn: Today is Monday.",
+            "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday.\nToday is Monday. · Tomorrow is Tuesday. · Yesterday was Sunday. · I study on Fridays. · We rest on the weekend.\nDialogue: A: What day is it today? B: Today is Wednesday. A: What day is tomorrow? B: Tomorrow is Thursday. A: Do you study on Saturday? B: No, I rest on Saturday.",
+            "Di jou jodi a an anglè. Apre sa, di ki jou demen ak apre demen ap ye. Fè twa fraz ki kòmanse ak Today is, Tomorrow is, ak The day after tomorrow is. Finalman, di yon aktivite ou fè on Monday oswa on Friday.",
             [
               "Which day comes after Friday?",
               [
@@ -145,9 +145,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Family words",
             "Talk about close family members.",
-            "Mo fanmi yo nonmen moun ki gen relasyon avè w. Mother ak father se paran; parents vle di toude. Brother ak sister se frè ak sè; siblings vle di frè ak sè ansanm. Aunt se sè manman oswa papa; uncle se frè manman oswa papa. Cousin se pitit matant oswa tonton. Sèvi ak my pou pale de fanmi pa ou.",
-            "mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin. Examples: This is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins. Dialogue: A: Do you have any brothers or sisters? B: Yes, I have two sisters. A: What is your brother's name? B: His name is Daniel.",
-            "Introduce two people in your family using 'This is my…'.",
+            "Mo fanmi yo ede w prezante moun ki pwòch ou. Mother se manman; father se papa; parents vle di toude paran yo. Brother se frè; sister se sè; siblings vle di frè ak sè ansanm. Grandmother se grann; grandfather se granpapa. Aunt se matant oswa matant/pè; uncle se tonton; cousin se kouzen oswa kouzin. Mete my devan mo a lè w ap pale de fanmi pa ou: my mother, my brother. Ou ka itilize his pou gason an ak her pou fi a: his name, her name.",
+            "mother · father · sister · brother · parents · grandmother · grandfather · aunt · uncle · cousin.\nThis is my sister. · I have one brother. · My parents live in Haiti. · My grandmother is kind. · They are my cousins.\nDialogue: A: Do you have any brothers or sisters? B: Yes, I have one brother and two sisters. A: What is your sister's name? B: Her name is Ana.",
+            "Prezante de moun nan fanmi ou san ou pa bezwen bay enfòmasyon prive. Itilize “This is my…” pou chak moun, epi ajoute yon fraz kout sou yo: “This is my brother. His name is Paul.” Apre sa, pratike mande “Do you have any brothers or sisters?”",
             [
               "Your mother's son is your…",
               [
@@ -161,9 +161,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Everyday objects",
             "Aprann non bagay ou itilize lakay ou ak nan lavi chak jou.",
-            "Sèvi ak this pou yon sèl bagay ki toupre ou, that pou yon sèl bagay ki pi lwen. These sèvi pou plizyè bagay toupre, those pou plizyè bagay ki pi lwen. This/that pran is; these/those pran are. Egzanp: This is my phone; Those are shoes.",
-            "This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.",
-            "Gade bagay ki bò kote ou. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those.",
+            "This ak these montre bagay ki toupre: this pou yon sèl bagay, these pou plizyè. That ak those montre bagay ki pi lwen: that pou yon sèl bagay, those pou plizyè. Itilize is apre this/that: This is my cup. That is a door. Itilize are apre these/those: These are my keys. Those are shoes. Sonje diferans lan: this/that = yon sèl; these/those = plizyè.",
+            "This is a cup. · That is a door. · These are keys. · Those are shoes. · This is my phone. · These are my books.\nQuestion: What are these? Answer: These are pencils. · What is that? That is a window.",
+            "Chwazi de objè ki toupre ou ak de objè ki pi lwen. Fè kat fraz: youn ak this, youn ak that, youn ak these, epi youn ak those. Verifye si ou itilize is pou this/that epi are pou these/those. Li fraz yo awotvwa epi montre objè w ap pale a.",
             [
               "Which word points to several nearby things?",
               [
@@ -182,9 +182,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "The verb 'to be'",
             "Aprann itilize am, is ak are pou pale sou moun ak bagay.",
-            "Vèb to be la ede w bay enfòmasyon sou yon moun oswa yon bagay. Chwazi fòm ki mache ak sijè a: I am; he, she, it is; you, we, they are. Nan fraz negatif, mete not apre vèb la: I am not tired. She is not here. They are not ready. Pou poze kesyon, mete am/is/are devan sijè a: Are you ready? Is he a student?",
-            "I am ready. · She is happy. · They are students. · We are friends. · He is not tired. · Are you okay?",
-            "Ranpli fraz sa yo ak am, is oswa are: I ___ happy. She ___ my sister. They ___ at home. Apre sa, fè yon fraz negatif ak yon kesyon.",
+            "Vèb to be sèvi pou di kiyès yon moun ye, kijan li ye, oswa ki kote li ye. Fòm yo depann de sijè a: I am; he/she/it is; you/we/they are. Nan fraz negatif, mete not apre am/is/are: I am not tired; She is not here; They are not ready. Pou poze kesyon, mete am/is/are anvan sijè a: Are you ready? Is he a student? Repons kout yo se Yes, I am oswa No, I am not. Pa di “I is” oswa “they is”.",
+            "I am ready. · You are kind. · He is a student. · She is happy. · It is new. · We are friends. · They are at home.\nNegative: I am not tired. · She is not late.\nQuestions: Are you okay? · Is he your teacher? · Are they ready?",
+            "Ranpli twa fraz ak am, is oswa are: “I ___ happy.” “She ___ my sister.” “They ___ at home.” Apre sa, chwazi youn pou fè li negatif epi fè yon lòt tounen kesyon. Li chak fraz awotvwa, epi verifye si sijè a mache ak bon fòm vèb la.",
             [
               "Choose: They ___ friends.",
               [
@@ -198,9 +198,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Pronouns",
             "Aprann ranplase non moun ak non bagay yo ak pwonon sijè.",
-            "Pwonon sijè yo se I, you, he, she, it, we ak they. Itilize I lè w ap pale de tèt ou; you lè w ap pale ak yon moun; he pou yon gason; she pou yon fi; it pou yon bagay oswa yon bèt lè sa apwopriye; we pou ou menm ansanm ak lòt moun; they pou plizyè moun oswa bagay. Pa repete menm non an tout tan: Maria is kind. She is kind. Sonje: you ka vle di yon sèl moun oswa plizyè moun.",
-            "I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.",
-            "Ranplase non yo nan twa fraz ak bon pwonon sijè a. Pa egzanp: 'Paul is here' vin 'He is here'.",
+            "Pwonon sijè ranplase non moun oswa bagay ki fè aksyon an. I = mwen; you = ou/nou; he = li (gason); she = li (fi); it = li (bagay oswa bèt); we = nou; they = yo. Itilize pwonon an pou evite repete menm non an: “Maria is kind. She is kind.” You ka pale ak yon sèl moun oswa plizyè moun. Lè w ap chwazi he oswa she, suiv moun w ap pale de li a; pou yon bagay, itilize it.",
+            "I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.\nMaria is kind. She is kind. · Paul and Jean are here. They are here. · My phone is new. It is new.",
+            "Ekri twa fraz ki gen non moun oswa bagay. Apre sa, re-ekri chak fraz lè w ranplase non an ak yon pwonon sijè. Egzanp: “Paul is here” vin “He is here”; “The books are new” vin “They are new.” Li toude vèsyon yo awotvwa.",
             [
               "Which pronoun replaces 'my friends'?",
               [
@@ -214,9 +214,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "A or an",
             "Aprann chwazi ant a ak an devan yon non nan sengilye.",
-            "Itilize a devan yon son konsòn: a book, a teacher, a university. Itilize an devan yon son vwayèl: an apple, an egg, an hour. Chwa a depann de son ou tande a, pa sèlman premye lèt mo a. Apre a oswa an, non an dwe nan sengilye: a chair, an orange. Pa itilize a oswa an devan non pliryèl oswa non ki pa konte nan sans nòmal yo.",
-            "a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book",
-            "Ekri senk non an anglè. Mete a oswa an devan chak non selon premye son an. Li yo awotvwa pou verifye chwa ou.",
+            "Itilize a devan yon son konsòn: a book, a teacher, a university (/juː/ kòmanse ak son konsòn y). Itilize an devan yon son vwayèl: an apple, an egg, an hour (h la pa pwononse). Se premye son an ki enpòtan, pa sèlman premye lèt la. A ak an vini devan yon non konte nan sengilye: a chair, an orange. Pa mete yo devan non pliryèl: books, oranges.",
+            "a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book.\nListen for the first sound: a university starts with /y/; an hour starts with a vowel sound because the h is silent.\nSentence examples: I have a pen. · She eats an apple.",
+            "Chwazi senk non an anglè epi mete a oswa an devan chak youn. Mete omwen yon mo ki kòmanse ak son vwayèl ak youn ki gen yon lèt h ou pa pwononse. Egzanp: a bag, an egg, a university, an hour. Li yo awotvwa epi koute premye son chak mo.",
             [
               "Choose:",
               [
@@ -230,9 +230,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Singular and plural",
             "Aprann fè diferans ant yon sèl bagay ak plizyè bagay epi fòme non pliryèl.",
-            "Yon non sengilye pale de yon sèl moun, bèt oswa bagay: one book. Yon non pliryèl pale de plis pase youn: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch oswa x souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen kèk non ki chanje nèt: child/children, man/men, woman/women, person/people. Apre yon nonb ki pi gran pase one, itilize fòm pliryèl la: three chairs. Sonje: one child, two children.",
-            "one book / two books · one bus / three buses · one box / four boxes · one child / two children · one person / many people",
-            "Mete non sa yo nan pliryèl: book, bus, dish, box, child. Apre sa, ekri de fraz: youn ak one epi youn ak yon nonb ki pi gran pase one.",
+            "Yon non sengilye pale de yon sèl bagay: one book. Yon non pliryèl pale de de oswa plis: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch, x oswa z souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen non iregilye ki chanje fòm: child/children, man/men, woman/women, person/people. Sonje mete fòm pliryèl la apre two, three, four, elatriye: three chairs.",
+            "one book → two books · one pen → three pens · one bus → two buses · one box → four boxes · one child → two children · one person → many people.\nSentences: I have one notebook. · I have two notebooks. · There are three buses.",
+            "Ekri fòm pliryèl mo sa yo: book, bus, dish, box, child. Apre sa, kreye de fraz sou objè bò kote ou: youn ki sèvi ak one + non sengilye, epi youn ki sèvi ak yon nonb ki pi gran pase one + non pliryèl. Li yo awotvwa epi verifye -s, -es, oswa fòm iregilye a.",
             [
               "The plural of 'box' is…",
               [
@@ -246,9 +246,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "There is and there are",
             "Aprann di ki moun oswa ki bagay ki prezan nan yon kote.",
-            "Itilize There is lè w ap pale de yon sèl bagay oswa yon sèl moun: There is a chair. Itilize There are lè w ap pale de plizyè bagay oswa moun: There are three chairs. Pou fè fraz negatif, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are devan there: Is there a bathroom? Are there two windows? Nan repons kout, ou ka di Yes, there is. oswa No, there aren't. Itilize a/an devan yon non konte nan sengilye.",
-            "There is a desk in my room. · There are two windows. · There isn't a television. · There aren't any students here. · Is there a kitchen? · Are there three books on the table?",
-            "Dekri chanm ou oswa sal klas ou. Ekri de fraz ak There is, de fraz ak There are, epi yon kesyon ak Is there oswa Are there.",
+            "Itilize There is pou prezante yon sèl moun oswa bagay: There is a chair. Itilize There are pou plizyè: There are three chairs. Pou di pa genyen, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are nan kòmansman: Is there a bathroom? Are there two windows? Repons kout: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+            "There is a desk in my room. · There is a window near the door. · There are two chairs. · There aren't any students here.\nQuestions: Is there a kitchen? — Yes, there is. · Are there three books on the table? — No, there aren't. There are two books.",
+            "Chwazi yon chanm oswa yon sal klas. Ekri de fraz pou bagay ki la ak There is, de fraz pou plizyè bagay ak There are, epi yon kesyon ki kòmanse ak Is there oswa Are there. Reponn kesyon pa ou a tou. Egzanp: “Is there a desk?” — “Yes, there is.”",
             [
               "___ two windows in the room.",
               [
@@ -266,10 +266,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Short vowel sounds",
-            "Aprann konprann epi itilize short vowel sounds nan fraz ak konvèsasyon senp.",
-            "Vwayèl kout yo parèt nan mo tankou cat, bed, sit, hot ak cup. Koute son ki nan mitan mo a epi repete mo a byen klè.",
-            "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/ · The cat sat on the mat.",
-            "Chwazi egzanp sa yo: cat /æ/; bed /e/; sit /ɪ/. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Idantifye son vwayèl kout nan mo anglè epi distenge yo ak son vwayèl long.",
+            "Nan anglè, vwayèl kout yo gen son diferan. Koute son ki nan mitan mo yo: cat /æ/, bed /e/, sit /ɪ/, hot /ɒ/ (son sa a ka varye selon aksan), cup /ʌ/. Pa lonje son an twòp. Pratike chak mo dousman, apre sa mete li nan yon fraz. Konpare cat ak cake: yon ti chanjman nan son vwayèl la ka chanje sans mo a.",
+            "cat /æ/ · bed /e/ · sit /ɪ/ · hot /ɒ/ · cup /ʌ/.\nThe cat sat on the mat. · The red pen is big. · I sit on the bus. · The cup is hot.\nRemak: son vwayèl nan hot ka diferan nan aksan ameriken ak britanik.",
+            "Koute epi repete cat, bed, sit, hot, ak cup. Apre sa, konpare cat/cake, sit/seat, ak not/note. Chwazi twa mo epi fè yon fraz kout ak chak. Anrejistre vwa ou si fonksyon an disponib, epi koute pou verifye si vwayèl la rete kout.",
             [
               "Which word has the short /æ/ sound?",
               [
@@ -282,10 +282,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Long vowel sounds",
-            "Aprann konprann epi itilize long vowel sounds nan fraz ak konvèsasyon senp.",
-            "Vwayèl long yo souvan fè son ki sanble ak non lèt la. Konpare cake ak cat, bike ak bit, home ak hot.",
-            "cake · these · bike · home · cute · Jake made a cake at home.",
-            "Chwazi egzanp sa yo: cake; these; bike. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pwononse vwayèl long yo epi konpare pè mo kote longè oswa kalite son an chanje sans.",
+            "Vwayèl long yo souvan diferan ak vwayèl kout yo. Koute diferans lan: cake /eɪ/ kont cat /æ/; bike /aɪ/ kont bit /ɪ/; home /oʊ/ kont hot /ɒ/; cute /juː/. Son yo ka varye yon ti jan selon aksan. Pratike pè mo yo youn apre lòt pou zòrèy ou ka remake diferans lan.",
+            "cake /eɪ/ · these /iː/ · bike /aɪ/ · home /oʊ/ · cute /juː/.\nJake made a cake at home. · These three bikes are new. · I like this blue home.\nKonpare: cap/cape · bit/bite · hop/hope.",
+            "Repete pè mo sa yo: cap/cape, bit/bite, hop/hope. Koute si son vwayèl la chanje. Chwazi twa mo ki gen vwayèl long epi fè yon fraz ak chak. Li fraz yo dousman yon premye fwa, epi li yo ankò nan vitès nòmal.",
             [
               "Which word has a long A sound?",
               [
@@ -299,9 +299,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Beginning consonant sounds",
             "Aprann rekonèt epi pwononse son konsòn ki parèt nan kòmansman mo anglè yo.",
-            "Koute premye son mo a. Pa ajoute yon vwayèl apre konsòn nan; pratike son an ak plizyè mo.",
-            "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table · Ben has a blue bag.",
-            "Chwazi egzanp sa yo: /b/ ball; /f/ fish; /s/ sun. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Son konsòn nan kòmansman mo a dwe rete klè. Lè yon mo kòmanse ak /b/, /f/, /s/, /m/ oswa /t/, pa ajoute yon son vwayèl anvan oswa apre li. Pa egzanp, /b/ nan ball dwe kòmanse dirèkteman; pa di “bə-ball”. Mete bouch ou nan bon pozisyon, fè son an, epi kontinye ak rès mo a.",
+            "/b/ ball · /f/ fish · /s/ sun · /m/ moon · /t/ table.\nBen has a blue bag. · Five fish swim. · Sam sees the sun. · Tom has two toys.\nKonsantre sou premye son chak mo; pa ajoute yon silab devan li.",
+            "Repete ball, fish, sun, moon, ak table. Apre sa, jwenn yon lòt mo ou konnen ki kòmanse ak chak son /b/, /f/, ak /s/. Fè twa ti fraz. Koute kòmansman chak mo pou asire ou pa mete yon vwayèl anplis.",
             [
               "Which word begins with /f/?",
               [
@@ -314,10 +314,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ending consonant sounds",
-            "Aprann konprann epi itilize ending consonant sounds nan fraz ak konvèsasyon senp.",
-            "Dènye konsòn lan enpòtan pou sans mo a. Pwononse dènye son an byen klè san ou pa ajoute yon lòt silab.",
-            "caT · baG · buS · fiSH · teN · Say the final sound clearly.",
-            "Chwazi egzanp sa yo: caT; baG; buS. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pwononse dènye konsòn mo yo klèman san ajoute yon silab apre yo.",
+            "Dènye son yon mo ede moun konprann mo a. Lè mo a fini ak yon konsòn, fèmen mo a ak son sa a san ou pa ajoute yon vwayèl apre li. Pa egzanp, bus fini ak /s/; bag fini ak /g/; ten fini ak /n/. Kenbe dènye son an kout epi klè. Pa ajoute “uh” apre li.",
+            "caT /t/ · baG /g/ · buS /s/ · fiSH /ʃ/ · teN /n/.\nThe bus is big. · I have a red bag. · Ten students sit here.\nLi lèt final la kòm son, pa kòm non lèt la.",
+            "Repete cat, bag, bus, fish, ak ten. Apre chak mo, rete yon ti moman pou verifye dènye son an. Chwazi twa lòt mo ou konnen ki fini ak konsòn epi mete yo nan fraz. Pa ajoute okenn son apre dènye konsòn lan.",
             [
               "What is the final sound in 'bus'?",
               [
@@ -330,10 +330,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Syllables and word stress",
-            "Aprann konprann epi itilize syllables and word stress nan fraz ak konvèsasyon senp.",
-            "Yon silab se yon pati nan mo ki gen yon son vwayèl. Bat men pou chak silab epi koute pati ki pi fò a.",
-            "ta-ble (2) · ba-na-na (3) · pen-cil (2) · com-pu-ter (3).",
-            "Chwazi egzanp sa yo: ta-ble (2); ba-na-na (3); pen-cil (2). Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konte silab nan mo epi idantifye silab ki pran pi gwo aksan.",
+            "Yon silab se yon pati nan mo ou ka tande kòm yon batman vwa. Ou ka bat men pou chak silab: ta-ble gen de; ba-na-na gen twa; pen-cil gen de; com-pu-ter gen twa. Nan mo ki gen plizyè silab, yon silab souvan pi fò pase lòt yo; sa rele word stress. Koute ki pati ki pi fò a, epi pa bay tout silab yo menm fòs.",
+            "TA-ble (2 silab) · ba-NA-na (3 silab) · PEN-cil (2 silab) · com-PU-ter (3 silab).\nI have a pencil. · The computer is new. · I ate a banana.\nGwo lèt yo montre silab ki pran plis aksan nan egzanp yo.",
+            "Bat men pou chak silab nan table, banana, pencil, ak computer. Apre sa, repete mo yo pandan w ap mete plis fòs sou silab ki make ak lèt majiskil yo. Chwazi de lòt mo, konte silab yo, epi mete yo nan yon fraz.",
             [
               "How many syllables are in 'banana'?",
               [
@@ -351,10 +351,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Asking how someone feels",
-            "Aprann konprann epi itilize asking how someone feels nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Asking how someone feels. Gade egzanp sa yo epi remake kijan yo sèvi: How are you?; I'm fine, thanks.; I'm a little tired.; I'm excited about the trip..",
-            "How are you? · I'm fine, thanks. · I'm a little tired. · I'm excited about the trip.",
-            "Chwazi egzanp sa yo: How are you?; I'm fine, thanks.; I'm a little tired.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Aprann mande kijan yon moun santi l epi bay repons ki apwopriye.",
+            "How are you? se yon kesyon jeneral pou mande kijan yon moun ye. Ou ka reponn I'm fine, thanks; I'm okay; I'm a little tired; oswa I'm excited. Pou pale de santiman kounye a, itilize I'm + adjektif: I'm happy, I'm nervous. Apre ou reponn, ou ka mande And you? pou kontinye konvèsasyon an. Pa santi ou oblije di I'm fine si se pa sa ou santi.",
+            "How are you? · How are you feeling today? · I'm fine, thanks. · I'm okay. · I'm a little tired. · I'm excited about the trip. · And you?\nDialogue: A: Hi, Ana. How are you feeling today? B: I'm a little tired, but I'm okay. And you? A: I'm great, thanks.",
+            "Pratike twa repons diferan pou How are you? Chwazi youn ki montre ou byen, youn ki montre ou fatige, epi youn ki montre ou kontan. Fè yon dyalòg kout kote ou mande yon zanmi kijan li ye, reponn, epi poze kesyon an tounen.",
             [
               "Which is a natural answer to 'How are you?'",
               [
@@ -367,10 +367,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Formal and informal greetings",
-            "Aprann konprann epi itilize formal and informal greetings nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Formal and informal greetings. Gade egzanp sa yo epi remake kijan yo sèvi: Good morning, Ms. Lee.; Hello, Mr. Brown.; Hi, Sam!; Hey, everyone!.",
-            "Good morning, Ms. Lee. · Hello, Mr. Brown. · Hi, Sam! · Hey, everyone!",
-            "Chwazi egzanp sa yo: Good morning, Ms. Lee.; Hello, Mr. Brown.; Hi, Sam!. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi salitasyon ki adapte ak yon sitiyasyon fòmèl oswa enfòmèl.",
+            "Salitasyon fòmèl sèvi nan travay, lekòl, oswa lè w ap pale ak yon moun ou pa konnen byen. Good morning, Ms. Lee ak Hello, Mr. Brown se egzanp fòmèl. Hi, Sam ak Hey, everyone pi enfòmèl; yo mache pi byen ak zanmi oswa moun ou abitye. Chwazi mo yo selon relasyon an ak kote nou ye. Nan yon sitiyasyon fòmèl, sèvi ak tit tankou Mr. oswa Ms. si ou konnen kijan moun nan prefere yo.",
+            "Formal: Good morning, Ms. Lee. · Hello, Mr. Brown. · Good afternoon, everyone.\nInformal: Hi, Sam! · Hey, everyone! · What's up?\nDialogue: A: Good morning, Mr. Brown. B: Good morning, Ana. How can I help you?",
+            "Imajine ou rankontre yon pwofesè ak yon zanmi. Salye pwofesè a avèk yon fraz fòmèl, epi salye zanmi an avèk yon fraz enfòmèl. Ekri yon egzanp pou chak sitiyasyon epi esplike poukisa ou chwazi yo.",
             [
               "Which greeting is more formal?",
               [
@@ -383,10 +383,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Introducing another person",
-            "Aprann konprann epi itilize introducing another person nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Introducing another person. Gade egzanp sa yo epi remake kijan yo sèvi: This is my friend, Ana.; I'd like you to meet my teacher.; Meet my brother, Paul.; Nice to meet you..",
-            "This is my friend, Ana. · I'd like you to meet my teacher. · Meet my brother, Paul. · Nice to meet you.",
-            "Chwazi egzanp sa yo: This is my friend, Ana.; I'd like you to meet my teacher.; Meet my brother, Paul.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Aprann prezante yon moun bay yon lòt moun epi reponn avèk politès.",
+            "Lè w ap prezante yon moun, ou ka di This is my friend, Ana oswa I'd like you to meet my teacher. Apre sa, bay non moun nan oswa relasyon li avèk ou. Moun ki fèk rankontre a ka reponn Nice to meet you. Lòt moun nan ka reponn Nice to meet you, too. Itilize this is pou prezante yon sèl moun. Pale klè epi kite chak moun jwenn chans pou salye lòt la.",
+            "This is my friend, Ana. · I'd like you to meet my teacher. · Meet my brother, Paul. · Nice to meet you. · Nice to meet you, too.\nDialogue: A: Paul, this is my friend, Ana. B: Hi, Ana. Nice to meet you. C: Nice to meet you, too, Paul.",
+            "Imajine ou prezante yon zanmi ak yon pwofesè youn ak lòt. Ekri de fraz pou prezante yo, epi ekri repons chak moun. Pratike tout wòl yo awotvwa. Sèvi ak This is… ak Nice to meet you.",
             [
               "Complete: '____ is my sister, Maria.'",
               [
@@ -399,10 +399,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking someone to repeat",
-            "Aprann konprann epi itilize asking someone to repeat nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Asking someone to repeat. Gade egzanp sa yo epi remake kijan yo sèvi: Could you repeat that, please?; Sorry, I didn't catch that.; Could you speak more slowly?.",
-            "Could you repeat that, please? · Sorry, I didn't catch that. · Could you speak more slowly?",
-            "Chwazi egzanp sa yo: Could you repeat that, please?; Sorry, I didn't catch that.; Could you speak more slowly?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande yon moun repete oswa pale pi dousman lè ou pa tande oswa konprann.",
+            "Lè ou pa tande yon moun byen, pa devine sa li di. Mande avèk respè: Could you repeat that, please? Si ou pa t konprann, di Sorry, I didn't catch that. Si moun nan pale twò vit, mande Could you speak more slowly, please? Mo please fè demann lan pi janti. Apre moun nan repete, ou ka di Thank you.",
+            "Could you repeat that, please? · Sorry, I didn't catch that. · Could you speak more slowly, please? · Could you say that again? · Thank you for explaining.\nDialogue: A: The meeting starts at three. B: Sorry, I didn't catch that. Could you repeat it, please? A: It starts at three. B: Thank you.",
+            "Fè yon dyalòg kote yon moun bay yon lè oswa yon adrès epi ou pa tande l byen. Mande moun nan repete, apre sa mande li pale pi dousman. Fini avèk Thank you. Pratike dyalòg la nan toude wòl yo.",
             [
               "Which phrase politely asks someone to repeat?",
               [
@@ -415,10 +415,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ending a conversation politely",
-            "Aprann konprann epi itilize ending a conversation politely nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon, chwazi ekspresyon an selon moun w ap pale avè l ak sitiyasyon an. Koute kesyon an, bay yon repons ki mache avè l, epi sèvi ak yon ton janti. Nan leson sa a, w ap travay sou Ending a conversation politely. Gade egzanp sa yo epi remake kijan yo sèvi: It was nice talking to you.; See you tomorrow.; Have a wonderful evening.; Take care!.",
-            "It was nice talking to you. · See you tomorrow. · Have a wonderful evening. · Take care!",
-            "Chwazi egzanp sa yo: It was nice talking to you.; See you tomorrow.; Have a wonderful evening.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fini yon konvèsasyon avèk respè epi chwazi yon ekspresyon ki adapte ak moman an.",
+            "Lè w ap fini yon konvèsasyon, ou ka montre respè lè ou remèsye moun nan oswa di sa te fè ou plezi pale avè l. It was nice talking to you se yon bon fason pou fèmen yon konvèsasyon. See you tomorrow vle di ou espere wè moun nan demen. Have a wonderful evening se yon swè pou aswè a; Take care se yon fason janti pou di orevwa. Chwazi ekspresyon an selon si n ap rankontre ankò byento oswa non.",
+            "It was nice talking to you. · See you tomorrow. · Have a wonderful evening. · Take care! · Have a good day.\nDialogue: A: I have to go now. It was nice talking to you. B: You too. See you tomorrow! A: Take care!",
+            "Fè yon ti konvèsasyon sou yon aktivite ou renmen. Lè w fini, fèmen li avèk It was nice talking to you epi chwazi yon lòt fraz pou di orevwa. Kreye de vèsyon: youn lè w ap wè moun nan demen, youn lè ou pa konnen kilè n ap rankontre ankò.",
             [
               "Which phrase politely ends a conversation?",
               [
@@ -436,10 +436,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Age and birthdays",
-            "Aprann konprann epi itilize age and birthdays nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Age and birthdays. Gade egzanp sa yo epi remake kijan yo sèvi: How old are you?; I'm eighteen years old.; When is your birthday?; My birthday is on June fifth..",
-            "How old are you? · I'm eighteen years old. · When is your birthday? · My birthday is on June fifth.",
-            "Chwazi egzanp sa yo: How old are you?; I'm eighteen years old.; When is your birthday?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi bay laj ak dat anivèsè nesans avèk fraz anglè ki kòrèk.",
+            "Pou mande laj yon moun, di How old are you? Reponn avèk I'm + nimewo + years old: I'm eighteen years old. Pa bliye years pran -s lè laj la pi gran pase one. Pou mande dat anivèsè, di When is your birthday? Reponn My birthday is on June fifth. Nan dat, fifth se fòm ordinal (senkyèm). Si ou pa vle bay laj oswa dat ou, ou ka pratike avèk yon laj ak yon dat imajinè.",
+            "How old are you? · I'm eighteen years old. · I'm twenty years old. · When is your birthday? · My birthday is on June fifth. · My birthday is on October twelfth.\nDialogue: A: How old are you? B: I'm sixteen years old. A: When is your birthday? B: It's on March second.",
+            "Pratike yon dyalòg kote yon moun mande laj ou ak dat anivèsè ou. Ou ka itilize enfòmasyon imajinè. Ekri repons yo avèk “I'm ___ years old” ak “My birthday is on ___.” Apre sa, poze de kesyon yo tounen.",
             [
               "Complete: 'I am 16 ____ old.'",
               [
@@ -452,10 +452,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Countries and nationalities",
-            "Aprann konprann epi itilize countries and nationalities nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Countries and nationalities. Gade egzanp sa yo epi remake kijan yo sèvi: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian; Canada — Canadian..",
-            "Haiti — Haitian · Japan — Japanese · Brazil — Brazilian · Canada — Canadian.",
-            "Chwazi egzanp sa yo: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kèk peyi ak nasyonalite epi di ki kote yon moun soti.",
+            "Country se non peyi a; nationality se mo ki dekri moun ki soti nan peyi sa a. Egzanp: Haiti — Haitian; Japan — Japanese; Brazil — Brazilian; Canada — Canadian. Pou mande kote yon moun soti, di Where are you from? Reponn I'm from Haiti. Pou di nasyonalite, di I'm Haitian. Non peyi ak nasyonalite toujou kòmanse ak lèt majiskil an anglè. Fòm nasyonalite yo pa toujou swiv menm règ, kidonk aprann yo kòm pè.",
+            "Haiti — Haitian · Japan — Japanese · Brazil — Brazilian · Canada — Canadian · France — French · the United States — American.\nI'm from Haiti. I'm Haitian. · She is from Japan. She is Japanese. · They are from Brazil. They are Brazilian.",
+            "Chwazi twa peyi epi ekri nasyonalite ki mache ak chak. Apre sa, ekri fraz “I'm from ___” ak “I'm ___” pou chak peyi. Pratike mande yon lòt moun “Where are you from?” epi reponn avèk yon peyi ak yon nasyonalite.",
             [
               "A person from Japan is…",
               [
@@ -468,10 +468,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Languages you speak",
-            "Aprann konprann epi itilize languages you speak nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Languages you speak. Gade egzanp sa yo epi remake kijan yo sèvi: I speak Haitian Creole and French.; Do you speak English?; He speaks Spanish.; She is learning Korean..",
-            "I speak Haitian Creole and French. · Do you speak English? · He speaks Spanish. · She is learning Korean.",
-            "Chwazi egzanp sa yo: I speak Haitian Creole and French.; Do you speak English?; He speaks Spanish.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Di ki lang ou pale epi poze lòt moun kesyon sou lang yo.",
+            "Pou di ki lang ou pale, sèvi ak speak + non lang lan: I speak English. Ou pa bezwen mete a devan non lang lan. Avèk he, she oswa it nan present simple, vèb la pran -s: He speaks Spanish. Pou poze kesyon avèk you, di Do you speak English? Reponn Yes, I do oswa No, I don't. Learning vle di w ap aprann: She is learning Korean. Non lang yo kòmanse ak lèt majiskil.",
+            "I speak Haitian Creole and French. · Do you speak English? · He speaks Spanish. · She is learning Korean. · We speak English at school.\nDialogue: A: Do you speak French? B: Yes, I do. I also speak Haitian Creole. A: Are you learning English? B: Yes, I am.",
+            "Ekri de lang ou pale oswa de lang imajinè pou pratike. Fè yon fraz avèk “I speak ___” epi yon kesyon avèk “Do you speak ___?” Apre sa, ekri yon fraz sou yon lòt moun avèk he/she speaks. Sonje mete -s sou speaks.",
             [
               "Complete: 'They ____ French at home.'",
               [
@@ -484,10 +484,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Jobs and occupations",
-            "Aprann konprann epi itilize jobs and occupations nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Jobs and occupations. Gade egzanp sa yo epi remake kijan yo sèvi: What do you do?; I'm a nurse.; He is an engineer.; My mother is a teacher..",
-            "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher.",
-            "Chwazi egzanp sa yo: What do you do?; I'm a nurse.; He is an engineer.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande ki travay yon moun fè epi dekri travay avèk a oswa an.",
+            "What do you do? se yon fason nòmal pou mande ki travay yon moun fè. Pou reponn, di I'm a nurse oswa I'm a teacher. Mete a devan yon travay ki kòmanse ak son konsòn (a nurse); mete an devan yon son vwayèl (an engineer, an artist). Avèk he oswa she, sèvi ak is: He is an engineer. Ou ka di I am a student si w ap etidye, oswa I am not working at the moment si sa pi byen dekri sitiyasyon an.",
+            "What do you do? · I'm a nurse. · He is an engineer. · My mother is a teacher. · She is an artist. · I'm a student.\nDialogue: A: What do you do? B: I'm a teacher. A: What does your brother do? B: He's an engineer.",
+            "Chwazi twa metye epi ekri yon fraz pou chak: youn avèk a, youn avèk an, epi youn avèk yon travay ki dekri yon lòt moun. Apre sa, fè yon dyalòg kote ou mande yon moun “What do you do?” epi reponn kesyon an.",
             [
               "Which sentence correctly describes a person’s job?",
               [
@@ -500,10 +500,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Contact details",
-            "Aprann konprann epi itilize contact details nan fraz ak konvèsasyon senp.",
-            "Lè w ap bay enfòmasyon pèsonèl, sèvi ak fraz kout ki klè. Aprann modèl kesyon ak repons yo pou ou ka prezante tèt ou epi mande lòt moun enfòmasyon avèk respè. Nan leson sa a, w ap travay sou Contact details. Gade egzanp sa yo epi remake kijan yo sèvi: What is your phone number?; My email address is alex@example.com.; Could I have your contact details?.",
-            "What is your phone number? · My email address is alex@example.com. · Could I have your contact details?",
-            "Chwazi egzanp sa yo: What is your phone number?; My email address is alex@example.com.; Could I have your contact details?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi bay nimewo telefòn oswa adrès imèl nan yon fason klè epi responsab.",
+            "Pou mande nimewo telefòn, di What is your phone number? Pou mande imèl, di What is your email address? Ou ka reponn My phone number is… oswa My email address is… Lè w ap li nimewo telefòn, di chif yo youn apre lòt oswa an ti gwoup. Nan yon imèl, @ li kòm “at” epi pwen an li kòm “dot”. Enpòtan: itilize nimewo ak adrès imèl imajinè nan egzèsis; pa mete enfòmasyon prive ou nan yon espas piblik.",
+            "What is your phone number? · My phone number is 555-0142. · What is your email address? · My email address is alex@example.com. · Could I have your contact details, please?\nDialogue: A: Could I have your email address? B: Yes. It's alex@example.com. A: Thank you.",
+            "Sèvi ak enfòmasyon envante sèlman. Ekri yon ti dyalòg kote yon moun mande nimewo telefòn ak imèl, epi lòt la reponn avèk yon nimewo ak adrès imèl fiktif. Pratike li chif yo byen klè epi li siy @ kòm “at” ak pwen kòm “dot”. Pa pataje vrè enfòmasyon kontak ou nan aktivite a.",
             [
               "Which question asks for an email?",
               [
@@ -521,10 +521,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Extended family members",
-            "Aprann konprann epi itilize extended family members nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Extended family members. Gade egzanp sa yo epi remake kijan yo sèvi: My niece is my brother's daughter.; My nephew is my sister's son.; My grandparents live nearby..",
-            "My niece is my brother's daughter. · My nephew is my sister's son. · My grandparents live nearby.",
-            "Chwazi egzanp sa yo: My niece is my brother's daughter.; My nephew is my sister's son.; My grandparents live nearby.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Idantifye manm fanmi elaji yo epi dekri relasyon yo an anglè.",
+            "Fanmi elaji gen ladan moun tankou niece, nephew, aunt, uncle, grandparents ak cousin. Niece se pitit fi frè oswa sè ou; nephew se pitit gason frè oswa sè ou. Grandparents vle di grandmother ak grandfather ansanm. Pou esplike relasyon an, sèvi ak possessive 's: my brother's daughter. Sonje diferans lan: niece se fi, nephew se gason.",
+            "My niece is my brother's daughter. · My nephew is my sister's son. · My aunt lives nearby. · My uncle is a teacher. · My grandparents live in Haiti. · My cousins visit us on Sunday.",
+            "Fè yon ti pyebwa fanmi imajinè. Ekri yon fraz ki sèvi ak niece, youn ak nephew, epi youn ak grandparents oswa cousin. Apre sa, esplike relasyon an nan pwòp mo ou. Ou ka itilize non envante.",
             [
               "Your sister's daughter is your…",
               [
@@ -537,10 +537,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing family relationships",
-            "Aprann konprann epi itilize describing family relationships nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Describing family relationships. Gade egzanp sa yo epi remake kijan yo sèvi: My parents live together.; My aunt is married to John.; He is my cousin.; She has two children..",
-            "My parents live together. · My aunt is married to John. · He is my cousin. · She has two children.",
-            "Chwazi egzanp sa yo: My parents live together.; My aunt is married to John.; He is my cousin.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri relasyon ant manm fanmi avèk my, his, her ak mo relasyon.",
+            "Pou dekri relasyon fanmi, ou ka sèvi ak my pou fanmi pa ou, his pou yon gason, epi her pou yon fi. My aunt is married to John vle di matant mwen marye ak John. He is my cousin idantifye relasyon yon gason; She has two children bay enfòmasyon sou pitit li. Lè w ap pale de maryaj, ekspresyon an se be married to: is married to, are married to.",
+            "My parents live together. · My aunt is married to John. · He is my cousin. · She has two children. · Her brother is my uncle. · His grandmother is kind.",
+            "Sèvi ak yon fanmi imajinè pou ekri kat fraz: youn ak my, youn ak his, youn ak her, epi youn ki sèvi ak is married to. Apre sa, esplike ki moun chak pwonon refere.",
             [
               "Complete: 'My aunt is ____ to John.'",
               [
@@ -553,10 +553,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Possessive apostrophe",
-            "Aprann konprann epi itilize possessive apostrophe nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Possessive apostrophe. Gade egzanp sa yo epi remake kijan yo sèvi: Maria's bag; my mother's car; James's phone; the teacher's desk.",
-            "Maria's bag · my mother's car · James's phone · the teacher's desk · the students' books.",
-            "Chwazi egzanp sa yo: Maria's bag; my mother's car; James's phone. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Montre kiyès ki posede yon bagay avèk apostwòf ak s.",
+            "Apostwòf + s ('s) montre yon bagay ki pou yon moun: Maria's bag vle di sak Maria a; my mother's car vle di machin manman mwen an. Pou yon sèl moun oswa yon sèl bagay ki posede, mete 's apre non pwopriyetè a. Pou pliryèl ki deja fini ak s, mete apostwòf la apre s: the students' books. Si non pliryèl la pa fini ak s, tankou children, ajoute 's: children's toys.",
+            "Maria's bag · my mother's car · James's phone · the teacher's desk · the students' books · the children's toys.\nMaria's book is blue. · The teachers' room is upstairs. · The children's games are outside.",
+            "Ekri twa gwoup mo ki montre posesyon: youn pou yon moun (Maria's book), youn pou plizyè moun ki fini ak s (the students' books), epi youn pou children (children's toys). Apre sa, fè yon fraz konplè ak chak gwoup.",
             [
               "Which phrase shows the bag belongs to Maria?",
               [
@@ -569,10 +569,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Family celebrations",
-            "Aprann konprann epi itilize family celebrations nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Family celebrations. Gade egzanp sa yo epi remake kijan yo sèvi: Happy birthday!; Congratulations on your graduation!; Would you like to come to the party?.",
-            "Happy birthday! · Congratulations on your graduation! · Would you like to come to the party?",
-            "Chwazi egzanp sa yo: Happy birthday!; Congratulations on your graduation!; Would you like to come to the party?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Swete moun bon fèt, felisite yo, epi envite yo nan yon selebrasyon.",
+            "Pou anivèsè nesans, di Happy birthday! Pou felisite yon moun, di Congratulations on your graduation oswa Congratulations on your new job. Itilize congratulations on + non oswa fòm -ing. Pou envite yon moun, mande Would you like to come to the party? Moun nan ka aksepte avèk I'd love to oswa refize avèk I'm sorry, I can't. Sèvi ak yon ton cho ak respè.",
+            "Happy birthday! · Congratulations on your graduation! · Congratulations on your new job! · Would you like to come to the party? · I'd love to! · I'm sorry, I can't.\nDialogue: A: Would you like to come to my birthday party on Saturday? B: I'd love to. Thank you for inviting me!",
+            "Imajine yon zanmi gradye epi yon lòt zanmi ap fete anivèsè li. Ekri yon fraz pou felisite chak moun. Apre sa, envite yon moun nan yon fèt epi ekri yon repons ki aksepte oswa ki refize avèk politès.",
             [
               "What do you say to someone who has graduated?",
               [
@@ -585,10 +585,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Talking about pets",
-            "Aprann konprann epi itilize talking about pets nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Talking about pets. Gade egzanp sa yo epi remake kijan yo sèvi: I have a dog named Max.; My cat likes sleeping.; Their rabbit is white.; The bird can sing..",
-            "I have a dog named Max. · My cat likes sleeping. · Their rabbit is white. · The bird can sing.",
-            "Chwazi egzanp sa yo: I have a dog named Max.; My cat likes sleeping.; Their rabbit is white.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen bèt kay epi dekri aparans yo ak abitid yo.",
+            "Pets se bèt moun kenbe lakay yo, tankou dog, cat, rabbit oswa bird. Pou pale de bèt ou genyen, di I have a dog. Pou bay non li, di I have a dog named Max. Sèvi ak my oswa their pou montre kiyès bèt la ye. Ou ka dekri koulè, gwosè, oswa abitid li: My cat is black. It likes sleeping. It ka sèvi pou pale de bèt la lè ou pa bezwen di he oswa she.",
+            "I have a dog named Max. · My cat likes sleeping. · Their rabbit is white. · The bird can sing. · Our fish is small. · It likes clean water.\nDialogue: A: Do you have a pet? B: Yes, I have a cat. A: What is its name? B: Its name is Luna.",
+            "Chwazi yon bèt kay, reyèl oswa imajinè. Ekri non bèt la, koulè li, ak yon bagay li renmen fè. Sèvi ak twa fraz anglè: “I have a…”, “It is…”, ak “It likes…”. Apre sa, pratike reponn “Do you have a pet?”",
             [
               "Which animal is commonly kept as a pet?",
               [
@@ -606,10 +606,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Rooms in a house",
-            "Aprann konprann epi itilize rooms in a house nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Rooms in a house. Gade egzanp sa yo epi remake kijan yo sèvi: The bed is in the bedroom.; We cook in the kitchen.; The sofa is in the living room.; The shower is in the bathroom..",
-            "The bed is in the bedroom. · We cook in the kitchen. · The sofa is in the living room. · The shower is in the bathroom.",
-            "Chwazi egzanp sa yo: The bed is in the bedroom.; We cook in the kitchen.; The sofa is in the living room.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen chanm nan yon kay epi di ki aktivite moun fè ladan yo.",
+            "Chak chanm gen yon fonksyon. Bedroom se chanm kote moun dòmi; kitchen se kote yo prepare manje; living room se kote fanmi an chita ansanm; bathroom se kote gen douch oswa twalèt. Sèvi ak in the pou di yon bagay oswa yon aktivite fèt andedan yon chanm: We cook in the kitchen. Pou mande kote yon bagay ye, di Where is the bed? Reponn The bed is in the bedroom.",
+            "The bed is in the bedroom. · We cook in the kitchen. · The sofa is in the living room. · The shower is in the bathroom. · I study in my room. · We eat in the dining room.",
+            "Fè yon lis kat chanm lakay ou oswa nan yon kay imajinè. Pou chak chanm, ekri yon aktivite ki fèt ladan l. Sèvi ak “in the” nan chak fraz, epi reponn kesyon “Where do you cook?” oswa “Where do you sleep?”",
             [
               "Where do people usually cook?",
               [
@@ -622,10 +622,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Furniture",
-            "Aprann konprann epi itilize furniture nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Furniture. Gade egzanp sa yo epi remake kijan yo sèvi: There is a sofa in the living room.; The lamp is beside the bed.; We eat at the dining table..",
-            "There is a sofa in the living room. · The lamp is beside the bed. · We eat at the dining table.",
-            "Chwazi egzanp sa yo: There is a sofa in the living room.; The lamp is beside the bed.; We eat at the dining table.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Idantifye mèb epi dekri kote yo ye avèk prepozisyon debaz.",
+            "Furniture vle di mèb. Egzanp: sofa, chair, table, bed, desk, lamp ak bookshelf. Pou dekri pozisyon yo, sèvi ak prepozisyon: beside = bò kote; next to = toupre; under = anba; on = sou; in front of = devan. Itilize There is pou yon sèl mèb epi There are pou plizyè: There is a sofa. There are two chairs.",
+            "There is a sofa in the living room. · The lamp is beside the bed. · The books are on the shelf. · The shoes are under the bed. · The table is in front of the window.",
+            "Chwazi twa mèb epi dekri kote yo ye avèk beside, under, on oswa in front of. Ekri omwen yon fraz ak There is ak youn ak There are. Apre sa, esplike kote yon mèb ye tankou w ap ede yon moun jwenn li.",
             [
               "Which item is furniture?",
               [
@@ -638,10 +638,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Household appliances",
-            "Aprann konprann epi itilize household appliances nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Household appliances. Gade egzanp sa yo epi remake kijan yo sèvi: The refrigerator keeps food cold.; We wash clothes in the washing machine.; Heat soup in the microwave..",
-            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · Heat soup in the microwave.",
-            "Chwazi egzanp sa yo: The refrigerator keeps food cold.; We wash clothes in the washing machine.; Heat soup in the microwave.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen aparèy elektrik nan kay epi esplike sa yo sèvi fè.",
+            "Household appliances se aparèy ki ede nan travay chak jou lakay. A refrigerator kenbe manje frèt; a washing machine lave rad; a microwave chofe manje; a stove sèvi pou kwit manje. Itilize the lè w ap pale de yon aparèy espesifik: The refrigerator is in the kitchen. Pou esplike fonksyon li, sèvi ak vèb nan present simple: It keeps food cold. We wash clothes in it.",
+            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · Heat soup in the microwave. · The stove cooks food. · The fan moves air.",
+            "Chwazi twa aparèy lakay. Pou chak, ekri non li ak yon fraz ki esplike fonksyon li. Egzanp: “A fan moves air.” Apre sa, fè yon ti devinèt: dekri fonksyon yon aparèy san w pa bay non li, epi kite yon lòt moun devine.",
             [
               "Which appliance washes clothes?",
               [
@@ -654,10 +654,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing a home",
-            "Aprann konprann epi itilize describing a home nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Describing a home. Gade egzanp sa yo epi remake kijan yo sèvi: Our apartment is bright and comfortable.; The kitchen is clean.; My room is small but quiet..",
-            "Our apartment is bright and comfortable. · The kitchen is clean. · My room is small but quiet.",
-            "Chwazi egzanp sa yo: Our apartment is bright and comfortable.; The kitchen is clean.; My room is small but quiet.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri yon kay oswa yon chanm avèk adjektif senp ak fraz konplè.",
+            "Pou dekri yon kay, itilize adjektif tankou big, small, clean, quiet, bright, comfortable ak beautiful. Adjektif vini anvan non an (a small room) oswa apre vèb be (The room is small). But konekte de lide ki diferan: My room is small but quiet. Ou ka dekri yon kay avèk de oswa twa fraz kout.",
+            "Our apartment is bright and comfortable. · The kitchen is clean. · My room is small but quiet. · The house has a large garden. · The living room is bright.",
+            "Chwazi yon kay reyèl oswa imajinè. Dekri li avèk twa adjektif, epi ekri twa fraz konplè sou chanm yo. Eseye itilize but pou konekte de lide: “My room is small but comfortable.” Li deskripsyon an awotvwa.",
             [
               "Choose the adjective in 'a comfortable home'.",
               [
@@ -670,10 +670,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Household chores",
-            "Aprann konprann epi itilize household chores nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Household chores. Gade egzanp sa yo epi remake kijan yo sèvi: I make my bed every morning.; She washes the dishes.; We sweep the floor.; He takes out the trash..",
-            "I make my bed every morning. · She washes the dishes. · We sweep the floor. · He takes out the trash.",
-            "Chwazi egzanp sa yo: I make my bed every morning.; She washes the dishes.; We sweep the floor.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale sou travay nan kay epi di konbyen fwa ou fè yo.",
+            "Household chores se travay moun fè pou kenbe kay la pwòp ak òganize. Ekspresyon komen yo se make the bed, wash the dishes, sweep the floor, clean the room ak take out the trash. Nan present simple, he/she/it pran -s sou vèb la: She washes; He takes. Pou pale de frekans, ajoute every day, every morning, sometimes oswa on weekends.",
+            "I make my bed every morning. · She washes the dishes after dinner. · We sweep the floor on Saturdays. · He takes out the trash. · They clean the kitchen every day.",
+            "Ekri twa travay ou fè lakay oswa travay yon moun nan yon kay imajinè fè. Sèvi ak yon fraz ak I, youn ak he/she, epi youn ak we/they. Ajoute yon mo frekans tankou every day oswa on weekends. Tcheke -s sou vèb he/she.",
             [
               "Which phrase means cleaning plates and cups?",
               [
@@ -691,10 +691,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Fruits and vegetables",
-            "Aprann konprann epi itilize fruits and vegetables nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Fruits and vegetables. Gade egzanp sa yo epi remake kijan yo sèvi: I eat an apple every day.; Mangoes are sweet.; Carrots are orange.; We need onions and potatoes..",
-            "I eat an apple every day. · Mangoes are sweet. · Carrots are orange. · We need onions and potatoes.",
-            "Chwazi egzanp sa yo: I eat an apple every day.; Mangoes are sweet.; Carrots are orange.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen fwi ak legim, epi dekri koulè oswa gou yo.",
+            "Fruits se fwi tankou apple, mango, banana, orange ak pineapple. Vegetables se legim tankou carrot, onion, potato, cabbage ak tomato (tomato se yon fwi nan botanik, men yo itilize li kòm legim nan kwizin). Pou dekri yo, sèvi ak koulè oswa gou: Mangoes are sweet; lemons are sour; carrots are orange. Pou pale de abitid, itilize present simple: I eat an apple every day. Lè w ap pale de plizyè fwi, non an ka pran -s: mango/mangoes, banana/bananas.",
+            "apple · mango · banana · orange · pineapple · carrot · onion · potato · cabbage · tomato.\nI eat an apple every day. · Mangoes are sweet. · Carrots are orange. · Lemons are sour. · We need onions and potatoes.\nQuestion: Which fruits do you like?",
+            "Fè de lis: twa fwi ak twa legim. Chwazi twa ladan yo epi ekri yon fraz pou chak, kote ou dekri koulè oswa gou yo. Apre sa, reponn kesyon “Which fruits and vegetables do you like?” avèk omwen de non manje.",
             [
               "Which one is a vegetable?",
               [
@@ -707,10 +707,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Meals of the day",
-            "Aprann konprann epi itilize meals of the day nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Meals of the day. Gade egzanp sa yo epi remake kijan yo sèvi: I eat eggs for breakfast.; We have lunch at noon.; Dinner is ready at seven..",
-            "I eat eggs for breakfast. · We have lunch at noon. · Dinner is ready at seven.",
-            "Chwazi egzanp sa yo: I eat eggs for breakfast.; We have lunch at noon.; Dinner is ready at seven.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen repa prensipal jounen an epi di kilè ou manje yo.",
+            "Gen twa repa prensipal: breakfast se dejene, lunch se manje midi, dinner se dine oswa manje aswè. Itilize for anvan non repa a lè w ap di sa ou manje: I eat eggs for breakfast. Ou ka di have breakfast/lunch/dinner pou pale de repa a. Pou pale de lè, itilize at: We have lunch at noon; Dinner is at seven. Nan anpil varyete anglè, supper ka sèvi tou pou repa aswè.",
+            "I have eggs for breakfast. · We eat lunch at noon. · Dinner is ready at seven. · I usually have fruit for breakfast.\nDialogue: A: What do you have for lunch? B: I have rice and beans. A: What time do you eat dinner? B: At seven.",
+            "Ekri yon ti orè manje pou yon jounen: sa ou manje for breakfast, for lunch, ak for dinner. Ajoute lè ou manje chak repa. Apre sa, poze yon zanmi imajinè “What do you have for breakfast?” epi ekri repons lan.",
             [
               "Which meal is usually eaten in the morning?",
               [
@@ -723,10 +723,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Drinks and ordering",
-            "Aprann konprann epi itilize drinks and ordering nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Drinks and ordering. Gade egzanp sa yo epi remake kijan yo sèvi: A glass of water; a cup of tea; orange juice; I'd like a coffee, please..",
-            "A glass of water · a cup of tea · orange juice · I'd like a coffee, please.",
-            "Chwazi egzanp sa yo: A glass of water; a cup of tea; orange juice. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen bwason, mande yon bwason, epi pase kòmann avèk politès.",
+            "Pou mande bwason, aprann non yo ak kantite yo: a glass of water, a cup of tea, a bottle of juice. Lè w ap pase kòmann, “I'd like…” se yon fason polit: I'd like a coffee, please. Ou ka di Can I have some water, please? Some sèvi ak non ki pa konte nan sans sa a, tankou water oswa juice. Fini kòmann lan avèk please epi remèsye moun k ap sèvi ou a.",
+            "a glass of water · a cup of tea · a bottle of juice · a cup of coffee · I'd like a coffee, please. · Can I have some water, please?\nDialogue: Server: What would you like? Customer: I'd like an orange juice, please. Server: Certainly. Customer: Thank you.",
+            "Imajine ou nan yon kafe. Pase kòmann pou de bwason avèk “I'd like…” oswa “Can I have… please?” Apre sa, jwe wòl moun k ap sèvi a epi mande “What would you like?” Fini dyalòg la avèk Thank you.",
             [
               "Which sentence is a polite order?",
               [
@@ -739,10 +739,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Food preferences",
-            "Aprann konprann epi itilize food preferences nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou Food preferences. Gade egzanp sa yo epi remake kijan yo sèvi: I love rice and beans.; He likes chicken.; They don't like onions.; She enjoys eating mangoes..",
-            "I love rice and beans. · He likes chicken. · They don't like onions. · She enjoys eating mangoes.",
-            "Chwazi egzanp sa yo: I love rice and beans.; He likes chicken.; They don't like onions.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Eksprime manje ou renmen oswa ou pa renmen avèk like, love ak enjoy.",
+            "Pou pale de sa ou renmen, sèvi ak I like oswa I love. Pou sa ou pa renmen, di I don't like. Avèk he/she/it, vèb la pran -s: He likes chicken; She enjoys mangoes. Nan fraz negatif ak he/she, itilize doesn't + vèb san -s: He doesn't like onions. Enjoys ka swiv ak yon non oswa yon vèb ki fini ak -ing: She enjoys eating mangoes.",
+            "I love rice and beans. · He likes chicken. · They don't like onions. · She enjoys eating mangoes. · We like fresh vegetables. · My brother doesn't like coffee.",
+            "Ekri de manje ou renmen ak de manje ou pa renmen. Sèvi ak I like, I love, ak I don't like. Apre sa, ekri yon fraz sou yon lòt moun avèk he/she likes oswa doesn't like. Tcheke -s la nan fraz pozitif la epi sonje pa mete -s apre doesn't.",
             [
               "Complete: 'She ____ vegetables.'",
               [
@@ -755,10 +755,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the table",
-            "Aprann konprann epi itilize at the table nan fraz ak konvèsasyon senp.",
-            "Pou pale de manje, aprann non manje, bwason ak repa. Sèvi ak like pou preferans, epi itilize demann janti lè w ap kòmande oswa mande yon bagay sou tab la. Nan leson sa a, w ap travay sou At the table. Gade egzanp sa yo epi remake kijan yo sèvi: Pass the salt, please.; Could I have a fork?; Would you like some more rice?; I'm full..",
-            "Pass the salt, please. · Could I have a fork? · Would you like some more rice? · I'm full.",
-            "Chwazi egzanp sa yo: Pass the salt, please.; Could I have a fork?; Would you like some more rice?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi ofri bagay sou tab la avèk fraz kout ki janti.",
+            "Lè w ap manje ak lòt moun, sèvi ak demann janti: Pass the salt, please; Could I have a fork? Pou ofri yon lòt moun manje, mande Would you like some more rice? Moun nan ka reponn Yes, please oswa No, thank you. I'm full vle di ou fin manje epi ou pa bezwen plis. Sonje itilize please pou demann, epi thank you lè yon moun ede ou.",
+            "Pass the salt, please. · Could I have a fork? · Would you like some more rice? · Yes, please. · No, thank you. · I'm full.\nDialogue: A: Would you like some more rice? B: No, thank you. I'm full. A: Would you like some water? B: Yes, please.",
+            "Jwe yon sèn kote w ap manje ak yon zanmi. Mande yon fouchèt avèk politès, ofri zanmi an plis diri, epi reponn Yes, please oswa No, thank you. Fini sèn nan avèk I'm full. Pratike toude wòl yo.",
             [
               "What do you use to eat soup?",
               [
@@ -776,10 +776,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Clothes",
-            "Aprann konprann epi itilize clothes nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothes. Gade egzanp sa yo epi remake kijan yo sèvi: He is wearing a blue shirt.; I need a warm jacket.; She bought a new dress..",
-            "He is wearing a blue shirt. · I need a warm jacket. · She bought a new dress.",
-            "Chwazi egzanp sa yo: He is wearing a blue shirt.; I need a warm jacket.; She bought a new dress.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen rad ak akseswa epi di sa yon moun ap mete.",
+            "Mo clothes vle di rad. Aprann non kèk rad: shirt, T-shirt, trousers, jeans, dress, skirt, jacket, coat, shoes ak socks. Pou di sa yon moun ap mete kounye a, sèvi ak am/is/are wearing: She is wearing a dress. Pou pale de sa ou bezwen, sèvi ak need: I need a warm jacket. Mete adjektif la anvan non an: a blue shirt, new shoes.",
+            "He is wearing a blue shirt. · I need a warm jacket. · She bought a new dress. · They are wearing black shoes. · I wear a uniform at work.\nQuestion: What are you wearing today?",
+            "Nonmen senk rad ou konnen an anglè. Chwazi twa ladan yo epi dekri koulè yo. Apre sa, fè de fraz: youn avèk “I am wearing…” pou sa w ap mete kounye a, epi youn avèk “I need…” pou yon rad ou ta bezwen.",
             [
               "Which item do you wear on your feet?",
               [
@@ -792,10 +792,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Clothing sizes",
-            "Aprann konprann epi itilize clothing sizes nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothing sizes. Gade egzanp sa yo epi remake kijan yo sèvi: Do you have this in a medium?; I need a larger size.; This shirt is too small..",
-            "Do you have this in a medium? · I need a larger size. · This shirt is too small.",
-            "Chwazi egzanp sa yo: Do you have this in a medium?; I need a larger size.; This shirt is too small.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande yon lòt gwosè epi dekri si yon rad twò piti oswa twò gwo.",
+            "Lè w ap achte rad, gwosè komen yo se extra small (XS), small (S), medium (M), large (L), ak extra large (XL). Pou mande yon lòt gwosè, di Do you have this in a medium? Pou mande pi gwo, di I need a larger size. Too small vle di twò piti; too large vle di twò gwo. Itilize this pou rad ou montre a: Is this available in a large?",
+            "Do you have this in a small? · Do you have this in a medium? · I need a larger size. · This shirt is too small. · These shoes are too large.\nDialogue: Customer: Do you have this shirt in a large? Assistant: Yes, here you are. Customer: Thank you.",
+            "Imajine ou nan yon magazen rad. Mande yon chemiz nan medium, epi mande yon pi gwo gwosè si li twò piti. Apre sa, mande si soulye yo disponib nan yon lòt gwosè. Pratike wòl kliyan ak vandè.",
             [
               "Which size comes between small and large?",
               [
@@ -808,10 +808,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing appearance",
-            "Aprann konprann epi itilize describing appearance nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Describing appearance. Gade egzanp sa yo epi remake kijan yo sèvi: He is tall and slim.; She has curly hair.; My brother wears glasses..",
-            "He is tall and slim. · She has curly hair. · My brother wears glasses.",
-            "Chwazi egzanp sa yo: He is tall and slim.; She has curly hair.; My brother wears glasses.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri aparans yon moun avèk mo senp epi avèk respè.",
+            "Pou dekri aparans, itilize be ak adjektif: He is tall; She is short. Pou cheve oswa lòt karakteristik, itilize have/has: She has curly hair; He has short hair. Pou linèt, di wears glasses. Chwazi mo net ak janti; objektif la se idantifye yon moun oswa dekri yon karaktè, pa fè kòmantè ki ka blese moun.",
+            "He is tall. · She has curly hair. · My brother wears glasses. · They have short, dark hair. · My teacher is wearing a blue jacket.",
+            "Chwazi yon pèsonaj imajinè. Ekri twa fraz pou dekri li: youn ak is, youn ak has, epi youn ak wears. Li deskripsyon an awotvwa. Sèvi ak mo ki respekte moun epi pa fè kòmantè sou valè oswa karaktè moun nan.",
             [
               "Which sentence correctly describes someone’s appearance?",
               [
@@ -824,10 +824,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Weather and clothing",
-            "Aprann konprann epi itilize weather and clothing nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Weather and clothing. Gade egzanp sa yo epi remake kijan yo sèvi: It's cold, so wear a coat.; Take an umbrella because it's raining.; I wear sunglasses on sunny days..",
-            "It's cold, so wear a coat. · Take an umbrella because it's raining. · I wear sunglasses on sunny days.",
-            "Chwazi egzanp sa yo: It's cold, so wear a coat.; Take an umbrella because it's raining.; I wear sunglasses on sunny days.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi rad oswa akseswa ki adapte ak kondisyon metewolojik.",
+            "Lè w ap pale de tan an, itilize It's + adjektif: It's cold, hot, sunny, oswa rainy. Konekte kondisyon an ak yon rad oswa akseswa avèk so oswa because: It's cold, so wear a coat. Take an umbrella because it's raining. On sunny days, sunglasses ka itil. Sèvi ak wear pou di ki rad ki bon pou kondisyon an.",
+            "It's cold, so wear a coat. · Take an umbrella because it's raining. · I wear sunglasses on sunny days. · It's hot, so wear light clothes. · It's windy, so take a jacket.",
+            "Chwazi twa kondisyon metewolojik: cold, rainy, ak sunny. Pou chak, ekri yon rad oswa akseswa ou ta itilize. Fè twa fraz ki sèvi ak so oswa because, epi esplike chwa ou yo an anglè.",
             [
               "What should you take when it is raining?",
               [
@@ -840,10 +840,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Clothing colors and patterns",
-            "Aprann konprann epi itilize clothing colors and patterns nan fraz ak konvèsasyon senp.",
-            "Pou pale de rad ak aparans, mete koulè ak lòt adjektif devan non bagay la. Sèvi ak wear pou rad moun mete, epi have/has pou kèk karakteristik fizik. Nan leson sa a, w ap travay sou Clothing colors and patterns. Gade egzanp sa yo epi remake kijan yo sèvi: a red dress; a striped shirt; black dotted socks; a plain white T-shirt..",
-            "a red dress · a striped shirt · black dotted socks · a plain white T-shirt.",
-            "Chwazi egzanp sa yo: a red dress; a striped shirt; black dotted socks. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri koulè ak modèl sou rad avèk adjektif ki vini anvan non an.",
+            "Pou dekri rad, koulè a ak modèl la vini anvan non an. Striped vle di rad la gen bann; dotted vle di li gen ti pwen; plain vle di li pa gen desen. Egzanp: a red dress, a striped shirt, black dotted socks, a plain white T-shirt. Ou ka mete plizyè adjektif ansanm: a plain white shirt. Kenbe lòd la natirèl: koulè + modèl oswa kalite + non.",
+            "a red dress · a striped shirt · black dotted socks · a plain white T-shirt · a blue jacket · a green striped skirt.\nShe is wearing a red dress. · I like your striped shirt.",
+            "Chwazi twa rad imajinè. Bay chak youn yon koulè ak yon modèl oswa yon kalite, tankou a blue striped shirt. Apre sa, ekri de fraz sou sa yon moun ap mete avèk “is wearing”. Li yo awotvwa.",
             [
               "Which word describes a pattern?",
               [
@@ -861,10 +861,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Months of the year",
-            "Aprann konprann epi itilize months of the year nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Months of the year. Gade egzanp sa yo epi remake kijan yo sèvi: January; February; March; April.",
-            "January · February · March · April · May · June · July · August · September · October · November · December.",
-            "Chwazi egzanp sa yo: January; February; March. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen 12 mwa yo, pale de mwa ou pi renmen, epi itilize in ak on nan dat.",
+            "Gen 12 mwa nan yon ane. January se premye mwa a; December se dènye a. Non mwa yo toujou kòmanse ak lèt majiskil. Sèvi ak in devan yon mwa: in July; in December. Pou bay yon dat konplè, sèvi ak on: on July 4th. Pou mande mwa yon evènman fèt, di What month is your birthday? Reponn My birthday is in May. Aprann mwa yo nan lòd epi pratike di yo san w pa gade lis la.",
+            "January · February · March · April · May · June · July · August · September · October · November · December.\nMy birthday is in May. · School starts in September. · December is the last month of the year.\nQuestion: What month comes before August? Answer: July.",
+            "Di 12 mwa yo nan lòd san w pa gade lis la. Apre sa, chwazi twa mwa epi fè yon fraz ak chak: “My birthday is in ___.” “We travel in ___.” “The year ends in ___.” Finalman, mande yon patnè imajinè “What month is your birthday?” epi reponn.",
             [
               "Which month comes after April?",
               [
@@ -877,10 +877,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Ordinal numbers and dates",
-            "Aprann konprann epi itilize ordinal numbers and dates nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Ordinal numbers and dates. Gade egzanp sa yo epi remake kijan yo sèvi: first (1st); second (2nd); third (3rd); fourth (4th). My appointment is on May 22nd..",
-            "first (1st) · second (2nd) · third (3rd) · fourth (4th). My appointment is on May 22nd.",
-            "Chwazi egzanp sa yo: first (1st); second (2nd); third (3rd). Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Itilize nonb òdinal pou di dat epi ekri dat ak fòm anglè ki kòrèk.",
+            "Pou pale de dat, sèvi ak nonb òdinal (ordinal numbers), pa sèlman nonb nòmal. First (1st), second (2nd), third (3rd), epi fourth (4th) rive nan twentieth (20th). Pifò lòt nonb pran -th, men gen eksepsyon tankou twenty-first (21st), twenty-second (22nd), twenty-third (23rd). Pou di dat, mwa a ka vini anvan jou a: May 22nd. Nan pale, ou ka di May twenty-second. Itilize on devan dat la: on May 22nd.",
+            "first (1st) · second (2nd) · third (3rd) · fourth (4th) · fifth (5th) · eighth (8th) · ninth (9th) · twelfth (12th) · twentieth (20th) · twenty-first (21st).\nMy birthday is on June 5th. · The meeting is on October 12th.",
+            "Ekri dat twa evènman imajinè avèk nonb òdinal. Li chak dat awotvwa, tankou “April third” oswa “November twenty-first.” Apre sa, mande “What's the date today?” epi bay yon repons konplè ki kòmanse ak “It's…”.",
             [
               "What is the ordinal form of 3?",
               [
@@ -893,10 +893,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Telling the time: basics",
-            "Aprann konprann epi itilize telling the time: basics nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Telling the time: basics. Gade egzanp sa yo epi remake kijan yo sèvi: What time is it?; It's three o'clock.; It's half past four.; It's a quarter past six..",
-            "What time is it? · It's three o'clock. · It's half past four. · It's a quarter past six.",
-            "Chwazi egzanp sa yo: What time is it?; It's three o'clock.; It's half past four.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande epi bay lè avèk o'clock, half past, quarter past ak quarter to.",
+            "Pou mande lè, di What time is it? Pou lè egzak, itilize o'clock: It's three o'clock (3:00). Half past vle di 30 minit apre lè a: half past four (4:30). A quarter past se 15 minit apre: quarter past six (6:15). A quarter to se 15 minit anvan pwochen lè a: quarter to seven (6:45). Ou ka itilize tou fason dijital la: It's six forty-five. Lè w ap pale de orè, itilize at: The class starts at eight.",
+            "What time is it? · It's three o'clock (3:00). · It's half past four (4:30). · It's a quarter past six (6:15). · It's a quarter to eight (7:45). · The lesson starts at nine.",
+            "Pratike li lè sa yo an anglè: 2:00, 4:30, 6:15, 7:45. Pou chak, di lè a ak mo yo. Apre sa, kreye yon ti orè ki gen twa aktivite epi di ki lè chak kòmanse avèk “at”.",
             [
               "What does 'half past seven' mean?",
               [
@@ -909,10 +909,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Parts of the day",
-            "Aprann konprann epi itilize parts of the day nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Parts of the day. Gade egzanp sa yo epi remake kijan yo sèvi: I study in the morning.; We eat lunch in the afternoon.; She reads in the evening.; I sleep at night..",
-            "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night.",
-            "Chwazi egzanp sa yo: I study in the morning.; We eat lunch in the afternoon.; She reads in the evening.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri aktivite maten, apremidi, aswè ak lannuit avèk prepozisyon ki kòrèk.",
+            "Morning se maten; afternoon se apremidi; evening se aswè; night se lannuit. Sèvi ak in the morning, in the afternoon, in the evening, men at night. Egzanp: I study in the morning. I sleep at night. Pou di yon lè presi, sèvi ak at: at 7 a.m. oswa at 9 p.m. Sonje good morning, good afternoon ak good evening se salitasyon; good night sèvi sitou lè w ap di orevwa oswa lè yon moun pral dòmi.",
+            "I study in the morning. · We eat lunch in the afternoon. · She reads in the evening. · I sleep at night. · The bus leaves at 7 a.m.\nQuestion: When do you study? Answer: I study in the evening.",
+            "Ekri kat fraz sou aktivite ou fè nan diferan moman jounen an. Sèvi ak in the morning, in the afternoon, in the evening, ak at night. Apre sa, poze kesyon “When do you…?” pou mande yon lòt moun kilè li fè yon aktivite.",
             [
               "Which expression correctly describes the evening?",
               [
@@ -925,10 +925,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Making simple plans",
-            "Aprann konprann epi itilize making simple plans nan fraz ak konvèsasyon senp.",
-            "Pou pale de tan ak dat, aprann non jou, mwa, sezon ak lè. Itilize prepozisyon ki kòrèk yo, tankou on pou jou ak in pou mwa oswa kèk pati jounen. Nan leson sa a, w ap travay sou Making simple plans. Gade egzanp sa yo epi remake kijan yo sèvi: Let's meet on Saturday.; What about 2 p.m.?; Are you free tomorrow?; That sounds good..",
-            "Let's meet on Saturday. · What about 2 p.m.? · Are you free tomorrow? · That sounds good.",
-            "Chwazi egzanp sa yo: Let's meet on Saturday.; What about 2 p.m.?; Are you free tomorrow?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pwopoze yon lè ak yon jou pou rankontre, mande si yon moun disponib, epi konfime plan.",
+            "Pou pwopoze yon rankont, di Let's meet on Saturday oswa How about Friday? Pou mande si yon moun disponib, di Are you free tomorrow? Ou ka sijere yon lè avèk What about 2 p.m.? Moun nan ka aksepte: That sounds good; Sure, see you then. Si li pa kapab, li ka di Sorry, I'm busy. Lè nou dakò, konfime jou ak lè a: Great. See you on Saturday at two. Itilize on devan jou ak at devan lè.",
+            "Are you free on Friday? · Let's meet on Saturday. · What about 2 p.m.? · That sounds good. · Sorry, I'm busy. · See you then!\nDialogue: A: Are you free on Saturday? B: Yes, I am. A: Let's meet at 2 p.m. B: Great. See you then!",
+            "Fè yon plan pou rankontre yon zanmi imajinè. Chwazi yon jou, yon lè ak yon kote. Ekri yon dyalòg kote ou pwopoze plan an, zanmi an reponn, epi nou konfime detay yo. Itilize on pou jou a ak at pou lè a.",
             [
               "Which phrase makes a suggestion?",
               [
@@ -946,10 +946,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "School subjects",
-            "Aprann konprann epi itilize school subjects nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou School subjects. Gade egzanp sa yo epi remake kijan yo sèvi: My favorite subject is science.; We study mathematics on Monday.; History is interesting..",
-            "My favorite subject is science. · We study mathematics on Monday. · History is interesting.",
-            "Chwazi egzanp sa yo: My favorite subject is science.; We study mathematics on Monday.; History is interesting.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen matyè lekòl yo, di kiyès ou renmen, epi eksplike poukisa.",
+            "School subjects se matyè ou etidye nan lekòl. Mathematics se matematik; science se syans; history se istwa; geography se jewografi; English se anglè; art se atizay; music se mizik. Pou pale de matyè ou pi renmen, di My favorite subject is science. Pou esplike rezon an, sèvi ak because: I like science because I enjoy experiments. Subject se yon non sengilye, kidonk ou ka di This subject is interesting.",
+            "English · mathematics · science · history · geography · art · music · physical education.\nMy favorite subject is science. · We study mathematics on Monday. · History is interesting. · I like art because I enjoy drawing.\nQuestion: Which subject do you like best?",
+            "Chwazi twa matyè lekòl. Di kiyès ou pi renmen epi bay yon rezon avèk because. Apre sa, mande yon lòt elèv imajinè “What's your favorite subject?” epi reponn avèk yon fraz konplè.",
             [
               "Which subject studies numbers?",
               [
@@ -962,10 +962,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Classroom instructions",
-            "Aprann konprann epi itilize classroom instructions nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Classroom instructions. Gade egzanp sa yo epi remake kijan yo sèvi: Open your textbook.; Listen carefully.; Write your name.; Work in pairs..",
-            "Open your textbook. · Listen carefully. · Write your name. · Work in pairs. · Raise your hand.",
-            "Chwazi egzanp sa yo: Open your textbook.; Listen carefully.; Write your name.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konprann epi bay enstriksyon komen pwofesè bay nan yon sal klas.",
+            "Enstriksyon nan klas souvan kòmanse ak vèb la: Open your textbook; Listen carefully; Write your name; Work in pairs. Sa yo se imperative sentences. Sijè you pa ekri, men li konprann. Pou fè yon enstriksyon pi janti, ajoute please: Please open your books. Pou di yon moun pa fè yon aksyon, mete Don't devan vèb la: Don't talk; Don't run. Koute vèb ki kòmanse fraz la pou w konprann sa pwofesè a mande.",
+            "Open your textbook. · Listen carefully. · Write your name. · Work in pairs. · Raise your hand. · Turn to page ten. · Don't talk during the test.\nTeacher: Please open your books. Student: Okay, teacher.",
+            "Ekri twa enstriksyon yon pwofesè ta ka bay nan klas. Ekri tou yon enstriksyon negatif ki kòmanse ak Don't. Apre sa, jwe wòl pwofesè a epi bay enstriksyon yo awotvwa; reponn tankou yon elèv.",
             [
               "Which instruction asks students to work together?",
               [
@@ -978,10 +978,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking for help in class",
-            "Aprann konprann epi itilize asking for help in class nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Asking for help in class. Gade egzanp sa yo epi remake kijan yo sèvi: I don't understand this question.; Could you explain that again?; How do you spell this word?.",
+            "Mande pwofesè oswa kamarad èd, klarifikasyon, ak fason pou eple yon mo.",
+            "Lè ou pa konprann yon leson, mande èd avèk politès. Di I don't understand this question pou esplike difikilte a. Sèvi ak Could you explain that again, please? pou mande yon lòt eksplikasyon. Pou mande fason pou ekri yon mo, di How do you spell this word? Ou ka mande What does this word mean? pou konnen sans li. Could you… pi janti pase yon lòd dirèk. Apre moun nan ede ou, di Thank you.",
             "I don't understand this question. · Could you explain that again? · How do you spell this word?",
-            "Chwazi egzanp sa yo: I don't understand this question.; Could you explain that again?; How do you spell this word?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou pa konprann yon mo nan liv ou. Mande pwofesè a pou l esplike li, epi mande kijan pou eple mo a. Ekri yon dyalòg 4 liy epi li li nan toude wòl yo.",
             [
               "Which phrase politely asks for an explanation?",
               [
@@ -994,10 +994,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "School supplies and materials",
-            "Aprann konprann epi itilize school supplies and materials nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou School supplies and materials. Gade egzanp sa yo epi remake kijan yo sèvi: I need a notebook and two pencils.; Use a ruler to draw a line.; The worksheet is on your desk..",
+            "Nonmen materyèl lekòl epi di sa ou bezwen oswa kote yo ye.",
+            "School supplies se materyèl ou itilize pou etidye. A notebook sèvi pou ekri nòt; a ruler sèvi pou trase liy dwat; an eraser efase; a pencil ak a pen sèvi pou ekri; a backpack pote liv. Pou di sa ou bezwen, sèvi ak I need a… oswa I need two… Sonje a/an pou yon sèl objè konte, epi fòm pliryèl la apre two: two pencils. Pou dekri kote materyèl la ye, sèvi ak on, in oswa under.",
             "I need a notebook and two pencils. · Use a ruler to draw a line. · The worksheet is on your desk.",
-            "Chwazi egzanp sa yo: I need a notebook and two pencils.; Use a ruler to draw a line.; The worksheet is on your desk.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fè yon lis senk materyèl lekòl ou ta mete nan yon sak. Ekri twa fraz avèk I need… epi dekri kote de materyèl ye avèk on, in oswa under. Pratike mande “Do you have a ruler?” epi reponn Yes, I do oswa No, I don't.",
             [
               "Which item helps you draw a straight line?",
               [
@@ -1010,10 +1010,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Study habits",
-            "Aprann konprann epi itilize study habits nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Study habits. Gade egzanp sa yo epi remake kijan yo sèvi: I review my notes every evening.; She takes notes during class.; We practice vocabulary daily..",
+            "Dekri bon abitid etid ak frekans ou fè yo avèk present simple.",
+            "Study habits se abitid ki ede w aprann regilyèman. Review my notes vle di revize nòt mwen; take notes vle di pran nòt; practice vocabulary vle di pratike vokabilè; prepare for a test vle di prepare pou yon egzamen. Sèvi ak mo frekans tankou every day, often, sometimes ak never pou esplike konbyen fwa ou fè yon aktivite. Mete mo frekans lan anvan vèb prensipal la: I often review my notes. Men apre vèb be, li vini apre: I am always ready.",
             "I review my notes every evening. · She takes notes during class. · We practice vocabulary daily.",
-            "Chwazi egzanp sa yo: I review my notes every evening.; She takes notes during class.; We practice vocabulary daily.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri twa abitid etid ou fè oswa ou ta renmen kòmanse. Itilize omwen de mo frekans tankou often, sometimes, every day oswa never. Apre sa, bay yon zanmi imajinè yon konsèy ki kòmanse ak “You should…” epi li fraz ou yo awotvwa.",
             [
               "Which habit helps you remember a lesson?",
               [
@@ -1031,10 +1031,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Parts of the body",
-            "Aprann konprann epi itilize parts of the body nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Parts of the body. Gade egzanp sa yo epi remake kijan yo sèvi: I have two hands and two feet.; She has brown eyes.; My shoulders hurt after exercise..",
-            "I have two hands and two feet. · She has brown eyes. · My shoulders hurt after exercise.",
-            "Chwazi egzanp sa yo: I have two hands and two feet.; She has brown eyes.; My shoulders hurt after exercise.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen pati kò prensipal yo epi dekri yo avèk have/has ak hurt.",
+            "Body parts se pati nan kò a. Head se tèt; eyes se je; ears se zòrèy; nose se nen; mouth se bouch; shoulders se zepòl; arms se bra; hands se men; legs se janm; knees se jenou; feet se pye. Sèvi ak have pou pale de sa ou genyen: I have two hands. Avèk he/she, sèvi ak has: She has brown eyes. Pou pale de doulè, di My shoulder hurts (yon sèl) oswa My shoulders hurt (plizyè).",
+            "head · eyes · ears · nose · mouth · shoulders · arms · hands · legs · knees · feet.\nI have two hands and two feet. · She has brown eyes. · My shoulder hurts. · My knees hurt after exercise.\nQuestion: Which body parts do you use to hear?",
+            "Chwazi senk pati kò epi nonmen yo an anglè. Fè de fraz ak I have oswa She has, epi fè yon fraz ak hurt. Konpare “My foot hurts” ak “My feet hurt”; remake vèb la chanje selon sengilye oswa pliryèl.",
             [
               "Which body part is used for hearing?",
               [
@@ -1047,10 +1047,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Common feelings",
-            "Aprann konprann epi itilize common feelings nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Common feelings. Gade egzanp sa yo epi remake kijan yo sèvi: I feel excited about the trip.; He is worried about the test.; She feels calm today..",
+            "Eksprime santiman avèk feel/be epi mande lòt moun kijan yo santi yo.",
+            "Santiman dekri kijan yon moun santi l. Happy, excited ak calm se santiman pozitif; sad, worried, angry ak nervous ka dekri moman difisil. Ou ka di I feel happy oswa I am happy. Apre feel, adjektif la dekri santiman an: She feels calm. Pou mande yon moun, di How are you feeling today? Reponn onètman epi avèk respè. Pa gen yon sèl repons ki kòrèk pou santiman pèsonèl.",
             "I feel excited about the trip. · He is worried about the test. · She feels calm today.",
-            "Chwazi egzanp sa yo: I feel excited about the trip.; He is worried about the test.; She feels calm today.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi twa santiman epi ekri yon fraz ak I feel oswa I am pou chak. Apre sa, fè yon dyalòg kote ou mande yon zanmi “How are you feeling today?” epi reponn ak yon santiman. Eseye itilize because pou bay yon rezon.",
             [
               "Which word describes a positive feeling?",
               [
@@ -1063,10 +1063,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Simple health problems",
-            "Aprann konprann epi itilize simple health problems nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Simple health problems. Gade egzanp sa yo epi remake kijan yo sèvi: I have a headache.; She has a cough.; My stomach hurts.; He doesn't feel well..",
+            "Dekri kèk sentòm komen an anglè epi mande èd avèk fraz senp.",
+            "Pou dekri yon pwoblèm sante nan anglè, ou ka di I have a headache (mwen gen maltèt), I have a cough (mwen ap touse), oswa My stomach hurts (vant mwen fè m mal). Itilize have a + non pou kèk sentòm, men hurt kòm vèb pou doulè: My back hurts. Pou pale de lòt moun, sonje he/she has a headache. Si ou pa santi w byen, di I don't feel well. Leson sa a se vokabilè anglè, li pa ranplase konsèy yon pwofesyonèl sante.",
             "I have a headache. · She has a cough. · My stomach hurts. · He doesn't feel well.",
-            "Chwazi egzanp sa yo: I have a headache.; She has a cough.; My stomach hurts.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine w ap esplike yon pwofesè oswa yon zanmi poukisa ou pa santi w byen. Chwazi de sentòm epi ekri yon fraz pou chak. Fè yon dyalòg kout kote lòt moun nan mande “What's wrong?” epi ou reponn. Itilize egzanp imajinè sèlman.",
             [
               "Which sentence describes a headache?",
               [
@@ -1079,10 +1079,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the pharmacy",
-            "Aprann konprann epi itilize at the pharmacy nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou At the pharmacy. Gade egzanp sa yo epi remake kijan yo sèvi: Do you have bandages?; Where can I find tissues?; I need a thermometer..",
+            "Mande kote pwodwi debaz yo ye nan famasi epi mande enfòmasyon avèk respè.",
+            "Nan famasi, ou ka mande kote yon pwodwi ye oswa si yo genyen li. Di Do you have bandages? pou mande pansman; Where can I find tissues? pou mande kote mouchwa papye ye; I need a thermometer pou mande yon tèmomèt. Pou mande èd, di Could you help me, please? Anplwaye a ka reponn They're on aisle three oswa Let me check. Lè w ap pale de medikaman oswa sentòm reyèl, mande famasyen an pou konsèy; leson sa a anseye fraz anglè sèlman.",
             "Do you have bandages? · Where can I find tissues? · I need a thermometer.",
-            "Chwazi egzanp sa yo: Do you have bandages?; Where can I find tissues?; I need a thermometer.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Jwe wòl yon kliyan nan yon famasi. Mande kote de pwodwi debaz ye epi mande anplwaye a ede w. Ekri repons anplwaye a tou. Itilize please ak thank you pou fè konvèsasyon an janti.",
             [
               "Where would you go to buy a thermometer?",
               [
@@ -1095,10 +1095,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Healthy daily habits",
-            "Aprann konprann epi itilize healthy daily habits nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Healthy daily habits. Gade egzanp sa yo epi remake kijan yo sèvi: I drink water.; She washes her hands before eating.; We walk every morning.; You should get enough sleep..",
+            "Pale de abitid chak jou ki sipòte byennèt avèk present simple ak should.",
+            "Healthy daily habits se abitid chak jou ki ede moun pran swen tèt yo. Drink water, wash your hands, eat balanced meals, walk regularly ak get enough sleep se ekspresyon itil. Pou pale de abitid, itilize present simple: I drink water every day. Avèk she/he, vèb la souvan pran -s: She washes her hands. Pou bay yon konsèy jeneral, itilize should + vèb san -s: You should get enough sleep. Pa di “should to sleep”.",
             "I drink water. · She washes her hands before eating. · We walk every morning. · You should get enough sleep.",
-            "Chwazi egzanp sa yo: I drink water.; She washes her hands before eating.; We walk every morning.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri twa abitid pozitif ou fè oswa ou ta renmen mete nan woutin ou. Itilize present simple pou de abitid, epi should pou bay yon konsèy jeneral. Li fraz yo awotvwa epi verifye -s nan fraz ki gen he/she.",
             [
               "Which is a healthy daily habit?",
               [
@@ -1116,10 +1116,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Places in a neighborhood",
-            "Aprann konprann epi itilize places in a neighborhood nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Places in a neighborhood. Gade egzanp sa yo epi remake kijan yo sèvi: There is a park near my home.; The library is across from the bank.; We wait at the bus stop..",
-            "There is a park near my home. · The library is across from the bank. · We wait at the bus stop.",
-            "Chwazi egzanp sa yo: There is a park near my home.; The library is across from the bank.; We wait at the bus stop.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kote komen nan yon katye epi dekri pozisyon yo avèk prepozisyon.",
+            "Yon neighborhood se katye kote moun rete. Kote komen yo gen ladan park, library, bank, school, hospital, bus stop, post office ak supermarket. Pou dekri pozisyon, itilize near (toupre), next to (bò kote), across from (anfas), between (ant de kote), ak behind (dèyè). There is sèvi pou yon sèl kote; There are sèvi pou plizyè: There is a park near my home. There are two shops on this street.",
+            "a park · a library · a bank · a school · a hospital · a bus stop · a post office · a supermarket.\nThere is a park near my home. · The library is across from the bank. · The café is next to the bank. · The school is between the library and the park.",
+            "Desine oswa imajine yon ti katye ki gen yon bank, yon lekòl ak yon pak. Ekri twa fraz pou dekri kote yo ye avèk near, next to, across from oswa between. Apre sa, reponn kesyon “What's near your home?”",
             [
               "Where can you borrow books?",
               [
@@ -1132,10 +1132,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Shops and services",
-            "Aprann konprann epi itilize shops and services nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Shops and services. Gade egzanp sa yo epi remake kijan yo sèvi: I buy bread at the bakery.; She gets medicine at the pharmacy.; He works at a bookstore..",
+            "Di ki sèvis diferan magazen bay epi esplike ki kote ou achte bagay.",
+            "Magazen ak sèvis yo gen diferan fonksyon. A bakery vann pen; a pharmacy vann pwodwi famasi; a bookstore vann liv; a supermarket vann manje ak lòt pwodwi; a barber shop bay sèvis koupe cheve. Itilize at the pou pale de kote ou fè yon aktivite: I buy bread at the bakery. Itilize in a lè w ap pale de yon kote kòm espas: She works in a pharmacy. Pou mande sèvis, di Where can I…? oswa Do you have…?",
             "I buy bread at the bakery. · She gets medicine at the pharmacy. · He works at a bookstore.",
-            "Chwazi egzanp sa yo: I buy bread at the bakery.; She gets medicine at the pharmacy.; He works at a bookstore.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Kreye twa bezwen: achte pen, achte yon liv, epi voye yon lèt. Pou chak bezwen, chwazi bon magazen an epi fè yon fraz ki kòmanse ak “I go to…” oswa “I buy… at the…”.",
             [
               "Where can you buy medicine?",
               [
@@ -1148,10 +1148,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking where a place is",
-            "Aprann konprann epi itilize asking where a place is nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Asking where a place is. Gade egzanp sa yo epi remake kijan yo sèvi: Excuse me, where is the bank?; How can I get to the park?; Is the station near here?.",
+            "Mande kote yon kote ye avèk politès epi konprann repons debaz.",
+            "Pou mande kote yon kote ye, kòmanse avèk Excuse me pou atire atansyon avèk respè. Di Where is the bank? pou mande pozisyon; How can I get to the park? pou mande kijan pou rive; Is the station near here? pou mande si li toupre. Moun nan ka reponn It's next to the supermarket oswa It's across from the school. Remake diferans ant Where is…? (kote li ye) ak How can I get to…? (ki wout pou pran).",
             "Excuse me, where is the bank? · How can I get to the park? · Is the station near here?",
-            "Chwazi egzanp sa yo: Excuse me, where is the bank?; How can I get to the park?; Is the station near here?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon vil epi ou bezwen jwenn bibliyotèk la. Mande yon moun kote li ye; ekri yon repons ki sèvi ak next to oswa across from. Apre sa, fè menm dyalòg la pou yon bank.",
             [
               "Which question asks for a location?",
               [
@@ -1164,10 +1164,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Basic directions",
-            "Aprann konprann epi itilize basic directions nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Basic directions. Gade egzanp sa yo epi remake kijan yo sèvi: Go straight for two blocks.; Turn left at the light.; The bank is across from the school..",
+            "Bay epi swiv direksyon senp tankou ale dwat, vire agoch oswa adwat.",
+            "Pou bay direksyon, itilize fòm enperatif la: Go straight (ale dwat), Turn left (vire agoch), Turn right (vire adwat), Cross the street (travèse lari a), Stop at the corner (kanpe nan kwen an). Ajoute yon pwen referans: Turn left at the traffic light. Across from vle di anfas; next to vle di bò kote. Bay etap yo nan lòd pou moun nan ka swiv yo fasil.",
             "Go straight for two blocks. · Turn left at the light. · The bank is across from the school.",
-            "Chwazi egzanp sa yo: Go straight for two blocks.; Turn left at the light.; The bank is across from the school.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Bay twa etap pou ede yon moun ale soti nan yon lekòl pou rive nan yon bank imajinè. Itilize go straight, turn left oswa turn right, epi yon pwen referans. Li direksyon yo tankou w ap pale ak yon vizitè.",
             [
               "What does 'turn right' mean?",
               [
@@ -1180,10 +1180,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Transportation in town",
-            "Aprann konprann epi itilize transportation in town nan fraz ak konvèsasyon senp.",
-            "Pou pale de vil, aprann non kote ak sèvis. Sèvi ak prepozisyon pou di kote yon bagay ye, epi bay direksyon etap pa etap. Nan leson sa a, w ap travay sou Transportation in town. Gade egzanp sa yo epi remake kijan yo sèvi: I go to work by bus.; She rides a bicycle.; We take a taxi.; He walks to school..",
+            "Nonmen mwayen transpò epi di kijan ou vwayaje nan vil.",
+            "Pou pale de transpò, aprann bus, taxi, car, bicycle, motorcycle, train ak subway. Itilize by + mwayen transpò pou di kijan ou vwayaje: I go to work by bus; She travels by car. Men, lè w ap pale de mache, di on foot, pa “by foot”. Pou bisiklèt, ou ka di by bicycle oswa ride a bicycle. Pou mande transpò, di Which bus goes downtown? oswa Where is the bus stop?",
             "I go to work by bus. · She rides a bicycle. · We take a taxi. · He walks to school.",
-            "Chwazi egzanp sa yo: I go to work by bus.; She rides a bicycle.; We take a taxi.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi twa mwayen transpò epi fè yon fraz ak chak. Fè yon dyalòg kote ou mande “How do you get to the market?” epi lòt moun nan reponn. Mete on foot nan youn nan fraz yo.",
             [
               "Which expression correctly describes walking?",
               [
@@ -1201,10 +1201,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Prices and money",
-            "Aprann konprann epi itilize prices and money nan fraz ak konvèsasyon senp.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Prices and money. Gade egzanp sa yo epi remake kijan yo sèvi: How much is this?; The total is twelve dollars.; It's too expensive.; Do you have change?.",
+            "Mande pri, konprann total la, epi pale sou si yon bagay chè oswa bon mache.",
+            "Pou mande pri yon sèl bagay, di How much is this? Pou plizyè bagay, di How much are these? Repons lan ka The total is twelve dollars. Pou dekri pri, itilize expensive (chè) ak cheap (bon mache). Change se lajan yo remèt ou apre ou fin peye. Si ou pa konprann pri a, mande Could you repeat the price, please? Sonje sèvi ak currency name la lè sa nesesè: dollars, gourdes, euros.",
             "How much is this? · The total is twelve dollars. · It's too expensive. · Do you have change?",
-            "Chwazi egzanp sa yo: How much is this?; The total is twelve dollars.; It's too expensive.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon magazen. Mande pri yon sèl atik epi mande pri de lòt atik ansanm. Ekri repons vandè a epi di si pri a cheap oswa expensive. Sèvi ak yon kantite lajan imajinè.",
             [
               "Which question asks for the price?",
               [
@@ -1217,10 +1217,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Shopping phrases",
-            "Aprann konprann epi itilize shopping phrases nan fraz ak konvèsasyon senp.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Shopping phrases. Gade egzanp sa yo epi remake kijan yo sèvi: Can I try this on?; Do you have another color?; I'm just looking.; I'll take it..",
+            "Sèvi ak fraz natirèl pou eseye rad, mande lòt koulè, epi pran desizyon achte.",
+            "Nan magazen, ou ka mande Can I try this on? pou eseye yon rad. Pou mande yon lòt koulè, di Do you have this in another color? Si ou poko pare pou achte, di I'm just looking. Lè ou deside achte, di I'll take it. Pou mande gwosè, di Do you have this in a medium? Sonje sèvi ak please pou fè demann yo pi janti.",
             "Can I try this on? · Do you have another color? · I'm just looking. · I'll take it.",
-            "Chwazi egzanp sa yo: Can I try this on?; Do you have another color?; I'm just looking.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Jwe wòl kliyan nan yon magazen rad. Di w ap jis gade, mande pou eseye yon chemiz, epi mande si gen yon lòt koulè. Fini ak I'll take it oswa Thank you, I'm still looking.",
             [
               "What do you say when you decide to buy?",
               [
@@ -1233,10 +1233,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Quantities and containers",
-            "Aprann konprann epi itilize quantities and containers nan fraz ak konvèsasyon senp.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Quantities and containers. Gade egzanp sa yo epi remake kijan yo sèvi: a bottle of water; a cup of tea; a bag of rice; a slice of bread.",
+            "Mande kantite manje oswa bwason avèk mo mezi ak resipyan ki komen.",
+            "Gen kèk manje ak bwason ki pa konte youn pa youn nan sans nòmal la, tankou water, rice ak bread. Pou mezire yo, itilize yon resipyan oswa kantite: a bottle of water, a bag of rice, a slice of bread, a cup of tea, a kilo of apples. Apre a bottle of oswa a cup of, non an rete nan fòm nòmal li. Pou plizyè, di two bottles of water oswa three slices of bread.",
             "a bottle of water · a cup of tea · a bag of rice · a slice of bread · a kilo of apples.",
-            "Chwazi egzanp sa yo: a bottle of water; a cup of tea; a bag of rice. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri yon lis acha ki gen senk atik. Itilize mo mezi tankou a bottle of, a cup of, a bag of, a slice of oswa a kilo of. Apre sa, pase kòmann pou de atik nan yon ti dyalòg.",
             [
               "Which phrase is a container of water?",
               [
@@ -1249,10 +1249,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the market",
-            "Aprann konprann epi itilize at the market nan fraz ak konvèsasyon senp.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou At the market. Gade egzanp sa yo epi remake kijan yo sèvi: How much are these mangoes?; I'd like a kilo, please.; Are these vegetables fresh?.",
+            "Mande pri ak kantite nan mache epi poze kesyon sou frechè pwodwi.",
+            "Nan mache, sèvi ak How much are these mangoes? pou mande pri plizyè mango. Pou mande kantite, di I'd like a kilo, please. Pou verifye kalite, mande Are these vegetables fresh? Ou ka mande tou Can I have half a kilo? Lè vandè a bay kantite a, ou ka reponn That's fine oswa Could I have a little more? Sèvi ak please ak thank you pou rete janti.",
             "How much are these mangoes? · I'd like a kilo, please. · Are these vegetables fresh?",
-            "Chwazi egzanp sa yo: How much are these mangoes?; I'd like a kilo, please.; Are these vegetables fresh?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou nan yon mache. Mande pri mango yo, mande yon kilo, epi poze kesyon si legim yo fre. Ekri dyalòg ant ou menm ak vandè a. Eseye mete yon lòt kesyon sou kantite oswa pri.",
             [
               "Which sentence asks for one kilogram?",
               [
@@ -1265,10 +1265,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Paying and receipts",
-            "Aprann konprann epi itilize paying and receipts nan fraz ak konvèsasyon senp.",
-            "Nan magazen oswa mache, aprann mande pri, kantite ak kalite pwodwi. Itilize demann janti, epi verifye pri ak resi lè w ap peye. Nan leson sa a, w ap travay sou Paying and receipts. Gade egzanp sa yo epi remake kijan yo sèvi: Can I pay by card?; Here is your receipt.; The total is ten dollars.; Keep the change..",
+            "Pale sou fason pou peye, verifye total la, epi mande oswa resevwa resi.",
+            "Lè w ap peye, mande Can I pay by card? oswa Can I pay in cash? Cash vle di lajan kach; card vle di kat. The total is ten dollars bay kantite lajan final la. A receipt se resi ki montre sa ou achte ak kantite ou peye. Lè vandè a remèt li, ou ka di Thank you. Keep the change vle di ou pa bezwen yo remèt rès la kòm monnen. Toujou verifye total la sou resi a.",
             "Can I pay by card? · Here is your receipt. · The total is ten dollars. · Keep the change.",
-            "Chwazi egzanp sa yo: Can I pay by card?; Here is your receipt.; The total is ten dollars.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri yon dyalòg kout kote ou achte yon atik, mande total la, chwazi peye pa kat oswa kach, epi resevwa resi a. Ajoute yon repons vandè a epi fini avèk Thank you.",
             [
               "What document shows what you bought?",
               [
@@ -1286,10 +1286,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Common action verbs",
-            "Aprann konprann epi itilize common action verbs nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Common action verbs. Gade egzanp sa yo epi remake kijan yo sèvi: I read books.; She writes emails.; They play football.; He listens to music..",
-            "I read books. · She writes emails. · They play football. · He listens to music. · We cook dinner.",
-            "Chwazi egzanp sa yo: I read books.; She writes emails.; They play football.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen aksyon yo epi mete yo nan fraz present simple.",
+            "Action verbs dekri sa moun fè: read, write, play, listen, cook, work, study, clean. Nan present simple, I/you/we/they pran vèb debaz la: I read books. He/she/it pran -s oswa -es: She writes emails; He watches TV. Pou pale de abitid, ajoute every day, often oswa on weekends.",
+            "read books · write emails · play football · listen to music · cook dinner · study English. I read every day. She writes emails. He listens to music.",
+            "Chwazi senk vèb aksyon epi ekri yon fraz ak chak. Mete I nan de fraz epi he/she nan de lòt fraz. Tcheke si vèb he/she pran -s oswa -es.",
             [
               "Which word is an action verb?",
               [
@@ -1302,10 +1302,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Morning routine",
-            "Aprann konprann epi itilize morning routine nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Morning routine. Gade egzanp sa yo epi remake kijan yo sèvi: I wake up at six.; I brush my teeth.; She takes a shower.; We have breakfast..",
-            "I wake up at six. · I brush my teeth. · She takes a shower. · We have breakfast.",
-            "Chwazi egzanp sa yo: I wake up at six.; I brush my teeth.; She takes a shower.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri woutin maten nan lòd avèk present simple ak ekspresyon lè.",
+            "Morning routine se aktivite ou fè lè ou leve. Wake up = reveye; get out of bed = leve nan kabann; brush my teeth = bwose dan; take a shower = benyen; get dressed = abiye; have breakfast = pran dejene. Itilize present simple pou woutin: I wake up at six. Pou mete aktivite yo nan lòd, itilize first, then, after that ak finally.",
+            "I wake up at six. · First, I brush my teeth. · Then I take a shower. · After that, I get dressed. · Finally, I have breakfast.",
+            "Ekri senk etap woutin maten ou, reyèl oswa imajinè. Itilize first, then, after that, finally epi ajoute yon lè avèk at. Li woutin nan awotvwa.",
             [
               "What do you usually do after waking up?",
               [
@@ -1318,10 +1318,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Evening routine",
-            "Aprann konprann epi itilize evening routine nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Evening routine. Gade egzanp sa yo epi remake kijan yo sèvi: I come home at six.; We cook dinner.; He does his homework.; She relaxes before bed..",
-            "I come home at six. · We cook dinner. · He does his homework. · She relaxes before bed.",
-            "Chwazi egzanp sa yo: I come home at six.; We cook dinner.; He does his homework.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Rakonte aktivite aswè ou avèk present simple ak mo ki montre sekans.",
+            "Evening routine gen aktivite ou fè lè ou fini jounen an. Come home = rive lakay; cook dinner = prepare dine; do homework = fè devwa; relax = detann; get ready for bed = prepare pou dòmi. Remake: he/she does homework, pa “do homework”. Mete aktivite yo nan sekans avèk first, then, later ak before bed.",
+            "I come home at six. · We cook dinner. · He does his homework. · She relaxes before bed. · I go to sleep at ten.",
+            "Ekri kat fraz sou sa yon moun fè apre travay oswa lekòl. Mete yon aktivite ki fèt before dinner ak youn before bed. Itilize he/she nan omwen yon fraz.",
             [
               "Which activity is common in the evening?",
               [
@@ -1334,10 +1334,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Free-time activities",
-            "Aprann konprann epi itilize free-time activities nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Free-time activities. Gade egzanp sa yo epi remake kijan yo sèvi: I enjoy reading novels.; He likes swimming.; They watch movies on Friday..",
-            "I enjoy reading novels. · He likes swimming. · They watch movies on Friday.",
-            "Chwazi egzanp sa yo: I enjoy reading novels.; He likes swimming.; They watch movies on Friday.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale de aktivite lwazi ak sa ou renmen fè nan tan lib.",
+            "Free-time activities se aktivite ou fè lè ou pa nan travay oswa lekòl. Enjoy + verb-ing: I enjoy reading. Like/love ka vini ak yon non oswa verb-ing: She likes swimming; They love movies. Pou mande sa yon moun renmen fè, di What do you do in your free time? oswa What are your hobbies?",
+            "I enjoy reading novels. · He likes swimming. · They watch movies on Friday. · We play board games. · My hobby is drawing.",
+            "Chwazi twa aktivite lwazi. Ekri yon fraz ak enjoy + -ing, youn ak like + -ing, epi youn ak love + non. Fè yon kesyon pou mande yon zanmi sou pastan li.",
             [
               "Complete: 'He enjoys ____.'",
               [
@@ -1350,10 +1350,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Weekend activities",
-            "Aprann konprann epi itilize weekend activities nan fraz ak konvèsasyon senp.",
-            "Vèb aksyon yo dekri sa moun fè. Sèvi ak present simple pou abitid ak woutin, epi mete aktivite yo nan lòd pou rakonte jounen ou. Nan leson sa a, w ap travay sou Weekend activities. Gade egzanp sa yo epi remake kijan yo sèvi: I visit my grandparents on weekends.; We play football on Saturday.; She rests on Sunday..",
-            "I visit my grandparents on weekends. · We play football on Saturday. · She rests on Sunday.",
-            "Chwazi egzanp sa yo: I visit my grandparents on weekends.; We play football on Saturday.; She rests on Sunday.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri plan ak abitid wikenn avèk on weekends, on Saturday ak on Sunday.",
+            "Weekend se samdi ak dimanch. Sèvi ak on weekends pou yon abitid ki repete: I visit my grandparents on weekends. Pou yon jou presi, di on Saturday oswa on Sunday. Present simple dekri abitid: We play football on Saturday; She rests on Sunday. Pou mande plan yon moun, di What do you usually do on weekends?",
+            "I visit my grandparents on weekends. · We play football on Saturday. · She rests on Sunday. · They go to the beach on weekends.",
+            "Ekri yon ti plan wikenn ki gen omwen kat aktivite. Sèvi ak on Saturday, on Sunday, ak on weekends. Apre sa, reponn kesyon “What do you usually do on weekends?”",
             [
               "Which days are usually the weekend?",
               [
@@ -1371,10 +1371,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Basic adjectives",
-            "Aprann konprann epi itilize basic adjectives nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Basic adjectives. Gade egzanp sa yo epi remake kijan yo sèvi: The tall building is new.; This exercise is easy.; She has a beautiful dress.; The bus is slow..",
-            "The tall building is new. · This exercise is easy. · She has a beautiful dress. · The bus is slow.",
-            "Chwazi egzanp sa yo: The tall building is new.; This exercise is easy.; She has a beautiful dress.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Sèvi ak adjektif debaz pou dekri moun, kote ak bagay.",
+            "Adjektif dekri non. Yo ka vini anvan non an: a tall building; a beautiful dress. Yo ka vini apre vèb be: The building is tall. Adjektif pa pran -s nan pliryèl: two tall buildings, pa “talls buildings”. Chwazi adjektif ki bay enfòmasyon klè tankou tall, short, beautiful, easy, difficult, slow ak interesting.",
+            "The tall building is new. · This exercise is easy. · She has a beautiful dress. · The bus is slow. · These books are interesting.",
+            "Chwazi twa bagay bò kote ou. Pou chak, ekri yon fraz ki mete adjektif la anvan non an oswa apre is. Fè yon fraz pliryèl tou, san ou pa ajoute -s sou adjektif la.",
             [
               "Which word is an adjective in 'a beautiful dress'?",
               [
@@ -1387,10 +1387,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Opposite adjectives",
-            "Aprann konprann epi itilize opposite adjectives nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Opposite adjectives. Gade egzanp sa yo epi remake kijan yo sèvi: big / small; hot / cold; old / new; fast / slow.",
-            "big / small · hot / cold · old / new · fast / slow · happy / sad.",
-            "Chwazi egzanp sa yo: big / small; hot / cold; old / new. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konpare moun ak bagay avèk pè adjektif opoze.",
+            "Opposite adjectives se adjektif ki bay sans kontrè: big/small, hot/cold, old/new, fast/slow, happy/sad, easy/difficult. Itilize than pou konpare de bagay: This bag is bigger than that one. Nan nivo sa a, ou ka kòmanse ak fraz senp: The blue cup is big, but the red cup is small.",
+            "big / small · hot / cold · old / new · fast / slow · happy / sad · easy / difficult. The bus is fast, but the bicycle is slow.",
+            "Chwazi twa pè adjektif opoze. Fè twa konparezon sou objè oswa sitiyasyon imajinè. Itilize but pou mete de lide kontrè nan menm fraz.",
             [
               "What is the opposite of 'expensive'?",
               [
@@ -1403,10 +1403,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "And, but, and because",
-            "Aprann konprann epi itilize and, but, and because nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou And, but, and because. Gade egzanp sa yo epi remake kijan yo sèvi: I like tea and coffee.; It is small but useful.; I study because I have an exam..",
-            "I like tea and coffee. · It is small but useful. · I study because I have an exam.",
-            "Chwazi egzanp sa yo: I like tea and coffee.; It is small but useful.; I study because I have an exam.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konekte lide avèk and, but ak because.",
+            "And ajoute yon enfòmasyon: I like tea and coffee. But montre kontrast: It is small but useful. Because bay rezon: I study because I have an exam. Lè because kòmanse fraz la, mete vigil apre pati ki bay rezon an: Because I have an exam, I study. Pa konfonn because ak so: because bay rezon; so montre rezilta.",
+            "I like tea and coffee. · It is small but useful. · I study because I have an exam. · It was raining, so we stayed home.",
+            "Ekri yon fraz ki ajoute de bagay avèk and, youn ki montre kontrast avèk but, epi youn ki bay rezon avèk because. Souliye mo konektè ou itilize a epi li fraz yo awotvwa.",
             [
               "Which word gives a reason?",
               [
@@ -1419,10 +1419,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Basic question words",
-            "Aprann konprann epi itilize basic question words nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Basic question words. Gade egzanp sa yo epi remake kijan yo sèvi: Who is your teacher?; What is your name?; Where do you live?; When does class start?.",
-            "Who is your teacher? · What is your name? · Where do you live? · When does class start?",
-            "Chwazi egzanp sa yo: Who is your teacher?; What is your name?; Where do you live?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Poze kesyon ak who, what, where, when, why ak how.",
+            "Question words ede w mande enfòmasyon. Who mande kiyès; what mande kisa; where mande kote; when mande kilè; why mande rezon; how mande kijan. Apre question word la, swiv lòd kesyon an: Where do you live? What time does class start? Avèk vèb be, mete li devan sijè a: Who is your teacher?",
+            "Who is your teacher? · What is your name? · Where do you live? · When does class start? · Why are you learning English? · How do you travel?",
+            "Ekri yon kesyon pou chak mo: who, what, where, when, why ak how. Reponn twa ladan yo avèk fraz konplè. Verifye lòd do/does oswa am/is/are nan kesyon yo.",
             [
               "Which question word asks about a place?",
               [
@@ -1435,10 +1435,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Answering with short sentences",
-            "Aprann konprann epi itilize answering with short sentences nan fraz ak konvèsasyon senp.",
-            "Adjektif dekri moun ak bagay; mo konektè yo mare lide ansanm. Chwazi mo ki bay bon sans epi fòme fraz ki klè. Nan leson sa a, w ap travay sou Answering with short sentences. Gade egzanp sa yo epi remake kijan yo sèvi: Where do you live? — I live in Haiti.; What do you study? — I study English..",
-            "Where do you live? — I live in Haiti. · What do you study? — I study English.",
-            "Chwazi egzanp sa yo: Where do you live? — I live in Haiti.; What do you study? — I study English.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Bay repons kout men konplè ki matche ak kesyon an.",
+            "Yon bon repons kout repete enfòmasyon ki nesesè a. Where do you live? — I live in Haiti. What do you study? — I study English. Who is your teacher? — My teacher is Mr. Paul. Pou kesyon yes/no, reponn avèk oksilyè ki nan kesyon an: Do you work? — Yes, I do. Are you ready? — No, I'm not. Evite repons ki pa bay enfòmasyon mande a.",
+            "Where do you live? — I live in Haiti. · What do you study? — I study English. · When does class start? — It starts at eight. · Do you speak French? — Yes, I do.",
+            "Ekri repons konplè pou kat kesyon diferan. Mete yon kesyon where, what, when ak yon yes/no. Apre sa, fè yon dyalòg kote ou poze epi reponn kesyon yo.",
             [
               "Which is a complete answer to 'Where do you live?'",
               [
@@ -1456,10 +1456,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Have and has",
-            "Aprann konprann epi itilize have and has nan fraz ak konvèsasyon senp.",
-            "Vèb yo ede w pale de posesyon, kapasite, enstriksyon ak kesyon. Chwazi fòm vèb la selon sijè a, epi sonje lòd mo yo nan kesyon ak fraz negatif. Nan leson sa a, w ap travay sou Have and has. Gade egzanp sa yo epi remake kijan yo sèvi: I have a notebook.; She has two brothers.; They have a new teacher.; Does he have a bicycle?.",
-            "I have a notebook. · She has two brothers. · They have a new teacher. · Does he have a bicycle?",
-            "Chwazi egzanp sa yo: I have a notebook.; She has two brothers.; They have a new teacher.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Itilize have ak has pou pale de posesyon epi fòme kesyon avèk do/does.",
+            "Have vle di genyen. Itilize have ak I/you/we/they: I have a notebook; They have a new teacher. Itilize has ak he/she/it: She has two brothers. Nan kesyon, mete do oswa does devan sijè a epi itilize have pou tout moun: Does he have a bicycle? Pa di “Does he has”. Nan negatif, di don't have oswa doesn't have.",
+            "I have a notebook. · She has two brothers. · They have a new teacher. · Does he have a bicycle? · We don't have a car. · He doesn't have a pen.",
+            "Ekri de fraz ak have, de fraz ak has, epi yon kesyon ki kòmanse ak Does. Fè yon repons kout pou kesyon an. Sonje apre does, itilize have.",
             [
               "Complete: 'My sister ____ a blue bag.'",
               [
@@ -1472,10 +1472,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Can for ability",
-            "Aprann konprann epi itilize can for ability nan fraz ak konvèsasyon senp.",
-            "Vèb yo ede w pale de posesyon, kapasite, enstriksyon ak kesyon. Chwazi fòm vèb la selon sijè a, epi sonje lòd mo yo nan kesyon ak fraz negatif. Nan leson sa a, w ap travay sou Can for ability. Gade egzanp sa yo epi remake kijan yo sèvi: I can swim.; She can speak English.; They can play chess.; Can you drive?.",
-            "I can swim. · She can speak English. · They can play chess. · Can you drive?",
-            "Chwazi egzanp sa yo: I can swim.; She can speak English.; They can play chess.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Eksprime kapasite ak sa yon moun kapab fè avèk can ak can't.",
+            "Can sèvi pou pale de kapasite. Estrikti a se sijè + can + vèb debaz: I can swim; She can speak English. Vèb apre can pa pran -s epi li pa bezwen to. Pou di ou pa kapab, itilize cannot oswa can't: He can't drive. Pou poze kesyon, mete can devan sijè a: Can you cook? Reponn Yes, I can oswa No, I can't.",
+            "I can swim. · She can speak English. · They can play chess. · Can you drive? · He can't cook. · We can help.",
+            "Ekri twa bagay ou kapab fè ak de bagay ou poko kapab fè. Sèvi ak can oswa can't. Apre sa, poze yon patnè imajinè de kesyon ki kòmanse ak Can you…? epi ekri repons kout.",
             [
               "Which sentence uses “can” correctly?",
               [
@@ -1488,10 +1488,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Imperatives and instructions",
-            "Aprann konprann epi itilize imperatives and instructions nan fraz ak konvèsasyon senp.",
-            "Vèb yo ede w pale de posesyon, kapasite, enstriksyon ak kesyon. Chwazi fòm vèb la selon sijè a, epi sonje lòd mo yo nan kesyon ak fraz negatif. Nan leson sa a, w ap travay sou Imperatives and instructions. Gade egzanp sa yo epi remake kijan yo sèvi: Please open the door.; Turn off the light.; Listen carefully.; Don't touch the hot pan..",
-            "Please open the door. · Turn off the light. · Listen carefully. · Don't touch the hot pan.",
-            "Chwazi egzanp sa yo: Please open the door.; Turn off the light.; Listen carefully.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Bay enstriksyon ak lòd pozitif oswa negatif avèk imperative.",
+            "Imperative kòmanse ak fòm debaz vèb la: Open the door; Turn off the light; Listen carefully. Ou pa bezwen ekri you kòm sijè. Pou fè enstriksyon an pi janti, ajoute please. Pou entèdi yon aksyon, mete Don't devan vèb la: Don't touch the hot pan. Fini fraz la avèk pwen oswa pwen esklamasyon selon ton an.",
+            "Please open the door. · Turn off the light. · Listen carefully. · Don't touch the hot pan. · Please wait here.",
+            "Ekri twa enstriksyon pozitif ak de enstriksyon negatif. Sèvi ak please nan youn nan fraz yo. Li yo awotvwa tankou w ap bay yon vizitè direksyon.",
             [
               "Which sentence is a negative instruction?",
               [
@@ -1504,10 +1504,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Basic negatives with not",
-            "Aprann konprann epi itilize basic negatives with not nan fraz ak konvèsasyon senp.",
-            "Vèb yo ede w pale de posesyon, kapasite, enstriksyon ak kesyon. Chwazi fòm vèb la selon sijè a, epi sonje lòd mo yo nan kesyon ak fraz negatif. Nan leson sa a, w ap travay sou Basic negatives with not. Gade egzanp sa yo epi remake kijan yo sèvi: I am not tired.; They are not ready.; He doesn't eat meat.; We don't live nearby..",
-            "I am not tired. · They are not ready. · He doesn't eat meat. · We don't live nearby.",
-            "Chwazi egzanp sa yo: I am not tired.; They are not ready.; He doesn't eat meat.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fòme fraz negatif avèk not, don't ak doesn't.",
+            "Avèk vèb be, mete not apre am/is/are: I am not tired; They are not ready. Avèk anpil lòt vèb nan present simple, sèvi ak don't pou I/you/we/they epi doesn't pou he/she/it: I don't eat meat; He doesn't work here. Apre doesn't, vèb la rete nan fòm debaz li: doesn't eat, pa “doesn't eats”. Kontraksyon yo komen nan pale.",
+            "I am not tired. · They are not ready. · He doesn't eat meat. · We don't live nearby. · She isn't late.",
+            "Chanje de fraz pozitif pou fè yo negatif. Itilize youn ak be epi youn ak yon lòt vèb. Apre sa, ekri yon fraz ak don't ak yon lòt ak doesn't. Tcheke fòm vèb ki vini apre doesn't.",
             [
               "Complete: 'She ____ like coffee.'",
               [
@@ -1520,10 +1520,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Yes/no questions",
-            "Aprann konprann epi itilize yes/no questions nan fraz ak konvèsasyon senp.",
-            "Vèb yo ede w pale de posesyon, kapasite, enstriksyon ak kesyon. Chwazi fòm vèb la selon sijè a, epi sonje lòd mo yo nan kesyon ak fraz negatif. Nan leson sa a, w ap travay sou Yes/no questions. Gade egzanp sa yo epi remake kijan yo sèvi: Are you ready? — Yes, I am.; Do they work here? — No, they don't.; Can she cook? — Yes, she can..",
-            "Are you ready? — Yes, I am. · Do they work here? — No, they don't. · Can she cook? — Yes, she can.",
-            "Chwazi egzanp sa yo: Are you ready? — Yes, I am.; Do they work here? — No, they don't.; Can she cook? — Yes, she can.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Poze kesyon yes/no avèk be, do/does ak can epi bay repons kout.",
+            "Pou kesyon yes/no, mete oksilyè a devan sijè a. Avèk be: Are you ready? — Yes, I am. Avèk present simple: Do they work here? — No, they don't. Avèk he/she/it, itilize does: Does she cook? — Yes, she does. Avèk can: Can he drive? — No, he can't. Repons kout la repete oksilyè kesyon an; pa reponn sèlman yes/no lè ou ka bay repons konplè.",
+            "Are you ready? — Yes, I am. · Do they work here? — No, they don't. · Can she cook? — Yes, she can. · Does he study? — No, he doesn't.",
+            "Ekri twa kesyon: youn ak are, youn ak do/does, epi youn ak can. Bay repons kout pozitif oswa negatif pou chak. Verifye oksilyè ki nan repons lan matche ak kesyon an.",
             [
               "Which is a yes/no question?",
               [
@@ -1541,10 +1541,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "At a café",
-            "Aprann konprann epi itilize at a café nan fraz ak konvèsasyon senp.",
-            "Nan sitiyasyon chak jou, sèvi ak fraz kout pou kòmande, mande direksyon, vwayaje oswa jwenn sèvis. Pratike dyalòg yo pou ou ka itilize ekspresyon yo natirèlman. Nan leson sa a, w ap travay sou At a café. Gade egzanp sa yo epi remake kijan yo sèvi: Could I see the menu?; I'd like a chicken sandwich.; Can I have a glass of water?; Could we have the bill?.",
-            "Could I see the menu? · I'd like a chicken sandwich. · Can I have a glass of water? · Could we have the bill?",
-            "Chwazi egzanp sa yo: Could I see the menu?; I'd like a chicken sandwich.; Can I have a glass of water?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Kòmande manje ak bwason nan yon kafe avèk fraz janti.",
+            "Nan yon kafe, kòmanse avèk Could I see the menu, please? Pou pase kòmann, di I'd like a chicken sandwich oswa Can I have a glass of water, please? I'd like se yon fason janti pou mande. Pou mande pri, di How much is it? Lè ou fini, mande Could we have the bill, please? oswa the check nan kèk varyete anglè.",
+            "Could I see the menu? · I'd like a chicken sandwich. · Can I have a glass of water? · Could we have the bill?\\nServer: What would you like? Customer: I'd like a sandwich, please.",
+            "Jwe wòl kliyan nan yon kafe. Mande meni an, kòmande yon manje ak yon bwason, epi mande bòdwo a. Ekri repons moun k ap sèvi a tou. Itilize please ak thank you.",
             [
               "What do you ask for to see food choices?",
               [
@@ -1557,10 +1557,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At a bus stop",
-            "Aprann konprann epi itilize at a bus stop nan fraz ak konvèsasyon senp.",
-            "Nan sitiyasyon chak jou, sèvi ak fraz kout pou kòmande, mande direksyon, vwayaje oswa jwenn sèvis. Pratike dyalòg yo pou ou ka itilize ekspresyon yo natirèlman. Nan leson sa a, w ap travay sou At a bus stop. Gade egzanp sa yo epi remake kijan yo sèvi: Does this bus go downtown?; One ticket, please.; What time does it leave?; Where is the next stop?.",
-            "Does this bus go downtown? · One ticket, please. · What time does it leave? · Where is the next stop?",
-            "Chwazi egzanp sa yo: Does this bus go downtown?; One ticket, please.; What time does it leave?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande enfòmasyon sou bis, tikè, lè depa ak arè nan yon estasyon.",
+            "Nan yon estasyon bis, mande Does this bus go downtown? pou verifye wout la. One ticket, please se yon fason senp pou achte tikè. What time does it leave? mande lè depa; Where is the next stop? mande pwochen arè a. Itilize at pou lè: It leaves at 8:30. Si ou pa sèten, mande Is this the bus to the airport?",
+            "Does this bus go downtown? · One ticket, please. · What time does it leave? · Where is the next stop?\\nDialogue: A: Is this the bus to the city center? B: Yes. It leaves in five minutes.",
+            "Fè yon dyalòg nan yon estasyon bis. Mande si bis la ale nan destinasyon ou, achte yon tikè, epi mande lè li pati. Ekri repons anplwaye a epi li dyalòg la awotvwa.",
             [
               "Where do you wait to catch a bus?",
               [
@@ -1573,10 +1573,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At a hotel",
-            "Aprann konprann epi itilize at a hotel nan fraz ak konvèsasyon senp.",
-            "Nan sitiyasyon chak jou, sèvi ak fraz kout pou kòmande, mande direksyon, vwayaje oswa jwenn sèvis. Pratike dyalòg yo pou ou ka itilize ekspresyon yo natirèlman. Nan leson sa a, w ap travay sou At a hotel. Gade egzanp sa yo epi remake kijan yo sèvi: I have a reservation.; I'd like to check in.; What time is breakfast?; Is Wi-Fi included?.",
-            "I have a reservation. · I'd like to check in. · What time is breakfast? · Is Wi-Fi included?",
-            "Chwazi egzanp sa yo: I have a reservation.; I'd like to check in.; What time is breakfast?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fè check-in nan otèl epi mande enfòmasyon sou chanm ak sèvis.",
+            "Lè ou rive nan otèl, di I have a reservation oswa I'd like to check in. Anplwaye a ka mande Can I see your ID? Pou mande sèvis, di Is Wi-Fi included? oswa What time is breakfast? Lè w ap pale de chanm, itilize room: I'd like a room for two nights. Kenbe fraz yo kout epi politès.",
+            "I have a reservation. · I'd like to check in. · What time is breakfast? · Is Wi-Fi included?\\nDialogue: Guest: Hello, I have a reservation under Alex. Receptionist: Welcome. May I see your ID?",
+            "Imajine ou rive nan yon otèl. Di ou gen yon rezèvasyon, mande lè dejene, epi mande si Wi-Fi ladan l. Ekri yon ti dyalòg ant ou menm ak resepsyonis la.",
             [
               "Which phrase do you use when arriving at a hotel?",
               [
@@ -1589,10 +1589,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking for directions while traveling",
-            "Aprann konprann epi itilize asking for directions while traveling nan fraz ak konvèsasyon senp.",
-            "Nan sitiyasyon chak jou, sèvi ak fraz kout pou kòmande, mande direksyon, vwayaje oswa jwenn sèvis. Pratike dyalòg yo pou ou ka itilize ekspresyon yo natirèlman. Nan leson sa a, w ap travay sou Asking for directions while traveling. Gade egzanp sa yo epi remake kijan yo sèvi: Is it far from here?; Can I walk there?; Which bus should I take?; Could you show me on the map?.",
-            "Is it far from here? · Can I walk there? · Which bus should I take? · Could you show me on the map?",
-            "Chwazi egzanp sa yo: Is it far from here?; Can I walk there?; Which bus should I take?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Mande direksyon pandan w ap vwayaje epi verifye distans ak transpò.",
+            "Pandan vwayaj, mande Is it far from here? pou konnen distans. Can I walk there? mande si ou ka mache rive. Which bus should I take? mande ki bis pou pran. Pou mande èd ak kat, di Could you show me on the map? Moun nan ka bay direksyon avèk go straight, turn left oswa take bus number five. Repete direksyon an pou verifye ou konprann.",
+            "Is it far from here? · Can I walk there? · Which bus should I take? · Could you show me on the map?\\nA: Which bus should I take? B: Take bus number five and get off at the museum.",
+            "Chwazi yon destinasyon imajinè. Mande si li lwen, si ou ka mache rive, epi ki bis pou pran. Ekri repons moun nan ak omwen de etap direksyon.",
             [
               "Which question asks about distance?",
               [
@@ -1605,10 +1605,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Review: everyday conversation",
-            "Aprann konprann epi itilize review: everyday conversation nan fraz ak konvèsasyon senp.",
-            "Nan sitiyasyon chak jou, sèvi ak fraz kout pou kòmande, mande direksyon, vwayaje oswa jwenn sèvis. Pratike dyalòg yo pou ou ka itilize ekspresyon yo natirèlman. Nan leson sa a, w ap travay sou Review: everyday conversation. Gade egzanp sa yo epi remake kijan yo sèvi: A: Hello! How can I help you? B: I'd like a ticket, please. A: Where would you like to go? B: To the city center..",
-            "A: Hello! How can I help you? B: I'd like a ticket, please. A: Where would you like to go? B: To the city center.",
-            "Chwazi egzanp sa yo: A: Hello! How can I help you? B: I'd like a ticket, please. A: Where would you like to go? B: To the city center.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konbine salitasyon, demann, transpò ak kesyon nan yon dyalòg chak jou.",
+            "Nan konvèsasyon reyèl, ou ka bezwen salye moun, eksplike sa ou bezwen, poze kesyon epi remèsye li. Kòmanse avèk Hello! How can I help you? oswa Excuse me. Lè w ap mande yon tikè, di I'd like a ticket, please. Pou klarifye destinasyon an, mande Where would you like to go? Fini avèk Thank you oswa Have a nice day. Objektif la se konekte fraz ou deja aprann yo nan yon konvèsasyon ki koule natirèlman.",
+            "A: Hello! How can I help you? B: I'd like a ticket, please. A: Where would you like to go? B: To the city center.\\nA: One ticket? B: Yes, please. Thank you.",
+            "Ekri yon dyalòg 6–8 liy kote ou salye yon moun, mande yon sèvis, poze yon kesyon pou klarifye detay, epi remèsye li. Sèvi ak omwen kat ekspresyon ki soti nan leson anvan yo.",
             [
               "Which response is polite when asking for a ticket?",
               [
@@ -1626,10 +1626,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Weather conversations",
-            "Aprann konprann epi itilize weather conversations nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Weather conversations. Gade egzanp sa yo epi remake kijan yo sèvi: What's the weather like today?; It's sunny and warm.; It looks cloudy.; Is it going to rain?.",
-            "What's the weather like today? · It's sunny and warm. · It looks cloudy. · Is it going to rain?",
-            "Chwazi egzanp sa yo: What's the weather like today?; It's sunny and warm.; It looks cloudy.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale de kondisyon metewolojik avèk sunny, cloudy, rainy, windy ak hot/cold.",
+            "Pou mande sou tan an, di What's the weather like today? Repons yo ka It's sunny and warm, It's cloudy, oswa It's raining. Itilize It's + adjektif pou dekri kondisyon: It's windy. Itilize raining/snowing lè w ap pale de aksyon k ap fèt: It's raining. Pou pale de sa ou prevwa, mande Is it going to rain? epi reponn Yes, it is oswa No, it isn't.",
+            "What's the weather like today? · It's sunny and warm. · It looks cloudy. · Is it going to rain? · It's windy and cool.\\nA: Do you need an umbrella? B: Yes, because it's raining.",
+            "Dekri tan an nan twa sitiyasyon: yon jou solèy, yon jou lapli, ak yon jou van. Ekri yon kesyon sou tan an ak yon repons. Ajoute yon konsèy sou rad oswa akseswa ki apwopriye.",
             [
               "Which word describes rainy weather?",
               [
@@ -1642,10 +1642,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Seasons of the year",
-            "Aprann konprann epi itilize seasons of the year nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Seasons of the year. Gade egzanp sa yo epi remake kijan yo sèvi: spring; summer; autumn/fall; winter.",
-            "spring · summer · autumn/fall · winter · It is hot in summer. · Leaves change color in autumn.",
-            "Chwazi egzanp sa yo: spring; summer; autumn/fall. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kat sezon yo epi di ki aktivite oswa kondisyon ki asosye ak yo.",
+            "Nan anpil peyi, gen kat sezon: spring (prentan), summer (ete), autumn/fall (otòn), winter (ivè). Autumn pi komen nan anglè britanik; fall pi komen nan anglè ameriken. Sèvi ak in devan sezon an: in summer, in winter. Nan kèk zòn twopikal, sezon yo pa menm jan ak kat sezon sa yo; ou ka pale tou de rainy season ak dry season. Pou dekri tan, di It is hot in summer oswa It is cool in winter.",
+            "spring · summer · autumn/fall · winter · rainy season · dry season.\\nIt is hot in summer. · Leaves change color in autumn. · It can be cold in winter. · The rainy season brings more rain.",
+            "Ekri yon fraz pou chak sezon epi ajoute yon aktivite oswa yon kondisyon metewolojik. Ajoute rainy season oswa dry season si sa pi byen dekri klima kote ou rete.",
             [
               "Which season is usually the coldest?",
               [
@@ -1658,10 +1658,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Inviting and accepting",
-            "Aprann konprann epi itilize inviting and accepting nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Inviting and accepting. Gade egzanp sa yo epi remake kijan yo sèvi: Would you like to come to my party?; Are you free on Friday?; I'd love to!; That sounds great..",
-            "Would you like to come to my party? · Are you free on Friday? · I'd love to! · That sounds great.",
-            "Chwazi egzanp sa yo: Would you like to come to my party?; Are you free on Friday?; I'd love to!. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Envite yon moun, aksepte oswa refize envitasyon avèk politès.",
+            "Pou envite yon moun, mande Would you like to come to my party? oswa Are you free on Friday? Pou aksepte, di I'd love to! oswa That sounds great. Pou refize avèk politès, di I'm sorry, I can't oswa I'd love to, but I'm busy. Ou ka mande What time does it start? pou jwenn detay. Lè ou envite, bay jou, lè ak kote si ou konnen yo.",
+            "Would you like to come to my party? · Are you free on Friday? · I'd love to! · That sounds great. · I'm sorry, I can't.\\nA: Would you like to come on Saturday? B: I'd love to. What time does it start?",
+            "Ekri de dyalòg envitasyon. Nan premye a, aksepte envitasyon epi mande ki lè li kòmanse. Nan dezyèm nan, refize avèk politès epi bay yon ti rezon. Itilize fraz natirèl.",
             [
               "Which response accepts an invitation?",
               [
@@ -1674,10 +1674,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Making simple requests",
-            "Aprann konprann epi itilize making simple requests nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Making simple requests. Gade egzanp sa yo epi remake kijan yo sèvi: Could you open the window, please?; Can I borrow your pen?; Would you mind helping me?.",
-            "Could you open the window, please? · Can I borrow your pen? · Would you mind helping me?",
-            "Chwazi egzanp sa yo: Could you open the window, please?; Can I borrow your pen?; Would you mind helping me?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fè demann senp avèk can, could ak would you mind.",
+            "Can I…? mande pèmisyon oswa yon bagay: Can I borrow your pen? Could you…? fè demann lan pi janti: Could you open the window, please? Would you mind + verb-ing se yon lòt fason politès: Would you mind helping me? Repons natirèl pou Would you mind? se Not at all oswa Of course, pa “Yes” si ou vle di ou dakò ede. Sonje ajoute please lè sa apwopriye.",
+            "Could you open the window, please? · Can I borrow your pen? · Would you mind helping me? · Could you repeat that, please?\\nA: Would you mind closing the door? B: Not at all.",
+            "Ekri twa demann: youn ak Can I…?, youn ak Could you…?, epi youn ak Would you mind + -ing. Ekri yon repons politès pou chak. Li dyalòg la awotvwa.",
             [
               "Which is the most polite request?",
               [
@@ -1690,10 +1690,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Apologizing and responding",
-            "Aprann konprann epi itilize apologizing and responding nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Apologizing and responding. Gade egzanp sa yo epi remake kijan yo sèvi: I'm sorry I'm late.; I apologize for the mistake.; That's okay.; No problem..",
-            "I'm sorry I'm late. · I apologize for the mistake. · That's okay. · No problem. · Please don't worry.",
-            "Chwazi egzanp sa yo: I'm sorry I'm late.; I apologize for the mistake.; That's okay.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Eskize w, aksepte eskiz, epi reponn avèk respè.",
+            "Pou eskize w, di I'm sorry I'm late oswa I apologize for the mistake. I'm sorry pi komen nan pale chak jou; I apologize sonnen pi fòmèl. Pou aksepte eskiz, reponn That's okay, No problem, oswa Don't worry. Si ou vle esplike sa ki pase, ajoute because: I'm sorry I'm late because the bus was delayed. Pa bliye: eskiz la dwe klè, kout, epi sensè.",
+            "I'm sorry I'm late. · I apologize for the mistake. · That's okay. · No problem. · Please don't worry.\\nA: I'm sorry I forgot your book. B: That's okay. Thanks for telling me.",
+            "Ekri yon ti dyalòg kote yon moun rive anreta epi li eskize l. Ekri repons lòt moun nan. Fè yon dezyèm dyalòg kote yon moun fè yon erè epi li mande padon. Itilize de ekspresyon diferan pou eskize.",
             [
               "What is a polite response to 'I'm sorry'?",
               [
