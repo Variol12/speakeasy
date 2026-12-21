@@ -946,10 +946,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "School subjects",
-            "Aprann konprann epi itilize school subjects nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou School subjects. Gade egzanp sa yo epi remake kijan yo sèvi: My favorite subject is science.; We study mathematics on Monday.; History is interesting..",
-            "My favorite subject is science. · We study mathematics on Monday. · History is interesting.",
-            "Chwazi egzanp sa yo: My favorite subject is science.; We study mathematics on Monday.; History is interesting.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen matyè lekòl yo, di kiyès ou renmen, epi eksplike poukisa.",
+            "School subjects se matyè ou etidye nan lekòl. Mathematics se matematik; science se syans; history se istwa; geography se jewografi; English se anglè; art se atizay; music se mizik. Pou pale de matyè ou pi renmen, di My favorite subject is science. Pou esplike rezon an, sèvi ak because: I like science because I enjoy experiments. Subject se yon non sengilye, kidonk ou ka di This subject is interesting.",
+            "English · mathematics · science · history · geography · art · music · physical education.\nMy favorite subject is science. · We study mathematics on Monday. · History is interesting. · I like art because I enjoy drawing.\nQuestion: Which subject do you like best?",
+            "Chwazi twa matyè lekòl. Di kiyès ou pi renmen epi bay yon rezon avèk because. Apre sa, mande yon lòt elèv imajinè “What's your favorite subject?” epi reponn avèk yon fraz konplè.",
             [
               "Which subject studies numbers?",
               [
@@ -962,10 +962,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Classroom instructions",
-            "Aprann konprann epi itilize classroom instructions nan fraz ak konvèsasyon senp.",
-            "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Classroom instructions. Gade egzanp sa yo epi remake kijan yo sèvi: Open your textbook.; Listen carefully.; Write your name.; Work in pairs..",
-            "Open your textbook. · Listen carefully. · Write your name. · Work in pairs. · Raise your hand.",
-            "Chwazi egzanp sa yo: Open your textbook.; Listen carefully.; Write your name.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Konprann epi bay enstriksyon komen pwofesè bay nan yon sal klas.",
+            "Enstriksyon nan klas souvan kòmanse ak vèb la: Open your textbook; Listen carefully; Write your name; Work in pairs. Sa yo se imperative sentences. Sijè you pa ekri, men li konprann. Pou fè yon enstriksyon pi janti, ajoute please: Please open your books. Pou di yon moun pa fè yon aksyon, mete Don't devan vèb la: Don't talk; Don't run. Koute vèb ki kòmanse fraz la pou w konprann sa pwofesè a mande.",
+            "Open your textbook. · Listen carefully. · Write your name. · Work in pairs. · Raise your hand. · Turn to page ten. · Don't talk during the test.\nTeacher: Please open your books. Student: Okay, teacher.",
+            "Ekri twa enstriksyon yon pwofesè ta ka bay nan klas. Ekri tou yon enstriksyon negatif ki kòmanse ak Don't. Apre sa, jwe wòl pwofesè a epi bay enstriksyon yo awotvwa; reponn tankou yon elèv.",
             [
               "Which instruction asks students to work together?",
               [
@@ -978,10 +978,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Asking for help in class",
-            "Aprann konprann epi itilize asking for help in class nan fraz ak konvèsasyon senp.",
+            "Mande pwofesè oswa kamarad èd, klarifikasyon, ak fason pou eple yon mo.",
             "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Asking for help in class. Gade egzanp sa yo epi remake kijan yo sèvi: I don't understand this question.; Could you explain that again?; How do you spell this word?.",
             "I don't understand this question. · Could you explain that again? · How do you spell this word?",
-            "Chwazi egzanp sa yo: I don't understand this question.; Could you explain that again?; How do you spell this word?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine ou pa konprann yon mo nan liv ou. Mande pwofesè a pou l esplike li, epi mande kijan pou eple mo a. Ekri yon dyalòg 4 liy epi li li nan toude wòl yo.",
             [
               "Which phrase politely asks for an explanation?",
               [
@@ -994,10 +994,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "School supplies and materials",
-            "Aprann konprann epi itilize school supplies and materials nan fraz ak konvèsasyon senp.",
+            "Nonmen materyèl lekòl epi di sa ou bezwen oswa kote yo ye.",
             "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou School supplies and materials. Gade egzanp sa yo epi remake kijan yo sèvi: I need a notebook and two pencils.; Use a ruler to draw a line.; The worksheet is on your desk..",
             "I need a notebook and two pencils. · Use a ruler to draw a line. · The worksheet is on your desk.",
-            "Chwazi egzanp sa yo: I need a notebook and two pencils.; Use a ruler to draw a line.; The worksheet is on your desk.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fè yon lis senk materyèl lekòl ou ta mete nan yon sak. Ekri twa fraz avèk I need… epi dekri kote de materyèl ye avèk on, in oswa under. Pratike mande “Do you have a ruler?” epi reponn Yes, I do oswa No, I don't.",
             [
               "Which item helps you draw a straight line?",
               [
@@ -1010,10 +1010,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Study habits",
-            "Aprann konprann epi itilize study habits nan fraz ak konvèsasyon senp.",
+            "Dekri bon abitid etid ak frekans ou fè yo avèk present simple.",
             "Nan lekòl, sèvi ak mo matyè ak materyèl yo, epi aprann mande èd oswa swiv enstriksyon. Fraz kout ak politès ede w patisipe nan klas. Nan leson sa a, w ap travay sou Study habits. Gade egzanp sa yo epi remake kijan yo sèvi: I review my notes every evening.; She takes notes during class.; We practice vocabulary daily..",
             "I review my notes every evening. · She takes notes during class. · We practice vocabulary daily.",
-            "Chwazi egzanp sa yo: I review my notes every evening.; She takes notes during class.; We practice vocabulary daily.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri twa abitid etid ou fè oswa ou ta renmen kòmanse. Itilize omwen de mo frekans tankou often, sometimes, every day oswa never. Apre sa, bay yon zanmi imajinè yon konsèy ki kòmanse ak “You should…” epi li fraz ou yo awotvwa.",
             [
               "Which habit helps you remember a lesson?",
               [
