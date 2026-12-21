@@ -1031,10 +1031,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Parts of the body",
-            "Aprann konprann epi itilize parts of the body nan fraz ak konvèsasyon senp.",
-            "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Parts of the body. Gade egzanp sa yo epi remake kijan yo sèvi: I have two hands and two feet.; She has brown eyes.; My shoulders hurt after exercise..",
-            "I have two hands and two feet. · She has brown eyes. · My shoulders hurt after exercise.",
-            "Chwazi egzanp sa yo: I have two hands and two feet.; She has brown eyes.; My shoulders hurt after exercise.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen pati kò prensipal yo epi dekri yo avèk have/has ak hurt.",
+            "Body parts se pati nan kò a. Head se tèt; eyes se je; ears se zòrèy; nose se nen; mouth se bouch; shoulders se zepòl; arms se bra; hands se men; legs se janm; knees se jenou; feet se pye. Sèvi ak have pou pale de sa ou genyen: I have two hands. Avèk he/she, sèvi ak has: She has brown eyes. Pou pale de doulè, di My shoulder hurts (yon sèl) oswa My shoulders hurt (plizyè).",
+            "head · eyes · ears · nose · mouth · shoulders · arms · hands · legs · knees · feet.\nI have two hands and two feet. · She has brown eyes. · My shoulder hurts. · My knees hurt after exercise.\nQuestion: Which body parts do you use to hear?",
+            "Chwazi senk pati kò epi nonmen yo an anglè. Fè de fraz ak I have oswa She has, epi fè yon fraz ak hurt. Konpare “My foot hurts” ak “My feet hurt”; remake vèb la chanje selon sengilye oswa pliryèl.",
             [
               "Which body part is used for hearing?",
               [
@@ -1047,10 +1047,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Common feelings",
-            "Aprann konprann epi itilize common feelings nan fraz ak konvèsasyon senp.",
+            "Eksprime santiman avèk feel/be epi mande lòt moun kijan yo santi yo.",
             "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Common feelings. Gade egzanp sa yo epi remake kijan yo sèvi: I feel excited about the trip.; He is worried about the test.; She feels calm today..",
             "I feel excited about the trip. · He is worried about the test. · She feels calm today.",
-            "Chwazi egzanp sa yo: I feel excited about the trip.; He is worried about the test.; She feels calm today.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Chwazi twa santiman epi ekri yon fraz ak I feel oswa I am pou chak. Apre sa, fè yon dyalòg kote ou mande yon zanmi “How are you feeling today?” epi reponn ak yon santiman. Eseye itilize because pou bay yon rezon.",
             [
               "Which word describes a positive feeling?",
               [
@@ -1063,10 +1063,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Simple health problems",
-            "Aprann konprann epi itilize simple health problems nan fraz ak konvèsasyon senp.",
+            "Dekri kèk sentòm komen an anglè epi mande èd avèk fraz senp.",
             "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Simple health problems. Gade egzanp sa yo epi remake kijan yo sèvi: I have a headache.; She has a cough.; My stomach hurts.; He doesn't feel well..",
             "I have a headache. · She has a cough. · My stomach hurts. · He doesn't feel well.",
-            "Chwazi egzanp sa yo: I have a headache.; She has a cough.; My stomach hurts.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Imajine w ap esplike yon pwofesè oswa yon zanmi poukisa ou pa santi w byen. Chwazi de sentòm epi ekri yon fraz pou chak. Fè yon dyalòg kout kote lòt moun nan mande “What's wrong?” epi ou reponn. Itilize egzanp imajinè sèlman.",
             [
               "Which sentence describes a headache?",
               [
@@ -1079,10 +1079,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "At the pharmacy",
-            "Aprann konprann epi itilize at the pharmacy nan fraz ak konvèsasyon senp.",
+            "Mande kote pwodwi debaz yo ye nan famasi epi mande enfòmasyon avèk respè.",
             "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou At the pharmacy. Gade egzanp sa yo epi remake kijan yo sèvi: Do you have bandages?; Where can I find tissues?; I need a thermometer..",
             "Do you have bandages? · Where can I find tissues? · I need a thermometer.",
-            "Chwazi egzanp sa yo: Do you have bandages?; Where can I find tissues?; I need a thermometer.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Jwe wòl yon kliyan nan yon famasi. Mande kote de pwodwi debaz ye epi mande anplwaye a ede w. Ekri repons anplwaye a tou. Itilize please ak thank you pou fè konvèsasyon an janti.",
             [
               "Where would you go to buy a thermometer?",
               [
@@ -1095,10 +1095,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Healthy daily habits",
-            "Aprann konprann epi itilize healthy daily habits nan fraz ak konvèsasyon senp.",
+            "Pale de abitid chak jou ki sipòte byennèt avèk present simple ak should.",
             "Pou pale de kò ak sante, aprann non pati kò, santiman ak sentòm komen. Dekri sa ou santi avèk fraz senp, epi mande èd lè sa nesesè. Nan leson sa a, w ap travay sou Healthy daily habits. Gade egzanp sa yo epi remake kijan yo sèvi: I drink water.; She washes her hands before eating.; We walk every morning.; You should get enough sleep..",
             "I drink water. · She washes her hands before eating. · We walk every morning. · You should get enough sleep.",
-            "Chwazi egzanp sa yo: I drink water.; She washes her hands before eating.; We walk every morning.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Ekri twa abitid pozitif ou fè oswa ou ta renmen mete nan woutin ou. Itilize present simple pou de abitid, epi should pou bay yon konsèy jeneral. Li fraz yo awotvwa epi verifye -s nan fraz ki gen he/she.",
             [
               "Which is a healthy daily habit?",
               [
