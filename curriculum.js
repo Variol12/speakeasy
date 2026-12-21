@@ -182,9 +182,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "The verb 'to be'",
             "Aprann itilize am, is ak are pou pale sou moun ak bagay.",
-            "Vèb to be la ede w bay enfòmasyon sou yon moun oswa yon bagay. Chwazi fòm ki mache ak sijè a: I am; he, she, it is; you, we, they are. Nan fraz negatif, mete not apre vèb la: I am not tired. She is not here. They are not ready. Pou poze kesyon, mete am/is/are devan sijè a: Are you ready? Is he a student?",
-            "I am ready. · She is happy. · They are students. · We are friends. · He is not tired. · Are you okay?",
-            "Ranpli fraz sa yo ak am, is oswa are: I ___ happy. She ___ my sister. They ___ at home. Apre sa, fè yon fraz negatif ak yon kesyon.",
+            "Vèb to be sèvi pou di kiyès yon moun ye, kijan li ye, oswa ki kote li ye. Fòm yo depann de sijè a: I am; he/she/it is; you/we/they are. Nan fraz negatif, mete not apre am/is/are: I am not tired; She is not here; They are not ready. Pou poze kesyon, mete am/is/are anvan sijè a: Are you ready? Is he a student? Repons kout yo se Yes, I am oswa No, I am not. Pa di “I is” oswa “they is”.",
+            "I am ready. · You are kind. · He is a student. · She is happy. · It is new. · We are friends. · They are at home.\nNegative: I am not tired. · She is not late.\nQuestions: Are you okay? · Is he your teacher? · Are they ready?",
+            "Ranpli twa fraz ak am, is oswa are: “I ___ happy.” “She ___ my sister.” “They ___ at home.” Apre sa, chwazi youn pou fè li negatif epi fè yon lòt tounen kesyon. Li chak fraz awotvwa, epi verifye si sijè a mache ak bon fòm vèb la.",
             [
               "Choose: They ___ friends.",
               [
@@ -198,9 +198,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Pronouns",
             "Aprann ranplase non moun ak non bagay yo ak pwonon sijè.",
-            "Pwonon sijè yo se I, you, he, she, it, we ak they. Itilize I lè w ap pale de tèt ou; you lè w ap pale ak yon moun; he pou yon gason; she pou yon fi; it pou yon bagay oswa yon bèt lè sa apwopriye; we pou ou menm ansanm ak lòt moun; they pou plizyè moun oswa bagay. Pa repete menm non an tout tan: Maria is kind. She is kind. Sonje: you ka vle di yon sèl moun oswa plizyè moun.",
-            "I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.",
-            "Ranplase non yo nan twa fraz ak bon pwonon sijè a. Pa egzanp: 'Paul is here' vin 'He is here'.",
+            "Pwonon sijè ranplase non moun oswa bagay ki fè aksyon an. I = mwen; you = ou/nou; he = li (gason); she = li (fi); it = li (bagay oswa bèt); we = nou; they = yo. Itilize pwonon an pou evite repete menm non an: “Maria is kind. She is kind.” You ka pale ak yon sèl moun oswa plizyè moun. Lè w ap chwazi he oswa she, suiv moun w ap pale de li a; pou yon bagay, itilize it.",
+            "I am a student. · You are my friend. · He is my brother. · She is a teacher. · It is a table. · We are ready. · They are happy.\nMaria is kind. She is kind. · Paul and Jean are here. They are here. · My phone is new. It is new.",
+            "Ekri twa fraz ki gen non moun oswa bagay. Apre sa, re-ekri chak fraz lè w ranplase non an ak yon pwonon sijè. Egzanp: “Paul is here” vin “He is here”; “The books are new” vin “They are new.” Li toude vèsyon yo awotvwa.",
             [
               "Which pronoun replaces 'my friends'?",
               [
@@ -214,9 +214,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "A or an",
             "Aprann chwazi ant a ak an devan yon non nan sengilye.",
-            "Itilize a devan yon son konsòn: a book, a teacher, a university. Itilize an devan yon son vwayèl: an apple, an egg, an hour. Chwa a depann de son ou tande a, pa sèlman premye lèt mo a. Apre a oswa an, non an dwe nan sengilye: a chair, an orange. Pa itilize a oswa an devan non pliryèl oswa non ki pa konte nan sans nòmal yo.",
-            "a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book",
-            "Ekri senk non an anglè. Mete a oswa an devan chak non selon premye son an. Li yo awotvwa pou verifye chwa ou.",
+            "Itilize a devan yon son konsòn: a book, a teacher, a university (/juː/ kòmanse ak son konsòn y). Itilize an devan yon son vwayèl: an apple, an egg, an hour (h la pa pwononse). Se premye son an ki enpòtan, pa sèlman premye lèt la. A ak an vini devan yon non konte nan sengilye: a chair, an orange. Pa mete yo devan non pliryèl: books, oranges.",
+            "a teacher · an orange · a house · an umbrella · a university · an hour · a red apple · an old book.\nListen for the first sound: a university starts with /y/; an hour starts with a vowel sound because the h is silent.\nSentence examples: I have a pen. · She eats an apple.",
+            "Chwazi senk non an anglè epi mete a oswa an devan chak youn. Mete omwen yon mo ki kòmanse ak son vwayèl ak youn ki gen yon lèt h ou pa pwononse. Egzanp: a bag, an egg, a university, an hour. Li yo awotvwa epi koute premye son chak mo.",
             [
               "Choose:",
               [
@@ -230,9 +230,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "Singular and plural",
             "Aprann fè diferans ant yon sèl bagay ak plizyè bagay epi fòme non pliryèl.",
-            "Yon non sengilye pale de yon sèl moun, bèt oswa bagay: one book. Yon non pliryèl pale de plis pase youn: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch oswa x souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen kèk non ki chanje nèt: child/children, man/men, woman/women, person/people. Apre yon nonb ki pi gran pase one, itilize fòm pliryèl la: three chairs. Sonje: one child, two children.",
-            "one book / two books · one bus / three buses · one box / four boxes · one child / two children · one person / many people",
-            "Mete non sa yo nan pliryèl: book, bus, dish, box, child. Apre sa, ekri de fraz: youn ak one epi youn ak yon nonb ki pi gran pase one.",
+            "Yon non sengilye pale de yon sèl bagay: one book. Yon non pliryèl pale de de oswa plis: two books. Pifò non pran -s: pen/pens, bag/bags. Non ki fini ak s, sh, ch, x oswa z souvan pran -es: bus/buses, dish/dishes, watch/watches, box/boxes. Gen non iregilye ki chanje fòm: child/children, man/men, woman/women, person/people. Sonje mete fòm pliryèl la apre two, three, four, elatriye: three chairs.",
+            "one book → two books · one pen → three pens · one bus → two buses · one box → four boxes · one child → two children · one person → many people.\nSentences: I have one notebook. · I have two notebooks. · There are three buses.",
+            "Ekri fòm pliryèl mo sa yo: book, bus, dish, box, child. Apre sa, kreye de fraz sou objè bò kote ou: youn ki sèvi ak one + non sengilye, epi youn ki sèvi ak yon nonb ki pi gran pase one + non pliryèl. Li yo awotvwa epi verifye -s, -es, oswa fòm iregilye a.",
             [
               "The plural of 'box' is…",
               [
@@ -246,9 +246,9 @@ window.SPEAKEASY_CURRICULUM = [
           [
             "There is and there are",
             "Aprann di ki moun oswa ki bagay ki prezan nan yon kote.",
-            "Itilize There is lè w ap pale de yon sèl bagay oswa yon sèl moun: There is a chair. Itilize There are lè w ap pale de plizyè bagay oswa moun: There are three chairs. Pou fè fraz negatif, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are devan there: Is there a bathroom? Are there two windows? Nan repons kout, ou ka di Yes, there is. oswa No, there aren't. Itilize a/an devan yon non konte nan sengilye.",
-            "There is a desk in my room. · There are two windows. · There isn't a television. · There aren't any students here. · Is there a kitchen? · Are there three books on the table?",
-            "Dekri chanm ou oswa sal klas ou. Ekri de fraz ak There is, de fraz ak There are, epi yon kesyon ak Is there oswa Are there.",
+            "Itilize There is pou prezante yon sèl moun oswa bagay: There is a chair. Itilize There are pou plizyè: There are three chairs. Pou di pa genyen, itilize There isn't pou sengilye ak There aren't pou pliryèl. Pou poze kesyon, mete Is oswa Are nan kòmansman: Is there a bathroom? Are there two windows? Repons kout: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+            "There is a desk in my room. · There is a window near the door. · There are two chairs. · There aren't any students here.\nQuestions: Is there a kitchen? — Yes, there is. · Are there three books on the table? — No, there aren't. There are two books.",
+            "Chwazi yon chanm oswa yon sal klas. Ekri de fraz pou bagay ki la ak There is, de fraz pou plizyè bagay ak There are, epi yon kesyon ki kòmanse ak Is there oswa Are there. Reponn kesyon pa ou a tou. Egzanp: “Is there a desk?” — “Yes, there is.”",
             [
               "___ two windows in the room.",
               [
