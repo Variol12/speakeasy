@@ -1626,10 +1626,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Weather conversations",
-            "Aprann konprann epi itilize weather conversations nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Weather conversations. Gade egzanp sa yo epi remake kijan yo sèvi: What's the weather like today?; It's sunny and warm.; It looks cloudy.; Is it going to rain?.",
-            "What's the weather like today? · It's sunny and warm. · It looks cloudy. · Is it going to rain?",
-            "Chwazi egzanp sa yo: What's the weather like today?; It's sunny and warm.; It looks cloudy.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale de kondisyon metewolojik avèk sunny, cloudy, rainy, windy ak hot/cold.",
+            "Pou mande sou tan an, di What's the weather like today? Repons yo ka It's sunny and warm, It's cloudy, oswa It's raining. Itilize It's + adjektif pou dekri kondisyon: It's windy. Itilize raining/snowing lè w ap pale de aksyon k ap fèt: It's raining. Pou pale de sa ou prevwa, mande Is it going to rain? epi reponn Yes, it is oswa No, it isn't.",
+            "What's the weather like today? · It's sunny and warm. · It looks cloudy. · Is it going to rain? · It's windy and cool.\\nA: Do you need an umbrella? B: Yes, because it's raining.",
+            "Dekri tan an nan twa sitiyasyon: yon jou solèy, yon jou lapli, ak yon jou van. Ekri yon kesyon sou tan an ak yon repons. Ajoute yon konsèy sou rad oswa akseswa ki apwopriye.",
             [
               "Which word describes rainy weather?",
               [
@@ -1642,10 +1642,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Seasons of the year",
-            "Aprann konprann epi itilize seasons of the year nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Seasons of the year. Gade egzanp sa yo epi remake kijan yo sèvi: spring; summer; autumn/fall; winter.",
-            "spring · summer · autumn/fall · winter · It is hot in summer. · Leaves change color in autumn.",
-            "Chwazi egzanp sa yo: spring; summer; autumn/fall. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen kat sezon yo epi di ki aktivite oswa kondisyon ki asosye ak yo.",
+            "Nan anpil peyi, gen kat sezon: spring (prentan), summer (ete), autumn/fall (otòn), winter (ivè). Autumn pi komen nan anglè britanik; fall pi komen nan anglè ameriken. Sèvi ak in devan sezon an: in summer, in winter. Nan kèk zòn twopikal, sezon yo pa menm jan ak kat sezon sa yo; ou ka pale tou de rainy season ak dry season. Pou dekri tan, di It is hot in summer oswa It is cool in winter.",
+            "spring · summer · autumn/fall · winter · rainy season · dry season.\\nIt is hot in summer. · Leaves change color in autumn. · It can be cold in winter. · The rainy season brings more rain.",
+            "Ekri yon fraz pou chak sezon epi ajoute yon aktivite oswa yon kondisyon metewolojik. Ajoute rainy season oswa dry season si sa pi byen dekri klima kote ou rete.",
             [
               "Which season is usually the coldest?",
               [
@@ -1658,10 +1658,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Inviting and accepting",
-            "Aprann konprann epi itilize inviting and accepting nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Inviting and accepting. Gade egzanp sa yo epi remake kijan yo sèvi: Would you like to come to my party?; Are you free on Friday?; I'd love to!; That sounds great..",
-            "Would you like to come to my party? · Are you free on Friday? · I'd love to! · That sounds great.",
-            "Chwazi egzanp sa yo: Would you like to come to my party?; Are you free on Friday?; I'd love to!. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Envite yon moun, aksepte oswa refize envitasyon avèk politès.",
+            "Pou envite yon moun, mande Would you like to come to my party? oswa Are you free on Friday? Pou aksepte, di I'd love to! oswa That sounds great. Pou refize avèk politès, di I'm sorry, I can't oswa I'd love to, but I'm busy. Ou ka mande What time does it start? pou jwenn detay. Lè ou envite, bay jou, lè ak kote si ou konnen yo.",
+            "Would you like to come to my party? · Are you free on Friday? · I'd love to! · That sounds great. · I'm sorry, I can't.\\nA: Would you like to come on Saturday? B: I'd love to. What time does it start?",
+            "Ekri de dyalòg envitasyon. Nan premye a, aksepte envitasyon epi mande ki lè li kòmanse. Nan dezyèm nan, refize avèk politès epi bay yon ti rezon. Itilize fraz natirèl.",
             [
               "Which response accepts an invitation?",
               [
@@ -1674,10 +1674,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Making simple requests",
-            "Aprann konprann epi itilize making simple requests nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Making simple requests. Gade egzanp sa yo epi remake kijan yo sèvi: Could you open the window, please?; Can I borrow your pen?; Would you mind helping me?.",
-            "Could you open the window, please? · Can I borrow your pen? · Would you mind helping me?",
-            "Chwazi egzanp sa yo: Could you open the window, please?; Can I borrow your pen?; Would you mind helping me?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Fè demann senp avèk can, could ak would you mind.",
+            "Can I…? mande pèmisyon oswa yon bagay: Can I borrow your pen? Could you…? fè demann lan pi janti: Could you open the window, please? Would you mind + verb-ing se yon lòt fason politès: Would you mind helping me? Repons natirèl pou Would you mind? se Not at all oswa Of course, pa “Yes” si ou vle di ou dakò ede. Sonje ajoute please lè sa apwopriye.",
+            "Could you open the window, please? · Can I borrow your pen? · Would you mind helping me? · Could you repeat that, please?\\nA: Would you mind closing the door? B: Not at all.",
+            "Ekri twa demann: youn ak Can I…?, youn ak Could you…?, epi youn ak Would you mind + -ing. Ekri yon repons politès pou chak. Li dyalòg la awotvwa.",
             [
               "Which is the most polite request?",
               [
@@ -1690,10 +1690,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Apologizing and responding",
-            "Aprann konprann epi itilize apologizing and responding nan fraz ak konvèsasyon senp.",
-            "Nan konvèsasyon chak jou, aprann pale de tan an, envite moun, fè demann epi mande eskiz. Chwazi ekspresyon ki adapte ak sitiyasyon an. Nan leson sa a, w ap travay sou Apologizing and responding. Gade egzanp sa yo epi remake kijan yo sèvi: I'm sorry I'm late.; I apologize for the mistake.; That's okay.; No problem..",
-            "I'm sorry I'm late. · I apologize for the mistake. · That's okay. · No problem. · Please don't worry.",
-            "Chwazi egzanp sa yo: I'm sorry I'm late.; I apologize for the mistake.; That's okay.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Eskize w, aksepte eskiz, epi reponn avèk respè.",
+            "Pou eskize w, di I'm sorry I'm late oswa I apologize for the mistake. I'm sorry pi komen nan pale chak jou; I apologize sonnen pi fòmèl. Pou aksepte eskiz, reponn That's okay, No problem, oswa Don't worry. Si ou vle esplike sa ki pase, ajoute because: I'm sorry I'm late because the bus was delayed. Pa bliye: eskiz la dwe klè, kout, epi sensè.",
+            "I'm sorry I'm late. · I apologize for the mistake. · That's okay. · No problem. · Please don't worry.\\nA: I'm sorry I forgot your book. B: That's okay. Thanks for telling me.",
+            "Ekri yon ti dyalòg kote yon moun rive anreta epi li eskize l. Ekri repons lòt moun nan. Fè yon dezyèm dyalòg kote yon moun fè yon erè epi li mande padon. Itilize de ekspresyon diferan pou eskize.",
             [
               "What is a polite response to 'I'm sorry'?",
               [
