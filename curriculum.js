@@ -521,10 +521,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Extended family members",
-            "Aprann konprann epi itilize extended family members nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Extended family members. Gade egzanp sa yo epi remake kijan yo sèvi: My niece is my brother's daughter.; My nephew is my sister's son.; My grandparents live nearby..",
-            "My niece is my brother's daughter. · My nephew is my sister's son. · My grandparents live nearby.",
-            "Chwazi egzanp sa yo: My niece is my brother's daughter.; My nephew is my sister's son.; My grandparents live nearby.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Idantifye manm fanmi elaji yo epi dekri relasyon yo an anglè.",
+            "Fanmi elaji gen ladan moun tankou niece, nephew, aunt, uncle, grandparents ak cousin. Niece se pitit fi frè oswa sè ou; nephew se pitit gason frè oswa sè ou. Grandparents vle di grandmother ak grandfather ansanm. Pou esplike relasyon an, sèvi ak possessive 's: my brother's daughter. Sonje diferans lan: niece se fi, nephew se gason.",
+            "My niece is my brother's daughter. · My nephew is my sister's son. · My aunt lives nearby. · My uncle is a teacher. · My grandparents live in Haiti. · My cousins visit us on Sunday.",
+            "Fè yon ti pyebwa fanmi imajinè. Ekri yon fraz ki sèvi ak niece, youn ak nephew, epi youn ak grandparents oswa cousin. Apre sa, esplike relasyon an nan pwòp mo ou. Ou ka itilize non envante.",
             [
               "Your sister's daughter is your…",
               [
@@ -537,10 +537,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing family relationships",
-            "Aprann konprann epi itilize describing family relationships nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Describing family relationships. Gade egzanp sa yo epi remake kijan yo sèvi: My parents live together.; My aunt is married to John.; He is my cousin.; She has two children..",
-            "My parents live together. · My aunt is married to John. · He is my cousin. · She has two children.",
-            "Chwazi egzanp sa yo: My parents live together.; My aunt is married to John.; He is my cousin.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri relasyon ant manm fanmi avèk my, his, her ak mo relasyon.",
+            "Pou dekri relasyon fanmi, ou ka sèvi ak my pou fanmi pa ou, his pou yon gason, epi her pou yon fi. My aunt is married to John vle di matant mwen marye ak John. He is my cousin idantifye relasyon yon gason; She has two children bay enfòmasyon sou pitit li. Lè w ap pale de maryaj, ekspresyon an se be married to: is married to, are married to.",
+            "My parents live together. · My aunt is married to John. · He is my cousin. · She has two children. · Her brother is my uncle. · His grandmother is kind.",
+            "Sèvi ak yon fanmi imajinè pou ekri kat fraz: youn ak my, youn ak his, youn ak her, epi youn ki sèvi ak is married to. Apre sa, esplike ki moun chak pwonon refere.",
             [
               "Complete: 'My aunt is ____ to John.'",
               [
@@ -553,10 +553,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Possessive apostrophe",
-            "Aprann konprann epi itilize possessive apostrophe nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Possessive apostrophe. Gade egzanp sa yo epi remake kijan yo sèvi: Maria's bag; my mother's car; James's phone; the teacher's desk.",
-            "Maria's bag · my mother's car · James's phone · the teacher's desk · the students' books.",
-            "Chwazi egzanp sa yo: Maria's bag; my mother's car; James's phone. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Montre kiyès ki posede yon bagay avèk apostwòf ak s.",
+            "Apostwòf + s ('s) montre yon bagay ki pou yon moun: Maria's bag vle di sak Maria a; my mother's car vle di machin manman mwen an. Pou yon sèl moun oswa yon sèl bagay ki posede, mete 's apre non pwopriyetè a. Pou pliryèl ki deja fini ak s, mete apostwòf la apre s: the students' books. Si non pliryèl la pa fini ak s, tankou children, ajoute 's: children's toys.",
+            "Maria's bag · my mother's car · James's phone · the teacher's desk · the students' books · the children's toys.\nMaria's book is blue. · The teachers' room is upstairs. · The children's games are outside.",
+            "Ekri twa gwoup mo ki montre posesyon: youn pou yon moun (Maria's book), youn pou plizyè moun ki fini ak s (the students' books), epi youn pou children (children's toys). Apre sa, fè yon fraz konplè ak chak gwoup.",
             [
               "Which phrase shows the bag belongs to Maria?",
               [
@@ -569,10 +569,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Family celebrations",
-            "Aprann konprann epi itilize family celebrations nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Family celebrations. Gade egzanp sa yo epi remake kijan yo sèvi: Happy birthday!; Congratulations on your graduation!; Would you like to come to the party?.",
-            "Happy birthday! · Congratulations on your graduation! · Would you like to come to the party?",
-            "Chwazi egzanp sa yo: Happy birthday!; Congratulations on your graduation!; Would you like to come to the party?. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Swete moun bon fèt, felisite yo, epi envite yo nan yon selebrasyon.",
+            "Pou anivèsè nesans, di Happy birthday! Pou felisite yon moun, di Congratulations on your graduation oswa Congratulations on your new job. Itilize congratulations on + non oswa fòm -ing. Pou envite yon moun, mande Would you like to come to the party? Moun nan ka aksepte avèk I'd love to oswa refize avèk I'm sorry, I can't. Sèvi ak yon ton cho ak respè.",
+            "Happy birthday! · Congratulations on your graduation! · Congratulations on your new job! · Would you like to come to the party? · I'd love to! · I'm sorry, I can't.\nDialogue: A: Would you like to come to my birthday party on Saturday? B: I'd love to. Thank you for inviting me!",
+            "Imajine yon zanmi gradye epi yon lòt zanmi ap fete anivèsè li. Ekri yon fraz pou felisite chak moun. Apre sa, envite yon moun nan yon fèt epi ekri yon repons ki aksepte oswa ki refize avèk politès.",
             [
               "What do you say to someone who has graduated?",
               [
@@ -585,10 +585,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Talking about pets",
-            "Aprann konprann epi itilize talking about pets nan fraz ak konvèsasyon senp.",
-            "Mo fanmi yo montre relasyon ant moun. Aprann non chak relasyon epi sèvi ak my, his oswa her pou montre kiyès moun nan ye parapò ak ou oswa yon lòt moun. Nan leson sa a, w ap travay sou Talking about pets. Gade egzanp sa yo epi remake kijan yo sèvi: I have a dog named Max.; My cat likes sleeping.; Their rabbit is white.; The bird can sing..",
-            "I have a dog named Max. · My cat likes sleeping. · Their rabbit is white. · The bird can sing.",
-            "Chwazi egzanp sa yo: I have a dog named Max.; My cat likes sleeping.; Their rabbit is white.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen bèt kay epi dekri aparans yo ak abitid yo.",
+            "Pets se bèt moun kenbe lakay yo, tankou dog, cat, rabbit oswa bird. Pou pale de bèt ou genyen, di I have a dog. Pou bay non li, di I have a dog named Max. Sèvi ak my oswa their pou montre kiyès bèt la ye. Ou ka dekri koulè, gwosè, oswa abitid li: My cat is black. It likes sleeping. It ka sèvi pou pale de bèt la lè ou pa bezwen di he oswa she.",
+            "I have a dog named Max. · My cat likes sleeping. · Their rabbit is white. · The bird can sing. · Our fish is small. · It likes clean water.\nDialogue: A: Do you have a pet? B: Yes, I have a cat. A: What is its name? B: Its name is Luna.",
+            "Chwazi yon bèt kay, reyèl oswa imajinè. Ekri non bèt la, koulè li, ak yon bagay li renmen fè. Sèvi ak twa fraz anglè: “I have a…”, “It is…”, ak “It likes…”. Apre sa, pratike reponn “Do you have a pet?”",
             [
               "Which animal is commonly kept as a pet?",
               [
@@ -606,10 +606,10 @@ window.SPEAKEASY_CURRICULUM = [
         "lessons": [
           [
             "Rooms in a house",
-            "Aprann konprann epi itilize rooms in a house nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Rooms in a house. Gade egzanp sa yo epi remake kijan yo sèvi: The bed is in the bedroom.; We cook in the kitchen.; The sofa is in the living room.; The shower is in the bathroom..",
-            "The bed is in the bedroom. · We cook in the kitchen. · The sofa is in the living room. · The shower is in the bathroom.",
-            "Chwazi egzanp sa yo: The bed is in the bedroom.; We cook in the kitchen.; The sofa is in the living room.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen chanm nan yon kay epi di ki aktivite moun fè ladan yo.",
+            "Chak chanm gen yon fonksyon. Bedroom se chanm kote moun dòmi; kitchen se kote yo prepare manje; living room se kote fanmi an chita ansanm; bathroom se kote gen douch oswa twalèt. Sèvi ak in the pou di yon bagay oswa yon aktivite fèt andedan yon chanm: We cook in the kitchen. Pou mande kote yon bagay ye, di Where is the bed? Reponn The bed is in the bedroom.",
+            "The bed is in the bedroom. · We cook in the kitchen. · The sofa is in the living room. · The shower is in the bathroom. · I study in my room. · We eat in the dining room.",
+            "Fè yon lis kat chanm lakay ou oswa nan yon kay imajinè. Pou chak chanm, ekri yon aktivite ki fèt ladan l. Sèvi ak “in the” nan chak fraz, epi reponn kesyon “Where do you cook?” oswa “Where do you sleep?”",
             [
               "Where do people usually cook?",
               [
@@ -622,10 +622,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Furniture",
-            "Aprann konprann epi itilize furniture nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Furniture. Gade egzanp sa yo epi remake kijan yo sèvi: There is a sofa in the living room.; The lamp is beside the bed.; We eat at the dining table..",
-            "There is a sofa in the living room. · The lamp is beside the bed. · We eat at the dining table.",
-            "Chwazi egzanp sa yo: There is a sofa in the living room.; The lamp is beside the bed.; We eat at the dining table.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Idantifye mèb epi dekri kote yo ye avèk prepozisyon debaz.",
+            "Furniture vle di mèb. Egzanp: sofa, chair, table, bed, desk, lamp ak bookshelf. Pou dekri pozisyon yo, sèvi ak prepozisyon: beside = bò kote; next to = toupre; under = anba; on = sou; in front of = devan. Itilize There is pou yon sèl mèb epi There are pou plizyè: There is a sofa. There are two chairs.",
+            "There is a sofa in the living room. · The lamp is beside the bed. · The books are on the shelf. · The shoes are under the bed. · The table is in front of the window.",
+            "Chwazi twa mèb epi dekri kote yo ye avèk beside, under, on oswa in front of. Ekri omwen yon fraz ak There is ak youn ak There are. Apre sa, esplike kote yon mèb ye tankou w ap ede yon moun jwenn li.",
             [
               "Which item is furniture?",
               [
@@ -638,10 +638,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Household appliances",
-            "Aprann konprann epi itilize household appliances nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Household appliances. Gade egzanp sa yo epi remake kijan yo sèvi: The refrigerator keeps food cold.; We wash clothes in the washing machine.; Heat soup in the microwave..",
-            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · Heat soup in the microwave.",
-            "Chwazi egzanp sa yo: The refrigerator keeps food cold.; We wash clothes in the washing machine.; Heat soup in the microwave.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Nonmen aparèy elektrik nan kay epi esplike sa yo sèvi fè.",
+            "Household appliances se aparèy ki ede nan travay chak jou lakay. A refrigerator kenbe manje frèt; a washing machine lave rad; a microwave chofe manje; a stove sèvi pou kwit manje. Itilize the lè w ap pale de yon aparèy espesifik: The refrigerator is in the kitchen. Pou esplike fonksyon li, sèvi ak vèb nan present simple: It keeps food cold. We wash clothes in it.",
+            "The refrigerator keeps food cold. · We wash clothes in the washing machine. · We wash clothes in the washing machine. · Heat soup in the microwave. · The stove cooks food. · The fan moves air.",
+            "Chwazi twa aparèy lakay. Pou chak, ekri non li ak yon fraz ki esplike fonksyon li. Egzanp: “A fan moves air.” Apre sa, fè yon ti devinèt: dekri fonksyon yon aparèy san w pa bay non li, epi kite yon lòt moun devine.",
             [
               "Which appliance washes clothes?",
               [
@@ -654,10 +654,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Describing a home",
-            "Aprann konprann epi itilize describing a home nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Describing a home. Gade egzanp sa yo epi remake kijan yo sèvi: Our apartment is bright and comfortable.; The kitchen is clean.; My room is small but quiet..",
-            "Our apartment is bright and comfortable. · The kitchen is clean. · My room is small but quiet.",
-            "Chwazi egzanp sa yo: Our apartment is bright and comfortable.; The kitchen is clean.; My room is small but quiet.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Dekri yon kay oswa yon chanm avèk adjektif senp ak fraz konplè.",
+            "Pou dekri yon kay, itilize adjektif tankou big, small, clean, quiet, bright, comfortable ak beautiful. Adjektif vini anvan non an (a small room) oswa apre vèb be (The room is small). But konekte de lide ki diferan: My room is small but quiet. Ou ka dekri yon kay avèk de oswa twa fraz kout.",
+            "Our apartment is bright and comfortable. · The kitchen is clean. · My room is small but quiet. · The house has a large garden. · The living room is bright.",
+            "Chwazi yon kay reyèl oswa imajinè. Dekri li avèk twa adjektif, epi ekri twa fraz konplè sou chanm yo. Eseye itilize but pou konekte de lide: “My room is small but comfortable.” Li deskripsyon an awotvwa.",
             [
               "Choose the adjective in 'a comfortable home'.",
               [
@@ -670,10 +670,10 @@ window.SPEAKEASY_CURRICULUM = [
           ],
           [
             "Household chores",
-            "Aprann konprann epi itilize household chores nan fraz ak konvèsasyon senp.",
-            "Pou pale de kay, aprann non chanm, mèb ak aparèy yo. Sèvi ak fraz ki montre kote bagay yo ye, epi dekri kay la avèk adjektif senp. Nan leson sa a, w ap travay sou Household chores. Gade egzanp sa yo epi remake kijan yo sèvi: I make my bed every morning.; She washes the dishes.; We sweep the floor.; He takes out the trash..",
-            "I make my bed every morning. · She washes the dishes. · We sweep the floor. · He takes out the trash.",
-            "Chwazi egzanp sa yo: I make my bed every morning.; She washes the dishes.; We sweep the floor.. Repete egzanp yo awotvwa. Apre sa, kreye twa nouvo fraz pa ou ki sèvi ak menm mo oswa estrikti yo. Fè yon ti dyalòg oswa yon sitiyasyon kote ou ta itilize yo nan lavi reyèl. Finalman, li fraz ou yo san w pa gade egzanp yo.",
+            "Pale sou travay nan kay epi di konbyen fwa ou fè yo.",
+            "Household chores se travay moun fè pou kenbe kay la pwòp ak òganize. Ekspresyon komen yo se make the bed, wash the dishes, sweep the floor, clean the room ak take out the trash. Nan present simple, he/she/it pran -s sou vèb la: She washes; He takes. Pou pale de frekans, ajoute every day, every morning, sometimes oswa on weekends.",
+            "I make my bed every morning. · She washes the dishes after dinner. · We sweep the floor on Saturdays. · He takes out the trash. · They clean the kitchen every day.",
+            "Ekri twa travay ou fè lakay oswa travay yon moun nan yon kay imajinè fè. Sèvi ak yon fraz ak I, youn ak he/she, epi youn ak we/they. Ajoute yon mo frekans tankou every day oswa on weekends. Tcheke -s sou vèb he/she.",
             [
               "Which phrase means cleaning plates and cups?",
               [
