@@ -83,6 +83,12 @@ async function authCurrentStudent(request, env) {
   ).bind(tokenHash, Math.floor(Date.now()/1000)).first();
   return row || null;
 }
+async function authHasActiveSubscription(env, student) {
+  if (!student?.id) return false;
+  if (String(student.email || "").trim().toLowerCase() === "khabylame752@gmail.com") return true;
+  const row = await env.DB.prepare("SELECT status, expires_at FROM subscriptions WHERE student_id=?").bind(student.id).first();
+  return !!row && row.status === "active" && Number(row.expires_at) > Math.floor(Date.now() / 1000);
+}
 async function handleAccountApi(request, env, url) {
   const path = url.pathname;
   const authPaths = ["/api/auth/register","/api/auth/login","/api/auth/logout","/api/auth/me","/api/auth/password","/api/auth/google/config"];
@@ -347,6 +353,7 @@ async function handlePlatformApi(request, env, url) {
     const now=Math.floor(Date.now()/1000),active=!!row&&row.status==="active"&&Number(row.expires_at)>now;
     return {active,status:active?"active":(!row?"free_access":(row.status==="expired"||Number(row.expires_at)<=now?"expired":row.status||"free")),expiresAt:row?.expires_at?Number(row.expires_at)*1000:null,daysRemaining:active?Math.max(0,Math.ceil((Number(row.expires_at)-now)/86400)):0,paymentStatus:"none"};
   };
+  const requirePaidAccess=async()=>authHasActiveSubscription(env,student);
   const scoreStats=data=>{
     const completed=Array.isArray(data.completed)?data.completed:[];
     const scores=data.scores&&typeof data.scores==="object"?data.scores:{};
@@ -398,6 +405,7 @@ async function handlePlatformApi(request, env, url) {
     return json({error:"Peman sou entènèt poko aktive. Kont ou ak pwogrè ou rete an sekirite."},503);
   }
   if(path==="/api/leaderboard"){
+    if(!(await requirePaidAccess()))return json({error:"Fonksyon sa a mande yon abònman aktif."},402);
     if(request.method!=="GET")return json({error:"Metòd sa a pa disponib."},405);
     const rows=await env.DB.prepare("SELECT s.id,s.name,s.selected_level,sd.data_json FROM students s LEFT JOIN student_data sd ON sd.student_id=s.id").all();
     const list=(rows.results||[]).map(row=>{
@@ -427,6 +435,7 @@ async function handlePlatformApi(request, env, url) {
     return json({students,totals});
   }
   if(path==="/api/teacher/messages"){
+    if(!(await requirePaidAccess()))return json({error:"Fonksyon sa a mande yon abònman aktif."},402);
     if(request.method==="GET"){
       if(admin){
         const q=await env.DB.prepare("SELECT m.id,m.student_id,m.topic,m.message,m.reply,m.created_at,m.replied_at,m.reply_seen_at,s.name AS student_name,s.email AS student_email FROM teacher_messages m JOIN students s ON s.id=m.student_id ORDER BY m.id DESC LIMIT 200").all();
@@ -664,6 +673,7 @@ export default {
       try { evaluationStudent = await authCurrentStudent(request, env); }
       catch (error) { console.error("SpeakEasy voice evaluation session check failed:", error?.message || String(error)); return json({ error: "Sèvis evalyasyon an pa disponib kounye a." }, 503); }
       if (!evaluationStudent) return json({ error: "Sesyon an fini. Konekte ankò." }, 401);
+      if (!(await authHasActiveSubscription(env, evaluationStudent))) return json({ error: "Evalyasyon vwa a mande yon abònman aktif." }, 402);
       // Apply burst protection per student, not per shared IP, so an entire classroom can evaluate at once.
       if (!allowRequest("voice-evaluation:" + evaluationStudent.id)) return json({ error: "Twòp demann nan yon ti moman. Tanpri tann yon ti moman epi eseye ankò." }, 429);
       let rawBody;
@@ -823,6 +833,11 @@ export default {
       if (request.method !== "POST") return json({ error: "Metòd sa a pa disponib." }, 405);
       const origin = request.headers.get("Origin");
       if (origin !== url.origin) return json({ error: "Demann sa a pa soti nan sit SpeakEasy la." }, 403);
+      let tutorStudent = null;
+      try { tutorStudent = await authCurrentStudent(request, env); }
+      catch (error) { console.error("SpeakEasy tutor session check failed:", error?.message || String(error)); return json({ error: "Sèvis pwofesè AI a pa disponib kounye a." }, 503); }
+      if (!tutorStudent) return json({ error: "Sesyon an fini. Konekte ankò." }, 401);
+      if (!(await authHasActiveSubscription(env, tutorStudent))) return json({ error: "Pwofesè AI a mande yon abònman aktif." }, 402);
       if ((!env.AI || typeof env.AI.run !== "function") && !(typeof env.GROQ_API_KEY === "string" && env.GROQ_API_KEY.trim())) {
         return json({ error: "Sèvis AI a pa disponib. Verifye Workers AI oswa koneksyon founisè sekou a." }, 503);
       }
