@@ -450,7 +450,7 @@ async function handlePlatformApi(request, env, url) {
             if(d.status==="completed"){
               if(Number(d.amount)!==Number(pending.amount)||(d.method&&d.method!==pending.payment_method))return json({error:"Detay peman an pa koresponn ak tranzaksyon SpeakEasy la."},409);
               await mccCompletePayment(env,pending.reference,d.amount,d.method||null);
-            }else if(d.status==="failed"){
+            }else if(d.status==="failed"||d.status==="cancelled"){
               await env.DB.prepare("UPDATE payments SET status='failed',updated_at=datetime('now') WHERE reference=? AND status IN ('pending','processing')").bind(pending.reference).run();
             }
           }
@@ -474,7 +474,7 @@ async function handlePlatformApi(request, env, url) {
     catch(error){await env.DB.prepare("UPDATE payments SET status='failed',updated_at=datetime('now') WHERE reference=?").bind(reference).run();console.error("MonCashConnect create request failed:",error?.message||String(error));return json({error:"Nou pa kapab konekte ak sèvis peman an kounye a. Eseye ankò."},502)}
     const d=await r.json().catch(()=>({}));
     if(!r.ok||!d.paymentUrl){await env.DB.prepare("UPDATE payments SET status='failed',updated_at=datetime('now') WHERE reference=?").bind(reference).run();console.error("MonCashConnect rejected payment creation:",r.status,d?.error||d?.message||"unknown");return json({error:d.message||d.error||"MonCashConnect pa t kapab kreye peman an. Verifye domain otorize pwojè a."},502)}
-    await env.DB.prepare("UPDATE payments SET payment_url=?,status='processing',updated_at=datetime('now') WHERE reference=?").bind(d.paymentUrl,reference).run();
+    await env.DB.prepare("UPDATE payments SET payment_url=?,status=CASE WHEN status='completed' THEN 'completed' ELSE 'processing' END,updated_at=datetime('now') WHERE reference=?").bind(d.paymentUrl,reference).run();
     return json({paymentUrl:d.paymentUrl,reference,testMode:d.livemode===false,expiresAt:d.expiresAt||null,provider:"moncashconnect"});
   }
   if(path==="/api/leaderboard"){
