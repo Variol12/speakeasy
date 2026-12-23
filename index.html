@@ -1395,7 +1395,7 @@ function getLesson(id){
  return item;
 }
 
-function isPaidFeaturePage(target){const freePages=new Set(["dashboard","subscription","chooseLevel","lessons","profile","category","communityChat","speakEasyUpdates","studentBoard","teacherContact"]);return !freePages.has(String(target||""))}
+function isPaidFeaturePage(target){target=String(target||"");if(target==="category")return !["learn","community"].includes(String(activeCategory||""));const freePages=new Set(["dashboard","subscription","chooseLevel","courses","lessons","profile","communityChat","speakEasyUpdates","studentBoard","teacherContact"]);return !freePages.has(target)}
 function showPaymentGateModal(){
  if(isAdminUser()||hasActiveSubscription())return;
  if(!subscriptionState?.loaded){refreshSubscription().then(()=>{if(!hasActiveSubscription())showPaymentGateModal()}).catch(error=>toast(error.message||'Nou pa kapab verifye abònman an kounye a.'));return;}
