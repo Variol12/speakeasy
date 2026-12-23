@@ -1795,8 +1795,8 @@ function subscriptionPage(){
  const renewalNotice=freeAccess?'':active&&daysLeft<=7?'<div class="subscription-renewal-warning" role="status"><b>Abònman ou ap fini byento.</b><span>Li ap fini nan '+daysLeft+' jou ('+expiryLabel+'). Renouvle kounye a pou kontinye aprann san entèripsyon.</span></div>':active?'<div class="subscription-renewal-info"><b>Tout bagay anfòm!</b><span>Abònman ou rete aktif pandan '+daysLeft+' jou ankò.</span></div>':'';
  const showPlans=!freeAccess&&(!active||daysLeft<=7);
  const planMarkup=showPlans?'<div class="subscription-plans">'+plans.map(plan=>'<article class="subscription-plan '+(plan.featured?'featured':'')+'">'+(plan.featured?'<span class="subscription-best">PLAN ANYÈL</span>':'')+'<div class="subscription-plan-title">'+plan.name+'</div><div class="subscription-price">'+plan.priceText+'</div><div class="subscription-duration">'+plan.duration+' aksè</div><div class="subscription-payment-label">Peye ak</div><button class="subscription-pay-button moncash" type="button" onclick="selectSubscriptionPayment(\''+plan.id+'\',\'moncash\')"><span style="display:flex;align-items:center;gap:10px"><img src="https://tranzak.co/images/moncash.jpg" alt="MonCash" style="width:30px;height:30px;object-fit:cover;border-radius:7px"><span>MonCash</span></span><span>→</span></button><button class="subscription-pay-button natcash" type="button" onclick="selectSubscriptionPayment(\''+plan.id+'\',\'natcash\')"><span style="display:flex;align-items:center;gap:10px"><img src="https://tranzak.co/images/natcash-logo.jpg" alt="NatCash" style="width:30px;height:30px;object-fit:cover;border-radius:7px"><span>NatCash</span></span><span>→</span></button></article>').join('')+'</div>':'<div class="subscription-active-note">Ou deja gen yon plan aktif. Ou kapab retounen aprann; opsyon renouvèlman an ap parèt lè plan an rive nan dènye 7 jou li yo.</div>';
- const checkButton=!active&&paymentPending?'<button class="btn secondary subscription-check-button" type="button" onclick="checkTranzakPayment()">Mwen deja peye — verifye peman</button>':'';
- return '<div class="subscription-page"><button class="back" type="button" onclick="goBack()">← Retounen nan paj anvan an</button><div class="subscription-heading"><div class="eyebrow">SPEAKEASY · ABÒNMAN</div><h1>Chwazi plan ou</h1><p>Chwazi dire aksè ki pi bon pou ou.</p></div>'+status+renewalNotice+planMarkup+checkButton+'<p class="subscription-note">Peman yo dwe konfime pa Tranzak anvan nenpòt abònman aktive. Pwogrè ak kont elèv ou yo rete an sekirite.</p></div>';
+ const checkButton=!active&&paymentPending?'<button class="btn secondary subscription-check-button" type="button" onclick="checkMonCashConnectPayment()">Mwen deja peye — verifye peman</button>':'';
+ return '<div class="subscription-page"><button class="back" type="button" onclick="goBack()">← Retounen nan paj anvan an</button><div class="subscription-heading"><div class="eyebrow">SPEAKEASY · ABÒNMAN</div><h1>Chwazi plan ou</h1><p>Chwazi dire aksè ki pi bon pou ou.</p></div>'+status+renewalNotice+planMarkup+checkButton+'<p class="subscription-note">Peman yo dwe konfime otomatikman pa MonCashConnect anvan nenpòt abònman aktive. Pwogrè ak kont elèv ou yo rete an sekirite.</p></div>';
 }
 async function selectSubscriptionPayment(planId,method){
  const buttons=document.querySelectorAll('.subscription-pay-button');buttons.forEach(button=>button.disabled=true);
@@ -1804,17 +1804,6 @@ async function selectSubscriptionPayment(planId,method){
   const response=await fetch('/api/payments/tranzak/create',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({method,planId})});
   const result=await response.json().catch(()=>({}));
   if(!response.ok||!result.paymentUrl)throw new Error(result.error||'Nou pa t kapab kòmanse peman an.');
-  if(result.testMode){
-   if(method==='moncash'){
-    const verify=await fetch('/api/payments/tranzak/refresh',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:'{}'});
-    const state=await verify.json().catch(()=>({}));
-    if(!verify.ok)throw new Error(state.error||'Nou pa t kapab verifye peman tès la.');
-    if(state.active){subscriptionState={...state,loaded:true};['freeTrialPaymentOverlay','paymentGateOverlay'].forEach(id=>{const overlay=document.getElementById(id);if(overlay)overlay.remove()});toast('Peman tès la konfime.');render();return;}
-   }
-   toast('Tranzak toujou nan mòd tès. Pa gen lajan reyèl ki deplase.');
-   if(method==='natcash'&&result.paymentUrl&&new URL(result.paymentUrl,location.origin).origin!==location.origin)window.location.assign(result.paymentUrl);
-   return;
-  }
   window.location.assign(result.paymentUrl);
  }catch(error){toast(error.message||'Peman an pa t kapab kòmanse.')}
  finally{buttons.forEach(button=>button.disabled=false)}
@@ -2397,8 +2386,8 @@ async function refreshSubscription(checkPending=false){
  if(subscriptionState.active){['freeTrialPaymentOverlay','paymentGateOverlay'].forEach(id=>{const overlay=document.getElementById(id);if(overlay)overlay.remove()})}
  return hasActiveSubscription();
 }
-async function checkTranzakPayment(){
- const button=document.querySelector('.subscription-check-button')||document.getElementById('checkTranzakPayment');if(button){button.disabled=true;button.textContent='N ap verifye peman an…'}
+async function checkMonCashConnectPayment(){
+ const button=document.querySelector('.subscription-check-button')||document.getElementById('checkMonCashConnectPayment');if(button){button.disabled=true;button.textContent='N ap verifye peman an…'}
  try{const active=await refreshSubscription(true);if(active){toast('Peman konfime. Abònman ou aktive.');render()}else toast('Peman an poko konfime. Eseye verifye ankò nan kèk moman.')}
  catch(error){toast(error.message||'Nou pa t kapab verifye peman an.')}
  finally{if(button){button.disabled=false;button.textContent='Mwen deja peye — verifye peman'}}
@@ -2409,16 +2398,8 @@ function showFreeTrialPaymentModal(){if(isAdminUser()||hasActiveSubscription())r
 async function selectFreeTrialPayment(method){
  const buttons=document.querySelectorAll('.free-trial-method');buttons.forEach(button=>button.disabled=true);
  try{
-  const response=await fetch('/api/payments/tranzak/create',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({method})});
+  const response=await fetch('/api/payments/tranzak/create',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({method,planId:'month1'})});
   const result=await response.json();if(!response.ok||!result.paymentUrl)throw new Error(result.error||'Unable to start payment.');
-  // MonCash test payments are simulated by Tranzak; its sandbox payment_url is intentionally inert.
-  if(method==='moncash'&&result.testMode){
-   const verify=await fetch('/api/payments/tranzak/refresh',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:'{}'});
-   const state=await verify.json();if(!verify.ok)throw new Error(state.error||'Could not verify the sandbox payment.');
-   if(state.active){const overlay=document.getElementById('freeTrialPaymentOverlay');if(overlay)overlay.remove();toast('Sandbox payment confirmed. Your 30-day subscription is active.');render();return;}
-   toast('MonCash sandbox payment was created. Confirmation is still pending; tap “I have paid — check status” to verify again.');
-   buttons.forEach(button=>button.disabled=false);return;
-  }
   window.location.assign(result.paymentUrl);
  }catch(error){toast(error.message||'Payment could not be started.');buttons.forEach(button=>button.disabled=false)}
 }
