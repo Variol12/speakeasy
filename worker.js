@@ -1017,7 +1017,7 @@ export default {
     const assetRequest = adminShell ? new Request(new URL("/", url), { method: "GET", headers: request.headers }) : request;
     const assetResponse = await env.ASSETS.fetch(assetRequest);
     if (request.method === "GET" && (adminShell || url.pathname === "/" || url.pathname === "/index.html") && (assetResponse.headers.get("content-type") || "").includes("text/html")) {
-      let page = await assetResponse.text();
+      let page = SPEAKEASY_INDEX_HTML || await assetResponse.text();
       const originalPage = page;
       const paymentPatchApplied = false;
       const adminStart = page.indexOf("function adminPage(){");
