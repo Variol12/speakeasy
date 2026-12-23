@@ -440,7 +440,7 @@ async function handlePlatformApi(request, env, url) {
   if(path==="/api/student/subscription"||path==="/api/payments/tranzak/refresh"){
     if(request.method!=="GET"&&request.method!=="POST")return json({error:"Metòd sa a pa disponib."},405);
     if(path==="/api/payments/tranzak/refresh"&&request.method==="POST"){
-      const pending=await env.DB.prepare("SELECT reference,amount,payment_method FROM payments WHERE student_id=? AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
+      const pending=await env.DB.prepare("SELECT reference,amount,payment_method FROM payments WHERE student_id=? AND provider='moncashconnect' AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(student.id).first();
       const secret=env.MONCASHCONNECT_SECRET_KEY||env.MCC_SECRET||"";
       if(pending&&secret){
         try{
