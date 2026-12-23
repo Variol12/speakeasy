@@ -297,8 +297,8 @@ async function sendSpeakEasyPushSafely(env,payload,excludeStudentId=null,targetS
 
 const MCC_PLAN_DAYS={150:30,300:60,450:90,1800:365,500:30,1000:60,1500:90,6000:365};
 async function mccCompletePayment(env,reference,amount,method){
- const p=await env.DB.prepare("SELECT student_id,amount,payment_method FROM payments WHERE reference=? LIMIT 1").bind(reference).first();
- if(!p)return {ok:false,ignored:true};
+ const p=await env.DB.prepare("SELECT student_id,amount,payment_method,provider FROM payments WHERE reference=? LIMIT 1").bind(reference).first();
+ if(!p||p.provider!=='moncashconnect')return {ok:false,ignored:true};
  if(Number(p.amount)!==Number(amount)||(method&&p.payment_method!==method))return {ok:false,mismatch:true};
  const days=MCC_PLAN_DAYS[Number(p.amount)];if(!days)return {ok:false,mismatch:true};
  const now=Math.floor(Date.now()/1000),grantAt=new Date(now*1000).toISOString();
@@ -324,8 +324,8 @@ async function handleMonCashConnectWebhook(request,env){
  if(!await mccWebhookSignatureValid(request,raw,secret))return json({error:"Invalid webhook signature."},401);
  let event;try{event=JSON.parse(new TextDecoder().decode(raw))}catch{return json({error:"Invalid webhook payload."},400)}
  const reference=String(event.reference||"");if(!reference||reference.length>100)return json({error:"Invalid payment reference."},400);
- const p=await env.DB.prepare("SELECT amount,payment_method FROM payments WHERE reference=? LIMIT 1").bind(reference).first();
- if(!p)return json({ok:true,ignored:true});
+ const p=await env.DB.prepare("SELECT amount,payment_method,provider FROM payments WHERE reference=? LIMIT 1").bind(reference).first();
+ if(!p||p.provider!=='moncashconnect')return json({ok:true,ignored:true});
  if(Number(event.amount)!==Number(p.amount)||(event.method&&event.method!==p.payment_method))return json({error:"Payment details mismatch."},400);
  if(event.event==="payment.completed"&&event.status==="completed"){
   const result=await mccCompletePayment(env,reference,event.amount,event.method||null);
@@ -390,7 +390,7 @@ async function handlePlatformApi(request, env, url) {
   };
   const subscription=async id=>{
     const row=await env.DB.prepare("SELECT status,starts_at,expires_at FROM subscriptions WHERE student_id=?").bind(id).first();
-    const pending=await env.DB.prepare("SELECT status FROM payments WHERE student_id=? AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(id).first();
+    const pending=await env.DB.prepare("SELECT status FROM payments WHERE student_id=? AND provider='moncashconnect' AND status IN ('pending','processing') ORDER BY created_at DESC LIMIT 1").bind(id).first();
     const now=Math.floor(Date.now()/1000),active=!!row&&row.status==="active"&&Number(row.expires_at)>now;
     return {active,status:active?"active":(!row?"free_access":(row.status==="expired"||Number(row.expires_at)<=now?"expired":row.status||"free")),expiresAt:row?.expires_at?Number(row.expires_at)*1000:null,daysRemaining:active?Math.max(0,Math.ceil((Number(row.expires_at)-now)/86400)):0,paymentStatus:pending?.status||"none"};
   };
@@ -468,7 +468,7 @@ async function handlePlatformApi(request, env, url) {
     const secret=env.MONCASHCONNECT_SECRET_KEY||env.MCC_SECRET||"";
     if(!secret.startsWith("sk_test_proj_")&&!secret.startsWith("sk_proj_"))return json({error:"Kle MonCashConnect la pa konfigire kòrèkteman sou sèvè a."},503);
     const reference=crypto.randomUUID();
-    await env.DB.prepare("INSERT INTO payments(id,student_id,reference,transaction_id,amount,currency,payment_method,status) VALUES(?,?,?,?,?,'HTG',?,'pending')").bind(crypto.randomUUID(),student.id,reference,reference,amount,method).run();
+    await env.DB.prepare("INSERT INTO payments(id,student_id,reference,transaction_id,amount,currency,payment_method,status,provider) VALUES(?,?,?,?,?,'HTG',?,'pending','moncashconnect')").bind(crypto.randomUUID(),student.id,reference,reference,amount,method).run();
     const origin=url.origin,payload={amount,referenceId:reference,method,returnUrl:origin+"/?payment_return=1&reference="+encodeURIComponent(reference),customerEmail:student.email,customerName:student.name};
     let r;try{r=await fetch("https://api.moncashconnect.com/v1/pay-create",{method:"POST",headers:{Authorization:"Bearer "+secret,Origin:origin,"Content-Type":"application/json","Idempotency-Key":reference},body:JSON.stringify(payload)})}
     catch(error){await env.DB.prepare("UPDATE payments SET status='failed',updated_at=datetime('now') WHERE reference=?").bind(reference).run();console.error("MonCashConnect create request failed:",error?.message||String(error));return json({error:"Nou pa kapab konekte ak sèvis peman an kounye a. Eseye ankò."},502)}
