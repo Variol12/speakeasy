@@ -1395,7 +1395,7 @@ function getLesson(id){
  return item;
 }
 
-function isPaidFeaturePage(target){const freePages=new Set(["dashboard","subscription","chooseLevel","lessons","profile","communityChat"]);return !freePages.has(String(target||""))}
+function isPaidFeaturePage(target){const freePages=new Set(["dashboard","subscription","chooseLevel","lessons","profile","category","communityChat","speakEasyUpdates","studentBoard","teacherContact","aiTutor","leaderboard"]);return !freePages.has(String(target||""))}
 function showPaymentGateModal(){
  if(isAdminUser()||hasActiveSubscription())return;
  if(!subscriptionState?.loaded){refreshSubscription().then(()=>{if(!hasActiveSubscription())showPaymentGateModal()}).catch(error=>toast(error.message||'Nou pa kapab verifye abònman an kounye a.'));return;}
@@ -1788,7 +1788,7 @@ function vocabularyTestPage(){const history=store.get("vocabTestHistory",[]),bes
 function pageHead(kicker,title,desc,action){return '<div class="greeting"><div><div class="eyebrow">'+kicker+'</div><h1>'+title+'</h1><p>'+desc+'</p></div>'+(action||'')+'</div>'}
 function subscriptionPage(){
  const plans=[{id:'month1',name:'1 Mwa',duration:'30 jou',priceText:'150 HTG'},{id:'month2',name:'2 Mwa',duration:'60 jou',priceText:'300 HTG'},{id:'month3',name:'3 Mwa',duration:'90 jou',priceText:'450 HTG'},{id:'year1',name:'1 Ane',duration:'12 mwa',priceText:'1,800 HTG',featured:true}];
- const active=!!subscriptionState?.active,freeAccess=false,daysLeft=Number(subscriptionState?.daysRemaining)||0,expiresAt=Number(subscriptionState?.expiresAt)||0;
+ const active=!!subscriptionState?.active,freeAccess=subscriptionState?.status==='free_access',daysLeft=Number(subscriptionState?.daysRemaining)||0,expiresAt=Number(subscriptionState?.expiresAt)||0;
  const expiryLabel=expiresAt?formatHaitiDateTime(expiresAt):'';
  const paymentPending=['pending','processing'].includes(subscriptionState?.paymentStatus);
  const status=freeAccess?'<div class="subscription-current"><b>Aksè gratis aktif</b><span>Tout fonksyonalite SpeakEasy yo disponib pandan platfòm nan nan mòd gratis.</span></div>':active?'<div class="subscription-current"><b>Abònman ou aktif</b><span>Ou gen aksè ak SpeakEasy jiska '+expiryLabel+'.</span></div>':'<div class="subscription-current"><b>Chwazi yon plan pou kontinye aprann</b><span>Chwazi dire aksè ki pi bon pou ou.</span></div>';
